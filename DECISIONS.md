@@ -1364,3 +1364,14 @@ No behaviour or look changes, except the two the review asked for: the review sh
 - **Shared helpers:** `CircleMember.initials(of:)` and `firstName(of:)` for a feed find's owner and Compare's friend; `String.capitalizedFirst` in `Design/` for the run's recap title too; `PackLibrary.set(id:)` for a set by id; `OutlinedButtonStyle(colour:size: .small)` for a Guild's Invite, which had its own style.
 - **`RowPatch` keeps its name** for a run's rows and a Guild goal's patches: both are a row of small patches.
 - **Notes for later, left alone:** splitting `CircleStore`, one cap for the small patches' sizes and one way to load them, and the copy namespaces' names.
+
+## A launch shows its real loading work (issue #175, 2026-11-07)
+
+This overrides the earlier first-install-only splash and synchronous cover decode decisions. `AppSurface` first draws the launch screen's paper and finch, and holds that surface only until the stores are ready. Work taking more than 300 ms gains an accessible "Opening your journal…" line and a system progress indicator; there is no fixed minimum hold or decorative animation, including with Reduce Motion. A failed album read keeps the gate with Try again, rather than showing an empty collection.
+
+- The app creates stable store identities at initialization. The bundled and downloaded SQLite packs, cached index and bundled set JSON are read in a worker; the initial album fetch uses a worker-owned SwiftData context and returns only Sendable entries and a finished collection. A save during that read invalidates its snapshot. Later user edits retain the existing immediate collection update semantics.
+- The remembered place's cover is decoded in a worker before Listen appears. An index read whose effective collection sets did not change no longer fetches the album a second time.
+- Cold-launch URLs are received by the always-mounted loading surface, so a widget link or Guild invite is retained while the root is absent.
+- `Shader.compile(as: .layerEffect)` precompiles the patch's stitchable shader asynchronously alongside store loading. The widget follows after readiness, coalesces changes for two seconds at utility priority and encodes PNGs in a worker. SwiftUI `ImageRenderer` itself still requires the main actor; that render has not been moved off it.
+- The SwiftData container/migration, wearable configuration and small Guild/outbox file reads remain in initialization. Launch signposts include those intervals as well as store work, surface appearance and the root becoming interactive, so phone traces can identify the next measured bottleneck. Downloaded packs are still opened eagerly together, on the worker.
+- Device before/after timings are pending an unlocked phone; see `docs/screenshots/175/README.md`. Simulator results must not be described as phone results.
