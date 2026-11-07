@@ -1364,3 +1364,7 @@ No behaviour or look changes, except the two the review asked for: the review sh
 - **Shared helpers:** `CircleMember.initials(of:)` and `firstName(of:)` for a feed find's owner and Compare's friend; `String.capitalizedFirst` in `Design/` for the run's recap title too; `PackLibrary.set(id:)` for a set by id; `OutlinedButtonStyle(colour:size: .small)` for a Guild's Invite, which had its own style.
 - **`RowPatch` keeps its name** for a run's rows and a Guild goal's patches: both are a row of small patches.
 - **Notes for later, left alone:** splitting `CircleStore`, one cap for the small patches' sizes and one way to load them, and the copy namespaces' names.
+
+## Journal mode switches start at the top (issue #180) — 2026-11-07
+
+Switching Patches, Sightings or Species starts the destination at the top. This supersedes #117's per-mode scroll memory and #150's delayed mode restore: a fresh scroll view identity resets its native offset and lazy range together, while its pinned picker and search controls keep their identity. The material still animates between modes. Returning from a patch/sighting page or another tab keeps the current mode's position, and clearing a search restores it with one native scroll; the former second offset correction is gone because a lazy estimate or stale geometry could push it past the content's end.
