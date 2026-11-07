@@ -57,7 +57,7 @@ public final class PackLibrary {
         self.downloader = PackDownloader(session: session)
         self.availableCapacity = availableCapacity ?? { storage.availableCapacity() }
         self.bundledCovers = bundledCovers
-        self.installed = storage.installed()
+        self.installed = storage.installed(replacingBundled: bundled)
         // The last good index until a fetch replaces it, so its sets work offline from launch (issue #54).
         self.index = storage.cachedIndex()
     }
@@ -282,7 +282,9 @@ public final class PackLibrary {
     }
 
     private func installedPack(id: String) -> InstalledPack? {
-        installed.first { $0.id == id }
+        installed.first {
+            $0.id == id && (!isBundled(id) || $0.descriptor.version > (bundled?.info.version ?? 0))
+        }
     }
 
     private func setTransfer(_ id: String, _ status: Status?) {
