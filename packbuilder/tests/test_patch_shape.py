@@ -250,6 +250,28 @@ def test_an_exact_patch_goes_into_the_pack_with_its_outline(tmp_path):
     assert cord[253, 360] == 0 and cord[60, 360] == 0, "and nowhere else"
 
 
+def test_in_a_pack_every_exact_patch_still_has_one_outline(tmp_path):
+    """The pack's AVIF is lossy, alpha too, so a shipped patch's edge is the outline to within that loss; but the alpha
+    is coded apart from the colour, so two patches' outlines are still each other's to the pixel."""
+    from packbuilder.patch_art import Patch
+    from packbuilder.writer import write_pack
+    from tests.test_writer import definition, result_for
+
+    pack = definition()
+    results = [result_for(pack.species[0], [1, 2, 3], tmp_path), result_for(pack.species[1], [4, 5, 6], tmp_path)]
+    patches = {}
+    for result, name in zip(results, ("too tall", "too wide")):
+        file = tmp_path / f"{result.entry.id}.png"
+        fit(PAINTINGS[name], CONTINENTAL, SIZE, strip()).save(file)
+        patches[result.entry.id] = Patch(result.entry.id, "approved", file, (result.photos[0].candidate.photo_id,))
+    write_pack(pack, results, tmp_path / "out", built_at="2026-11-26T00:00:00Z", patches=patches, patch_versions="test")
+
+    shipped = [alpha(Image.open(tmp_path / "out" / "patch" / f"{result.entry.id}.avif")).astype(int) for result in results]
+    assert shipped[0].shape == (507, 720) and np.array_equal(shipped[0], shipped[1])
+    drawn = np.asarray(CONTINENTAL.outline(SIZE)).astype(int)
+    assert np.abs(shipped[0] - drawn).max() < 48 and ((shipped[0] > 128) != (drawn > 128)).mean() < 0.0002
+
+
 def test_the_bird_inside_an_exact_patch_is_found_without_its_border():
     from packbuilder.patch_art import interior
 
@@ -288,3 +310,39 @@ def test_a_patch_can_be_painted_from_part_of_its_reference_bird(tmp_path, comfy)
     assert sent.size == sent_whole.size and max(width / sent.width, height / sent.height) > 0.85, "and it fills the picture the model is given"
     entry = PatchLock.load(tmp_path / "cropped" / "patch.lock.json").species[FINCH]
     assert entry["crop"] == [0.0, 0.0, 1.0, 0.6]
+
+
+def test_a_bird_can_be_painted_on_a_canvas_of_its_own(tmp_path, comfy):  # noqa: F811
+    """A long bird on water pulls the badge wide (the Mallard, 1.63 to 1.74 over six seeds): on a narrower card there is
+    no room for a wide badge. `art.patch.canvas` in `overrides.json`; the lock says what it was painted on."""
+    from packbuilder.patch_art import PatchPin
+
+    assert PatchPin.from_art({"patch": {"canvas": [1008, 864]}}).canvas == (1008, 864)
+    painter = continental_artist(tmp_path, comfy)
+    painter.pins = {FINCH: PatchPin(canvas=(1008, 864))}
+    painter.paint([FINCH, RAVEN])
+
+    sizes = {(job.node("canvas")["inputs"]["width"], job.node("canvas")["inputs"]["height"]) for job in comfy.paintings}
+    assert sizes == {(1008, 864), (1152, 864)}, "the pinned bird on its own canvas, the other on the edition's"
+    lock = PatchLock.load(tmp_path / "patch.lock.json").species
+    assert lock[FINCH]["canvas"] == [1008, 864] and "canvas" not in lock[RAVEN]
+    assert lock[FINCH]["edition"] == lock[RAVEN]["edition"], "the edition is as it was, so nothing reviewed is painted again"
+
+
+def test_ground_or_a_trunk_of_nearly_the_cords_colour_is_picture_and_not_border():
+    """The second crow stood on sunlit gravel with dry grass, the woodpecker's trunk runs down one side: warm browns and
+    tans beside a gold cord. Taken for border, they made the fit throw away a sixth of the picture."""
+    from packbuilder.patch_shape import fit_to, own_border
+
+    ground, trunk, grass = (172, 146, 96), (139, 105, 60), (196, 160, 84)
+    painting = painted()
+    draw = ImageDraw.Draw(painting)
+    draw.rectangle((20, 400, 699, 486), fill=(*ground, 255))
+    draw.rectangle((20, 20, 140, 486), fill=(*trunk, 255))
+    for x in range(160, 690, 24):
+        draw.line((x, 486, x + 6, 440), fill=(*grass, 255), width=4)
+    top, right, bottom, left = own_border(painting, strip(), 56)
+    assert max(top, right, bottom, left) <= 24 and min(top, right, bottom, left) >= 18, "the cord, 20 px deep, on every side"
+    fitted = fit_to(painting, CONTINENTAL, SIZE, strip())
+    assert fitted.lost == pytest.approx((0, 0), abs=0.03) and fitted.scale < 1.08
+    assert colours(fitted.image, ground, 12).any(1).sum() > 60 and colours(fitted.image, trunk, 12).any(0).sum() > 90, "the ground and the trunk are still there"

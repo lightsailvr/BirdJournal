@@ -96,12 +96,17 @@ class PatchPin:
     (x0, y0, x1, y1; `art.patch.crop`), for a bird a badge's shape makes small: an upright hawk in the Continental
     edition's wide rectangle is painted from its head down to its feet, without the tail below the branch (#215)."""
 
+    canvas: tuple[int, int] | None = None
+    """The picture this bird's patch is painted on, width by height, in place of its edition's (`art.patch.canvas`): the
+    model fits a badge to its picture and to its bird, so a long bird on water came out 1.63 to 1.74 wide on the
+    Continental edition's 1152 x 864 over six seeds, and a narrower card leaves a wide badge no room (#215)."""
+
     @classmethod
     def from_art(cls, art: dict) -> "PatchPin":
         patch = art.get("patch") or {}
-        box, crop = patch.get("box"), patch.get("crop")
+        box, crop, canvas = patch.get("box"), patch.get("crop"), patch.get("canvas")
         return cls(art.get("setting") or DEFAULT_SETTING, patch.get("reference"), patch.get("markings"), tuple(box) if box else None, patch.get("dark_clause", True),
-                   tuple(float(part) for part in crop) if crop else None)
+                   tuple(float(part) for part in crop) if crop else None, tuple(int(side) for side in canvas) if canvas else None)
 
 
 @dataclass(frozen=True)
@@ -328,6 +333,8 @@ class PatchArtist:
             fresh["markings"] = pin.markings
         if pin.crop:
             fresh["crop"] = list(pin.crop)
+        if pin.canvas:
+            fresh["canvas"] = list(pin.canvas)
         if same and entry["review"] == APPROVED and fresh["sha256"] == entry["sha256"]:
             fresh["review"] = APPROVED
         else:
@@ -353,7 +360,7 @@ class PatchArtist:
         for attempt in range(PEEL_ATTEMPTS):
             bird = png(reference.image)  # named by its contents too: see `Painter.mask`
             painting = self.client.paint(self.workflow, images=[(f"patch-bird-{reference.photo_id}-{hashlib.sha256(bird).hexdigest()[:12]}.png", bird)], prompt=prompt, seed=seed + attempt,
-                                         size=self.spec.canvas)
+                                         size=pin.canvas or self.spec.canvas)
             raw = Image.open(io.BytesIO(painting.image)).convert("RGB")
             self.painted += 1
             cut = cut_from_card(raw)

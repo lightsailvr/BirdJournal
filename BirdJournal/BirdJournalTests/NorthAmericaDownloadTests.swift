@@ -3,7 +3,9 @@ import Foundation
 import Identification
 import Pack
 import SwiftData
+import SwiftUI
 import Testing
+import UIKit
 @testable import BirdJournal
 
 // Issue #215 (of #206): the North America pack on a phone as a download, beside the bundled pack, which is a regional
@@ -113,6 +115,38 @@ struct NorthAmericaDownloadTests {
         #expect(art.pack.info.id == Self.setID)
         #expect(abs(Double(art.patch.width) / Double(art.patch.height) - 1.42) < 0.02, "\(art.patch.width) x \(art.patch.height)")
         #expect("\(PatchEdition.of(setID: addition.placement.setID).shape)" == "wideRectangle")
+    }
+
+    @Test("a Continental patch's art has the outline the app draws for the edition: the builder's exact shape and the app's wide rectangle agree")
+    func theArtAndTheAppAgreeOnTheOutline() async throws {
+        let phone = try Phone()
+        defer { phone.remove() }
+        try await phone.downloadNorthAmerica()
+        // The stand-in's patches are finished by the builder as every Continental patch is (`packbuilder.patch_shape`).
+        let art = try #require(phone.library.patch(scientificName: Self.hawk.scientificName, setID: Self.setID))
+        #expect(art.patch.width == 720 && art.patch.height == 507, "1.42 to 1: \(art.patch.width) x \(art.patch.height)")
+        let image = try #require(UIImage(contentsOfFile: art.pack.patchURL(for: art.patch).path(percentEncoded: false)))
+        let (bytes, width, height) = try ShareCardTests.rgba(image)
+        #expect(width == 720 && height == 507)
+
+        let frame = CGRect(x: 0, y: 0, width: width, height: height)
+        let outline = PatchOutline(shape: PatchEdition.of(setID: Self.setID).shape).path(in: frame)
+        // The shape nearest it, for scale: the rounded square's corners (0.18 of the side) on the same picture.
+        let rounder = PatchOutline(shape: .roundedSquare).path(in: frame)
+        var (differing, fromRounder) = (0, 0)
+        for y in 0..<height {
+            for x in 0..<width {
+                let opaque = bytes[(y * width + x) * 4 + 3] > 128
+                let point = CGPoint(x: Double(x) + 0.5, y: Double(y) + 0.5)
+                if opaque != outline.contains(point) { differing += 1 }
+                if opaque != rounder.contains(point) { fromRounder += 1 }
+            }
+        }
+        // The pack's picture is lossy along its edge, so a pixel here and there on the corners' arcs falls the other way
+        // (168 of 365,040 when this was written, on about 320 px of arc); corners of another radius differ by thousands.
+        #expect(differing < 400, "\(differing) pixels of \(width * height) differ from the app's outline")
+        #expect(fromRounder > 3_000 && fromRounder > differing * 10, "against rounder corners: \(fromRounder)")
+        #expect(bytes[3] == 0 && bytes[(height / 2 * width + width / 2) * 4 + 3] == 255, "its corners are cut away and its middle is whole")
     }
 
     @Test("a bird both sets list, found in the bundled regional set's place, still sews that set's patch, from that set's pack")

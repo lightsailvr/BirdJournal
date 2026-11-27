@@ -32,6 +32,11 @@ from scipy import ndimage
 from packbuilder.art import ART_DIR
 
 
+FIT = 2
+"""The fit's own version, in every tag: 2 measures a painting's border as its cord's run of thread, not as anything of
+a warm colour near the edge (1 took sunlit ground and a tree trunk for border)."""
+
+
 @dataclass(frozen=True)
 class ExactShape:
     """An edition's exact outline and border (`exact` in an edition of `art/patch-prompts.json`)."""
@@ -67,7 +72,7 @@ class ExactShape:
     def tag(self) -> str:
         """What a lock entry records of the outline it was fitted to: another shape or another border fits it again."""
         digest = hashlib.sha256((ART_DIR / self.border).read_bytes()).hexdigest()[:10]
-        return f"{self.aspect:g}x{self.corner:g}-cord{self.cord}+{self.feather}-own{self.own_border}-border@{digest}"
+        return f"fit@{FIT}-{self.aspect:g}x{self.corner:g}-cord{self.cord}+{self.feather}-own{self.own_border}-border@{digest}"
 
     def geometry(self, longest: int, oversample: int = 1) -> tuple[np.ndarray, np.ndarray, float]:
         """For every pixel of the patch's picture: how far inside the outline it is (negative outside) and where along
@@ -110,11 +115,13 @@ class ExactShape:
 
 
 def own_border(cut: Image.Image, strip: Image.Image, deepest: float) -> tuple[float, float, float, float]:
-    """How deep a cut painting's own border reaches in from its top, right, bottom and left sides, in the cut's pixels:
-    to the innermost thread of the border's colour within `deepest` of the edge, so a rim of card or a second cord
-    outside the cord is part of it. Measured as the middle of each side's columns, since a bird or a branch can touch the
-    cord anywhere; a side where the picture itself is of the cord's colour (a tree trunk down one side) reads `deepest`,
-    and a side with no such thread takes the deepest of the others."""
+    """How deep a cut painting's own border reaches in from its top, right, bottom and left sides, in the cut's pixels.
+    Down each column from the edge, the border is whatever lies outside the cord (a rim of card, a second cord of
+    another colour) and then the cord itself: the first run of thread of the edition's cord colour, which must begin
+    within `deepest / 2` of the edge and ends where that colour does (`CORD_GAP` px of anything else end it). The
+    side's depth is the middle of its columns', since a bird, a sun or a branch can touch the cord anywhere. The colour
+    is the strip's own, hue and strength both: warm ground, dry grass or a tree trunk beside the cord are weaker in
+    colour than its thread, and are picture. A side with no such thread takes the deepest of the others."""
     from packbuilder.fidelity import lab
 
     def hue_and_chroma(rgb: np.ndarray) -> tuple[np.ndarray, np.ndarray]:
@@ -125,16 +132,30 @@ def own_border(cut: Image.Image, strip: Image.Image, deepest: float) -> tuple[fl
     thread_hue, thread_chroma = (float(v[0, 0]) for v in hue_and_chroma(thread[None, None, :]))
     rgba = np.asarray(cut.convert("RGBA"))
     hue, chroma = hue_and_chroma(rgba[..., :3])
-    corded = (np.abs((hue - thread_hue + 180) % 360 - 180) < 20) & (chroma > 0.4 * thread_chroma) & (rgba[..., 3] > 128)
-    reach = max(1, round(deepest))
+    corded = (np.abs((hue - thread_hue + 180) % 360 - 180) < 20) & (chroma > CORD_STRENGTH * thread_chroma) & (rgba[..., 3] > 128)
+    reach = max(2, round(deepest))
     depths = []
     for turned in (corded, np.rot90(corded, 1), np.rot90(corded, 2), np.rot90(corded, 3)):  # top, right, bottom, left
         side = turned[:reach, turned.shape[1] // 5: turned.shape[1] - turned.shape[1] // 5]
-        innermost = np.where(side.any(0), reach - np.argmax(side[::-1], axis=0), 0)
-        depths.append(float(np.median(innermost)))
+        begun = np.zeros(side.shape[1], bool)
+        ended = np.zeros(side.shape[1], bool)
+        gap = np.zeros(side.shape[1], int)
+        depth = np.zeros(side.shape[1])
+        for row in range(side.shape[0]):
+            thread_here = side[row]
+            begun |= thread_here & (row < reach / 2)
+            running = begun & ~ended
+            depth = np.where(running & thread_here, row + 1, depth)
+            gap = np.where(running & ~thread_here, gap + 1, 0)
+            ended |= running & (gap > CORD_GAP)
+        depths.append(float(np.median(depth)))
     return tuple(depth if depth > 0 else max(depths) for depth in depths)
 
 
+CORD_STRENGTH = 0.7
+"""How strong in colour, against the border strip's own thread, a painting's thread must be to be its cord."""
+CORD_GAP = 3
+"""How many pixels of another colour a cord's run of thread can hold: a stitch's shadow, not the groove at its end."""
 GROOVE = 3
 """The shadow along a cord's inner side, at 720 px: it goes with the border."""
 
