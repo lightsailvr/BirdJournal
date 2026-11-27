@@ -26,14 +26,19 @@ class APIMetadata:
     def __init__(
         self, place_ids: tuple[int, ...], cache_dir: Path, created_before: str | None = None, licenses: frozenset[str] = PHOTO_LICENSES,
         per_species: int = 200, pause_seconds: float = 1.0, wider: dict[int, tuple[int, ...]] | None = None,
+        months: tuple[int, ...] = (),
     ):
         """`created_before` (YYYY-MM-DD) pins the newest-first query to observations created up to that date, so a
         rebuild from a clean checkout sees the same candidates as the committed pack (barring deletions). Several
         `place_ids` are one query over their union. Only observations with a photo under one of `licenses` are asked
         for, so the newest `per_species` photos reach as far back as those licenses need. `wider` gives, by taxon id,
         further places a species borrows photos from (`wider_places` in `overrides.json`, #58: a species the region
-        has no usable open-licensed photo of): its candidates are the region's first, then the wider places' newest."""
+        has no usable open-licensed photo of): its candidates are the region's first, then the wider places' newest.
+        `months` (1 to 12, `photo_months` in `pack.json`, #216) asks first for the newest observations made in those
+        months of any year, and for the newest of any month only when they are fewer than `per_species`: the newest
+        uploads of a late-autumn build are winter birds, and a guide wants the breeding adult."""
         self.place_ids = tuple(place_ids)
+        self.months = tuple(int(month) for month in months)
         self.wider = {int(taxon_id): tuple(int(p) for p in places) for taxon_id, places in (wider or {}).items()}
         self.created_before = created_before
         self.license_codes = inat_codes(licenses)
@@ -43,17 +48,20 @@ class APIMetadata:
         self.cache_dir.mkdir(parents=True, exist_ok=True)
 
     def candidates_for(self, taxon_id: int) -> list[PhotoCandidate]:
-        candidates = self._candidates_in_places(taxon_id, self.place_ids)
+        candidates = self._candidates_in_places(taxon_id, self.place_ids, self.months)
+        if self.months and len(candidates) < self.per_species:
+            seen = {candidate.photo_id for candidate in candidates}
+            candidates += [candidate for candidate in self._candidates_in_places(taxon_id, self.place_ids) if candidate.photo_id not in seen]
         if places := self.wider.get(taxon_id):
             seen = {candidate.photo_id for candidate in candidates}
             candidates += [candidate for candidate in self._candidates_in_places(taxon_id, places) if candidate.photo_id not in seen]
         return candidates
 
-    def _candidates_in_places(self, taxon_id: int, place_ids: tuple[int, ...]) -> list[PhotoCandidate]:
+    def _candidates_in_places(self, taxon_id: int, place_ids: tuple[int, ...], months: tuple[int, ...] = ()) -> list[PhotoCandidate]:
         candidates: list[PhotoCandidate] = []
         page = 1
         while len(candidates) < self.per_species:
-            results = self._page(taxon_id, page, place_ids)
+            results = self._page(taxon_id, page, place_ids, months)
             if not results:
                 break
             for observation in results:
@@ -63,11 +71,13 @@ class APIMetadata:
             page += 1
         return candidates
 
-    def _page(self, taxon_id: int, page: int, place_ids: tuple[int, ...]) -> list[dict]:
+    def _page(self, taxon_id: int, page: int, place_ids: tuple[int, ...], months: tuple[int, ...] = ()) -> list[dict]:
         pin = f"-before-{self.created_before}" if self.created_before else ""
-        # The license set is in the name: another set is another query.
+        # The license set is in the name: another set is another query. So are the months, and a query without them
+        # keeps the name it always had.
         licenses = "-".join(self.license_codes)
-        cache_file = self.cache_dir / f"taxon-{taxon_id}-place-{"-".join(map(str, place_ids))}{pin}-licenses-{licenses}-page-{page}.json"
+        season = f"-months-{"-".join(map(str, months))}" if months else ""
+        cache_file = self.cache_dir / f"taxon-{taxon_id}-place-{"-".join(map(str, place_ids))}{pin}{season}-licenses-{licenses}-page-{page}.json"
         if cache_file.exists():
             return json.loads(cache_file.read_text())["results"]
         params = {
@@ -85,6 +95,8 @@ class APIMetadata:
         }
         if self.created_before:
             params["created_d2"] = self.created_before
+        if months:
+            params["month"] = ",".join(map(str, months))
         response = session().get(API, params=params, headers={"User-Agent": USER_AGENT}, timeout=60)
         response.raise_for_status()
         payload = response.json()

@@ -122,6 +122,14 @@ def main(argv: list[str] | None = None) -> int:
     hero_sheets.add_argument("--pack", type=Path, help="the built pack (default packs/<pack id>, else build/packs/<pack id>)")
     hero_sheets.add_argument("--cache", type=Path, default=Path(__file__).resolve().parents[2] / "cache", help="the build's cache: the detector and the proposals' photos (default: packbuilder/cache)")
     hero_sheets.add_argument("--sheets", type=Path, help="folder for the sheets (default build/pack-art/<pack id>/hero)")
+    photo_sheets = commands.add_parser("photo-sheets", help="draw the review of every species' chosen photos beside the next best of its cached pool, by the pack's numbers (#216)")
+    photo_sheets.add_argument("definition", type=Path, help="folder holding pack.json and overrides.json")
+    photo_sheets.add_argument("--pack", type=Path, help="the built pack (default packs/<pack id>, else build/packs/<pack id>)")
+    photo_sheets.add_argument("--cache", type=Path, default=Path(__file__).resolve().parents[2] / "cache", help="the build's cache: the detector and the pool's photos (default: packbuilder/cache)")
+    photo_sheets.add_argument("--sheets", type=Path, help="folder for the sheets and sheets.json (default build/pack-art/<pack id>/photos)")
+    photo_sheets.add_argument("--only", action="append", default=[], metavar="SPECIES", help="only these species: numbers (8,9), species ids or common names (repeat); the sheets keep the pack's numbers")
+    photo_sheets.add_argument("--per-sheet", type=int, default=10, help="birds a sheet (default 10)")
+    photo_sheets.add_argument("--others", type=int, default=4, help="photos of the pool shown after a bird's picks (default 4)")
     hero_candidates = commands.add_parser("hero-candidates", help="draw the best of the cached wider pool for the numbered species, for choosing a replacement (#150)")
     hero_candidates.add_argument("definition", type=Path, help="folder holding pack.json and overrides.json")
     hero_candidates.add_argument("--species", action="append", required=True, metavar="NUMBERS", help="the sheets' numbers (4,12; repeat)")
@@ -248,6 +256,8 @@ def main(argv: list[str] | None = None) -> int:
         return _silhouette_review(args)
     if args.command == "hero-sheets":
         return _hero_sheets(args)
+    if args.command == "photo-sheets":
+        return _photo_sheets(args)
     if args.command == "hero-candidates":
         return _hero_candidates(args)
     if args.command == "hero-review":
@@ -293,14 +303,9 @@ def main(argv: list[str] | None = None) -> int:
 
         metadata = OpenDataMetadata(args.metadata_dir, definition.bounding_box, [s.inat_taxon_id for s in definition.species])
     else:
-        from packbuilder.metadata_api import APIMetadata
+        from packbuilder.definition import load_overrides as _raw_overrides
 
-        from packbuilder.definition import load_overrides as _raw_overrides, wider_places
-
-        metadata = APIMetadata(
-            definition.place_ids, args.cache, created_before=definition.created_before, licenses=args.photo_licenses,
-            wider=wider_places(definition.species, _raw_overrides(args.definition / "overrides.json")),
-        )
+        metadata = api_metadata(definition, args.cache, _raw_overrides(args.definition / "overrides.json"), licenses=args.photo_licenses)
 
     detector = BirdDetector(ensure_model(args.cache))
     descriptions = None if args.no_descriptions else WikipediaDescriptions(args.cache, lock_path=args.definition / "wikipedia.lock.json")
@@ -338,6 +343,19 @@ def main(argv: list[str] | None = None) -> int:
     if descriptions is not None:
         descriptions.write_lock()
     return 0
+
+
+def api_metadata(definition: PackDefinition, cache: Path, overrides: dict, licenses: frozenset[str] = PHOTO_LICENSES):
+    """The iNaturalist API as a build of this definition asks it: its places, its pinned date, the months it wants its
+    photos from first (`photo_months`, #216) and the wider places its overrides give a species. The review commands
+    use the same, so their sheets show the pool the build picks from."""
+    from packbuilder.definition import wider_places
+    from packbuilder.metadata_api import APIMetadata
+
+    return APIMetadata(
+        definition.place_ids, cache, created_before=definition.created_before, licenses=licenses,
+        wider=wider_places(definition.species, overrides), months=definition.photo_months,
+    )
 
 
 def _license_set(value: str) -> frozenset[str]:
@@ -550,10 +568,40 @@ def _hero_sheets(args: argparse.Namespace) -> int:
     return 0
 
 
+def _built_pack(definition: PackDefinition, given: Path | None) -> Path | None:
+    """The built pack a review reads: the one given, else packs/<id>, else build/packs/<id>."""
+    repo = Path(__file__).resolve().parents[3]
+    return given or next((folder for folder in (repo / "packs" / definition.id, repo / "build" / "packs" / definition.id) if (folder / "pack.sqlite").exists()), None)
+
+
+def _photo_sheets(args: argparse.Namespace) -> int:
+    """The photo review's sheets (#216): every bird's picks and the next of its pool, and what was flagged."""
+    import json
+
+    from packbuilder.definition import load_overrides
+    from packbuilder.hero_photos import pick_sheets
+
+    whole = PackDefinition.load(args.definition / "pack.json")
+    try:
+        definition = _only(whole, args.only)
+    except KeyError as error:
+        print(error.args[0], file=sys.stderr)
+        return 1
+    pack = _built_pack(definition, args.pack)
+    if pack is None:
+        print(f"no built pack for {definition.id}: build it first", file=sys.stderr)
+        return 1
+    overrides = load_overrides(args.definition / "overrides.json")
+    made, listing = pick_sheets(definition, overrides, pack, api_metadata(whole, args.cache, overrides), BirdDetector(ensure_model(args.cache)), args.cache,
+                                args.sheets or _art_sheets_path(definition.id) / "photos", per_sheet=args.per_sheet, others=args.others)
+    flagged = [row for row in json.loads(listing.read_text()) if row["flags"]]
+    print(f"{definition.id}: {len(flagged)} of {len(definition.species)} birds flagged: {', '.join(str(row['number']) for row in flagged)}; {listing}; sheets {', '.join(map(str, made))}", file=sys.stderr)
+    return 0
+
+
 def _hero_candidates(args: argparse.Namespace) -> int:
     from packbuilder.definition import load_overrides
     from packbuilder.hero_photos import candidate_sheet
-    from packbuilder.metadata_api import APIMetadata
 
     definition = PackDefinition.load(args.definition / "pack.json")
     try:
@@ -561,10 +609,8 @@ def _hero_candidates(args: argparse.Namespace) -> int:
     except KeyError as error:
         print(error.args[0], file=sys.stderr)
         return 1
-    from packbuilder.definition import wider_places
-
     overrides = load_overrides(args.definition / "overrides.json")
-    metadata = APIMetadata(definition.place_ids, args.cache, created_before=definition.created_before, wider=wider_places(definition.species, overrides))
+    metadata = api_metadata(definition, args.cache, overrides)
     print(candidate_sheet(definition, overrides, species, metadata, BirdDetector(ensure_model(args.cache)), args.cache, args.out, args.top), file=sys.stderr)
     return 0
 

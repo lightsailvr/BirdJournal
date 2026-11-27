@@ -23,7 +23,7 @@ from pathlib import Path
 from PIL import Image
 
 from packbuilder.candidates import filter_candidates
-from packbuilder.contact_sheets import grid
+from packbuilder.contact_sheets import grid, write_listing
 from packbuilder.crops import phone_crop_box, render_phone, upright
 from packbuilder.definition import PackDefinition, SpeciesEntry
 from packbuilder.geometry import Box
@@ -227,6 +227,74 @@ def candidate_sheet(definition: PackDefinition, overrides: dict, species: list[s
     Path(target).parent.mkdir(parents=True, exist_ok=True)
     grid(rows, f"{definition.id} candidates for a first photo", [], cell=CELL).save(target, quality=86)
     return Path(target)
+
+
+# iNaturalist's controlled annotations (GET /v1/controlled_terms): "Life Stage" (1) and "Sex" (9).
+LIFE_STAGE, JUVENILE = 1, 8
+SEX, FEMALE = 9, 10
+FEW_PHOTOS = 3
+"""Fewer chosen photos than this is a gap, as in the build."""
+
+
+def said_of(candidate, entry: SpeciesEntry) -> list[str]:
+    """What a photo's observation says that a reviewer should know: a young bird, a female, or an identification below
+    the species (a subspecies, or a domestic form such as the farmyard Mallard). Most observations say nothing."""
+    said = []
+    if (LIFE_STAGE, JUVENILE) in candidate.annotations:
+        said.append("annotated juvenile")
+    if candidate.taxon_id not in (entry.inat_taxon_id, -1):
+        said.append(f"identified below the species (taxon {candidate.taxon_id})")
+    if (SEX, FEMALE) in candidate.annotations:
+        said.append("annotated female")
+    return said
+
+
+def pick_sheets(definition: PackDefinition, overrides: dict, pack_dir: Path, metadata: MetadataSource, detector: Detector, cache_dir: Path, out_dir: Path,
+                per_sheet: int = 10, others: int = 4) -> tuple[list[Path], Path]:
+    """The photo review's sheets (#216): a row a bird, by the pack's numbers, with the photos the built pack in `pack_dir`
+    chose for it, as its profile shows them, then the `others` best of its cached pool that it did not choose (`candidates`).
+    Each pick is flagged with what its observation says (`said_of`) and what the detector sees (`cuts`), and a bird with
+    fewer than three photos is flagged too. Returns the sheets and `sheets.json`, the same rows as data: number, species,
+    picks, the next photos, flags and sheet."""
+    pack_dir, out_dir = Path(pack_dir), Path(out_dir)
+    out_dir.mkdir(parents=True, exist_ok=True)
+    for old in out_dir.glob("sheet-*.jpg"):
+        old.unlink()
+    chosen: dict[str, list[tuple[int, Path]]] = {}
+    with closing(sqlite3.connect(pack_dir / "pack.sqlite")) as db:
+        for species_id, photo_id, file in db.execute("SELECT species_id, inat_photo_id, file_phone FROM photo ORDER BY species_id, rank"):
+            chosen.setdefault(species_id, []).append((photo_id, pack_dir / file))
+    shared = shared_photo_ids(definition.species, metadata)
+    rows, listing = [], []
+    for entry in definition.species:
+        number = definition.number(entry.id)
+        picks = chosen.get(entry.id, [])
+        pool = {candidate.photo_id: candidate for candidate in metadata.candidates_for(entry.inat_taxon_id)}
+        flags = ["no photo"] if not picks else [f"{len(picks)} photos"] if len(picks) < FEW_PHOTOS else []
+        row = []
+        for place, (photo_id, file) in enumerate(picks, start=1):
+            with Image.open(file) as opened:
+                picture = opened.convert("RGB")
+            noticed = (said_of(pool[photo_id], entry) if photo_id in pool else []) + assess(picture, detector)
+            flags += [f"pick {place}: {note}" for note in noticed]
+            row.append((as_shown(picture), f"{number:03d} {entry.common_name} · pick {place}\n{photo_id} {', '.join(noticed).upper()}".rstrip()))
+        if not picks:
+            row.append((None, f"{number:03d} {entry.common_name}\nNO PHOTO"))
+        taken = {photo_id for photo_id, _ in picks}
+        found = candidates(entry, Overrides.from_mapping(overrides.get(entry.scientific_name, {})), metadata, detector, cache_dir, shared, top=others + len(taken))
+        following = [candidate for candidate in found if candidate.photo_id not in taken][:others]
+        row += [(c.picture, f"next: {c.photo_id}\nlight {c.light:.2f} sharp {c.sharpness:.2f}") for c in following]
+        rows.append(row)
+        listing.append({"number": number, "id": entry.id, "species": entry.common_name, "picks": [photo_id for photo_id, _ in picks],
+                        "next": [c.photo_id for c in following], "flags": flags})
+    made = []
+    for start in range(0, len(rows), per_sheet):
+        chunk = rows[start:start + per_sheet]
+        target = out_dir / f"sheet-{start // per_sheet + 1:02d}.jpg"
+        numbers = [row["number"] for row in listing[start:start + per_sheet]]
+        grid(chunk, f"{definition.id} photos, numbers {min(numbers):03d} to {max(numbers):03d}: each bird's picks as its profile shows them, then the next best of its pool", [], cell=CELL).save(target, quality=86)
+        made.append(target)
+    return made, write_listing(out_dir, listing, per_sheet)
 
 
 def write_overrides(path: Path, overrides: dict) -> None:

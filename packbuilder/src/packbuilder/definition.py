@@ -59,6 +59,12 @@ class PackDefinition:
     """The countries whose xeno-canto recordings are searched, in order, each only when the ones before it have no
     usable song or call (`sound_countries`, or the one `country`): the United States, then Canada, for North America."""
 
+    photo_months: tuple[int, ...] = ()
+    """The months (1 to 12, `photo_months`) whose observations the photo candidates are taken from first, the newest
+    of any month following only for a species with too few (#216). North America asks for April to June: built in late
+    November, its newest photos were winter birds, dull or in the hand, where a guide wants the breeding adult. A
+    pack that names none takes the newest observations, as the regional packs do."""
+
     calibrates_rarity: bool = True
     """Whether the rarity calibration pools this pack's readings (`"rarity_calibration": false` leaves it out). North
     America is left out (#206): its bounding box is a continent, and a calibration that read every one of its birds
@@ -108,6 +114,7 @@ class PackDefinition:
             created_before=data.get("inat_created_before"),
             photos_per_species=int(data.get("photos_per_species", DEFAULT_PHOTOS_PER_SPECIES)),
             sound_countries=_sound_countries(data),
+            photo_months=_photo_months(data),
             calibrates_rarity=bool(data.get("rarity_calibration", True)),
             species=[
                 SpeciesEntry(
@@ -145,6 +152,13 @@ def _sound_countries(data: dict) -> tuple[str, ...]:
             raise ValueError("sound_countries is empty")
         return countries
     return (str(data["country"]),) if "country" in data else DEFAULT_SOUND_COUNTRIES
+
+
+def _photo_months(data: dict) -> tuple[int, ...]:
+    months = tuple(int(month) for month in data.get("photo_months", ()))
+    if any(not 1 <= month <= 12 for month in months):
+        raise ValueError(f"photo_months are months of the year, 1 to 12: {list(months)}")
+    return months
 
 
 def _place_ids(data: dict) -> tuple[int, ...]:
