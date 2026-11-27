@@ -98,3 +98,19 @@ def test_the_build_and_the_hero_candidates_ask_the_definitions_months(tmp_path, 
     for metadata in (cli.api_metadata(definition, tmp_path, {}), cli.api_metadata(PackDefinition.load(written(tmp_path)), tmp_path, {})):
         metadata.candidates_for(17013)
     assert [p.get("month") for p in fake.params] == ["5,6,7", None, None]
+
+
+def test_a_bird_whose_photos_are_pinned_keeps_the_candidates_of_any_month(tmp_path, monkeypatch):
+    """The tracer's ten birds were pinned from November's newest photos (#215) before the pack asked for months: a
+    bird with photos in `include` is asked about any month too, however many the months give, so its pins are still
+    among its candidates."""
+    from packbuilder import cli
+
+    fake = ByMonth(in_season=list(range(100, 300)), any_time=[20, 21])
+    monkeypatch.setattr(metadata_api, "session", lambda: fake)
+    monkeypatch.setattr(metadata_api.time, "sleep", lambda seconds: None)
+    definition = PackDefinition.load(written(tmp_path, photo_months=[5, 6, 7], inat_created_before="2026-11-26"))
+    pinned = cli.api_metadata(definition, tmp_path, {"Sayornis nigricans": {"include": [21]}}).candidates_for(17013)
+    assert [c.photo_id for c in pinned][-2:] == [20, 21] and len(pinned) == 202, "the months' photos first, then any month's"
+    unpinned = cli.api_metadata(definition, tmp_path, {"Sayornis nigricans": {"exclude": [100]}}).candidates_for(17013)
+    assert len(unpinned) == 200, "a bird with no pin and enough photos in the months asks for nothing else"

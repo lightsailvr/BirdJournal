@@ -26,7 +26,7 @@ class APIMetadata:
     def __init__(
         self, place_ids: tuple[int, ...], cache_dir: Path, created_before: str | None = None, licenses: frozenset[str] = PHOTO_LICENSES,
         per_species: int = 200, pause_seconds: float = 1.0, wider: dict[int, tuple[int, ...]] | None = None,
-        months: tuple[int, ...] = (),
+        months: tuple[int, ...] = (), any_month: frozenset[int] = frozenset(),
     ):
         """`created_before` (YYYY-MM-DD) pins the newest-first query to observations created up to that date, so a
         rebuild from a clean checkout sees the same candidates as the committed pack (barring deletions). Several
@@ -36,9 +36,12 @@ class APIMetadata:
         has no usable open-licensed photo of): its candidates are the region's first, then the wider places' newest.
         `months` (1 to 12, `photo_months` in `pack.json`, #216) asks first for the newest observations made in those
         months of any year, and for the newest of any month only when they are fewer than `per_species`: the newest
-        uploads of a late-autumn build are winter birds, and a guide wants the breeding adult."""
+        uploads of a late-autumn build are winter birds, and a guide wants the breeding adult. The taxon ids in
+        `any_month` are asked about any month as well, however many the months give: the species whose photos the
+        overrides pin, since a pin may be a photo of another season."""
         self.place_ids = tuple(place_ids)
         self.months = tuple(int(month) for month in months)
+        self.any_month = frozenset(int(taxon_id) for taxon_id in any_month)
         self.wider = {int(taxon_id): tuple(int(p) for p in places) for taxon_id, places in (wider or {}).items()}
         self.created_before = created_before
         self.license_codes = inat_codes(licenses)
@@ -49,7 +52,7 @@ class APIMetadata:
 
     def candidates_for(self, taxon_id: int) -> list[PhotoCandidate]:
         candidates = self._candidates_in_places(taxon_id, self.place_ids, self.months)
-        if self.months and len(candidates) < self.per_species:
+        if self.months and (len(candidates) < self.per_species or taxon_id in self.any_month):
             seen = {candidate.photo_id for candidate in candidates}
             candidates += [candidate for candidate in self._candidates_in_places(taxon_id, self.place_ids) if candidate.photo_id not in seen]
         if places := self.wider.get(taxon_id):
