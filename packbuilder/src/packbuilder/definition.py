@@ -61,7 +61,7 @@ class PackDefinition:
 
     photo_months: tuple[int, ...] = ()
     """The months (1 to 12, `photo_months`) whose observations the photo candidates are taken from first, the newest
-    of any month following only for a species with too few (#216). North America asks for April to June: built in late
+    of any month following only for a species with too few (#216). North America asks for May to July (the maintainer's choice): built in late
     November, its newest photos were winter birds, dull or in the hand, where a guide wants the breeding adult. A
     pack that names none takes the newest observations, as the regional packs do."""
 

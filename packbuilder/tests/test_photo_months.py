@@ -1,5 +1,5 @@
 """A pack can ask for its photos from the months its birds look their best (issue #216, of spec #206): the newest
-uploads of late November are winter birds, so the North America definition asks for April to June first."""
+uploads of late November are winter birds, so the North America definition asks for May to July first."""
 
 import json
 from pathlib import Path
@@ -80,10 +80,11 @@ def test_a_definition_names_the_months_its_photos_are_asked_for_first(tmp_path):
         PackDefinition.load(written(tmp_path, photo_months=[5, 13]))
 
 
-def test_north_america_asks_for_april_to_june_and_the_regional_packs_for_no_months():
+def test_north_america_asks_for_may_to_july_and_the_regional_packs_for_no_months():
+    """The maintainer's answer on the tracer review, 2026-11-26: "Prefer May to July photos, then I review." """
     for folder in sorted(PACKS.iterdir()):
         months = PackDefinition.load(folder / "pack.json").photo_months
-        assert months == ((4, 5, 6) if folder.name == "north-america" else ()), folder.name
+        assert months == ((5, 6, 7) if folder.name == "north-america" else ()), folder.name
 
 
 def test_the_build_and_the_hero_candidates_ask_the_definitions_months(tmp_path, monkeypatch):

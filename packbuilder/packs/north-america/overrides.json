@@ -1,5 +1,17 @@
 {
  "_comment": "North America (#206). The first ten birds were built for the tracer, issue #215, on 2026-11-26: every photo here was looked at on the build's review sheets. The newest photos of late November are winter birds, so each species' three photos are pinned (`include`, the hero first), and its patch is painted from the one `art.reference` names: a well-lit adult, whole, feet showing, standing where the bird lives. The patches are pending the maintainer's review.",
+ "Pyrocephalus rubinus": {
+  "trust_article": true,
+  "_why": "BirdNET calls it Scarlet Flycatcher, Pyrocephalus rubinus; Wikipedia's Vermilion flycatcher article is Pyrocephalus obscurus after the split, and is the bird of the United States (as in Los Angeles and four other packs, whose lore it then shares)"
+ },
+ "Numenius hudsonicus": {
+  "sounds": {
+   "accept": [
+    "Numenius phaeopus"
+   ]
+  },
+  "_why": "BirdNET+ carries both halves of the whimbrel split and hears American recordings as Numenius phaeopus (#41), as in the Los Angeles, San Diego and Bay Area packs"
+ },
  "Buteo jamaicensis": {
   "include": [
    768366048,
@@ -220,17 +232,5 @@
     "markings": "The whole body, neck and wings are pure bright white thread, with no cream, beige, lavender or grey anywhere, and the bird stands out clearly from the cloth behind it. The bare face and the long down-curved bill are pinkish red, and the legs pinkish red. The eye is pale blue with a small black centre."
    }
   }
- },
- "Pyrocephalus rubinus": {
-  "trust_article": true,
-  "_why": "BirdNET calls it Scarlet Flycatcher, Pyrocephalus rubinus; Wikipedia's Vermilion flycatcher article is Pyrocephalus obscurus after the split, and is the bird of the United States (as in Los Angeles and four other packs, whose lore it then shares)"
- },
- "Numenius hudsonicus": {
-  "sounds": {
-   "accept": [
-    "Numenius phaeopus"
-   ]
-  },
-  "_why": "BirdNET+ carries both halves of the whimbrel split and hears American recordings as Numenius phaeopus (#41), as in the Los Angeles, San Diego and Bay Area packs"
  }
 }
