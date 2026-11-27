@@ -17,7 +17,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "buteo-jamaicensis": {
       "common_name": "Red-tailed Hawk",
@@ -35,7 +35,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "cardinalis-cardinalis": {
       "common_name": "Northern Cardinal",
@@ -53,7 +53,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "corvus-brachyrhynchos": {
       "common_name": "American Crow",
@@ -71,7 +71,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "dryobates-pubescens": {
       "common_name": "Downy Woodpecker",
@@ -89,7 +89,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "eudocimus-albus": {
       "common_name": "American White Ibis",
@@ -107,7 +107,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "poecile-atricapillus": {
       "common_name": "Black-capped Chickadee",
@@ -125,7 +125,7 @@
         "holes_filled": 1,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "setophaga-aestiva": {
       "common_name": "American Yellow Warbler",
@@ -143,7 +143,7 @@
         "holes_filled": 1,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "sturnella-neglecta": {
       "common_name": "Western Meadowlark",
@@ -161,7 +161,7 @@
         "holes_filled": 41,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "turdus-migratorius": {
       "common_name": "American Robin",
@@ -179,7 +179,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     }
   }
 }
