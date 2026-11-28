@@ -40,28 +40,26 @@ def source(tmp_path, monkeypatch, fake, **fields):
     return metadata_api.APIMetadata((1, 6712), tmp_path, created_before="2026-11-26", pause_seconds=0, **fields)
 
 
-def test_a_source_with_months_gives_those_months_photos_first_then_the_newest_of_any_month(tmp_path, monkeypatch):
+def test_a_source_with_months_gives_those_months_newest_photos_and_no_others(tmp_path, monkeypatch):
+    """However few they are: a bird short of suitable photos is widened by the build (tests/test_photo_windows.py)."""
     fake = ByMonth(in_season=[10, 11], any_time=[20, 10, 21])
     candidates = source(tmp_path, monkeypatch, fake, months=(5, 6, 7)).candidates_for(12727)
-    assert [c.photo_id for c in candidates] == [10, 11, 20, 21], "the season's first, then the rest, none twice"
-    assert [p.get("month") for p in fake.params] == ["5,6,7", None]
+    assert [c.photo_id for c in candidates] == [10, 11]
+    assert [p.get("month") for p in fake.params] == ["5,6,7"]
     assert all(p["quality_grade"] == "research" and p["created_d2"] == "2026-11-26" and p["place_id"] == "1,6712" for p in fake.params)
-
-
-def test_a_species_with_enough_photos_in_the_months_is_asked_about_nothing_else(tmp_path, monkeypatch):
-    fake = ByMonth(in_season=[10, 11, 12], any_time=[20])
-    candidates = source(tmp_path, monkeypatch, fake, months=(5, 6, 7), per_species=3).candidates_for(12727)
-    assert [c.photo_id for c in candidates] == [10, 11, 12]
-    assert len(fake.params) == 1
 
 
 def test_the_months_are_part_of_the_cache_so_a_source_without_them_asks_again(tmp_path, monkeypatch):
     fake = ByMonth(in_season=[10], any_time=[20])
     source(tmp_path, monkeypatch, fake, months=(5, 6, 7)).candidates_for(12727)
     source(tmp_path, monkeypatch, fake, months=(5, 6, 7)).candidates_for(12727)
-    assert len(fake.params) == 2, "the season's page and the any-month page, each cached"
+    assert len(fake.params) == 1, "the months' page, cached"
     assert [c.photo_id for c in source(tmp_path, monkeypatch, fake).candidates_for(12727)] == [20], "no months: the newest, as every pack had it"
-    assert len(fake.params) == 2, "and that page was already in the cache, under the name it always had"
+    assert len(fake.params) == 2 and "month" not in fake.params[-1]
+    assert sorted(path.name for path in (tmp_path / "api").iterdir()) == [
+        "taxon-12727-place-1-6712-before-2026-11-26-licenses-cc0-cc-by-cc-by-sa-page-1.json",
+        "taxon-12727-place-1-6712-before-2026-11-26-months-5-6-7-licenses-cc0-cc-by-cc-by-sa-page-1.json",
+    ], "a query without months keeps the cache name it always had"
     assert [c.photo_id for c in source(tmp_path, monkeypatch, fake, months=(4, 5, 6)).candidates_for(12727)][0] == 10
     assert fake.params[-1]["month"] == "4,5,6", "other months are another query"
 
@@ -97,7 +95,7 @@ def test_the_build_and_the_hero_candidates_ask_the_definitions_months(tmp_path, 
     definition = PackDefinition.load(written(tmp_path, photo_months=[5, 6, 7], inat_created_before="2026-11-26"))
     for metadata in (cli.api_metadata(definition, tmp_path, {}), cli.api_metadata(PackDefinition.load(written(tmp_path)), tmp_path, {})):
         metadata.candidates_for(17013)
-    assert [p.get("month") for p in fake.params] == ["5,6,7", None, None]
+    assert [p.get("month") for p in fake.params] == ["5,6,7", None]
 
 
 def test_a_bird_whose_photos_are_pinned_keeps_the_candidates_of_any_month(tmp_path, monkeypatch):

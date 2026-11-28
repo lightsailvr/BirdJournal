@@ -260,6 +260,11 @@ class SpeciesResult:
     description: Description | None = None
     sounds: SoundResult | None = None
     """None when the build skipped sounds; an empty result is a sound gap."""
+    photo_window: str | None = None
+    """For a pack whose photos come from windows of months (#216): the window the species' photos came from, the widest
+    among them ("May to July", "April to August", "any month"), or "pinned" when the overrides chose them all."""
+    unsuitable: dict[int, list[str]] | None = None
+    """Chosen photos the builder found unsuitable, with why, kept because no window gave enough suitable ones."""
 
 
 @dataclass
@@ -702,6 +707,8 @@ def _report(
                 "photos": len(r.photos),
                 "gap": r.gap,
                 "chosen": [chosen.candidate.photo_id for chosen in r.photos],
+                **({"photo_window": r.photo_window} if r.photo_window else {}),
+                **({"unsuitable": {str(photo_id): why for photo_id, why in r.unsuitable.items()}} if r.unsuitable else {}),
                 "description": r.description.source if r.description and r.description.source else None,
                 **({"sounds": {"chosen": {s.kind: s.id for s in r.sounds.sounds}, "rejected": r.sounds.rejections}} if r.sounds is not None else {}),
                 **({"art": {"review": art[r.entry.id].review, "photos": list(art[r.entry.id].photos)}} if art and r.entry.id in art else {}),

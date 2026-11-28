@@ -20,13 +20,23 @@ from packbuilder.licenses import PHOTO_LICENSES, inat_codes
 API = "https://api.inaturalist.org/v1/observations"
 USER_AGENT = "BirdJournal packbuilder (https://github.com/lightsailvr/BirdJournal)"
 PER_PAGE = 200
+ANY_MONTH = "any month"
+MONTHS = ("January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December")
+
+
+def months_label(months: tuple[int, ...]) -> str:
+    """"May to July" for a run of months, "May, July" for months apart."""
+    months = tuple(sorted(set(months)))
+    if len(months) > 1 and months[-1] - months[0] == len(months) - 1:
+        return f"{MONTHS[months[0] - 1]} to {MONTHS[months[-1] - 1]}"
+    return ", ".join(MONTHS[month - 1] for month in months)
 
 
 class APIMetadata:
     def __init__(
         self, place_ids: tuple[int, ...], cache_dir: Path, created_before: str | None = None, licenses: frozenset[str] = PHOTO_LICENSES,
         per_species: int = 200, pause_seconds: float = 1.0, wider: dict[int, tuple[int, ...]] | None = None,
-        months: tuple[int, ...] = (), any_month: frozenset[int] = frozenset(),
+        months: tuple[int, ...] = (), any_month: frozenset[int] = frozenset(), wider_months: tuple[tuple[int, ...], ...] = (),
     ):
         """`created_before` (YYYY-MM-DD) pins the newest-first query to observations created up to that date, so a
         rebuild from a clean checkout sees the same candidates as the committed pack (barring deletions). Several
@@ -34,13 +44,17 @@ class APIMetadata:
         for, so the newest `per_species` photos reach as far back as those licenses need. `wider` gives, by taxon id,
         further places a species borrows photos from (`wider_places` in `overrides.json`, #58: a species the region
         has no usable open-licensed photo of): its candidates are the region's first, then the wider places' newest.
-        `months` (1 to 12, `photo_months` in `pack.json`, #216) asks first for the newest observations made in those
-        months of any year, and for the newest of any month only when they are fewer than `per_species`: the newest
-        uploads of a late-autumn build are winter birds, and a guide wants the breeding adult. The taxon ids in
-        `any_month` are asked about any month as well, however many the months give: the species whose photos the
-        overrides pin, since a pin may be a photo of another season."""
+
+        `months` (1 to 12, `photo_months` in `pack.json`, #216) makes the candidates the newest observations made in
+        those months of any year: the newest uploads of a late-autumn build are winter birds, and a guide wants the
+        breeding adult. The source then has windows (`window_labels`): those months, each of `wider_months`
+        (`photo_months_wider`: April to August), then any month. `candidates_for` gives the first window's, and the
+        build asks for a wider window's (`candidates_in_window`) only for a bird the windows before it can't give
+        enough suitable photos of. The taxon ids in `any_month` get the newest of any month after the first window's
+        as well: the species whose photos the overrides pin, since a pin may be a photo of another season."""
         self.place_ids = tuple(place_ids)
         self.months = tuple(int(month) for month in months)
+        self.wider_months = tuple(tuple(int(month) for month in window) for window in wider_months) if self.months else ()
         self.any_month = frozenset(int(taxon_id) for taxon_id in any_month)
         self.wider = {int(taxon_id): tuple(int(p) for p in places) for taxon_id, places in (wider or {}).items()}
         self.created_before = created_before
@@ -50,15 +64,30 @@ class APIMetadata:
         self.pause_seconds = pause_seconds
         self.cache_dir.mkdir(parents=True, exist_ok=True)
 
+    @property
+    def window_labels(self) -> tuple[str, ...]:
+        """The windows a bird's photos may come from, the first choice first; none for a source without months."""
+        if not self.months:
+            return ()
+        return (months_label(self.months), *(months_label(window) for window in self.wider_months), ANY_MONTH)
+
     def candidates_for(self, taxon_id: int) -> list[PhotoCandidate]:
         candidates = self._candidates_in_places(taxon_id, self.place_ids, self.months)
-        if self.months and (len(candidates) < self.per_species or taxon_id in self.any_month):
+        if self.months and taxon_id in self.any_month:
             seen = {candidate.photo_id for candidate in candidates}
             candidates += [candidate for candidate in self._candidates_in_places(taxon_id, self.place_ids) if candidate.photo_id not in seen]
         if places := self.wider.get(taxon_id):
             seen = {candidate.photo_id for candidate in candidates}
             candidates += [candidate for candidate in self._candidates_in_places(taxon_id, places) if candidate.photo_id not in seen]
         return candidates
+
+    def candidates_in_window(self, taxon_id: int, index: int) -> list[PhotoCandidate]:
+        """What window `index` of `window_labels` (1 or later) adds to the windows before it: the newest observations
+        made in the months it has and they lack, so no window's answer repeats another's."""
+        windows = (self.months, *self.wider_months, tuple(range(1, 13)))
+        asked = {month for window in windows[:index] for month in window}
+        months = tuple(month for month in sorted(set(windows[index])) if month not in asked)
+        return self._candidates_in_places(taxon_id, self.place_ids, months) if months else []
 
     def _candidates_in_places(self, taxon_id: int, place_ids: tuple[int, ...], months: tuple[int, ...] = ()) -> list[PhotoCandidate]:
         candidates: list[PhotoCandidate] = []

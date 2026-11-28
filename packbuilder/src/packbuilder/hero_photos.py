@@ -33,11 +33,11 @@ from packbuilder.pipeline import MIN_BIRD_AREA, MIN_BIRD_PIXELS, MIN_SHARPNESS, 
 from packbuilder.scoring import score_crop
 from packbuilder.selection import Overrides
 from packbuilder.silhouettes import LOCK_FILE as SILHOUETTE_LOCK
+from packbuilder.suitability import FRAME_MARGIN
+from packbuilder import suitability
 
 SLOT_ASPECT = 3 / 2
 """The profile's photo slot: `AttributedImage.aspectRatio` in the app."""
-FRAME_MARGIN = 0.012
-"""A box this close to the photo's edge (a share of its side) has run into the frame."""
 SLOT_MARGIN = 0.04
 """A box past the slot's edge by this share of the bird's own size has lost part of the bird there."""
 CELL = (330, 220)
@@ -229,24 +229,13 @@ def candidate_sheet(definition: PackDefinition, overrides: dict, species: list[s
     return Path(target)
 
 
-# iNaturalist's controlled annotations (GET /v1/controlled_terms): "Life Stage" (1) and "Sex" (9).
-LIFE_STAGE, JUVENILE = 1, 8
-SEX, FEMALE = 9, 10
 FEW_PHOTOS = 3
 """Fewer chosen photos than this is a gap, as in the build."""
 
 
 def said_of(candidate, entry: SpeciesEntry) -> list[str]:
-    """What a photo's observation says that a reviewer should know: a young bird, a female, or an identification below
-    the species (a subspecies, or a domestic form such as the farmyard Mallard). Most observations say nothing."""
-    said = []
-    if (LIFE_STAGE, JUVENILE) in candidate.annotations:
-        said.append("annotated juvenile")
-    if candidate.taxon_id not in (entry.inat_taxon_id, -1):
-        said.append(f"identified below the species (taxon {candidate.taxon_id})")
-    if (SEX, FEMALE) in candidate.annotations:
-        said.append("annotated female")
-    return said
+    """What a photo's observation says that a reviewer should know (`suitability.said_of`)."""
+    return suitability.said_of(candidate, entry.inat_taxon_id)
 
 
 def pick_sheets(definition: PackDefinition, overrides: dict, pack_dir: Path, metadata: MetadataSource, detector: Detector, cache_dir: Path, out_dir: Path,
@@ -254,8 +243,10 @@ def pick_sheets(definition: PackDefinition, overrides: dict, pack_dir: Path, met
     """The photo review's sheets (#216): a row a bird, by the pack's numbers, with the photos the built pack in `pack_dir`
     chose for it, as its profile shows them, then the `others` best of its cached pool that it did not choose (`candidates`).
     Each pick is flagged with what its observation says (`said_of`) and what the detector sees (`cuts`), and a bird with
-    fewer than three photos is flagged too. Returns the sheets and `sheets.json`, the same rows as data: number, species,
-    picks, the next photos, flags and sheet."""
+    fewer than three photos is flagged too. For a pack whose photos come from windows of months, the row says which
+    window the build's report gives the bird ("widened to April to August" is a flag), and its pool is that window's.
+    Returns the sheets and `sheets.json`, the same rows as data: number, species, picks, the next photos, the window,
+    flags and sheet."""
     pack_dir, out_dir = Path(pack_dir), Path(out_dir)
     out_dir.mkdir(parents=True, exist_ok=True)
     for old in out_dir.glob("sheet-*.jpg"):
@@ -265,36 +256,67 @@ def pick_sheets(definition: PackDefinition, overrides: dict, pack_dir: Path, met
         for species_id, photo_id, file in db.execute("SELECT species_id, inat_photo_id, file_phone FROM photo ORDER BY species_id, rank"):
             chosen.setdefault(species_id, []).append((photo_id, pack_dir / file))
     shared = shared_photo_ids(definition.species, metadata)
+    report = pack_dir / "report.json"
+    windows = {species_id: built.get("photo_window") for species_id, built in (json.loads(report.read_text()) if report.exists() else {}).get("species", {}).items()}
+    labels = tuple(getattr(metadata, "window_labels", ()))
     rows, listing = [], []
     for entry in definition.species:
         number = definition.number(entry.id)
         picks = chosen.get(entry.id, [])
-        pool = {candidate.photo_id: candidate for candidate in metadata.candidates_for(entry.inat_taxon_id)}
+        window = windows.get(entry.id)
+        through = labels.index(window) if window in labels else 0
+        source = _PoolThrough(metadata, through) if through else metadata
+        pool = {candidate.photo_id: candidate for candidate in source.candidates_for(entry.inat_taxon_id)}
         flags = ["no photo"] if not picks else [f"{len(picks)} photos"] if len(picks) < FEW_PHOTOS else []
+        flags += [f"widened to {window}"] if through else []
         row = []
         for place, (photo_id, file) in enumerate(picks, start=1):
             with Image.open(file) as opened:
                 picture = opened.convert("RGB")
             noticed = (said_of(pool[photo_id], entry) if photo_id in pool else []) + assess(picture, detector)
             flags += [f"pick {place}: {note}" for note in noticed]
-            row.append((as_shown(picture), f"{number:03d} {entry.common_name} · pick {place}\n{photo_id} {', '.join(noticed).upper()}".rstrip()))
+            heading = f"{number:03d} {entry.common_name} · {_short(window)}" if place == 1 and window else f"{number:03d} {entry.common_name} · pick {place}"
+            row.append((as_shown(picture), f"{heading}\n{photo_id} {', '.join(noticed).upper()}".rstrip()))
         if not picks:
             row.append((None, f"{number:03d} {entry.common_name}\nNO PHOTO"))
         taken = {photo_id for photo_id, _ in picks}
-        found = candidates(entry, Overrides.from_mapping(overrides.get(entry.scientific_name, {})), metadata, detector, cache_dir, shared, top=others + len(taken))
+        found = candidates(entry, Overrides.from_mapping(overrides.get(entry.scientific_name, {})), source, detector, cache_dir, shared, top=others + len(taken))
         following = [candidate for candidate in found if candidate.photo_id not in taken][:others]
         row += [(c.picture, f"next: {c.photo_id}\nlight {c.light:.2f} sharp {c.sharpness:.2f}") for c in following]
         rows.append(row)
         listing.append({"number": number, "id": entry.id, "species": entry.common_name, "picks": [photo_id for photo_id, _ in picks],
-                        "next": [c.photo_id for c in following], "flags": flags})
+                        "next": [c.photo_id for c in following], **({"window": window} if window else {}), "flags": flags})
     made = []
     for start in range(0, len(rows), per_sheet):
         chunk = rows[start:start + per_sheet]
         target = out_dir / f"sheet-{start // per_sheet + 1:02d}.jpg"
         numbers = [row["number"] for row in listing[start:start + per_sheet]]
-        grid(chunk, f"{definition.id} photos, numbers {min(numbers):03d} to {max(numbers):03d}: each bird's picks as its profile shows them, then the next best of its pool", [], cell=CELL).save(target, quality=86)
+        title = f"{definition.id} photos, numbers {min(numbers):03d} to {max(numbers):03d}: each bird's picks as its profile shows them, then the next best of its pool"
+        grid(chunk, title + (" (after its name: the months its photos came from)" if any(windows.values()) else ""), [], cell=CELL).save(target, quality=86)
         made.append(target)
     return made, write_listing(out_dir, listing, per_sheet)
+
+
+class _PoolThrough:
+    """A windowed source's candidates through window `through`: the pool a widened bird was picked from."""
+
+    def __init__(self, metadata, through: int):
+        self.metadata, self.through = metadata, through
+
+    def candidates_for(self, taxon_id: int):
+        found = list(self.metadata.candidates_for(taxon_id))
+        seen = {candidate.photo_id for candidate in found}
+        for index in range(1, self.through + 1):
+            more = [candidate for candidate in self.metadata.candidates_in_window(taxon_id, index) if candidate.photo_id not in seen]
+            seen.update(candidate.photo_id for candidate in more)
+            found += more
+        return found
+
+
+def _short(window: str) -> str:
+    """"April to August" as "Apr–Aug", to fit under a picture."""
+    words = [word[:3] if word[:1].isupper() else word for word in window.split()]
+    return " ".join(words).replace(" to ", "–")
 
 
 def write_overrides(path: Path, overrides: dict) -> None:

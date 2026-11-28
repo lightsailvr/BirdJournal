@@ -358,6 +358,7 @@ def api_metadata(definition: PackDefinition, cache: Path, overrides: dict, licen
     return APIMetadata(
         definition.place_ids, cache, created_before=definition.created_before, licenses=licenses,
         wider=wider_places(definition.species, overrides), months=definition.photo_months, any_month=pinned,
+        wider_months=definition.photo_months_wider,
     )
 
 

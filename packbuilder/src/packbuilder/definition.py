@@ -65,6 +65,11 @@ class PackDefinition:
     November, its newest photos were winter birds, dull or in the hand, where a guide wants the breeding adult. A
     pack that names none takes the newest observations, as the regional packs do."""
 
+    photo_months_wider: tuple[tuple[int, ...], ...] = ()
+    """The windows a bird's photos are widened to, in order, when `photo_months` can't give enough suitable ones
+    (`photo_months_wider`: April to August for North America), before any month at all (#216, the maintainer on
+    2026-11-28: "If a suitable photo is not in may/june, then widen the search")."""
+
     calibrates_rarity: bool = True
     """Whether the rarity calibration pools this pack's readings (`"rarity_calibration": false` leaves it out). North
     America is left out (#206): its bounding box is a continent, and a calibration that read every one of its birds
@@ -115,6 +120,7 @@ class PackDefinition:
             photos_per_species=int(data.get("photos_per_species", DEFAULT_PHOTOS_PER_SPECIES)),
             sound_countries=_sound_countries(data),
             photo_months=_photo_months(data),
+            photo_months_wider=_photo_months_wider(data),
             calibrates_rarity=bool(data.get("rarity_calibration", True)),
             species=[
                 SpeciesEntry(
@@ -159,6 +165,15 @@ def _photo_months(data: dict) -> tuple[int, ...]:
     if any(not 1 <= month <= 12 for month in months):
         raise ValueError(f"photo_months are months of the year, 1 to 12: {list(months)}")
     return months
+
+
+def _photo_months_wider(data: dict) -> tuple[tuple[int, ...], ...]:
+    windows = tuple(tuple(int(month) for month in window) for window in data.get("photo_months_wider", ()))
+    if windows and not data.get("photo_months"):
+        raise ValueError("photo_months_wider widens photo_months, and the definition has none")
+    if any(not window or any(not 1 <= month <= 12 for month in window) for window in windows):
+        raise ValueError(f"photo_months_wider are lists of months of the year, 1 to 12: {[list(window) for window in windows]}")
+    return windows
 
 
 def _place_ids(data: dict) -> tuple[int, ...]:

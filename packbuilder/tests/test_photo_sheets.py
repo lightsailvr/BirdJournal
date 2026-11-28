@@ -84,3 +84,33 @@ def test_the_command_draws_them_from_a_built_pack(tmp_path, monkeypatch, capsys)
     assert cli.main(["photo-sheets", str(folder), "--pack", str(out), "--cache", str(tmp_path / "cache"), "--sheets", str(tmp_path / "sheets")]) == 0
     assert (tmp_path / "sheets" / "sheet-01.jpg").exists() and (tmp_path / "sheets" / "sheets.json").exists()
     assert "0 of 2 birds flagged" in capsys.readouterr().err
+
+
+def test_a_widened_bird_says_its_window_and_shows_the_pool_it_was_picked_from(tmp_path, monkeypatch):
+    """#216: a bird May to July couldn't give three suitable photos of is picked from a wider window, and the sheet's next
+    photos come from that window too."""
+    class Windowed(ByTaxon):
+        window_labels = ("May to July", "April to August", "any month")
+
+        def candidates_in_window(self, taxon_id, index):
+            return [candidate(7), candidate(8)] if (taxon_id, index) == (17013, 1) else [candidate(9)] if taxon_id == 17013 else []
+
+    pack, out = built(tmp_path)
+    report = json.loads((out / "report.json").read_text())
+    report["species"][PHOEBE]["photo_window"] = "April to August"
+    report["species"][HUMMINGBIRD]["photo_window"] = "May to July"
+    (out / "report.json").write_text(json.dumps(report))
+    for photo_id in (7, 8, 9):
+        cached_large(tmp_path, photo_id)
+    monkeypatch.setattr("packbuilder.hero_photos.score_crop", lambda image, box: type("S", (), {"sharpness": 0.9})())
+    _, listing = pick_sheets(pack, {}, out, Windowed({17013: [candidate(1), candidate(2), candidate(3)]}), FixedDetector(), tmp_path / "cache", tmp_path / "sheets")
+    rows = json.loads(listing.read_text())
+    assert [row["window"] for row in rows] == ["April to August", "May to July"]
+    assert sorted(rows[0]["next"]) == [7, 8], "April to August's photos, and not any month's, which the bird never needed"
+    assert rows[0]["flags"] == ["widened to April to August"]
+
+
+def test_a_pack_built_without_windows_has_none_on_its_sheets(tmp_path, monkeypatch):
+    pack, out = built(tmp_path)
+    _, listing = sheets_of(tmp_path, monkeypatch, pack, out, {})
+    assert all("window" not in row for row in listing)
