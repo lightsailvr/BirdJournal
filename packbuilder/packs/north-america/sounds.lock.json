@@ -589,19 +589,19 @@
     }
   },
   "Ardea ibis": {
-    "sound": {
-      "id": "inat-1817491",
-      "source": "inaturalist",
-      "catalogue": "iNaturalist sound 1817491",
-      "kind": "sound",
-      "file_url": "https://static.inaturalist.org/sounds/1817491.mp3?1774171674",
+    "call": {
+      "id": "xc-451681",
+      "source": "xeno-canto",
+      "catalogue": "XC451681",
+      "kind": "call",
+      "file_url": "https://xeno-canto.org/451681/download",
       "extension": "mp3",
-      "recordist": "Damien Wallace",
-      "license": "CC0",
-      "source_url": "https://www.inaturalist.org/observations/344384766",
-      "quality": null,
-      "length_seconds": null,
-      "recorded": "2026-03-21",
+      "recordist": "Paul Marvin",
+      "license": "CC BY-NC-SA 4.0",
+      "source_url": "https://xeno-canto.org/451681",
+      "quality": "B",
+      "length_seconds": 11.0,
+      "recorded": "2018-08-20",
       "country": "United States",
       "background_species": 0
     }
@@ -643,37 +643,53 @@
     }
   },
   "Astur atricapillus": {
-    "sound": {
-      "id": "inat-200052",
-      "source": "inaturalist",
-      "catalogue": "iNaturalist sound 200052",
-      "kind": "sound",
-      "file_url": "https://static.inaturalist.org/sounds/200052.mp3?1619807458",
+    "call": {
+      "id": "xc-185619",
+      "source": "xeno-canto",
+      "catalogue": "XC185619",
+      "kind": "call",
+      "file_url": "https://xeno-canto.org/185619/download",
       "extension": "mp3",
-      "recordist": "Norma Malinowski",
-      "license": "CC BY 4.0",
-      "source_url": "https://www.inaturalist.org/observations/75889629",
-      "quality": null,
-      "length_seconds": null,
-      "recorded": "2021-04-30",
+      "recordist": "Andrew Spencer",
+      "license": "CC BY-NC-SA 4.0",
+      "source_url": "https://xeno-canto.org/185619",
+      "quality": "A",
+      "length_seconds": 225.0,
+      "recorded": "2014-07-03",
       "country": "United States",
-      "background_species": 0
+      "background_species": 3
     }
   },
   "Astur cooperii": {
-    "sound": {
-      "id": "inat-2142214",
-      "source": "inaturalist",
-      "catalogue": "iNaturalist sound 2142214",
-      "kind": "sound",
-      "file_url": "https://static.inaturalist.org/sounds/2142214.mp3?1788223473",
+    "song": {
+      "id": "xc-321395",
+      "source": "xeno-canto",
+      "catalogue": "XC321395",
+      "kind": "song",
+      "file_url": "https://xeno-canto.org/321395/download",
       "extension": "mp3",
-      "recordist": "shinylatias",
-      "license": "CC BY 4.0",
-      "source_url": "https://www.inaturalist.org/observations/396260564",
-      "quality": null,
-      "length_seconds": null,
-      "recorded": "2026-08-31",
+      "recordist": "Nick Komar",
+      "license": "CC BY-NC-SA 4.0",
+      "source_url": "https://xeno-canto.org/321395",
+      "quality": "C",
+      "length_seconds": 27.0,
+      "recorded": "2016-04-02",
+      "country": "United States",
+      "background_species": 0
+    },
+    "call": {
+      "id": "xc-483616",
+      "source": "xeno-canto",
+      "catalogue": "XC483616",
+      "kind": "call",
+      "file_url": "https://xeno-canto.org/483616/download",
+      "extension": "mp3",
+      "recordist": "Diana Doyle",
+      "license": "CC BY-SA 4.0",
+      "source_url": "https://xeno-canto.org/483616",
+      "quality": "A",
+      "length_seconds": 7.0,
+      "recorded": "2019-06-27",
       "country": "United States",
       "background_species": 0
     }
@@ -821,7 +837,40 @@
       "background_species": 5
     }
   },
-  "Botaurus exilis": {},
+  "Botaurus exilis": {
+    "song": {
+      "id": "xc-581228",
+      "source": "xeno-canto",
+      "catalogue": "XC581228",
+      "kind": "song",
+      "file_url": "https://xeno-canto.org/581228/download",
+      "extension": "mp3",
+      "recordist": "Paul Marvin",
+      "license": "CC BY-NC-SA 4.0",
+      "source_url": "https://xeno-canto.org/581228",
+      "quality": "A",
+      "length_seconds": 49.0,
+      "recorded": "2020-07-12",
+      "country": "United States",
+      "background_species": 0
+    },
+    "call": {
+      "id": "xc-705520",
+      "source": "xeno-canto",
+      "catalogue": "XC705520",
+      "kind": "call",
+      "file_url": "https://xeno-canto.org/705520/download",
+      "extension": "mp3",
+      "recordist": "Paul Driver",
+      "license": "CC BY-NC-SA 4.0",
+      "source_url": "https://xeno-canto.org/705520",
+      "quality": "A",
+      "length_seconds": 12.0,
+      "recorded": "2022-02-25",
+      "country": "United States",
+      "background_species": 0
+    }
+  },
   "Botaurus lentiginosus": {
     "song": {
       "id": "xc-368194",
@@ -2611,21 +2660,37 @@
     }
   },
   "Dryobates villosus": {
-    "sound": {
-      "id": "inat-2001142",
-      "source": "inaturalist",
-      "catalogue": "iNaturalist sound 2001142",
-      "kind": "sound",
-      "file_url": "https://static.inaturalist.org/sounds/2001142.mp3?1780573451",
+    "song": {
+      "id": "xc-994381",
+      "source": "xeno-canto",
+      "catalogue": "XC994381",
+      "kind": "song",
+      "file_url": "https://xeno-canto.org/994381/download",
       "extension": "mp3",
-      "recordist": "Grant Foster",
-      "license": "CC BY 4.0",
-      "source_url": "https://www.inaturalist.org/observations/368305053",
-      "quality": null,
-      "length_seconds": null,
-      "recorded": "2026-06-02",
+      "recordist": "Rory Nefdt",
+      "license": "CC BY-NC-SA 4.0",
+      "source_url": "https://xeno-canto.org/994381",
+      "quality": "B",
+      "length_seconds": 38.0,
+      "recorded": "2025-05-03",
       "country": "United States",
-      "background_species": 0
+      "background_species": 1
+    },
+    "call": {
+      "id": "xc-175245",
+      "source": "xeno-canto",
+      "catalogue": "XC175245",
+      "kind": "call",
+      "file_url": "https://xeno-canto.org/175245/download",
+      "extension": "mp3",
+      "recordist": "Jonathon Jongsma",
+      "license": "CC BY-SA 4.0",
+      "source_url": "https://xeno-canto.org/175245",
+      "quality": "A",
+      "length_seconds": 21.0,
+      "recorded": "2014-04-18",
+      "country": "United States",
+      "background_species": 1
     }
   },
   "Dryocopus pileatus": {

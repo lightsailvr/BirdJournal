@@ -302,7 +302,10 @@
    719911336,
    709156640
   ],
-  "_why": "photo review (#216), excluded: the bird is behind a limb with its head cut off; the bird is mostly behind a trunk; photo review (#216), excluded: preening in a ball, no head; photo review (#216), excluded: dark and hidden"
+  "_why": "photo review (#216), excluded: the bird is behind a limb with its head cut off; the bird is mostly behind a trunk; photo review (#216), excluded: preening in a ball, no head; photo review (#216), excluded: dark and hidden; sounds: xeno-canto files it as Accipiter cooperii, so a search under BirdNET's name found nothing (#216)",
+  "sounds": {
+   "xeno_canto_name": "Accipiter cooperii"
+  }
  },
  "Cathartes aura": {
   "exclude": [
@@ -706,7 +709,10 @@
    648621373,
    406831736
   ],
-  "_why": "photo review (#216), excluded: small behind spruce boughs; a pale young bird half hidden by branches; photo review (#216), excluded: hidden behind leaves, twice"
+  "_why": "photo review (#216), excluded: small behind spruce boughs; a pale young bird half hidden by branches; photo review (#216), excluded: hidden behind leaves, twice; sounds: xeno-canto still lumps it in the Northern Goshawk, Accipiter gentilis (no recording under Astur or Accipiter atricapillus), and searches the United States and Canada first, where every goshawk is this one; BirdNET hears a Eurasian bird as Astur gentilis (#216)",
+  "sounds": {
+   "xeno_canto_name": "Accipiter gentilis"
+  }
  },
  "Plegadis chihi": {
   "exclude": [
@@ -907,7 +913,10 @@
   "exclude": [
    691474594
   ],
-  "_why": "photo review (#216), excluded: a blue cast over the whole picture"
+  "_why": "photo review (#216), excluded: a blue cast over the whole picture; sounds: xeno-canto files it as Ixobrychus exilis, so a search under BirdNET's name found nothing (#216)",
+  "sounds": {
+   "xeno_canto_name": "Ixobrychus exilis"
+  }
  },
  "Athene cunicularia": {
   "exclude": [
@@ -990,7 +999,10 @@
   "exclude": [
    699169085
   ],
-  "_why": "photo review (#216), excluded: flying away behind branches"
+  "_why": "photo review (#216), excluded: flying away behind branches; sounds: xeno-canto files it as Bubulcus ibis, so a search under BirdNET's name found nothing (#216)",
+  "sounds": {
+   "xeno_canto_name": "Bubulcus ibis"
+  }
  },
  "Cardellina pusilla": {
   "exclude": [
@@ -1376,5 +1388,11 @@
    703015443
   ],
   "_why": "photo review (#216), excluded: a flight close-up cut by the frame"
+ },
+ "Dryobates villosus": {
+  "sounds": {
+   "xeno_canto_name": "Leuconotopicus villosus"
+  },
+  "_why": "sounds: xeno-canto files it as Leuconotopicus villosus, so a search under BirdNET's name found nothing (#216)"
  }
 }

@@ -12,9 +12,10 @@ struct PackArtTests {
     /// The bundled pack's budget on disk: the app-size check of #12 (DECISIONS.md, "Species pack").
     static let budgetBytes = 200_000_000
     /// The convention's one stated exception (#216, of spec #206; DECISIONS.md, "The North America pack: the full
-    /// build"): North America holds about 300 birds where a regional pack holds about 160, and at three photos a bird
-    /// in place of five it is still about 245 MB with its patches.
-    static let budgetExceptions = ["north-america": 260_000_000]
+    /// build"): North America holds 300 birds where a regional pack holds about 160. Its full build measured 208.4 MB
+    /// before patches (2026-11-28) and the tracer's patches and silhouettes weigh about 0.10 MB a bird, so about
+    /// 239 MB with them; 250 MB leaves about 4 % of headroom.
+    static let budgetExceptions = ["north-america": 250_000_000]
 
     /// The budget of the pack with this id: 200 MB, or its stated exception.
     static func budget(for packID: String) -> Int {
