@@ -24,8 +24,9 @@ The third form (issue #215) is a stand-in for the North America pack, for the te
 download beside the bundled pack before the real one exists: the committed set (`packs/north-america/set.json`: its
 300 birds in order, its boundary, the Continental edition) with two of its birds, the Red-tailed Hawk and the Mallard
 (both also in the Los Angeles set, so a test can find one bird in either set's place: the Swift tests' `BundledPack.hawk`
-and `.mallard`), each with drawn photos and an approved patch that is a drawing too (`stand_in_patch`: the edition's wide
-rectangle in its cord and twill), never one of the pack's paintings, which only the maintainer's review lets into a pack.
+and `.mallard`), each with drawn photos and an approved patch that is a drawing too (`stand_in_patch`: a drawn "painting"
+finished in the edition's exact outline and border, as `packbuilder patches` finishes a real one), never one of the pack's
+paintings, which only the maintainer's review lets into a pack.
 """
 
 from __future__ import annotations
@@ -65,17 +66,21 @@ def stand_in_definition(version: int) -> PackDefinition:
 
 
 def stand_in_patch(colours: tuple[tuple[int, int, int], tuple[int, int, int]]) -> Image.Image:
-    """A drawn Continental patch as `cut_from_card` would leave a painted one: the wide rectangle, 1.42 to 1, 720 px
-    on its long side, on transparency, its cord and twill with a little grain (flat colour has no thread to light) and
-    a two-tone bird."""
+    """A drawn Continental patch, finished as the builder finishes a painted one (`patch_shape.fit`, #215): a "painting"
+    of its own proportions and corners, with a cord, a twill with a little grain (flat colour has no thread to light)
+    and a two-tone bird, fitted to the edition's exact outline under the edition's border. So the fixture's outline is
+    the one every real patch of the edition has, and the app's tests can hold the app's own shape against it."""
     import numpy as np
     from PIL import ImageDraw
 
-    width, height = 720, round(720 / 1.42)
+    from packbuilder.patch_art import SIZE, PatchPrompts
+    from packbuilder.patch_shape import fit
+
+    width, height = 720, 530  # a little taller than the shape, as a painting can be
     patch = Image.new("RGBA", (width, height), (0, 0, 0, 0))
     draw = ImageDraw.Draw(patch)
-    draw.rounded_rectangle((0, 0, width - 1, height - 1), round(height * 0.1), fill=(*CONTINENTAL_CORD, 255))
-    draw.rounded_rectangle((25, 25, width - 26, height - 26), round(height * 0.1) - 25, fill=(*CONTINENTAL_TWILL, 255))
+    draw.rounded_rectangle((0, 0, width - 1, height - 1), 64, fill=(*CONTINENTAL_CORD, 255))
+    draw.rounded_rectangle((25, 25, width - 26, height - 26), 39, fill=(*CONTINENTAL_TWILL, 255))
     bird = Image.new("RGB", (width, height), CONTINENTAL_TWILL)
     bird_on(bird, box=(0.38, 0.2, 0.62, 0.82), colours=colours)
     mask = Image.fromarray((np.any(np.asarray(bird) != np.array(CONTINENTAL_TWILL), axis=-1) * 255).astype(np.uint8))
@@ -83,7 +88,7 @@ def stand_in_patch(colours: tuple[tuple[int, int, int], tuple[int, int, int]]) -
     pixels = np.asarray(patch).astype(int)
     grain = np.random.default_rng(215).integers(-10, 11, size=(height, width, 1))
     pixels[..., :3] = np.clip(pixels[..., :3] + grain, 0, 255)
-    return Image.fromarray(pixels.astype(np.uint8), "RGBA")
+    return fit(Image.fromarray(pixels.astype(np.uint8), "RGBA"), PatchPrompts.load().editions[NORTH_AMERICA].exact, SIZE)
 
 
 def stand_in_main(target: Path, version: int) -> None:

@@ -3,21 +3,29 @@
   "species": {
     "anas-platyrhynchos": {
       "common_name": "Mallard",
-      "seed": 3107810179,
+      "seed": 540293689,
       "dark": false,
       "measure": {
-        "iou": 0.95,
-        "dE_mean": 17.7,
-        "dE_p95": 29.9,
-        "dL": -11.2,
-        "dC": -2.7,
+        "iou": 0.949,
+        "dE_mean": 15.4,
+        "dE_p95": 28.7,
+        "dL": -6.7,
+        "dC": -3.0,
         "faithful": false
       },
       "card_at_edge": 0.0,
       "attempts": 1,
-      "shape_fit": 0.979,
-      "aspect": 1.743,
-      "sha256": "18a0bfc4f048a419358ce320c1bb1e632095ed0119c7fff327920e554b670b65",
+      "shape_fit": 0.972,
+      "aspect": 1.424,
+      "exact": "fit@2-1.42x0.1-cord22+5-own56-border@3534f0ecd6",
+      "fit": {
+        "scale": 1.048,
+        "lost": [
+          0.02,
+          0.0
+        ]
+      },
+      "sha256": "cca1fc015067151dad43c8317ffd01f73b0c0335a8e32a8dbe6b995bd5bed4bb",
       "photos": [
         767948124
       ],
@@ -33,28 +41,46 @@
           864
         ]
       },
-      "prompts": 2,
+      "prompts": 3,
       "setting": "water",
-      "markings": "The head and neck are glossy bottle green with a narrow white collar; the bill is yellow; the breast is chestnut brown; the sides and back are pale grey; the rear is black, with white tail feathers.",
-      "review": "pending"
+      "markings": "The head and neck are glossy bottle green with a narrow white collar; the bill is yellow; the breast is chestnut brown; the sides and back are pale grey; the rear is black, with white tail feathers. The duck is small in the badge and sits in its middle: there is open sky above it, water below it, and plain twill and water to the left of its bill and to the right of its tail, each as wide as its head. For this bird the badge is taller than usual, four units wide to three units tall, and is not stretched along the duck.",
+      "canvas": [
+        960,
+        864
+      ],
+      "review": "pending",
+      "rejected_seeds": [
+        3107810179,
+        3459930901,
+        1462962865
+      ],
+      "why": "Need all patches to have the same aspect ratio. Exact matches."
     },
     "buteo-jamaicensis": {
       "common_name": "Red-tailed Hawk",
-      "seed": 3782296965,
+      "seed": 2524345619,
       "dark": false,
       "measure": {
-        "iou": 0.608,
-        "dE_mean": 29.5,
-        "dE_p95": 59.5,
-        "dL": -18.6,
-        "dC": 9.8,
+        "iou": 0.989,
+        "dE_mean": 17.9,
+        "dE_p95": 30.7,
+        "dL": -13.5,
+        "dC": 10.2,
         "faithful": false
       },
       "card_at_edge": 0.0,
       "attempts": 1,
-      "shape_fit": 0.975,
-      "aspect": 1.37,
-      "sha256": "6d408f103f07cdc9c9756ad466414f5cad5404beba8df31b94829bafe465d8b1",
+      "shape_fit": 0.974,
+      "aspect": 1.362,
+      "exact": "fit@2-1.42x0.1-cord22+5-own56-border@3534f0ecd6",
+      "fit": {
+        "scale": 1.043,
+        "lost": [
+          0.0,
+          0.008
+        ]
+      },
+      "sha256": "8fcf50a26e48c69450f76c228e6544f94d2719159e5deb777c7126c74944bede",
       "photos": [
         768366048
       ],
@@ -70,10 +96,21 @@
           864
         ]
       },
-      "prompts": 2,
+      "prompts": 3,
       "setting": "perch",
-      "markings": "The crown, nape and cheeks are light brown, clearly darker than the white throat, never white. The breast and belly are creamy white, with a band of dark brown streaks across the belly. The folded wings are dark brown. The bill is dark with a yellow base and the feet are yellow.",
-      "review": "pending"
+      "markings": "The bird is a hawk seen from the front, perched upright exactly as in <ref_image_0>: the same stance and outline, a short, strongly hooked bill, dark at the tip and yellow at the base, a broad chest, and thick yellow feet gripping the branch. The crown, nape and cheeks are light brown, clearly darker than the white throat, never white. The breast and belly are creamy white, with a band of dark brown streaks across the belly. The folded wings at its sides are dark brown.",
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        0.72
+      ],
+      "review": "pending",
+      "rejected_seeds": [
+        3782296965
+      ],
+      "why": "Shape of the bird is wrong. Needs to match photo ref better. Since our frame is wider maybe we need to crop in on the bird.",
+      "fitted_from": "ce0f3ba0204d91315644248e72ea47a8f59413d49cf3d56f0293d996086f291e"
     },
     "cardinalis-cardinalis": {
       "common_name": "Northern Cardinal",
@@ -91,7 +128,7 @@
       "attempts": 2,
       "shape_fit": 0.968,
       "aspect": 1.375,
-      "sha256": "46df47c3e2da199b6fdf18c06bf8f210b7c233c02fb312b11878e00c0d176698",
+      "sha256": "2c4090a3072203a8523ce9bde473654eb67a8ddcf913e73a7325098967afbded",
       "photos": [
         767897737
       ],
@@ -110,25 +147,42 @@
       "prompts": 2,
       "setting": "perch",
       "markings": "The whole bird is bright scarlet red, crest, head, breast, belly, back, wings and tail, in true red thread, not orange, brown, rust or gold; the wings and tail are only a slightly deeper red. A black mask surrounds the thick red-orange bill and covers the throat.",
-      "review": "pending"
+      "review": "approved",
+      "exact": "fit@2-1.42x0.1-cord22+5-own56-border@3534f0ecd6",
+      "fit": {
+        "scale": 1.065,
+        "lost": [
+          0.0,
+          0.026
+        ]
+      },
+      "fitted_from": "46df47c3e2da199b6fdf18c06bf8f210b7c233c02fb312b11878e00c0d176698"
     },
     "corvus-brachyrhynchos": {
       "common_name": "American Crow",
-      "seed": 2674281690,
+      "seed": 1902652919,
       "dark": false,
       "measure": {
-        "iou": 0.939,
-        "dE_mean": 5.7,
-        "dE_p95": 14.0,
-        "dL": -3.0,
-        "dC": -2.9,
+        "iou": 0.912,
+        "dE_mean": 5.6,
+        "dE_p95": 15.8,
+        "dL": -2.8,
+        "dC": -1.2,
         "faithful": true
       },
       "card_at_edge": 0.0,
-      "attempts": 1,
-      "shape_fit": 0.96,
-      "aspect": 1.539,
-      "sha256": "958f2e9da44892c471bdc2a582e29960a64e8195eeaabf1726eac573ed7d8fbe",
+      "attempts": 2,
+      "shape_fit": 0.982,
+      "aspect": 1.512,
+      "exact": "fit@2-1.42x0.1-cord22+5-own56-border@3534f0ecd6",
+      "fit": {
+        "scale": 1.065,
+        "lost": [
+          0.04,
+          0.0
+        ]
+      },
+      "sha256": "6f6f0987a1de7f2396844eca1fd4490b403d499de2b1200d576b1b01cb693245",
       "photos": [
         767214706
       ],
@@ -144,28 +198,46 @@
           864
         ]
       },
-      "prompts": 2,
+      "prompts": 3,
       "setting": "ground",
-      "markings": "The whole bird is matte jet-black thread with no white, grey, blue or pale thread anywhere, the folded wing exactly as black as the body. The bill, legs and eye are black.",
-      "review": "pending"
+      "markings": "The whole bird is matte jet-black thread with no white, grey, blue or pale thread anywhere, the folded wing exactly as black as the body. The bill, legs and eye are black. The badge is not stretched along the bird: it keeps its shape, three units wide to two units tall. The bird is embroidered small, in the middle of the badge, with plain twill to the left of its bill and to the right of its tail, each as wide as its head.",
+      "canvas": [
+        1008,
+        864
+      ],
+      "review": "pending",
+      "rejected_seeds": [
+        2674281690,
+        3898702926
+      ],
+      "why": "Patch border isn't the same as the others",
+      "fitted_from": "7b0ae34d66596702add69653c5586086367f0f6b1f20047bb3ffa3e1bf807791"
     },
     "dryobates-pubescens": {
       "common_name": "Downy Woodpecker",
-      "seed": 3047679679,
+      "seed": 3265320489,
       "dark": false,
       "measure": {
-        "iou": 0.839,
-        "dE_mean": 5.0,
-        "dE_p95": 10.5,
-        "dL": -0.2,
-        "dC": -1.8,
-        "faithful": true
+        "iou": 0.883,
+        "dE_mean": 10.3,
+        "dE_p95": 20.2,
+        "dL": 5.0,
+        "dC": -0.8,
+        "faithful": false
       },
-      "card_at_edge": 0.0029,
+      "card_at_edge": 0.0,
       "attempts": 1,
-      "shape_fit": 0.975,
+      "shape_fit": 0.97,
       "aspect": 1.475,
-      "sha256": "5d3c78d6018c1365cc0e4ff81bfac1d6e3ebb294aab4a2b875798392dd83daee",
+      "exact": "fit@2-1.42x0.1-cord22+5-own56-border@3534f0ecd6",
+      "fit": {
+        "scale": 1.115,
+        "lost": [
+          0.073,
+          0.0
+        ]
+      },
+      "sha256": "e33cb4a360cdf34881d80d574959fefdc69055519565bd0c5270150859398fe2",
       "photos": [
         767718014
       ],
@@ -181,9 +253,14 @@
           864
         ]
       },
-      "prompts": 2,
+      "prompts": 3,
       "setting": "trunk",
-      "review": "pending"
+      "review": "pending",
+      "rejected_seeds": [
+        3047679679
+      ],
+      "why": "Silver cord needs removing.",
+      "fitted_from": "3669379375638139553818c746b8a5edea78586d4065230c5ef29103b1b90d09"
     },
     "eudocimus-albus": {
       "common_name": "American White Ibis",
@@ -201,7 +278,7 @@
       "attempts": 1,
       "shape_fit": 0.978,
       "aspect": 1.448,
-      "sha256": "9354c2645d3fe2b3eaf0664c36fb1bbadeea928a27578f66b72c0431f6b066d2",
+      "sha256": "e5469831c14210b560d80ce0f0547ab10bee3e1537de0125440a0d8a644cd8a7",
       "photos": [
         767139103
       ],
@@ -220,25 +297,42 @@
       "prompts": 2,
       "setting": "wade",
       "markings": "The whole body, neck and wings are pure bright white thread, with no cream, beige, lavender or grey anywhere, and the bird stands out clearly from the cloth behind it. The bare face and the long down-curved bill are pinkish red, and the legs pinkish red. The eye is pale blue with a small black centre.",
-      "review": "pending"
+      "review": "approved",
+      "exact": "fit@2-1.42x0.1-cord22+5-own56-border@3534f0ecd6",
+      "fit": {
+        "scale": 1.081,
+        "lost": [
+          0.051,
+          0.0
+        ]
+      },
+      "fitted_from": "9354c2645d3fe2b3eaf0664c36fb1bbadeea928a27578f66b72c0431f6b066d2"
     },
     "poecile-atricapillus": {
       "common_name": "Black-capped Chickadee",
-      "seed": 2726019305,
+      "seed": 3581735039,
       "dark": false,
       "measure": {
-        "iou": 0.948,
-        "dE_mean": 11.7,
-        "dE_p95": 18.8,
-        "dL": -9.0,
-        "dC": 0.0,
-        "faithful": false
+        "iou": 0.894,
+        "dE_mean": 7.2,
+        "dE_p95": 13.0,
+        "dL": -5.7,
+        "dC": 0.2,
+        "faithful": true
       },
       "card_at_edge": 0.0,
       "attempts": 1,
-      "shape_fit": 0.974,
-      "aspect": 1.516,
-      "sha256": "cdff6cfc98d31e89666bf274dbd02f02bf3fca178dd208bf1f33730156a46eb8",
+      "shape_fit": 0.98,
+      "aspect": 1.481,
+      "exact": "fit@2-1.42x0.1-cord22+5-own56-border@3534f0ecd6",
+      "fit": {
+        "scale": 1.112,
+        "lost": [
+          0.074,
+          0.0
+        ]
+      },
+      "sha256": "24aa01273f391dc9a139fbb6ae10eedc4eff66c481a7c86e061d8269b5039d8d",
       "photos": [
         767899172
       ],
@@ -254,10 +348,15 @@
           864
         ]
       },
-      "prompts": 2,
+      "prompts": 3,
       "setting": "perch",
-      "markings": "The cap and a bib under the bill are solid black; the cheek between them is white; the single dark eye sits inside the black cap; the back is grey, the wing feathers dark with white edges, and the flanks warm buff.",
-      "review": "pending"
+      "markings": "The cap and a bib under the bill are solid black; the cheek between them is white; the single dark eye sits inside the black cap; the back is grey, the wing feathers dark with white edges, and the flanks warm buff. The bird perches on a thin bare twig that runs across the badge under its whole body, and both feet are closed around that twig; it does not float and no leg hangs in the air.",
+      "review": "pending",
+      "rejected_seeds": [
+        2726019305
+      ],
+      "why": "Bird needs to be on a twig",
+      "fitted_from": "14ca2fbd8b12cd308eb4f8d3c0595ec30abf79fe71bed8c21570beee654b1d17"
     },
     "setophaga-aestiva": {
       "common_name": "American Yellow Warbler",
@@ -275,7 +374,7 @@
       "attempts": 2,
       "shape_fit": 0.984,
       "aspect": 1.451,
-      "sha256": "4a09277e1cad327de1b9d7aa31f94073cef4358c409eb9fd73140b349a56da17",
+      "sha256": "c74a8fbf312295d5de019be08c6c4f5378f35dac3d1136bac5c916be8e9a8d71",
       "photos": [
         739664730
       ],
@@ -294,7 +393,16 @@
       "prompts": 2,
       "setting": "perch",
       "markings": "The whole bird is bright lemon yellow, in clear yellow thread, not mustard, olive, ochre or gold, and paler and cooler than the golden border and the sun; the wings are a slightly greener yellow with yellow feather edges; the eye is black in a plain yellow face.",
-      "review": "pending"
+      "review": "approved",
+      "exact": "fit@2-1.42x0.1-cord22+5-own56-border@3534f0ecd6",
+      "fit": {
+        "scale": 1.071,
+        "lost": [
+          0.044,
+          0.0
+        ]
+      },
+      "fitted_from": "4a09277e1cad327de1b9d7aa31f94073cef4358c409eb9fd73140b349a56da17"
     },
     "sturnella-neglecta": {
       "common_name": "Western Meadowlark",
@@ -312,7 +420,7 @@
       "attempts": 1,
       "shape_fit": 0.979,
       "aspect": 1.478,
-      "sha256": "d1d5a743735e4005617ad6f0abaed6c23e9226b3de32472efb98d8dbe1231ffd",
+      "sha256": "51dfdac448ae95b2c4304dd725b7f82a1e0cda6defa59d7e8b6ceff47a68780e",
       "photos": [
         763673374
       ],
@@ -331,7 +439,16 @@
       "prompts": 2,
       "setting": "perch",
       "markings": "The throat, breast and belly are bright lemon yellow, in clear yellow thread that is paler and cooler than the golden border and the sun, with a bold black V across the breast. The head is striped buff and dark brown; the back and wings are streaked brown and buff; the flanks are white with dark streaks.",
-      "review": "pending"
+      "review": "approved",
+      "exact": "fit@2-1.42x0.1-cord22+5-own56-border@3534f0ecd6",
+      "fit": {
+        "scale": 1.104,
+        "lost": [
+          0.077,
+          0.0
+        ]
+      },
+      "fitted_from": "d1d5a743735e4005617ad6f0abaed6c23e9226b3de32472efb98d8dbe1231ffd"
     },
     "turdus-migratorius": {
       "common_name": "American Robin",
@@ -349,7 +466,7 @@
       "attempts": 1,
       "shape_fit": 0.98,
       "aspect": 1.345,
-      "sha256": "5426b409e76a7d4837d65aec77c64a9b9aa335376a25ccb1dfbb70884dc95e13",
+      "sha256": "397b78e4926be37348e3f9c68227f399e874e1355ecfe2aeebbdc5b75e49510a",
       "photos": [
         767736146
       ],
@@ -368,7 +485,16 @@
       "prompts": 2,
       "setting": "perch",
       "markings": "The breast and belly are stitched in rusty red-orange thread, the warm orange-red of the bird in <ref_image_0>, clearly redder than the golden border and the sun; there is no gold or yellow thread on the bird except its bill. The head is black with broken white marks around the eye; the back, wings and tail are dark grey, with no white patch on the wing.",
-      "review": "pending"
+      "review": "approved",
+      "exact": "fit@2-1.42x0.1-cord22+5-own56-border@3534f0ecd6",
+      "fit": {
+        "scale": 1.012,
+        "lost": [
+          0.0,
+          0.041
+        ]
+      },
+      "fitted_from": "5426b409e76a7d4837d65aec77c64a9b9aa335376a25ccb1dfbb70884dc95e13"
     }
   }
 }

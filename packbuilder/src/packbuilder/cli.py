@@ -157,6 +157,11 @@ def main(argv: list[str] | None = None) -> int:
     patches.add_argument("--cache", type=Path, default=Path(__file__).resolve().parents[2] / "cache", help="the art cache: isolated birds in <cache>/art/isolated, patches written to <cache>/art/patches (default: packbuilder/cache)")
     patches.add_argument("--sheets", type=Path, help="folder for the contact sheets (default build/pack-art/<pack id>/patches)")
     patches.add_argument("--only", action="append", default=[], metavar="SPECIES", help="only these species: the sheets' numbers (8,9), species ids or common names (repeat); the sheets keep the pack's numbers")
+    patch_border = commands.add_parser("patch-border", help="sample an exact edition's border strip from the cord of one of its patches, as painted (issue #215)")
+    patch_border.add_argument("definition", type=Path, help="folder holding pack.json and patch.lock.json")
+    patch_border.add_argument("--from", dest="species", required=True, metavar="SPECIES", help="the patch whose cord it is: its number on the sheets, its species id or its common name")
+    patch_border.add_argument("--length", type=int, default=344, help="the strip's length in px at the patch's 720 (default 344)")
+    patch_border.add_argument("--cache", type=Path, default=Path(__file__).resolve().parents[2] / "cache", help="the art cache holding <cache>/art/patches (default: packbuilder/cache)")
     patch_review = commands.add_parser("patch-review", help="record the maintainer's review of the patches in patch.lock.json")
     patch_review.add_argument("definition", type=Path, help="folder holding pack.json and patch.lock.json")
     patch_review.add_argument("--approve", action="append", default=[], metavar="SPECIES", help="approve a patch (species id or common name; repeat)")
@@ -242,6 +247,8 @@ def main(argv: list[str] | None = None) -> int:
         return _patches(args)
     if args.command == "patch-review":
         return _patch_review(args)
+    if args.command == "patch-border":
+        return _patch_border(args)
     if args.command == "silhouettes":
         return _silhouettes(args)
     if args.command == "silhouette-review":
@@ -611,6 +618,36 @@ def _patches(args: argparse.Namespace) -> int:
     patches = artist.paint(species)
     sheets = artist.sheets(species, patches, args.sheets or _art_sheets_path(definition.id) / "patches", numbers={species_id: definition.number(species_id) for species_id in species})
     print(f"{definition.id} patches: {artist.painted} painted; contact sheets {', '.join(map(str, sheets))}", file=sys.stderr)
+    return 0
+
+
+def _patch_border(args: argparse.Namespace) -> int:
+    """The border every patch of an exact edition wears (`patch_shape`), from one patch's cord as it was painted."""
+    from PIL import Image
+
+    from packbuilder.art import ART_DIR
+    from packbuilder.patch_art import LOCK_FILE, PatchLock, PatchPrompts
+    from packbuilder.patch_shape import border_strip
+
+    definition = PackDefinition.load(args.definition / "pack.json")
+    exact = PatchPrompts.load().editions[definition.id].exact
+    if exact is None:
+        print(f"{definition.id}'s edition has no exact shape in art/patch-prompts.json", file=sys.stderr)
+        return 1
+    try:
+        species_id, = _named_species(definition, [args.species])
+        entry = PatchLock.load(args.definition / LOCK_FILE).species[species_id]
+    except (KeyError, ValueError) as error:
+        print(f"no patch to take a border from: {error.args[0]}", file=sys.stderr)
+        return 1
+    # The cut as it was painted: a fitted patch already wears the border.
+    painted = args.cache / "art" / "patches" / f"{entry.get('fitted_from') or entry['sha256']}.png"
+    with Image.open(painted) as opened:
+        strip = border_strip(opened, depth=exact.cord, length=args.length)
+    target = ART_DIR / exact.border
+    target.parent.mkdir(parents=True, exist_ok=True)
+    strip.save(target)
+    print(f"{target}: {strip.width} x {strip.height} px of {entry.get('common_name', species_id)}'s cord ({painted.name})", file=sys.stderr)
     return 0
 
 
