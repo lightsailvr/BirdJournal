@@ -48,7 +48,7 @@
         960,
         864
       ],
-      "review": "pending",
+      "review": "approved",
       "rejected_seeds": [
         3107810179,
         3459930901,
@@ -105,7 +105,7 @@
         1.0,
         0.72
       ],
-      "review": "pending",
+      "review": "approved",
       "rejected_seeds": [
         3782296965
       ],
@@ -205,12 +205,13 @@
         1008,
         864
       ],
-      "review": "pending",
+      "review": "rejected",
       "rejected_seeds": [
         2674281690,
-        3898702926
+        3898702926,
+        1902652919
       ],
-      "why": "Patch border isn't the same as the others",
+      "why": "patch is not the same. it has an extra border on the top and bottom",
       "fitted_from": "7b0ae34d66596702add69653c5586086367f0f6b1f20047bb3ffa3e1bf807791"
     },
     "dryobates-pubescens": {
@@ -255,7 +256,7 @@
       },
       "prompts": 3,
       "setting": "trunk",
-      "review": "pending",
+      "review": "approved",
       "rejected_seeds": [
         3047679679
       ],
@@ -351,7 +352,7 @@
       "prompts": 3,
       "setting": "perch",
       "markings": "The cap and a bib under the bill are solid black; the cheek between them is white; the single dark eye sits inside the black cap; the back is grey, the wing feathers dark with white edges, and the flanks warm buff. The bird perches on a thin bare twig that runs across the badge under its whole body, and both feet are closed around that twig; it does not float and no leg hangs in the air.",
-      "review": "pending",
+      "review": "approved",
       "rejected_seeds": [
         2726019305
       ],
