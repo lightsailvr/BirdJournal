@@ -15,7 +15,7 @@ from tests.test_patch_art import FINCH, RAVEN, artist, comfy, continental_artist
 
 REPO = Path(__file__).resolve().parents[2]
 GOLD, SILVER, TWILL, CARD, BIRD = (200, 150, 40), (190, 188, 196), (165, 155, 168), (244, 243, 240), (200, 40, 40)
-CONTINENTAL = ExactShape(aspect=1.42, corner=0.1, border="unused", cord=24, feather=5, own_border=56)
+CONTINENTAL = ExactShape(aspect=1.42, corner=0.1, border="unused", cord=24, feather=5, own_border=84)
 
 
 def strip(length=120, depth=24) -> Image.Image:
@@ -25,17 +25,34 @@ def strip(length=120, depth=24) -> Image.Image:
     return Image.fromarray(np.clip(np.array(GOLD)[None, None, :] * (across * along)[..., None], 0, 255).astype(np.uint8), "RGB")
 
 
-def painted(width=720, height=507, radius=60, cord=20, second_cord=0, rim=0, bird=(0.5, 0.5, 90)) -> Image.Image:
+HIGHLIGHT = (208, 184, 126)
+"""The sheen along a satin cord: the cord's hue, half its strength of colour."""
+
+
+def painted(width=720, height=507, radius=60, cord=20, second_cord=0, rim=0, bird=(0.5, 0.5, 90), highlight=False, rim_under=0, thicker_under=0) -> Image.Image:
     """A cut patch as `cut_from_card` leaves a painting: a rounded rectangle of its own proportions and corners, a gold
     cord of its own depth (inside a second, silver cord and a rim of card when given), twill, and a round red bird at
-    `bird`'s place (as parts of the patch) and radius."""
+    `bird`'s place (as parts of the patch) and radius. `highlight` runs a pale sheen along the middle of the cord, all
+    the way round; `rim_under` is a rim of card under the bottom side alone, where a painting's shadow falls, and
+    `thicker_under` makes the cord that much deeper along the bottom."""
     cut = Image.new("RGBA", (width, height), (0, 0, 0, 0))
     draw = ImageDraw.Draw(cut)
+
+    def ring(inset, colour, under=0):
+        draw.rounded_rectangle((inset, inset, width - 1 - inset, height - 1 - inset - under), max(radius - inset, 1), fill=(*colour, 255))
+
+    if rim_under:
+        draw.rounded_rectangle((0, 0, width - 1, height - 1), radius, fill=(*CARD, 255))
     inset = 0
-    for depth, colour in ((rim, CARD), (second_cord, SILVER), (cord, GOLD), (0, TWILL)):
-        draw.rounded_rectangle((inset, inset, width - 1 - inset, height - 1 - inset), max(radius - inset, 1), fill=(*colour, 255))
+    for depth, colour in ((rim, CARD), (second_cord, SILVER)):
+        ring(inset, colour, rim_under)
         inset += depth
-    x, y, r = bird[0] * width, bird[1] * height, bird[2]
+    ring(inset, GOLD, rim_under)
+    if highlight:
+        ring(inset + cord // 3, HIGHLIGHT, rim_under + cord // 3 - (cord // 3) // 2 * 0)
+        ring(inset + cord // 3 + 5, GOLD, rim_under + thicker_under * 0)
+    ring(inset + cord, TWILL, rim_under + thicker_under)
+    x, y, r = bird[0] * width, bird[1] * (height - rim_under), bird[2]  # in the patch itself, not in its rim
     draw.ellipse((x - r, y - r, x + r, y + r), fill=(*BIRD, 255))
     return cut
 
@@ -88,6 +105,13 @@ PAINTINGS = {
     "too wide": painted(720, 417, radius=40, cord=14),
     "a thin wavy cord and a rim of card": painted(720, 471, radius=55, cord=13, rim=6),
     "a second, silver cord": painted(720, 490, radius=50, cord=20, second_cord=14),
+    # The crow of round 2 (the maintainer: "it has an extra border on the top and bottom"): a wide painting, trimmed at
+    # its sides, whose cord has a sheen along it and whose shadow left a deep rim of card under it.
+    "a wide painting whose cord has a sheen along it": painted(720, 476, radius=50, cord=27, highlight=True),
+    "a tall painting whose cord has a sheen along it": painted(720, 536, radius=64, cord=27, highlight=True),
+    "a deep rim of card under one side": painted(720, 500, radius=50, cord=25, rim_under=36),
+    "a wide painting with a sheen and a rim": painted(720, 480, radius=50, cord=27, highlight=True, rim_under=36),
+    "a cord deeper along one side": painted(720, 500, radius=50, cord=22, thicker_under=7),
 }
 
 
@@ -114,7 +138,7 @@ def test_nothing_of_the_paintings_own_border_is_left_inside_the_new_one(name):
     fitted = fit(PAINTINGS[name], CONTINENTAL, SIZE, strip())
     depth, _, _ = CONTINENTAL.geometry(SIZE)
     picture = depth > CONTINENTAL.cord + CONTINENTAL.feather
-    for colour, what in ((GOLD, "gold cord"), (SILVER, "silver cord"), (CARD, "card")):
+    for colour, what in ((GOLD, "gold cord"), (HIGHLIGHT, "the cord's sheen"), (SILVER, "silver cord"), (CARD, "card")):
         assert not (colours(fitted, colour, 25) & picture).any(), f"{what} inside the border"
     assert colours(fitted, TWILL, 25)[picture].mean() > 0.7, "the picture is the painting's cloth"
 
@@ -150,19 +174,9 @@ def test_a_border_strip_is_a_length_of_a_patchs_cord_that_meets_itself():
 # --- In the patch step -----------------------------------------------------------------------------------------------
 
 
-@pytest.fixture
-def gold_cord(monkeypatch):
-    """The stub paints its patches in Los Angeles' olive cord and tan twill; the Continental edition's are gold and
-    lavender-grey, and the gold is how the fit knows a painting's own border from its picture."""
-    import tests.comfy_stub as stub
-
-    monkeypatch.setattr(stub, "PATCH_CORD", GOLD)
-    monkeypatch.setattr(stub, "PATCH_TWILL", TWILL)
-
-
 def test_every_continental_patch_the_step_paints_has_the_exact_outline_whatever_the_model_made(tmp_path, comfy, gold_cord):  # noqa: F811
     # The model fits a badge to its picture: one comes out as asked, one taller.
-    comfy.patch_boxes = [(0.70, 0.66), (0.65, 0.66)]
+    comfy.patch_boxes = [(0.70, 0.66)] + [(0.65, 0.66)] * 3
     painter = continental_artist(tmp_path, comfy)
     patches = painter.paint([FINCH, RAVEN])
 
@@ -186,7 +200,7 @@ def test_every_continental_patch_the_step_paints_has_the_exact_outline_whatever_
 
 
 def test_a_painting_the_fit_had_to_cut_much_of_is_marked_on_the_sheet(tmp_path, comfy, gold_cord):  # noqa: F811
-    comfy.patch_boxes = [(0.70, 0.66), (0.65, 0.66)]
+    comfy.patch_boxes = [(0.70, 0.66)] + [(0.65, 0.66)] * 3  # the second bird's three tries all come out too tall
     painter = continental_artist(tmp_path, comfy)
     patches = painter.paint([FINCH, RAVEN])
     painter.sheets([FINCH, RAVEN], patches, tmp_path / "sheets")
@@ -346,3 +360,183 @@ def test_ground_or_a_trunk_of_nearly_the_cords_colour_is_picture_and_not_border(
     fitted = fit_to(painting, CONTINENTAL, SIZE, strip())
     assert fitted.lost == pytest.approx((0, 0), abs=0.03) and fitted.scale < 1.08
     assert colours(fitted.image, ground, 12).any(1).sum() > 60 and colours(fitted.image, trunk, 12).any(0).sum() > 90, "the ground and the trunk are still there"
+
+
+# --- The crow of round 2 -----------------------------------------------------------------------------------------------
+
+CROW = Path(__file__).parent / "fixtures" / "continental-crow-as-painted.png"
+"""The second round's crow as it was cut from its painting (seed 1902652919), at half size. Its own cord, 31 px deep
+with a sheen along it, sat on a 36 px rim of card at the bottom; the fit of the day measured 11 px of border at the
+top, could not reach the cord at the bottom, and left both showing inside the drawn border."""
+
+
+def golden_rows(patch: Image.Image, rows: range, columns=slice(200, 520)) -> list[int]:
+    """The rows among these that are a line of gold thread from side to side: a cord, where a picture has a ray or two."""
+    rgb = np.asarray(patch.convert("RGB")).astype(int)
+    gold = (rgb[..., 0] > 140) & (rgb[..., 0] - rgb[..., 2] > 70) & (rgb[..., 1] > 90)
+    return [row for row in rows if gold[row, columns].mean() > 0.5]
+
+
+def test_the_crows_own_cord_is_gone_from_inside_the_drawn_border_top_and_bottom():
+    """The maintainer on round 2's crow: "patch is not the same. it has an extra border on the top and bottom"."""
+    from packbuilder.patch_shape import fit_to
+
+    exact = PatchPrompts.load().editions["north-america"].exact
+    with Image.open(CROW) as opened:
+        painting = opened.convert("RGBA").resize((720, 480), Image.Resampling.LANCZOS)
+    assert golden_rows(painting, range(6, 30)) and golden_rows(painting, range(440, 470)), "the painting has its own cord, top and bottom"
+
+    fitted = fit_to(painting, exact, SIZE)
+
+    inside = exact.cord + exact.feather + 1
+    assert golden_rows(fitted.image, range(inside, inside + 40)) == [], "no line of cord under the top border"
+    assert golden_rows(fitted.image, range(507 - inside - 40, 507 - inside)) == [], "nor above the bottom one"
+    sideways = np.asarray(fitted.image.convert("RGB").rotate(90, expand=True))
+    assert golden_rows(Image.fromarray(sideways), range(inside, inside + 40), slice(150, 357)) == [], "nor inside the left and right ones"
+    assert np.array_equal(alpha(fitted.image), np.asarray(exact.outline(SIZE)))
+    assert fitted.cord_inside == ()
+    # Without its rim this painting is 1.62 wide, not the 1.51 its cut measured, and its cord was hiding the difference:
+    # the shape takes a seventh of its picture's width. The fit says so, and the sheet marks it.
+    assert 0.1 < fitted.lost[0] < 0.18 and fitted.lost[1] == 0
+
+
+def test_the_fit_says_so_when_a_cord_is_still_showing_inside_the_border():
+    from packbuilder.patch_shape import cord_inside
+
+    clean = fit(PAINTINGS["as asked"], CONTINENTAL, SIZE, strip())
+    assert cord_inside(clean, CONTINENTAL, strip()) == ()
+    # A band of the cord's thread just under the top border, as the crow's had.
+    spoiled = np.asarray(clean).copy()
+    spoiled[34:44, 120:600, :3] = GOLD
+    assert cord_inside(Image.fromarray(spoiled, "RGBA"), CONTINENTAL, strip()) == ("top",)
+    # Ground of the cord's colour that goes on up into the picture is ground.
+    ground = np.asarray(clean).copy()
+    ground[400:480, 30:690, :3] = GOLD
+    assert cord_inside(Image.fromarray(ground, "RGBA"), CONTINENTAL, strip()) == ()
+
+
+def test_a_painting_the_exact_shape_would_cut_much_of_is_painted_again_with_the_next_seed(tmp_path, comfy, gold_cord):  # noqa: F811
+    """A painting can be inside the painter's range as its cut measures (a rim of card under it counts as patch) and
+    still lose a twelfth of itself to the shape: what the fit would take is what decides, as a peeled corner does."""
+    comfy.patch_boxes = [(0.65, 0.66), (0.70, 0.66)]
+    painter = continental_artist(tmp_path, comfy)
+    painter.paint([FINCH])
+    seeds = [job.seed for job in comfy.paintings]
+    entry = PatchLock.load(tmp_path / "patch.lock.json").species[FINCH]
+    assert len(seeds) == 2 and entry["seed"] == seeds[1] and entry["attempts"] == 2
+    assert max(entry["fit"]["lost"]) < 0.03 and painter.flags(entry) == []
+
+
+def older_fit(lock_path: Path, species_id: str, sha256: str | None = None) -> dict:
+    """Rewrites a lock entry as an earlier version of the fit left it (and, given one, with another file)."""
+    lock = PatchLock.load(lock_path)
+    entry = lock.species[species_id]
+    entry["exact"] = entry["exact"].replace(f"fit@{__import__('packbuilder.patch_shape', fromlist=['FIT']).FIT}-", "fit@2-").replace("-own84-", "-own56-")
+    if sha256:
+        entry["sha256"] = sha256
+    lock.write()
+    return entry
+
+
+def test_an_approved_patch_keeps_its_pixels_under_a_new_fit_when_no_cord_shows_in_it(tmp_path, comfy, gold_cord):  # noqa: F811
+    """The maintainer approved pixels. A corrected fit looks at an approved patch and, finding its outline the edition's
+    and no painted cord inside its border, leaves it as it is; only the lock's note of the fit moves on."""
+    comfy.patch_boxes = [(0.70, 0.66)]
+    painter = continental_artist(tmp_path, comfy)
+    patch = painter.paint([FINCH])[FINCH]
+    review(PatchLock.load(tmp_path / "patch.lock.json"), approve=[FINCH])
+    before = older_fit(tmp_path / "patch.lock.json", FINCH)
+    pixels, jobs = patch.file.read_bytes(), len(comfy.jobs)
+
+    again = continental_artist(tmp_path, comfy)
+    kept = again.paint([FINCH])[FINCH]
+
+    entry = PatchLock.load(tmp_path / "patch.lock.json").species[FINCH]
+    assert kept.file == patch.file and kept.file.read_bytes() == pixels and len(comfy.jobs) == jobs
+    assert entry["review"] == "approved" and entry["sha256"] == before["sha256"] and "fitted_from" not in entry
+    assert entry["exact"] == again.spec.exact.tag != before["exact"], "looked at under the fit of the day"
+
+
+def test_an_approved_patch_with_a_cord_showing_is_fitted_again_and_the_lock_keeps_what_it_was(tmp_path, comfy, gold_cord):  # noqa: F811
+    import hashlib
+
+    comfy.patch_boxes = [(0.70, 0.66)]
+    painter = continental_artist(tmp_path, comfy)
+    patch = painter.paint([FINCH])[FINCH]
+    review(PatchLock.load(tmp_path / "patch.lock.json"), approve=[FINCH])
+    # As the second crow was: its own cord in a band under the top border.
+    spoiled = np.asarray(Image.open(patch.file)).copy()
+    spoiled[30:42, 100:620, :3] = GOLD
+    import io
+    data = io.BytesIO()
+    Image.fromarray(spoiled, "RGBA").save(data, "PNG")
+    digest = hashlib.sha256(data.getvalue()).hexdigest()
+    patch.file.with_name(f"{digest}.png").write_bytes(data.getvalue())
+    patch.file.with_name(f"{digest}-raw.png").write_bytes(patch.file.with_name(patch.file.name.replace(".png", "-raw.png")).read_bytes())
+    older_fit(tmp_path / "patch.lock.json", FINCH, digest)
+    jobs = len(comfy.jobs)
+
+    again = continental_artist(tmp_path, comfy)
+    fitted = again.paint([FINCH])[FINCH]
+
+    from packbuilder.patch_shape import cord_inside
+
+    entry = PatchLock.load(tmp_path / "patch.lock.json").species[FINCH]
+    assert len(comfy.jobs) == jobs and entry["review"] == "approved", "from its own painting, with no model, so its review stands"
+    assert entry["sha256"] != digest and entry["fitted_from"] == digest, "its pixels changed, and the lock says from what"
+    assert cord_inside(Image.open(fitted.file), again.spec.exact) == ()
+
+
+def test_a_painting_with_rounder_corners_leaves_none_of_its_cord_in_the_drawn_corners():
+    """The hawk of round 2: its painting's corners were rounder than the shape's, and a crescent of its own cord showed
+    inside each drawn corner. The fit looks at the corners too, and draws the picture larger until they are clear."""
+    from packbuilder.patch_shape import cord_inside, fit_to
+
+    depth, _, _ = CONTINENTAL.geometry(SIZE)
+    picture = depth > CONTINENTAL.cord + CONTINENTAL.feather
+    # With and without the rim of card its shadow leaves under it, which moves the corners the fit reckons from.
+    for rounder in (painted(720, 520, radius=120, cord=26, highlight=True), painted(720, 540, radius=120, cord=26, highlight=True, rim_under=30)):
+        fitted = fit_to(rounder, CONTINENTAL, SIZE, strip())
+        for colour, what in ((GOLD, "gold cord"), (HIGHLIGHT, "the cord's sheen"), (CARD, "card")):
+            assert not (colours(fitted.image, colour, 25) & picture).any(), f"{what} inside the border"
+        assert fitted.cord_inside == () and np.array_equal(alpha(fitted.image), np.asarray(CONTINENTAL.outline(SIZE)))
+        assert colours(fitted.image, TWILL, 25)[picture].mean() > 0.7, "its corners are the painting's cloth, not a smear of its edge"
+    # A corner alone is seen, as a side is.
+    spoiled = np.asarray(fit(PAINTINGS["as asked"], CONTINENTAL, SIZE, strip())).copy()
+    ys, xs = np.mgrid[0:507, 0:720]
+    crescent = (np.hypot(xs - 62, ys - 62) < 34) & (np.hypot(xs - 62, ys - 62) > 22) & (xs < 62) & (ys < 62)
+    spoiled[crescent, :3] = GOLD
+    assert cord_inside(Image.fromarray(spoiled, "RGBA"), CONTINENTAL, strip()) == ("top-left",)
+
+
+GROUND_CROW = Path(__file__).parent / "fixtures" / "continental-crow-on-gold-ground.png"
+"""The crow painted again after round 2 (seed 2550892741, on the Mallard's 960 x 864 card), as cut from its painting,
+at half size: 1.42 wide, standing on a band of ochre ground with grey pebbles that runs into both bottom corners."""
+
+
+def test_ground_of_the_cords_colour_in_a_corner_is_not_a_crescent_of_cord():
+    """A band of ground along the bottom, of the cord's colour with pebbles in it, fills both bottom corners of the
+    drawn shape: it is picture, and the fit draws the picture no larger for it."""
+    from packbuilder.patch_shape import cord_inside
+
+    clean = fit(PAINTINGS["as asked"], CONTINENTAL, SIZE, strip())
+    ground = np.asarray(clean).copy()
+    # Its top a little under where the corners' arcs begin, as the repainted crow's was; half of it thread of the cord's
+    # colour, the rest pebbles and twill between the stitches.
+    speckle = np.random.default_rng(215).random((507 - 462, 720)) < 0.55
+    ground[462:507, :, :3] = np.where(speckle[..., None], np.array(GOLD), np.array((150, 150, 155)))
+    assert cord_inside(Image.fromarray(ground, "RGBA"), CONTINENTAL, strip()) == ()
+
+
+def test_a_painting_on_gold_ground_already_the_shapes_proportions_loses_almost_nothing_to_the_fit():
+    from packbuilder.patch_shape import CUT_TO_FIT, fit_to
+
+    exact = PatchPrompts.load().editions["north-america"].exact
+    with Image.open(GROUND_CROW) as opened:
+        painting = opened.convert("RGBA").resize((720, 511), Image.Resampling.LANCZOS)
+
+    fitted = fit_to(painting, exact, SIZE)
+
+    assert fitted.cord_inside == ()
+    # Its ground in the corners once drew it larger step by step, to 0.068 of its width and its bill under the border.
+    assert max(fitted.lost) < CUT_TO_FIT, f"the fit took {fitted.lost} of a painting of the shape's own proportions"
