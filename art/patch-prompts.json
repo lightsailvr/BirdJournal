@@ -65,7 +65,18 @@
    "twill": "pale lavender-grey cotton twill",
    "motif": "a big rising sun low on a far, flat horizon, its long straight rays fanning out across the whole sky",
    "composition": "The whole bird, from the tip of its bill to the tip of its tail and down to its feet, lies well inside the badge, with plain twill between it and the border on every side; no part of the bird touches the border or passes under it.",
-   "exact": {"aspect": 1.42, "corner": 0.1, "border": "patch-borders/north-america.png", "cord": 22, "feather": 5, "own_border": 56}
+   "exact": {"aspect": 1.42, "corner": 0.1, "border": "patch-borders/north-america.png", "cord": 22, "feather": 5, "own_border": 84},
+   "defaults": [
+    {"name": "raptors, cropped in close", "genera": ["Accipiter", "Astur", "Buteo", "Circus", "Aquila", "Haliaeetus", "Pandion", "Falco", "Cathartes", "Coragyps"],
+     "upright": 1.25, "crop": [0, 0, 1, 0.72]},
+    {"name": "owls, cropped in close", "genera": ["Aegolius", "Asio", "Athene", "Bubo", "Megascops", "Strix", "Tyto"],
+     "upright": 1.25, "crop": [0, 0, 1, 0.9]},
+    {"name": "herons, egrets and cranes, cropped in close", "genera": ["Ardea", "Egretta", "Butorides", "Nycticorax", "Nyctanassa", "Botaurus", "Antigone"],
+     "upright": 1.25, "crop": [0, 0, 1, 1]},
+    {"name": "long birds on water", "genera": ["Aix", "Anas", "Aythya", "Bucephala", "Cairina", "Clangula", "Dendrocygna", "Mareca", "Melanitta", "Oxyura", "Spatula", "Lophodytes", "Mergus", "Anser", "Branta", "Cygnus", "Aechmophorus", "Podiceps", "Podilymbus", "Gavia", "Nannopterum", "Anhinga", "Pelecanus"],
+     "canvas": [960, 864],
+     "words": "The bird is small in the badge and sits in its middle, with plain twill to the left of its bill and to the right of its tail, each as wide as its head. For this bird the badge is taller than usual, four units wide to three units tall, and is not stretched along the bird."}
+   ]
   }
  },
  "settings": {

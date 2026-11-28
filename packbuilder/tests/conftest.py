@@ -96,3 +96,13 @@ def pytest_unconfigure(config):
         sys.stdout.flush()
         sys.stderr.flush()
         os._exit(_exit_status)
+
+
+@pytest.fixture
+def gold_cord(monkeypatch):
+    """The stub ComfyUI paints its patches in Los Angeles' olive cord and tan twill; the Continental edition's are gold
+    and lavender-grey, and the gold is how its exact shape knows a painting's own border from its picture (#215)."""
+    import tests.comfy_stub as stub
+
+    monkeypatch.setattr(stub, "PATCH_CORD", (200, 150, 40))
+    monkeypatch.setattr(stub, "PATCH_TWILL", (165, 155, 168))

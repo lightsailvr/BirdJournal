@@ -117,10 +117,10 @@
    "reference": 767214706,
    "patch": {
     "dark_clause": false,
-    "markings": "The whole bird is matte jet-black thread with no white, grey, blue or pale thread anywhere, the folded wing exactly as black as the body. The bill, legs and eye are black. The badge is not stretched along the bird: it keeps its shape, three units wide to two units tall. The bird is embroidered small, in the middle of the badge, with plain twill to the left of its bill and to the right of its tail, each as wide as its head.",
-    "_why": "as every pack's crow: the dark clause stitches the sheen on black feathers as white patches; the maintainer, 2026-11-26: \"Patch border isn't the same as the others\" (every border is now the edition's own, `exact` in art/patch-prompts.json). A long bird pulls the badge wide (1.62 on the second round's three seeds), so it is painted on a narrower card, `canvas`, and asked to be small",
+    "markings": "The whole bird is matte jet-black thread with no white, grey, blue or pale thread anywhere, the folded wing exactly as black as the body. The bill, legs and eye are black. The bird is small in the badge and sits in its middle, with plain twill to the left of its bill and to the right of its tail, each as wide as its head. For this bird the badge is taller than usual, four units wide to three units tall, and is not stretched along the bird.",
+    "_why": "as every pack's crow: the dark clause stitches the sheen on black feathers as white patches; the maintainer, 2026-11-26: \"Patch border isn't the same as the others\" (every border is now the edition's own, `exact` in art/patch-prompts.json). A long bird pulls the badge wide (1.62 on the second round's three seeds), so it is painted on a narrower card, `canvas`, and asked to be small. The maintainer on round 2, 2026-11-28: \"patch is not the same. it has an extra border on the top and bottom\": the fit left the painting's own cord showing (fixed in the fit's version 3), and without its rim of card that painting was 1.62 wide, so the fit cut its bill and tail. Painted again on 1008 x 864 with the three-to-two words it came out 1.70; so it takes the Mallard's card and words for a taller badge, as the edition gives long birds on water",
     "canvas": [
-     1008,
+     960,
      864
     ]
    }
