@@ -314,9 +314,9 @@ class _PoolThrough:
 
 
 def _short(window: str) -> str:
-    """"April to August" as "Apr–Aug", to fit under a picture."""
+    """"April to August" as "Apr-Aug", to fit under a picture (the sheets' font has no dash but the hyphen)."""
     words = [word[:3] if word[:1].isupper() else word for word in window.split()]
-    return " ".join(words).replace(" to ", "–")
+    return " ".join(words).replace(" to ", "-")
 
 
 def write_overrides(path: Path, overrides: dict) -> None:
