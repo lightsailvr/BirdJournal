@@ -17,7 +17,7 @@
       "attempts": 1,
       "shape_fit": 0.972,
       "aspect": 1.424,
-      "exact": "fit@2-1.42x0.1-cord22+5-own56-border@3534f0ecd6",
+      "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
         "scale": 1.048,
         "lost": [
@@ -72,15 +72,15 @@
       "attempts": 1,
       "shape_fit": 0.974,
       "aspect": 1.362,
-      "exact": "fit@2-1.42x0.1-cord22+5-own56-border@3534f0ecd6",
+      "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.043,
+        "scale": 1.067,
         "lost": [
-          0.0,
-          0.008
+          0.015,
+          0.022
         ]
       },
-      "sha256": "8fcf50a26e48c69450f76c228e6544f94d2719159e5deb777c7126c74944bede",
+      "sha256": "536d3d0699042a9ef85b8fef0224da2384cf65e6a2ac46ae90e4bdfdda9193d8",
       "photos": [
         768366048
       ],
@@ -148,7 +148,7 @@
       "setting": "perch",
       "markings": "The whole bird is bright scarlet red, crest, head, breast, belly, back, wings and tail, in true red thread, not orange, brown, rust or gold; the wings and tail are only a slightly deeper red. A black mask surrounds the thick red-orange bill and covers the throat.",
       "review": "approved",
-      "exact": "fit@2-1.42x0.1-cord22+5-own56-border@3534f0ecd6",
+      "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
         "scale": 1.065,
         "lost": [
@@ -160,29 +160,29 @@
     },
     "corvus-brachyrhynchos": {
       "common_name": "American Crow",
-      "seed": 1902652919,
+      "seed": 2550892741,
       "dark": false,
       "measure": {
-        "iou": 0.912,
-        "dE_mean": 5.6,
-        "dE_p95": 15.8,
+        "iou": 0.908,
+        "dE_mean": 7.1,
+        "dE_p95": 18.7,
         "dL": -2.8,
-        "dC": -1.2,
+        "dC": -1.5,
         "faithful": true
       },
       "card_at_edge": 0.0,
-      "attempts": 2,
-      "shape_fit": 0.982,
-      "aspect": 1.512,
-      "exact": "fit@2-1.42x0.1-cord22+5-own56-border@3534f0ecd6",
+      "attempts": 3,
+      "shape_fit": 0.978,
+      "aspect": 1.418,
+      "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.065,
+        "scale": 1.076,
         "lost": [
-          0.04,
-          0.0
+          0.042,
+          0.015
         ]
       },
-      "sha256": "6f6f0987a1de7f2396844eca1fd4490b403d499de2b1200d576b1b01cb693245",
+      "sha256": "d68cd7d41afa82f430186d92b459306776a08d27994c16f80f111ef275c21f74",
       "photos": [
         767214706
       ],
@@ -200,19 +200,20 @@
       },
       "prompts": 3,
       "setting": "ground",
-      "markings": "The whole bird is matte jet-black thread with no white, grey, blue or pale thread anywhere, the folded wing exactly as black as the body. The bill, legs and eye are black. The badge is not stretched along the bird: it keeps its shape, three units wide to two units tall. The bird is embroidered small, in the middle of the badge, with plain twill to the left of its bill and to the right of its tail, each as wide as its head.",
+      "markings": "The whole bird is matte jet-black thread with no white, grey, blue or pale thread anywhere, the folded wing exactly as black as the body. The bill, legs and eye are black. The bird is small in the badge and sits in its middle, with plain twill to the left of its bill and to the right of its tail, each as wide as its head. For this bird the badge is taller than usual, four units wide to three units tall, and is not stretched along the bird.",
       "canvas": [
-        1008,
+        960,
         864
       ],
-      "review": "rejected",
+      "review": "pending",
       "rejected_seeds": [
         2674281690,
         3898702926,
-        1902652919
+        1902652919,
+        107945312
       ],
       "why": "patch is not the same. it has an extra border on the top and bottom",
-      "fitted_from": "7b0ae34d66596702add69653c5586086367f0f6b1f20047bb3ffa3e1bf807791"
+      "fitted_from": "5f1b87cca9729cc46fee72576ee2ac756424b4e20dd0ccfec95b273c908f705b"
     },
     "dryobates-pubescens": {
       "common_name": "Downy Woodpecker",
@@ -230,7 +231,7 @@
       "attempts": 1,
       "shape_fit": 0.97,
       "aspect": 1.475,
-      "exact": "fit@2-1.42x0.1-cord22+5-own56-border@3534f0ecd6",
+      "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
         "scale": 1.115,
         "lost": [
@@ -299,7 +300,7 @@
       "setting": "wade",
       "markings": "The whole body, neck and wings are pure bright white thread, with no cream, beige, lavender or grey anywhere, and the bird stands out clearly from the cloth behind it. The bare face and the long down-curved bill are pinkish red, and the legs pinkish red. The eye is pale blue with a small black centre.",
       "review": "approved",
-      "exact": "fit@2-1.42x0.1-cord22+5-own56-border@3534f0ecd6",
+      "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
         "scale": 1.081,
         "lost": [
@@ -325,7 +326,7 @@
       "attempts": 1,
       "shape_fit": 0.98,
       "aspect": 1.481,
-      "exact": "fit@2-1.42x0.1-cord22+5-own56-border@3534f0ecd6",
+      "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
         "scale": 1.112,
         "lost": [
@@ -395,7 +396,7 @@
       "setting": "perch",
       "markings": "The whole bird is bright lemon yellow, in clear yellow thread, not mustard, olive, ochre or gold, and paler and cooler than the golden border and the sun; the wings are a slightly greener yellow with yellow feather edges; the eye is black in a plain yellow face.",
       "review": "approved",
-      "exact": "fit@2-1.42x0.1-cord22+5-own56-border@3534f0ecd6",
+      "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
         "scale": 1.071,
         "lost": [
@@ -441,7 +442,7 @@
       "setting": "perch",
       "markings": "The throat, breast and belly are bright lemon yellow, in clear yellow thread that is paler and cooler than the golden border and the sun, with a bold black V across the breast. The head is striped buff and dark brown; the back and wings are streaked brown and buff; the flanks are white with dark streaks.",
       "review": "approved",
-      "exact": "fit@2-1.42x0.1-cord22+5-own56-border@3534f0ecd6",
+      "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
         "scale": 1.104,
         "lost": [
@@ -487,7 +488,7 @@
       "setting": "perch",
       "markings": "The breast and belly are stitched in rusty red-orange thread, the warm orange-red of the bird in <ref_image_0>, clearly redder than the golden border and the sun; there is no gold or yellow thread on the bird except its bill. The head is black with broken white marks around the eye; the back, wings and tail are dark grey, with no white patch on the wing.",
       "review": "approved",
-      "exact": "fit@2-1.42x0.1-cord22+5-own56-border@3534f0ecd6",
+      "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
         "scale": 1.012,
         "lost": [

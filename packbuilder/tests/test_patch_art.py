@@ -384,7 +384,7 @@ def continental_artist(tmp_path, comfy) -> PatchArtist:
     return painter
 
 
-def test_a_continental_patch_is_painted_on_its_wide_canvas_and_cuts_out_to_the_wide_rectangle(tmp_path, comfy):
+def test_a_continental_patch_is_painted_on_its_wide_canvas_and_cuts_out_to_the_wide_rectangle(tmp_path, comfy, gold_cord):
     # The model fits a badge to its picture: the stub's rectangle takes 70% of the canvas's width and 66% of its height,
     # as the samples' did (#213).
     comfy.patch_boxes = [(0.70, 0.66)]
@@ -413,7 +413,7 @@ def test_every_other_edition_is_painted_on_the_cards_own_canvas(tmp_path, comfy)
     assert "canvas" not in entry["edition"] and "aspect" not in entry
 
 
-def test_a_continental_patch_that_comes_out_too_square_is_painted_again_with_the_next_seed(tmp_path, comfy):
+def test_a_continental_patch_that_comes_out_too_square_is_painted_again_with_the_next_seed(tmp_path, comfy, gold_cord):
     """`shape_fit` cannot see it: a square fills the rectangle's outline in its own bounding box as well as a wide one."""
     from packbuilder.patch_art import shape_fit
     from tests.comfy_stub import patch_on_card
@@ -429,7 +429,7 @@ def test_a_continental_patch_that_comes_out_too_square_is_painted_again_with_the
     assert shape_fit(cut_from_card(patch_on_card((1152, 864), isolated_bird(), nearly_square)), painter.spec.outline) > 0.95, "the outline alone would have kept the first"
 
 
-def test_of_continental_patches_that_all_miss_the_aspect_the_nearest_is_kept_and_the_sheet_says_so(tmp_path, comfy, monkeypatch):
+def test_of_continental_patches_that_all_miss_the_aspect_the_nearest_is_kept_and_the_sheet_says_so(tmp_path, comfy, monkeypatch, gold_cord):
     comfy.patch_boxes = [(0.56, 0.66), (0.62, 0.66), (0.92, 0.5)]  # 1.13, 1.25 and 2.45 to 1
     painter = continental_artist(tmp_path, comfy)
     patches = painter.paint([FINCH])
