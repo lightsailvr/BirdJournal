@@ -33,10 +33,14 @@ Tests: `cd packbuilder && uv run pytest` (they never see the key and make no req
    (the file's `comment` says how it was made). A region made of several places (the counties around Orlando) lists
    them as `inat_place_ids` instead of `inat_place_id`; the photos come from their union.
 
-   Two more keys say how the pack is built where the default would not do (issue #215, both set for North America):
+   Three more keys say how the pack is built where the default would not do (all set for North America):
    `"photos_per_species": 3` keeps three photos a species where every other pack keeps five (`build --max-photos`
    overrides it for one build), and `"rarity_calibration": false` leaves the pack out of the rarity calibration
-   ("Rarity calibration" below). `"sound_countries"` is under step 3.
+   ("Rarity calibration" below; both issue #215). `"photo_months": [5, 6, 7]` (issue #216) takes the photo
+   candidates from those months, of any year, and `"photo_months_wider": [[4, 5, 6, 7, 8]]` names the window a bird
+   is widened to, before any month, when those months can't give it enough suitable photos: see step 4 and
+   "Photo windows" below. `"sound_countries"` is under step 3.
+   `"inat_place_names"` only says what the place ids are (United States, Canada); nothing reads it.
 
    A new pack's list starts from `packbuilder draft` (`species_list.py`), which ranks research-grade observations of
    birds in the places, maps each taxon to its BirdNET+ label (reusing the committed packs' entries, then the label
@@ -96,6 +100,13 @@ Tests: `cd packbuilder && uv run pytest` (they never see the key and make no req
      license set, so the shortlist reaches as far back in time as those licenses need; cached under `cache/api/`
      (the file names carry the license set, so another set is another query) so a rebuild is offline. Photos
      deleted from iNaturalist since the pin drop out of the candidate set; `overrides.json` pins the rest.
+     A definition with `photo_months` (North America: May to July, the maintainer's choice on issue #216) asks
+     for the newest observations made in those months of any year (`month=5,6,7`): built in late November, the
+     newest uploads were winter birds, dull warblers, a black farmyard duck for the Mallard, chickadees fed on a
+     glove. The months are part of the cache file's name, and a definition without them asks what it always
+     asked. A bird those months can't give enough suitable photos of is widened ("Photo windows" below), and a
+     species with photos pinned in `overrides.json` is asked about any month as well, since a pin may be of
+     another season (the tracer's ten were pinned from November's photos, #215).
    - `--source opendata --metadata-dir DIR`: the [iNaturalist Open Data](https://github.com/inaturalist/inaturalist-open-data)
      metadata dump (`observations.csv`, `photos.csv`, `observers.csv`, tens of gigabytes), scanned with DuckDB inside
      the pack's bounding box, in one scan for every species of the pack.
@@ -378,6 +389,59 @@ uv run packbuilder hero-review packs/us-ca-la --accept-all --decline 24,157    #
 - **The pool**: `hero-candidates` ranks the species' cleared photos already in `<cache>/photos/large`, under the build's own rules (license, excluded observations, size, sharpness), keeping only a whole bird in the slot, by the light on it and its sharpness. Look at them: it can't see a hand or a dead bird.
 - **A proposal is not a pin**: `"hero": {"proposed": <photo id>, "_why": ...}` in `overrides.json`, which the build ignores. `--accept` puts the photo first in `include` and leaves `"hero": {"pinned": ...}`, with the species' patch and silhouette photos pinned after it: a pack holds five photos, a sixth would push out the last, and their credits name those photos. `--decline` removes the proposal. Then rebuild the pack.
 - **It moves more than the profile**: the first photo's lens crop is also what the glasses, the Atlas rows and the journal show, and the lens score that used to pick it prefers a dark background, since the lens's display is additive. A photo on bright sand or sky reads less well there.
+
+### Photo windows
+
+A pack with `photo_months` picks its photos by window (issue #216; `suitability.py`, `pipeline.build_species`). North
+America's are **May to July**, then **April to August** (`photo_months_wider`), then **any month**. The maintainer:
+"Prefer May to July photos, then I review" (2026-11-26) and "If a suitable photo is not in may/june, then widen the
+search" (2026-11-28).
+
+- **Suitable** is what the builder can tell without a person: a photo is unsuitable when its observation is
+  annotated juvenile, when it is identified below the species (a subspecies, or a domestic form: the farmyard
+  Mallard is its own taxon), or when the detector's box runs into the photo's edge (a bird the frame cuts, and also
+  what the detector makes of a photo with no bird in it: the robin's photo of reeds was one box the size of the
+  frame). A female is suitable. Most observations carry no annotation, so a suitable photo is not a checked one.
+- **The rule**: within a window the suitable photos are taken first, best score first; an unsuitable one is kept
+  only when nothing suitable is left. A bird with fewer than three suitable photos (the pack's `photos_per_species`)
+  is asked about the next window, whose candidates are the newest observations of the months it adds (`month=4,8`,
+  then `month=1,2,3,9,10,11,12`), up to the same shortlist; then about any month. A bird no window gives three
+  suitable photos of keeps the best of the rest, and the report says which and why.
+- **Recorded**: `report.json` gives each species its `photo_window` ("May to July", "April to August", "any month":
+  the widest its photos came from; "pinned" when the overrides chose them all) and `unsuitable` (a kept photo and
+  why). The build log says "widening to April to August" with the count that made it. The photo sheets show the
+  window after each bird's name and flag a widened bird.
+- **Pins and exclusions**: a photo in `include` is the maintainer's and is never judged. A photo in `exclude` (and
+  its observation) leaves the pool, and the rule runs on what is left: that is how a reviewer answers a pick the
+  signals can't see (a dull bird, a bird at the nest), and a bird left short by it is widened like any other.
+- **On the ten tracer birds**, without their pins (`build/pack-art/north-america/photos/tracer-windows.jpg`;
+  `tracer-months.jpg` is the newest uploads beside May to July with no rule): the robin's photo of reeds and the
+  cardinal's fledgling are gone, both replaced from May to July itself (a robin on a branch; a red male and a
+  female), so neither needed a wider window; the cardinal keeps one small distant bird no signal sees. April to
+  June was compared with May to July before the maintainer chose (`tracer-months-apr-jun.jpg`).
+- A pack without `photo_months` has no windows and no suitability: the eight regional packs pick as they always did.
+
+### Photo review
+
+`packbuilder photo-sheets` (issue #216) draws every bird's chosen photos, not only the first: a row a bird, by its
+number in `pack.json`, with the photos the built pack holds, as the profile shows them, then the next best of its
+cached pool (`--others`, default 4; the same pool and ranking as `hero-candidates`). It was made for North America,
+whose 300 birds are too many to pin by one person's eye without a sheet to answer by number.
+
+```sh
+uv run packbuilder photo-sheets packs/north-america --pack ../build/packs/north-america   # build/pack-art/north-america/photos/sheet-NN.jpg
+uv run packbuilder photo-sheets packs/north-america --only 8,190 --sheets /tmp/two         # some birds, the pack's numbers kept
+```
+
+- **Flags**, on the sheet and in `sheets.json` beside it (number, species, picks, the next photos, the window, flags,
+  sheet): a pick whose observation is annotated juvenile or female, or identified below the species; a bird the slot
+  or the frame cuts and a pick the detector finds no bird in, as on the hero sheets; a bird with fewer than three
+  photos, or none; a bird widened past the pack's first window, whose next photos are then that window's. Most
+  observations carry no annotation, so an unflagged pick is not a checked one, and "slot" flags only matter for the
+  first photo (a heron standing upright is cut by the profile's 3:2 slot in every photo of it).
+- **Answering it**: a wrong pick goes in `overrides.json` as `exclude` (its whole observation goes with it) and the
+  build's rule finds the next, widening if it must; a wanted photo goes in `include`, the hero first; `"limit"`
+  widens a bird's shortlist when its pool has nothing. Then rebuild, which downloads only what the new picks need.
 
 ## Mascot patches
 

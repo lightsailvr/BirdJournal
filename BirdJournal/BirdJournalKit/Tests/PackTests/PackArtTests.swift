@@ -11,6 +11,16 @@ import Testing
 struct PackArtTests {
     /// The bundled pack's budget on disk: the app-size check of #12 (DECISIONS.md, "Species pack").
     static let budgetBytes = 200_000_000
+    /// The convention's one stated exception (#216, of spec #206; DECISIONS.md, "The North America pack: the full
+    /// build"): North America holds 300 birds where a regional pack holds about 160. Its full build measured 208.4 MB
+    /// before patches (2026-11-28) and the tracer's patches and silhouettes weigh about 0.10 MB a bird, so about
+    /// 239 MB with them; 250 MB leaves about 4 % of headroom.
+    static let budgetExceptions = ["north-america": 250_000_000]
+
+    /// The budget of the pack with this id: 200 MB, or its stated exception.
+    static func budget(for packID: String) -> Int {
+        budgetExceptions[packID] ?? budgetBytes
+    }
 
     @Test("a species' pack art names its file, the photo it was painted from and the workflow; a gap has none")
     func fixtureArt() throws {
@@ -75,13 +85,14 @@ struct PackArtTests {
         #expect(pack.species.filter { $0.patch != nil }.count + gaps.count == pack.species.count)
     }
 
-    @Test("the bundled pack, patches and all, stays inside the 200 MB budget", .tags(.losAngelesContent))
+    @Test("the bundled pack, patches and all, stays inside its budget: 200 MB, or its stated exception", .tags(.losAngelesContent))
     func bundledSize() throws {
         let pack = try SpeciesPack.bundled()
         let bytes = try Self.bytes(in: pack.directory)
         let patches = try Self.bytes(in: pack.directory.appending(path: "patch"))
-        print("bundled pack \(pack.info.id) v\(pack.info.version): \(bytes / 1_000_000) MB on disk, \(patches / 1_000_000) MB of it patches, budget \(Self.budgetBytes / 1_000_000) MB")
-        #expect(bytes <= Self.budgetBytes, "\(bytes) bytes")
+        let budget = Self.budget(for: pack.info.id)
+        print("bundled pack \(pack.info.id) v\(pack.info.version): \(bytes / 1_000_000) MB on disk, \(patches / 1_000_000) MB of it patches, budget \(budget / 1_000_000) MB")
+        #expect(bytes <= budget, "\(bytes) bytes")
     }
 
     private static func patchGaps(in pack: SpeciesPack) throws -> Set<String> {
