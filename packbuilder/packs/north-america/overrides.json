@@ -1,8 +1,12 @@
 {
  "_comment": "North America (#206). The first ten birds were built for the tracer, issue #215, on 2026-11-26: every photo here was looked at on the build's review sheets. The newest photos of late November are winter birds, so each species' three photos are pinned (`include`, the hero first), and its patch is painted from the one `art.reference` names: a well-lit adult, whole, feet showing, standing where the bird lives. The patches are pending the maintainer's review.",
  "Pyrocephalus rubinus": {
-  "trust_article": true,
-  "_why": "BirdNET calls it Scarlet Flycatcher, Pyrocephalus rubinus; Wikipedia's Vermilion flycatcher article is Pyrocephalus obscurus after the split, and is the bird of the United States (as in Los Angeles and four other packs, whose lore it then shares)"
+  "exclude": [
+   695334659,
+   698458033
+  ],
+  "_why": "BirdNET calls it Scarlet Flycatcher, Pyrocephalus rubinus; Wikipedia's Vermilion flycatcher article is Pyrocephalus obscurus after the split, and is the bird of the United States (as in Los Angeles and four other packs, whose lore it then shares); photo review (#216), excluded: lying on the ground with spread wings; a dark shape against the sky (the red male is in the pool)",
+  "trust_article": true
  },
  "Numenius hudsonicus": {
   "sounds": {
@@ -250,9 +254,10 @@
  },
  "Sturnus vulgaris": {
   "exclude": [
-   746772373
+   746772373,
+   755286060
   ],
-  "_why": "photo review (#216), excluded: two fledglings with their backs turned"
+  "_why": "photo review (#216), excluded: two fledglings with their backs turned; photo review (#216), excluded: a brown juvenile"
  },
  "Colaptes auratus": {
   "exclude": [
@@ -268,9 +273,10 @@
  },
  "Branta canadensis": {
   "exclude": [
-   763973569
+   763973569,
+   766019760
   ],
-  "_why": "photo review (#216), excluded: a gosling"
+  "_why": "photo review (#216), excluded: a gosling; photo review (#216), excluded: a part-grown gosling lying down"
  },
  "Haliaeetus leucocephalus": {
   "exclude": [
@@ -281,16 +287,18 @@
  "Bubo virginianus": {
   "exclude": [
    739949097,
-   718951009
+   718951009,
+   707062136
   ],
-  "_why": "photo review (#216), excluded: an owlet; the back of a bird with no face"
+  "_why": "photo review (#216), excluded: an owlet; the back of a bird with no face; photo review (#216), excluded: dark and hidden in leaves"
  },
  "Astur cooperii": {
   "exclude": [
    709876746,
-   708477910
+   708477910,
+   719911336
   ],
-  "_why": "photo review (#216), excluded: the bird is behind a limb with its head cut off; the bird is mostly behind a trunk"
+  "_why": "photo review (#216), excluded: the bird is behind a limb with its head cut off; the bird is mostly behind a trunk; photo review (#216), excluded: preening in a ball, no head"
  },
  "Cathartes aura": {
   "exclude": [
@@ -319,9 +327,10 @@
  },
  "Nannopterum auritum": {
   "exclude": [
-   746629009
+   746629009,
+   764475876
   ],
-  "_why": "photo review (#216), excluded: the back of a dark body, no head"
+  "_why": "photo review (#216), excluded: the back of a dark body, no head; photo review (#216), excluded: a distant flock on a rock"
  },
  "Podilymbus podiceps": {
   "exclude": [
@@ -357,9 +366,10 @@
  },
  "Anas crecca": {
   "exclude": [
-   708477246
+   708477246,
+   670997298
   ],
-  "_why": "photo review (#216), excluded: head tucked away, a body with no head"
+  "_why": "photo review (#216), excluded: head tucked away, a body with no head; photo review (#216), excluded: far-off, tiny ducks in reeds"
  },
  "Cyanocitta cristata": {
   "exclude": [
@@ -394,9 +404,11 @@
  },
  "Passerculus sandwichensis": {
   "exclude": [
-   708773399
+   708773399,
+   709460457,
+   728332230
   ],
-  "_why": "photo review (#216), excluded: the back of a bird filling the frame, no face"
+  "_why": "photo review (#216), excluded: the back of a bird filling the frame, no face; photo review (#216), excluded: a close-up of the breast with the head cut off; a fluffed fledgling"
  },
  "Dryocopus pileatus": {
   "exclude": [
@@ -444,9 +456,10 @@
  "Certhia americana": {
   "exclude": [
    711927257,
-   707931545
+   707931545,
+   692287872
   ],
-  "_why": "photo review (#216), excluded: a close-up of the back with the head cut off; small and dim on a wide trunk"
+  "_why": "photo review (#216), excluded: a close-up of the back with the head cut off; small and dim on a wide trunk; photo review (#216), excluded: a dark close-up of the back"
  },
  "Aythya affinis": {
   "exclude": [
@@ -457,9 +470,11 @@
  "Zonotrichia leucophrys": {
   "exclude": [
    708693588,
-   708217539
+   708217539,
+   708462246,
+   708217161
   ],
-  "_why": "photo review (#216), excluded: streaked brown-headed young birds where crowned adults are in the pool"
+  "_why": "photo review (#216), excluded: streaked brown-headed young birds where crowned adults are in the pool; photo review (#216), excluded: from behind and dark; a fluffed young bird with its head cut off"
  },
  "Actitis macularius": {
   "exclude": [
@@ -469,9 +484,10 @@
  },
  "Catharus guttatus": {
   "exclude": [
-   709167798
+   709167798,
+   708689201
   ],
-  "_why": "photo review (#216), excluded: a close-up of a mottled back, head cut off"
+  "_why": "photo review (#216), excluded: a close-up of a mottled back, head cut off; photo review (#216), excluded: a blue-grey spotted young bird, not a Hermit Thrush"
  },
  "Troglodytes aedon": {
   "exclude": [
@@ -482,9 +498,10 @@
  "Aythya americana": {
   "exclude": [
    696281117,
-   696274322
+   696274322,
+   703780556
   ],
-  "_why": "photo review (#216), excluded: the same brown bird on the mud three times; drakes are in the pool"
+  "_why": "photo review (#216), excluded: the same brown bird on the mud three times; drakes are in the pool; photo review (#216), excluded: a distant duck flapping"
  },
  "Dumetella carolinensis": {
   "exclude": [
@@ -495,16 +512,18 @@
  "Melospiza georgiana": {
   "exclude": [
    702964088,
-   703953286
+   703953286,
+   703953392
   ],
-  "_why": "photo review (#216), excluded: a blur of wings taking off; a streaked juvenile"
+  "_why": "photo review (#216), excluded: a blur of wings taking off; a streaked juvenile; photo review (#216), excluded: a dull juvenile on a roof"
  },
  "Bucephala clangula": {
   "exclude": [
    764018887,
-   709196868
+   709196868,
+   707052912
   ],
-  "_why": "photo review (#216), excluded: a far-off hen with ducklings, tiny; a downy young bird"
+  "_why": "photo review (#216), excluded: a far-off hen with ducklings, tiny; a downy young bird; photo review (#216), excluded: flying away, soft"
  },
  "Polioptila caerulea": {
   "exclude": [
@@ -514,16 +533,19 @@
  },
  "Leiothlypis celata": {
   "exclude": [
-   670719514
+   670719514,
+   676767603
   ],
-  "_why": "photo review (#216), excluded: wings spread in a blur, the bird behind twigs"
+  "_why": "photo review (#216), excluded: wings spread in a blur, the bird behind twigs; photo review (#216), excluded: hidden behind twigs"
  },
  "Sphyrapicus varius": {
   "exclude": [
    690758820,
-   703953606
+   703953606,
+   684973571,
+   701837063
   ],
-  "_why": "photo review (#216), excluded: close-ups of a back and of a dark young bird, no head in either"
+  "_why": "photo review (#216), excluded: close-ups of a back and of a dark young bird, no head in either; photo review (#216), excluded: a trunk with sap wells and no bird; a bird lying on paving, dead or stunned"
  },
  "Petrochelidon pyrrhonota": {
   "exclude": [
@@ -541,9 +563,10 @@
  "Nycticorax nycticorax": {
   "exclude": [
    764780478,
-   708559456
+   708559456,
+   706757242
   ],
-  "_why": "photo review (#216), excluded: a close-up of the back with no head; from behind with wings spread"
+  "_why": "photo review (#216), excluded: a close-up of the back with no head; from behind with wings spread; photo review (#216), excluded: flying away, dark"
  },
  "Chroicocephalus philadelphia": {
   "exclude": [
@@ -567,9 +590,10 @@
  "Rallus limicola": {
   "exclude": [
    668199826,
-   586463238
+   586463238,
+   596789790
   ],
-  "_why": "photo review (#216), excluded: behind grass blades; a dark juvenile"
+  "_why": "photo review (#216), excluded: behind grass blades; a dark juvenile; photo review (#216), excluded: in shade behind grass"
  },
  "Loxia curvirostra": {
   "exclude": [
@@ -593,9 +617,11 @@
  "Aquila chrysaetos": {
   "exclude": [
    662460033,
-   675476577
+   675476577,
+   528832955,
+   526200132
   ],
-  "_why": "photo review (#216), excluded: a silhouette on a pole; the underside with the frame cutting the wings"
+  "_why": "photo review (#216), excluded: a silhouette on a pole; the underside with the frame cutting the wings; photo review (#216), excluded: flight silhouettes"
  },
  "Aythya marila": {
   "exclude": [
@@ -612,16 +638,19 @@
  "Vireo olivaceus": {
   "exclude": [
    701225523,
-   696249374
+   696249374,
+   698458784,
+   698083401
   ],
-  "_why": "photo review (#216), excluded: from below in a cedar with the head hidden; soft and turned away"
+  "_why": "photo review (#216), excluded: from below in a cedar with the head hidden; soft and turned away; photo review (#216), excluded: a grey-brown bird that is not clearly this species; soft, a twig across the face"
  },
  "Sterna forsteri": {
   "exclude": [
    709363007,
-   705672021
+   705672021,
+   701903058
   ],
-  "_why": "photo review (#216), excluded: a body close-up with no head; a brown-washed juvenile"
+  "_why": "photo review (#216), excluded: a body close-up with no head; a brown-washed juvenile; photo review (#216), excluded: a blurred flight shot with colour fringes"
  },
  "Xanthocephalus xanthocephalus": {
   "exclude": [
@@ -632,9 +661,10 @@
  "Vireo gilvus": {
   "exclude": [
    678725727,
-   696817606
+   696817606,
+   657612948
   ],
-  "_why": "photo review (#216), excluded: a backlit silhouette; from below with the head hidden"
+  "_why": "photo review (#216), excluded: a backlit silhouette; from below with the head hidden; photo review (#216), excluded: small and hidden among leaves"
  },
  "Riparia riparia": {
   "exclude": [
@@ -648,5 +678,642 @@
    709452040
   ],
   "_why": "photo review (#216), excluded: dull birds out of breeding plumage where golden-eared adults are in the pool"
+ },
+ "Cairina moschata": {
+  "exclude": [
+   746414687
+  ],
+  "_why": "photo review (#216), excluded: a white-bodied bird with its head out of the picture"
+ },
+ "Astur atricapillus": {
+  "exclude": [
+   679232115,
+   695353675
+  ],
+  "_why": "photo review (#216), excluded: small behind spruce boughs; a pale young bird half hidden by branches"
+ },
+ "Plegadis chihi": {
+  "exclude": [
+   703701271,
+   703711809
+  ],
+  "_why": "photo review (#216), excluded: a dark group behind reeds; a dark blur in flight"
+ },
+ "Poecile carolinensis": {
+  "exclude": [
+   698082638,
+   698550484
+  ],
+  "_why": "photo review (#216), excluded: an apparent white eyebrow, not clearly this species; dark and distant"
+ },
+ "Sialia currucoides": {
+  "exclude": [
+   707092130
+  ],
+  "_why": "photo review (#216), excluded: a fluffed grey juvenile"
+ },
+ "Egretta caerulea": {
+  "exclude": [
+   740753121,
+   706906817,
+   740753340
+  ],
+  "_why": "photo review (#216), excluded: a close-up with no head; an all-white immature and a pied immature where blue adults are in the pool"
+ },
+ "Piranga ludoviciana": {
+  "exclude": [
+   705455989
+  ],
+  "_why": "photo review (#216), excluded: from behind, dull"
+ },
+ "Coccyzus americanus": {
+  "exclude": [
+   768212730,
+   718201183
+  ],
+  "_why": "photo review (#216), excluded: hidden, only the tail shows; backlit from below"
+ },
+ "Sialia mexicana": {
+  "exclude": [
+   707414258,
+   705456084
+  ],
+  "_why": "photo review (#216), excluded: a spotted juvenile; clinging in shadow with the face dark"
+ },
+ "Psaltriparus minimus": {
+  "exclude": [
+   704791737,
+   719276419
+  ],
+  "_why": "photo review (#216), excluded: a white underside with no face; a mossy trunk or nest with no bird to see"
+ },
+ "Selasphorus rufus": {
+  "exclude": [
+   698473320
+  ],
+  "_why": "photo review (#216), excluded: a close-up of the back, no head"
+ },
+ "Icterus spurius": {
+  "exclude": [
+   695490128,
+   764770881
+  ],
+  "_why": "photo review (#216), excluded: a silhouette from below; a close-up of the belly with no head"
+ },
+ "Tachycineta thalassina": {
+  "exclude": [
+   697803424
+  ],
+  "_why": "photo review (#216), excluded: a blur in flight over water"
+ },
+ "Sayornis nigricans": {
+  "exclude": [
+   709623974,
+   709486207
+  ],
+  "_why": "photo review (#216), excluded: a spread wing with no head; from behind against the sky, dark"
+ },
+ "Setophaga dominica": {
+  "exclude": [
+   608965669,
+   608965577
+  ],
+  "_why": "photo review (#216), excluded: in deep shade, too dark to read; dark and hidden"
+ },
+ "Vireo flavifrons": {
+  "exclude": [
+   608920913
+  ],
+  "_why": "photo review (#216), excluded: backlit from below"
+ },
+ "Calypte anna": {
+  "exclude": [
+   714566305,
+   704079529
+  ],
+  "_why": "photo review (#216), excluded: a close-up of back feathers with no head; a silhouette"
+ },
+ "Poecile gambeli": {
+  "exclude": [
+   696977117
+  ],
+  "_why": "photo review (#216), excluded: underexposed with a blue cast"
+ },
+ "Nyctanassa violacea": {
+  "exclude": [
+   707449567
+  ],
+  "_why": "photo review (#216), excluded: from behind with drooped wings, head hidden"
+ },
+ "Icterus bullockii": {
+  "exclude": [
+   693812116
+  ],
+  "_why": "photo review (#216), excluded: backlit from below"
+ },
+ "Scolopax minor": {
+  "exclude": [
+   530469682,
+   608719200
+  ],
+  "_why": "photo review (#216), excluded: soft behind leaves; hidden in vegetation"
+ },
+ "Numenius americanus": {
+  "exclude": [
+   695502542
+  ],
+  "_why": "photo review (#216), excluded: a dark silhouette"
+ },
+ "Catherpes mexicanus": {
+  "exclude": [
+   676380723,
+   544454922
+  ],
+  "_why": "photo review (#216), excluded: a strong blue cast; wings a blur from behind"
+ },
+ "Columbina passerina": {
+  "exclude": [
+   522509610
+  ],
+  "_why": "photo review (#216), excluded: a scaly grey dove that is not clearly this species"
+ },
+ "Acanthis flammea": {
+  "exclude": [
+   654782931
+  ],
+  "_why": "photo review (#216), excluded: a dark close-up that is not clearly a redpoll"
+ },
+ "Spiza americana": {
+  "exclude": [
+   695626614
+  ],
+  "_why": "photo review (#216), excluded: an all-yellow bird singing on a spruce: not a Dickcissel"
+ },
+ "Myiarchus cinerascens": {
+  "exclude": [
+   741346042
+  ],
+  "_why": "photo review (#216), excluded: a dark-capped, pale-bellied bird that is not clearly this species"
+ },
+ "Perisoreus canadensis": {
+  "exclude": [
+   698782746
+  ],
+  "_why": "photo review (#216), excluded: a close-up of the back, no head"
+ },
+ "Ixoreus naevius": {
+  "exclude": [
+   684933305
+  ],
+  "_why": "photo review (#216), excluded: hidden among twigs on the ground"
+ },
+ "Callipepla californica": {
+  "exclude": [
+   744149866
+  ],
+  "_why": "photo review (#216), excluded: a hen and chick dim in the brush"
+ },
+ "Botaurus exilis": {
+  "exclude": [
+   691474594
+  ],
+  "_why": "photo review (#216), excluded: a blue cast over the whole picture"
+ },
+ "Athene cunicularia": {
+  "exclude": [
+   698853101
+  ],
+  "_why": "photo review (#216), excluded: from behind"
+ },
+ "Gavia stellata": {
+  "exclude": [
+   658791556,
+   676921326,
+   659394510
+  ],
+  "_why": "photo review (#216), excluded: dark on the nest; two grey birds out of breeding plumage where red-throated adults are in the pool"
+ },
+ "Anhinga anhinga": {
+  "exclude": [
+   699169344
+  ],
+  "_why": "photo review (#216), excluded: wings a blur, the bird low in grass"
+ },
+ "Dryobates scalaris": {
+  "exclude": [
+   662426380
+  ],
+  "_why": "photo review (#216), excluded: mostly hidden behind a suet cage"
+ },
+ "Haemorhous cassinii": {
+  "exclude": [
+   706867298
+  ],
+  "_why": "photo review (#216), excluded: a dark bird in shade that is not clearly this finch"
+ },
+ "Melanitta americana": {
+  "exclude": [
+   459334764
+  ],
+  "_why": "photo review (#216), excluded: a photo of a camera's screen"
+ },
+ "Nannopterum brasilianum": {
+  "exclude": [
+   700475167,
+   696196528,
+   678402134
+  ],
+  "_why": "photo review (#216), excluded: dark with the head down; a dark flight shot low over grass; half hidden behind a rock"
+ },
+ "Botaurus lentiginosus": {
+  "exclude": [
+   673758575
+  ],
+  "_why": "photo review (#216), excluded: the back of the bird, no head"
+ },
+ "Chondestes grammacus": {
+  "exclude": [
+   703346858
+  ],
+  "_why": "photo review (#216), excluded: a streaked juvenile"
+ },
+ "Hydroprogne caspia": {
+  "exclude": [
+   717628166,
+   709452267
+  ],
+  "_why": "photo review (#216), excluded: a distant colony; a flight close-up with both wings cut"
+ },
+ "Recurvirostra americana": {
+  "exclude": [
+   708390798
+  ],
+  "_why": "photo review (#216), excluded: a close-up of the body with the head down and cut off"
+ },
+ "Ardea ibis": {
+  "exclude": [
+   699169085
+  ],
+  "_why": "photo review (#216), excluded: flying away behind branches"
+ },
+ "Cardellina pusilla": {
+  "exclude": [
+   694839502
+  ],
+  "_why": "photo review (#216), excluded: from below, the black cap hidden"
+ },
+ "Calidris alpina": {
+  "exclude": [
+   664685650
+  ],
+  "_why": "photo review (#216), excluded: a flock in flight, no bird to read"
+ },
+ "Pluvialis squatarola": {
+  "exclude": [
+   706228319
+  ],
+  "_why": "photo review (#216), excluded: in flight from behind"
+ },
+ "Seiurus aurocapilla": {
+  "exclude": [
+   676744913
+  ],
+  "_why": "photo review (#216), excluded: small and hidden at the foot of a trunk"
+ },
+ "Icteria virens": {
+  "exclude": [
+   686481210
+  ],
+  "_why": "photo review (#216), excluded: a close-up of the breast with the head half out of the picture"
+ },
+ "Tyrannus verticalis": {
+  "exclude": [
+   703835429
+  ],
+  "_why": "photo review (#216), excluded: from below, the head cut off"
+ },
+ "Calidris pusilla": {
+  "exclude": [
+   686280698,
+   683160443
+  ],
+  "_why": "photo review (#216), excluded: the same close-up twice, the bird behind reeds with its head half cut"
+ },
+ "Catharus ustulatus": {
+  "exclude": [
+   694391592
+  ],
+  "_why": "photo review (#216), excluded: a plain dark-brown bird that is not clearly this thrush"
+ },
+ "Cygnus olor": {
+  "exclude": [
+   704070901
+  ],
+  "_why": "photo review (#216), excluded: behind branches"
+ },
+ "Tringa semipalmata": {
+  "exclude": [
+   709375089,
+   705672324
+  ],
+  "_why": "photo review (#216), excluded: a close-up of the body with the head turned away; a godwit fills the front of the picture"
+ },
+ "Parkesia noveboracensis": {
+  "exclude": [
+   666832103,
+   683785981
+  ],
+  "_why": "photo review (#216), excluded: hidden in dead reeds; a plain grey-brown bird on a spruce that is not clearly a waterthrush"
+ },
+ "Himantopus mexicanus": {
+  "exclude": [
+   709361929
+  ],
+  "_why": "photo review (#216), excluded: a flight close-up cut by the frame"
+ },
+ "Leucophaeus pipixcan": {
+  "exclude": [
+   710727461
+  ],
+  "_why": "photo review (#216), excluded: a brown-washed young bird"
+ },
+ "Melanitta perspicillata": {
+  "exclude": [
+   688222693
+  ],
+  "_why": "photo review (#216), excluded: a dark bird on a log from behind"
+ },
+ "Limnodromus griseus": {
+  "exclude": [
+   658595680
+  ],
+  "_why": "photo review (#216), excluded: dark and hidden in grass"
+ },
+ "Larus fuscus": {
+  "exclude": [
+   514965449
+  ],
+  "_why": "photo review (#216), excluded: a brown immature where adults are in the pool"
+ },
+ "Phalaropus tricolor": {
+  "exclude": [
+   687985466
+  ],
+  "_why": "photo review (#216), excluded: flying away, from behind"
+ },
+ "Leiothlypis peregrina": {
+  "exclude": [
+   717367791
+  ],
+  "_why": "photo review (#216), excluded: a fluffy young bird (in the hand, which is allowed; the bird is the trouble)"
+ },
+ "Sterna hirundo": {
+  "exclude": [
+   708420588
+  ],
+  "_why": "photo review (#216), excluded: a young bird lying on the sand"
+ },
+ "Anser rossii": {
+  "exclude": [
+   134227210
+  ],
+  "_why": "photo review (#216), excluded: a group in orange evening light, the colours false"
+ },
+ "Empidonax traillii": {
+  "exclude": [
+   695040687,
+   695039102
+  ],
+  "_why": "photo review (#216), excluded: from below, the head against the frame"
+ },
+ "Chlidonias niger": {
+  "exclude": [
+   701698755
+  ],
+  "_why": "photo review (#216), excluded: a blur of wings"
+ },
+ "Clangula hyemalis": {
+  "exclude": [
+   675476718
+  ],
+  "_why": "photo review (#216), excluded: a downy young bird"
+ },
+ "Contopus cooperi": {
+  "exclude": [
+   692454097
+  ],
+  "_why": "photo review (#216), excluded: a dark shape against the sky"
+ },
+ "Dolichonyx oryzivorus": {
+  "exclude": [
+   765577792
+  ],
+  "_why": "photo review (#216), excluded: a close-up of the back with the head cut off"
+ },
+ "Setophaga pensylvanica": {
+  "exclude": [
+   746175207
+  ],
+  "_why": "photo review (#216), excluded: hidden among dead leaves"
+ },
+ "Limosa fedoa": {
+  "exclude": [
+   709375029
+  ],
+  "_why": "photo review (#216), excluded: a close-up of the body with the bill out of the picture"
+ },
+ "Pluvialis dominica": {
+  "exclude": [
+   292621424,
+   196933674
+  ],
+  "_why": "photo review (#216), excluded: a blurred close-up of the body with no head; soft and dull"
+ },
+ "Tyto furcata": {
+  "exclude": [
+   695921469
+  ],
+  "_why": "photo review (#216), excluded: on the grass with its face to the ground, likely unwell"
+ },
+ "Corvus corax": {
+  "exclude": [
+   712547024
+  ],
+  "_why": "photo review (#216), excluded: from behind with a blue-grey sheen, no head"
+ },
+ "Strix varia": {
+  "exclude": [
+   710699117,
+   739014851
+  ],
+  "_why": "photo review (#216), excluded: a close-up of the back with no face; too dark to read"
+ },
+ "Melanerpes carolinus": {
+  "exclude": [
+   706308309
+  ],
+  "_why": "photo review (#216), excluded: in deep shade on the ground"
+ },
+ "Thryothorus ludovicianus": {
+  "exclude": [
+   726021818
+  ],
+  "_why": "photo review (#216), excluded: the belly from below, no head"
+ },
+ "Sturnella magna": {
+  "exclude": [
+   686886611
+  ],
+  "_why": "photo review (#216), excluded: dark, from behind on gravel"
+ },
+ "Melanerpes erythrocephalus": {
+  "exclude": [
+   711273883
+  ],
+  "_why": "photo review (#216), excluded: tiny and distant"
+ },
+ "Baeolophus bicolor": {
+  "exclude": [
+   707552332
+  ],
+  "_why": "photo review (#216), excluded: dark and hidden among leaves"
+ },
+ "Pipilo erythrophthalmus": {
+  "exclude": [
+   707055367,
+   751558806
+  ],
+  "_why": "photo review (#216), excluded: hidden in leaves; a brown juvenile"
+ },
+ "Pipilo maculatus": {
+  "exclude": [
+   705493617
+  ],
+  "_why": "photo review (#216), excluded: dark, from behind on the ground"
+ },
+ "Spizella pusilla": {
+  "exclude": [
+   687597522
+  ],
+  "_why": "photo review (#216), excluded: a dark bird in shade that is not clearly this sparrow"
+ },
+ "Megascops asio": {
+  "exclude": [
+   681261990
+  ],
+  "_why": "photo review (#216), excluded: lost among the leaves"
+ },
+ "Coragyps atratus": {
+  "exclude": [
+   705996946
+  ],
+  "_why": "photo review (#216), excluded: a close-up of the back, no head"
+ },
+ "Setophaga pinus": {
+  "exclude": [
+   701159318
+  ],
+  "_why": "photo review (#216), excluded: dark and hidden in pine needles"
+ },
+ "Setophaga americana": {
+  "exclude": [
+   679696517
+  ],
+  "_why": "photo review (#216), excluded: hidden behind leaves"
+ },
+ "Colinus virginianus": {
+  "exclude": [
+   704688804
+  ],
+  "_why": "photo review (#216), excluded: a close-up of the back, no head"
+ },
+ "Sayornis saya": {
+  "exclude": [
+   706116696
+  ],
+  "_why": "photo review (#216), excluded: backlit and fluffed, the colours lost"
+ },
+ "Icterus galbula": {
+  "exclude": [
+   751558777,
+   705465493
+  ],
+  "_why": "photo review (#216), excluded: a blur behind leaves; tiny and distant in a pine"
+ },
+ "Myadestes townsendi": {
+  "exclude": [
+   675346470,
+   722519872
+  ],
+  "_why": "photo review (#216), excluded: from below behind branches; a scaly juvenile"
+ },
+ "Quiscalus mexicanus": {
+  "exclude": [
+   705815953
+  ],
+  "_why": "photo review (#216), excluded: two birds scuffling, wings a blur"
+ },
+ "Spinus psaltria": {
+  "exclude": [
+   704671629,
+   708793003
+  ],
+  "_why": "photo review (#216), excluded: preening with the head hidden; a close-up of the back with the head cut off"
+ },
+ "Piranga rubra": {
+  "exclude": [
+   695278871,
+   710500657
+  ],
+  "_why": "photo review (#216), excluded: from below with the head cut off; bathing, half hidden by grass"
+ },
+ "Passerina caerulea": {
+  "exclude": [
+   688085283
+  ],
+  "_why": "photo review (#216), excluded: small and dark at the water's edge"
+ },
+ "Aechmophorus occidentalis": {
+  "exclude": [
+   684381024
+  ],
+  "_why": "photo review (#216), excluded: two birds on rocks with their heads down, cut by the frame"
+ },
+ "Falco mexicanus": {
+  "exclude": [
+   676322158
+  ],
+  "_why": "photo review (#216), excluded: mantling over prey, a blur of wings"
+ },
+ "Vireo solitarius": {
+  "exclude": [
+   661650229
+  ],
+  "_why": "photo review (#216), excluded: a close-up from below in shade"
+ },
+ "Gallinula galeata": {
+  "exclude": [
+   704795198
+  ],
+  "_why": "photo review (#216), excluded: a dark young bird without the red shield"
+ },
+ "Buteo swainsoni": {
+  "exclude": [
+   709138497
+  ],
+  "_why": "photo review (#216), excluded: a dark flapping shape"
+ },
+ "Vireo griseus": {
+  "exclude": [
+   703482382,
+   696249351
+  ],
+  "_why": "photo review (#216), excluded: hidden in shade; from below"
+ },
+ "Larus californicus": {
+  "exclude": [
+   703015443
+  ],
+  "_why": "photo review (#216), excluded: a flight close-up cut by the frame"
  }
 }
