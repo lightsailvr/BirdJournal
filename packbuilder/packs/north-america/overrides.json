@@ -31,8 +31,14 @@
    "reference": 768366048,
    "_why": "the best-lit of the first three was a bird landing, wings spread, on a snag; this adult perches upright on a bare branch, breast and belly band showing",
    "patch": {
-    "markings": "The bird is a hawk, perched upright and facing the viewer as in <ref_image_0>, with a short, strongly hooked bill, dark at the tip and yellow at the base, a broad chest and thick yellow feet. The crown, nape and cheeks are light brown, clearly darker than the white throat, never white. The breast and belly are creamy white, with a band of dark brown streaks across the belly. The folded wings are dark brown. The bill is dark with a yellow base and the feet are yellow.",
-    "_why": "the first painting (2026-11-26, pending) turned the bird side-on and gave it a songbird's straight bill and shape (dE 29.5, IoU 0.61); these words are for the next seed, if the maintainer rejects it"
+    "markings": "The bird is a hawk seen from the front, perched upright exactly as in <ref_image_0>: the same stance and outline, a short, strongly hooked bill, dark at the tip and yellow at the base, a broad chest, and thick yellow feet gripping the branch. The crown, nape and cheeks are light brown, clearly darker than the white throat, never white. The breast and belly are creamy white, with a band of dark brown streaks across the belly. The folded wings at its sides are dark brown.",
+    "_why": "the maintainer, 2026-11-26: \"Shape of the bird is wrong. Needs to match photo ref better. Since our frame is wider maybe we need to crop in on the bird.\" The first painting turned the bird side-on with a songbird's bill (dE 29.5, IoU 0.61). `crop` paints it from its head down to its feet, without the tail hanging below the branch, so an upright bird is not small in the wide badge",
+    "crop": [
+     0,
+     0,
+     1,
+     0.72
+    ]
    }
   }
  },
@@ -58,7 +64,12 @@
    "reference": 767948124,
    "_why": "the best-lit of the first three was a hen's face, head-on and cut by the frame; a drake swimming side-on",
    "patch": {
-    "markings": "The head and neck are glossy bottle green with a narrow white collar; the bill is yellow; the breast is chestnut brown; the sides and back are pale grey; the rear is black, with white tail feathers."
+    "markings": "The head and neck are glossy bottle green with a narrow white collar; the bill is yellow; the breast is chestnut brown; the sides and back are pale grey; the rear is black, with white tail feathers. The duck is small in the badge and sits in its middle: there is open sky above it, water below it, and plain twill and water to the left of its bill and to the right of its tail, each as wide as its head. For this bird the badge is taller than usual, four units wide to three units tall, and is not stretched along the duck.",
+    "_why": "the maintainer, 2026-11-26: \"Need all patches to have the same aspect ratio. Exact matches.\", and of long birds on water, \"Repaint to fit the range\". The first three seeds came out 1.74 wide and wider, the badge stretched along the duck; `canvas` and the last sentence: a long bird on water pulls the badge wide (1.63 to 1.74 over nine seeds, on 1152 x 864 and on 1008 x 864), so it is asked for a taller badge than the edition's on a nearly square card, to land in the edition's range",
+    "canvas": [
+     960,
+     864
+    ]
    }
   }
  },
@@ -102,8 +113,12 @@
    "reference": 767214706,
    "patch": {
     "dark_clause": false,
-    "markings": "The whole bird is matte jet-black thread with no white, grey, blue or pale thread anywhere, the folded wing exactly as black as the body. The bill, legs and eye are black.",
-    "_why": "as every pack's crow: the dark clause stitches the sheen on black feathers as white patches"
+    "markings": "The whole bird is matte jet-black thread with no white, grey, blue or pale thread anywhere, the folded wing exactly as black as the body. The bill, legs and eye are black. The badge is not stretched along the bird: it keeps its shape, three units wide to two units tall. The bird is embroidered small, in the middle of the badge, with plain twill to the left of its bill and to the right of its tail, each as wide as its head.",
+    "_why": "as every pack's crow: the dark clause stitches the sheen on black feathers as white patches; the maintainer, 2026-11-26: \"Patch border isn't the same as the others\" (every border is now the edition's own, `exact` in art/patch-prompts.json). A long bird pulls the badge wide (1.62 on the second round's three seeds), so it is painted on a narrower card, `canvas`, and asked to be small",
+    "canvas": [
+     1008,
+     864
+    ]
    }
   }
  },
@@ -189,8 +204,8 @@
    "reference": 767899172,
    "_why": "side-on, whole, cap, bib, cheek and buff flank all showing; the birds on branches hide the bib or have a twig across them",
    "patch": {
-    "markings": "The cap and a bib under the bill are solid black; the cheek between them is white; the single dark eye sits inside the black cap; the back is grey, the wing feathers dark with white edges, and the flanks warm buff. The bird sits on a thin branch that runs under its whole body, and both feet are closed around that branch; it does not float.",
-    "_why": "the reference stands on a glove, which is no part of the bird, and the first painting (2026-11-26, pending) gave it no perch at all, legs dangling; these words are for the next seed, if the maintainer rejects it"
+    "markings": "The cap and a bib under the bill are solid black; the cheek between them is white; the single dark eye sits inside the black cap; the back is grey, the wing feathers dark with white edges, and the flanks warm buff. The bird perches on a thin bare twig that runs across the badge under its whole body, and both feet are closed around that twig; it does not float and no leg hangs in the air.",
+    "_why": "the maintainer, 2026-11-26: \"Bird needs to be on a twig\". The reference stands on a glove, which is no part of the bird, and the first painting gave it no perch at all"
    }
   }
  },
