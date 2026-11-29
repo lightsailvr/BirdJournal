@@ -105,8 +105,10 @@ Tests: `cd packbuilder && uv run pytest` (they never see the key and make no req
      newest uploads were winter birds, dull warblers, a black farmyard duck for the Mallard, chickadees fed on a
      glove. The months are part of the cache file's name, and a definition without them asks what it always
      asked. A bird those months can't give enough suitable photos of is widened ("Photo windows" below), and a
-     species with photos pinned in `overrides.json` is asked about any month as well, since a pin may be of
-     another season (the tracer's ten were pinned from November's photos, #215).
+     species with a photo pinned in `overrides.json` that those months don't give is asked about any month as
+     well, since a pin may be of another season (the tracer's ten were pinned from November's photos, #215); a
+     species whose pins the months all gave (a review's "use D", from the bird's own pool) keeps the months'
+     candidates, so its unpinned slots are filled by the windows' rule.
    - `--source opendata --metadata-dir DIR`: the [iNaturalist Open Data](https://github.com/inaturalist/inaturalist-open-data)
      metadata dump (`observations.csv`, `photos.csv`, `observers.csv`, tens of gigabytes), scanned with DuckDB inside
      the pack's bounding box, in one scan for every species of the pack.

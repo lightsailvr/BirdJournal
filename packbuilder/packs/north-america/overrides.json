@@ -49,16 +49,17 @@
  "Anas platyrhynchos": {
   "include": [
    767948124,
-   768258469,
+   764038673,
    768048589
   ],
   "exclude": [
    768047284,
    768048444,
    768131278,
-   767754913
+   767754913,
+   768258469
   ],
-  "_why": "excluded: domestic-type ducks (black with a white bib; pied; buff; a heavy drake with white wings), which the scorer put first; in: a wild drake swimming side-on, a hen swimming, a drake on ice",
+  "_why": "excluded: domestic-type ducks (black with a white bib; pied; buff; a heavy drake with white wings), which the scorer put first; in: a wild drake swimming side-on, a hen swimming, a drake on ice; photo review (#216), round 1 verdict: photo 2 (768258469) rejected, C (764038673) in its place",
   "hero": {
    "pinned": 767948124,
    "_why": "the scorer's first was a black domestic duck with a white bib"
@@ -296,13 +297,20 @@
   "_why": "photo review (#216), excluded: an owlet; the back of a bird with no face; photo review (#216), excluded: dark and hidden in leaves; photo review (#216), excluded: the back with no face; a close-up of feathers"
  },
  "Astur cooperii": {
+  "include": [
+   709200662,
+   720864734,
+   713528332
+  ],
   "exclude": [
    709876746,
    708477910,
    719911336,
-   709156640
+   709156640,
+   708062270,
+   709920303
   ],
-  "_why": "photo review (#216), excluded: the bird is behind a limb with its head cut off; the bird is mostly behind a trunk; photo review (#216), excluded: preening in a ball, no head; photo review (#216), excluded: dark and hidden; sounds: xeno-canto files it as Accipiter cooperii, so a search under BirdNET's name found nothing (#216)",
+  "_why": "photo review (#216), excluded: the bird is behind a limb with its head cut off; the bird is mostly behind a trunk; photo review (#216), excluded: preening in a ball, no head; photo review (#216), excluded: dark and hidden; sounds: xeno-canto files it as Accipiter cooperii, so a search under BirdNET's name found nothing (#216); photo review (#216), round 1 verdict: photo 2 (708062270) rejected, A (720864734) in its place; photo 3 (709920303) rejected, D (713528332) in its place",
   "sounds": {
    "xeno_canto_name": "Accipiter cooperii"
   }
@@ -379,10 +387,16 @@
   "_why": "photo review (#216), excluded: head tucked away, a body with no head; photo review (#216), excluded: far-off, tiny ducks in reeds"
  },
  "Cyanocitta cristata": {
-  "exclude": [
-   708612682
+  "include": [
+   721866396,
+   751434197,
+   725485417
   ],
-  "_why": "photo review (#216), excluded: the crop is on a brown bird, not a Blue Jay"
+  "exclude": [
+   708612682,
+   708518205
+  ],
+  "_why": "photo review (#216), excluded: the crop is on a brown bird, not a Blue Jay; photo review (#216), round 1 verdict: photo 2 (708518205) rejected, B (751434197) in its place"
  },
  "Junco hyemalis": {
   "exclude": [
@@ -425,9 +439,10 @@
  },
  "Lophodytes cucullatus": {
   "exclude": [
-   709045830
+   709045830,
+   693611121
   ],
-  "_why": "photo review (#216), excluded: a pale young bird on a bank"
+  "_why": "photo review (#216), excluded: a pale young bird on a bank; photo review (#216), round 1 verdict: photo 3 (693611121) rejected, the build finds another"
  },
  "Geothlypis trichas": {
   "exclude": [
@@ -515,10 +530,16 @@
   "_why": "photo review (#216), excluded: the same brown bird on the mud three times; drakes are in the pool; photo review (#216), excluded: a distant duck flapping; photo review (#216), excluded: from behind in the water; the same brown bird on the mud again"
  },
  "Dumetella carolinensis": {
-  "exclude": [
-   710462766
+  "include": [
+   711837902,
+   708510082,
+   712833019
   ],
-  "_why": "photo review (#216), excluded: the dark underside of a bird in shade, head hidden"
+  "exclude": [
+   710462766,
+   708513654
+  ],
+  "_why": "photo review (#216), excluded: the dark underside of a bird in shade, head hidden; photo review (#216), round 1 verdict: photo 1 (708513654) rejected, C (711837902) in its place"
  },
  "Melospiza georgiana": {
   "exclude": [
@@ -562,11 +583,17 @@
   "_why": "photo review (#216), excluded: close-ups of a back and of a dark young bird, no head in either; photo review (#216), excluded: a trunk with sap wells and no bird; a bird lying on paving, dead or stunned; photo review (#216), excluded: a silhouette on a trunk; dark and hidden"
  },
  "Petrochelidon pyrrhonota": {
+  "include": [
+   706232785,
+   709808093
+  ],
   "exclude": [
    708382455,
-   708453274
+   708453274,
+   754965398,
+   706951564
   ],
-  "_why": "photo review (#216), excluded: a nestling in the nest; a fledgling"
+  "_why": "photo review (#216), excluded: a nestling in the nest; a fledgling; photo review (#216), round 1 verdict: photo 1 (754965398) rejected, A (706232785) in its place; photo 3 (706951564) rejected, the build finds another"
  },
  "Pooecetes gramineus": {
   "exclude": [
@@ -584,11 +611,17 @@
   "_why": "photo review (#216), excluded: a close-up of the back with no head; from behind with wings spread; photo review (#216), excluded: flying away, dark; photo review (#216), excluded: hidden in a bush"
  },
  "Chroicocephalus philadelphia": {
+  "include": [
+   702899137,
+   700739027,
+   696822393
+  ],
   "exclude": [
    704953593,
-   704953188
+   704953188,
+   696822367
   ],
-  "_why": "photo review (#216), excluded: a wing close-up and a back close-up, no head in either"
+  "_why": "photo review (#216), excluded: a wing close-up and a back close-up, no head in either; photo review (#216), round 1 verdict: photo 1 (696822367) rejected, C (702899137) in its place"
  },
  "Aythya valisineria": {
   "exclude": [
@@ -623,11 +656,17 @@
   "_why": "photo review (#216), excluded: a distant dark silhouette"
  },
  "Passerina cyanea": {
+  "include": [
+   701213034,
+   708663747,
+   706317193
+  ],
   "exclude": [
    765581386,
-   745009099
+   745009099,
+   706364128
   ],
-  "_why": "photo review (#216), excluded: behind a branch with the head hidden; a body close-up with the head hidden"
+  "_why": "photo review (#216), excluded: behind a branch with the head hidden; a body close-up with the head hidden; photo review (#216), round 1 verdict: photo 1 (706364128) rejected, B (701213034) in its place"
  },
  "Aquila chrysaetos": {
   "exclude": [
@@ -652,13 +691,19 @@
   "_why": "photo review (#216), excluded: preening against the light, head hidden"
  },
  "Vireo olivaceus": {
+  "include": [
+   664131949,
+   696265059,
+   705686748
+  ],
   "exclude": [
    701225523,
    696249374,
    698458784,
-   698083401
+   698083401,
+   706247969
   ],
-  "_why": "photo review (#216), excluded: from below in a cedar with the head hidden; soft and turned away; photo review (#216), excluded: a grey-brown bird that is not clearly this species; soft, a twig across the face"
+  "_why": "photo review (#216), excluded: from below in a cedar with the head hidden; soft and turned away; photo review (#216), excluded: a grey-brown bird that is not clearly this species; soft, a twig across the face; photo review (#216), round 1 verdict: photo 1 (706247969) rejected, C (664131949) in its place"
  },
  "Sterna forsteri": {
   "exclude": [
@@ -703,13 +748,19 @@
   "_why": "photo review (#216), excluded: a white-bodied bird with its head out of the picture; photo review (#216), excluded: ducklings"
  },
  "Astur atricapillus": {
+  "include": [
+   252293127,
+   679232052,
+   704195890
+  ],
   "exclude": [
    679232115,
    695353675,
    648621373,
-   406831736
+   406831736,
+   453158093
   ],
-  "_why": "photo review (#216), excluded: small behind spruce boughs; a pale young bird half hidden by branches; photo review (#216), excluded: hidden behind leaves, twice; sounds: xeno-canto still lumps it in the Northern Goshawk, Accipiter gentilis (no recording under Astur or Accipiter atricapillus), and searches the United States and Canada first, where every goshawk is this one; BirdNET hears a Eurasian bird as Astur gentilis (#216)",
+  "_why": "photo review (#216), excluded: small behind spruce boughs; a pale young bird half hidden by branches; photo review (#216), excluded: hidden behind leaves, twice; sounds: xeno-canto still lumps it in the Northern Goshawk, Accipiter gentilis (no recording under Astur or Accipiter atricapillus), and searches the United States and Canada first, where every goshawk is this one; BirdNET hears a Eurasian bird as Astur gentilis (#216); photo review (#216), round 1 verdict: photo 3 (453158093) rejected, D (704195890) in its place",
   "sounds": {
    "xeno_canto_name": "Accipiter gentilis"
   }
@@ -722,12 +773,18 @@
   "_why": "photo review (#216), excluded: a dark group behind reeds; a dark blur in flight"
  },
  "Poecile carolinensis": {
+  "include": [
+   705114396,
+   697948326,
+   712150408
+  ],
   "exclude": [
    698082638,
    698550484,
-   696876554
+   696876554,
+   696249633
   ],
-  "_why": "photo review (#216), excluded: an apparent white eyebrow, not clearly this species; dark and distant; photo review (#216), excluded: from behind on a feeder, grey and soft"
+  "_why": "photo review (#216), excluded: an apparent white eyebrow, not clearly this species; dark and distant; photo review (#216), excluded: from behind on a feeder, grey and soft; photo review (#216), round 1 verdict: photo 3 (696249633) rejected, A (712150408) in its place"
  },
  "Sialia currucoides": {
   "exclude": [
@@ -826,10 +883,16 @@
   "_why": "photo review (#216), excluded: a close-up of back feathers with no head; a silhouette; photo review (#216), excluded: from below, the head cut off"
  },
  "Poecile gambeli": {
-  "exclude": [
-   696977117
+  "include": [
+   695427772,
+   695289757,
+   692484919
   ],
-  "_why": "photo review (#216), excluded: underexposed with a blue cast"
+  "exclude": [
+   696977117,
+   707931524
+  ],
+  "_why": "photo review (#216), excluded: underexposed with a blue cast; photo review (#216), round 1 verdict: photo 3 (707931524) rejected, D (692484919) in its place"
  },
  "Nyctanassa violacea": {
   "exclude": [
@@ -873,10 +936,16 @@
   "_why": "photo review (#216), excluded: a scaly grey dove that is not clearly this species; photo review (#216), excluded: a plain grey dove on pavement that is not clearly this species"
  },
  "Acanthis flammea": {
-  "exclude": [
-   654782931
+  "include": [
+   678786555,
+   563371221,
+   404709388
   ],
-  "_why": "photo review (#216), excluded: a dark close-up that is not clearly a redpoll"
+  "exclude": [
+   654782931,
+   292425093
+  ],
+  "_why": "photo review (#216), excluded: a dark close-up that is not clearly a redpoll; photo review (#216), round 1 verdict: photo 2 (292425093) rejected, A (563371221) in its place"
  },
  "Spiza americana": {
   "exclude": [
@@ -930,9 +999,10 @@
    658791556,
    676921326,
    659394510,
-   660518757
+   660518757,
+   669920167
   ],
-  "_why": "photo review (#216), excluded: dark on the nest; two grey birds out of breeding plumage where red-throated adults are in the pool; photo review (#216), excluded: dark and preening"
+  "_why": "photo review (#216), excluded: dark on the nest; two grey birds out of breeding plumage where red-throated adults are in the pool; photo review (#216), excluded: dark and preening; photo review (#216), round 1 verdict: photo 1 (669920167) rejected, the build finds another"
  },
  "Anhinga anhinga": {
   "exclude": [
@@ -942,11 +1012,17 @@
   "_why": "photo review (#216), excluded: wings a blur, the bird low in grass; photo review (#216), excluded: from behind on a trunk, dark"
  },
  "Dryobates scalaris": {
+  "include": [
+   662422218,
+   694847262,
+   596994086
+  ],
   "exclude": [
    662426380,
-   661594479
+   661594479,
+   585843149
   ],
-  "_why": "photo review (#216), excluded: mostly hidden behind a suet cage; photo review (#216), excluded: a close-up of the back, no head"
+  "_why": "photo review (#216), excluded: mostly hidden behind a suet cage; photo review (#216), excluded: a close-up of the back, no head; photo review (#216), round 1 verdict: photo 1 (585843149) rejected, D (662422218) in its place"
  },
  "Haemorhous cassinii": {
   "exclude": [
@@ -957,9 +1033,10 @@
  "Melanitta americana": {
   "exclude": [
    459334764,
-   680016719
+   680016719,
+   705436937
   ],
-  "_why": "photo review (#216), excluded: a photo of a camera's screen; photo review (#216), excluded: a blur of wings, no head"
+  "_why": "photo review (#216), excluded: a photo of a camera's screen; photo review (#216), excluded: a blur of wings, no head; photo review (#216), round 1 verdict: photo 3 (705436937) rejected, the build finds another"
  },
  "Nannopterum brasilianum": {
   "exclude": [
@@ -1133,11 +1210,17 @@
   "_why": "photo review (#216), excluded: a young bird lying on the sand"
  },
  "Anser rossii": {
+  "include": [
+   588355532,
+   292340064,
+   536162826
+  ],
   "exclude": [
    134227210,
-   498942830
+   498942830,
+   128287960
   ],
-  "_why": "photo review (#216), excluded: a group in orange evening light, the colours false; photo review (#216), excluded: the head out of the picture"
+  "_why": "photo review (#216), excluded: a group in orange evening light, the colours false; photo review (#216), excluded: the head out of the picture; photo review (#216), round 1 verdict: photo 3 (128287960) rejected, C (536162826) in its place"
  },
  "Empidonax traillii": {
   "exclude": [
@@ -1236,11 +1319,17 @@
   "_why": "photo review (#216), excluded: tiny and distant"
  },
  "Baeolophus bicolor": {
+  "include": [
+   704063486,
+   708512817,
+   708531777
+  ],
   "exclude": [
    707552332,
-   706279842
+   706279842,
+   707552578
   ],
-  "_why": "photo review (#216), excluded: dark and hidden among leaves; photo review (#216), excluded: through a feeder, blurred, the head cut off"
+  "_why": "photo review (#216), excluded: dark and hidden among leaves; photo review (#216), excluded: through a feeder, blurred, the head cut off; photo review (#216), round 1 verdict: photo 3 (707552578) rejected, C (708531777) in its place"
  },
  "Pipilo erythrophthalmus": {
   "exclude": [
@@ -1394,5 +1483,140 @@
    "xeno_canto_name": "Leuconotopicus villosus"
   },
   "_why": "sounds: xeno-canto files it as Leuconotopicus villosus, so a search under BirdNET's name found nothing (#216)"
+ },
+ "Passer domesticus": {
+  "include": [
+   764071833,
+   764071832,
+   765712162
+  ],
+  "exclude": [
+   765710909
+  ],
+  "_why": "photo review (#216), round 1 verdict: photo 2 (765710909) rejected, D (764071832) in its place"
+ },
+ "Zenaida macroura": {
+  "include": [
+   752651735,
+   744149223,
+   745737285
+  ],
+  "exclude": [
+   753290532
+  ],
+  "_why": "photo review (#216), round 1 verdict: photo 3 (753290532) rejected, D (745737285) in its place"
+ },
+ "Agelaius phoeniceus": {
+  "include": [
+   754875725,
+   763991556
+  ],
+  "exclude": [
+   766119042,
+   763985520,
+   767739963
+  ],
+  "_why": "photo review (#216), round 1 verdict: photo 1 (766119042) rejected, A (754875725) in its place; photo 2 (763985520) rejected, C (763991556) in its place; photo 3 (767739963) rejected, the build finds another"
+ },
+ "Columba livia": {
+  "include": [
+   716104313
+  ],
+  "exclude": [
+   767042712,
+   767037240
+  ],
+  "_why": "photo review (#216), round 1 verdict: photo 1 (767042712) rejected, the build finds another; photo 3 (767037240) rejected, C (716104313) in its place (C is pinned alone, so it comes first: photo 2, 766912693, is of November, and pinning it would ask about any month in the first window; the build's rule keeps it, as before, from the widest window)"
+ },
+ "Haemorhous mexicanus": {
+  "exclude": [
+   744149291
+  ],
+  "_why": "photo review (#216), round 1 verdict: photo 1 (744149291) rejected, the build finds another"
+ },
+ "Aix sponsa": {
+  "include": [
+   719877685,
+   717285325,
+   721863061
+  ],
+  "exclude": [
+   740753044
+  ],
+  "_why": "photo review (#216), round 1 verdict: photo 1 (740753044) rejected, B (719877685) in its place"
+ },
+ "Mareca strepera": {
+  "include": [
+   702880122,
+   680626955,
+   701945593
+  ],
+  "exclude": [
+   709363972
+  ],
+  "_why": "photo review (#216), round 1 verdict: photo 2 (709363972) rejected, C (680626955) in its place"
+ },
+ "Mergus merganser": {
+  "exclude": [
+   704673157
+  ],
+  "_why": "photo review (#216), round 1 verdict: photo 3 (704673157) rejected, the build finds another"
+ },
+ "Haemorhous purpureus": {
+  "include": [
+   668382720,
+   758371005,
+   706220129
+  ],
+  "exclude": [
+   745249790,
+   682034158
+  ],
+  "_why": "photo review (#216), round 1 verdict: photo 1 (745249790) rejected, C (668382720) in its place; photo 3 (682034158) rejected, B (706220129) in its place"
+ },
+ "Anser caerulescens": {
+  "include": [
+   680112199,
+   653236999,
+   520959805
+  ],
+  "exclude": [
+   661041890
+  ],
+  "_why": "photo review (#216), round 1 verdict: photo 2 (661041890) rejected, D (653236999) in its place"
+ },
+ "Phalaropus lobatus": {
+  "include": [
+   671997944,
+   707518890,
+   671997961
+  ],
+  "exclude": [
+   671997661
+  ],
+  "_why": "photo review (#216), round 1 verdict: photo 2 (671997661) rejected, B (707518890) in its place"
+ },
+ "Phasianus colchicus": {
+  "include": [
+   767736197,
+   672815569,
+   672815339
+  ],
+  "exclude": [
+   682047219,
+   721940597
+  ],
+  "_why": "photo review (#216), round 1 verdict: photo 1 (682047219) rejected, B (767736197) in its place; photo 3 (721940597) rejected, A (672815339) in its place"
+ },
+ "Buteo regalis": {
+  "include": [
+   693513217,
+   588671662,
+   525327031
+  ],
+  "exclude": [
+   528698998
+  ],
+  "_why": "photo review (#216), round 1 verdict: photo 2 (528698998) rejected, A (588671662) in its place"
  }
 }

@@ -354,14 +354,14 @@ def main(argv: list[str] | None = None) -> int:
 
 def api_metadata(definition: PackDefinition, cache: Path, overrides: dict, licenses: frozenset[str] = PHOTO_LICENSES):
     """The iNaturalist API as a build of this definition asks it: its places, its pinned date, the months it wants its
-    photos from first (`photo_months`, #216; a species with pinned photos is asked about any month too) and the
+    photos from first (`photo_months`, #216; a species with a pinned photo the months lack is asked about any month too) and the
     wider places its overrides give a species. The review commands
     use the same, so their sheets show the pool the build picks from."""
     from packbuilder.definition import wider_places
     from packbuilder.metadata_api import APIMetadata
 
     # A pinned photo may be of another season than the months (the tracer's ten were pinned from November's, #215).
-    pinned = frozenset(entry.inat_taxon_id for entry in definition.species if (overrides.get(entry.scientific_name) or {}).get("include"))
+    pinned = {entry.inat_taxon_id: frozenset(int(i) for i in include) for entry in definition.species if (include := (overrides.get(entry.scientific_name) or {}).get("include"))}
     return APIMetadata(
         definition.place_ids, cache, created_before=definition.created_before, licenses=licenses,
         wider=wider_places(definition.species, overrides), months=definition.photo_months, any_month=pinned,

@@ -100,8 +100,8 @@ def test_the_build_and_the_hero_candidates_ask_the_definitions_months(tmp_path, 
 
 def test_a_bird_whose_photos_are_pinned_keeps_the_candidates_of_any_month(tmp_path, monkeypatch):
     """The tracer's ten birds were pinned from November's newest photos (#215) before the pack asked for months: a
-    bird with photos in `include` is asked about any month too, however many the months give, so its pins are still
-    among its candidates."""
+    bird with a photo in `include` that the months don't give is asked about any month too, however many the months
+    give, so its pins are still among its candidates."""
     from packbuilder import cli
 
     fake = ByMonth(in_season=list(range(100, 300)), any_time=[20, 21])
@@ -112,3 +112,19 @@ def test_a_bird_whose_photos_are_pinned_keeps_the_candidates_of_any_month(tmp_pa
     assert [c.photo_id for c in pinned][-2:] == [20, 21] and len(pinned) == 202, "the months' photos first, then any month's"
     unpinned = cli.api_metadata(definition, tmp_path, {"Sayornis nigricans": {"exclude": [100]}}).candidates_for(17013)
     assert len(unpinned) == 200, "a bird with no pin and enough photos in the months asks for nothing else"
+
+
+def test_a_bird_whose_pins_are_all_among_the_months_photos_asks_for_no_other_month(tmp_path, monkeypatch):
+    """The photo review's answers (#216, round 1): "use D" pins a photo of the bird's own pool, which the months gave. Its
+    candidates stay the months', so a slot left to the build ("find another") is filled by the May to July rule, and the
+    pool, and so the photos two birds share, is the one the reviewer looked at."""
+    from packbuilder import cli
+
+    fake = ByMonth(in_season=list(range(100, 300)), any_time=[20, 21])
+    monkeypatch.setattr(metadata_api, "session", lambda: fake)
+    monkeypatch.setattr(metadata_api.time, "sleep", lambda seconds: None)
+    definition = PackDefinition.load(written(tmp_path, photo_months=[5, 6, 7], inat_created_before="2026-11-26"))
+    pinned = cli.api_metadata(definition, tmp_path, {"Sayornis nigricans": {"include": [150, 101]}}).candidates_for(17013)
+    assert len(pinned) == 200 and all("month" in p for p in fake.params), "no query without months"
+    mixed = cli.api_metadata(definition, tmp_path, {"Sayornis nigricans": {"include": [150, 21]}}).candidates_for(17013)
+    assert [c.photo_id for c in mixed][-2:] == [20, 21], "one pin from another season asks about any month, as for the tracer's ten"

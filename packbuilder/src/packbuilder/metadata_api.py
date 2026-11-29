@@ -36,7 +36,7 @@ class APIMetadata:
     def __init__(
         self, place_ids: tuple[int, ...], cache_dir: Path, created_before: str | None = None, licenses: frozenset[str] = PHOTO_LICENSES,
         per_species: int = 200, pause_seconds: float = 1.0, wider: dict[int, tuple[int, ...]] | None = None,
-        months: tuple[int, ...] = (), any_month: frozenset[int] = frozenset(), wider_months: tuple[tuple[int, ...], ...] = (),
+        months: tuple[int, ...] = (), any_month: dict[int, frozenset[int]] | None = None, wider_months: tuple[tuple[int, ...], ...] = (),
     ):
         """`created_before` (YYYY-MM-DD) pins the newest-first query to observations created up to that date, so a
         rebuild from a clean checkout sees the same candidates as the committed pack (barring deletions). Several
@@ -50,12 +50,14 @@ class APIMetadata:
         breeding adult. The source then has windows (`window_labels`): those months, each of `wider_months`
         (`photo_months_wider`: April to August), then any month. `candidates_for` gives the first window's, and the
         build asks for a wider window's (`candidates_in_window`) only for a bird the windows before it can't give
-        enough suitable photos of. The taxon ids in `any_month` get the newest of any month after the first window's
-        as well: the species whose photos the overrides pin, since a pin may be a photo of another season."""
+        enough suitable photos of. `any_month` gives, by taxon id, the photos the overrides pin: a species one of whose
+        pins the first window lacks gets the newest of any month after the first window's as well, since a pin may be
+        a photo of another season (the tracer's ten, #215); one whose pins the months all gave (a review's "use D",
+        #216) keeps the months' candidates, so the build fills its other slots by the windows' rule."""
         self.place_ids = tuple(place_ids)
         self.months = tuple(int(month) for month in months)
         self.wider_months = tuple(tuple(int(month) for month in window) for window in wider_months) if self.months else ()
-        self.any_month = frozenset(int(taxon_id) for taxon_id in any_month)
+        self.any_month = {int(taxon_id): frozenset(int(photo_id) for photo_id in pins) for taxon_id, pins in (any_month or {}).items()}
         self.wider = {int(taxon_id): tuple(int(p) for p in places) for taxon_id, places in (wider or {}).items()}
         self.created_before = created_before
         self.license_codes = inat_codes(licenses)
@@ -73,7 +75,7 @@ class APIMetadata:
 
     def candidates_for(self, taxon_id: int) -> list[PhotoCandidate]:
         candidates = self._candidates_in_places(taxon_id, self.place_ids, self.months)
-        if self.months and taxon_id in self.any_month:
+        if self.months and not self.any_month.get(taxon_id, frozenset()) <= {candidate.photo_id for candidate in candidates}:
             seen = {candidate.photo_id for candidate in candidates}
             candidates += [candidate for candidate in self._candidates_in_places(taxon_id, self.place_ids) if candidate.photo_id not in seen]
         if places := self.wider.get(taxon_id):
