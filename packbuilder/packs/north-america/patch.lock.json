@@ -3,29 +3,29 @@
   "species": {
     "accipiter-striatus": {
       "common_name": "Sharp-shinned Hawk",
-      "seed": 1302243534,
-      "dark": false,
+      "seed": 983144539,
+      "dark": true,
       "measure": {
-        "iou": 0.573,
-        "dE_mean": 30.9,
-        "dE_p95": 59.7,
-        "dL": 9.4,
-        "dC": 9.0,
+        "iou": 0.567,
+        "dE_mean": 28.6,
+        "dE_p95": 64.8,
+        "dL": -0.3,
+        "dC": 7.5,
         "faithful": false
       },
       "card_at_edge": 0.0,
-      "attempts": 2,
-      "shape_fit": 0.982,
-      "aspect": 1.4,
+      "attempts": 1,
+      "shape_fit": 0.964,
+      "aspect": 1.352,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.044,
+        "scale": 1.078,
         "lost": [
-          0.01,
-          0.0
+          0.029,
+          0.049
         ]
       },
-      "sha256": "5b2b0b4fffd9ffe15158df16c737c9780d12bbbd72c3768f7e5dc4dbce293486",
+      "sha256": "da5af2cc0949ef2804a967335848d17ec2ce338daadbc5014268ee9c782f5cad",
       "photos": [
         709167474
       ],
@@ -43,17 +43,8 @@
       },
       "prompts": 3,
       "setting": "perch",
-      "markings": "The breast is white with dense rufous-orange bars; the back and wings are blue-grey; the eye is deep orange-red; the legs and feet are yellow.",
-      "crop": [
-        0.0,
-        0.0,
-        1.0,
-        0.72
-      ],
-      "defaults": [
-        "raptors, cropped in close"
-      ],
-      "review": "rejected",
+      "markings": "The breast is white with dense rufous-orange bars; the back and wings are blue-grey; the eye is deep orange-red; the legs and feet are yellow. The bill is short, dark and sharply hooked, with a yellow cere at its base; the eye is red; the tail is long, narrow and square-tipped, barred grey and black.",
+      "review": "pending",
       "rejected_seeds": [
         1302243534
       ],
@@ -472,29 +463,29 @@
     },
     "anhinga-anhinga": {
       "common_name": "Anhinga",
-      "seed": 1361757664,
+      "seed": 640546122,
       "dark": true,
       "measure": {
-        "iou": 0.877,
-        "dE_mean": 9.7,
-        "dE_p95": 23.9,
-        "dL": -2.8,
-        "dC": 0.3,
-        "faithful": true
+        "iou": 0.715,
+        "dE_mean": 23.2,
+        "dE_p95": 58.9,
+        "dL": -8.3,
+        "dC": 0.9,
+        "faithful": false
       },
       "card_at_edge": 0.0,
       "attempts": 2,
-      "shape_fit": 0.981,
-      "aspect": 1.296,
+      "shape_fit": 0.967,
+      "aspect": 1.404,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.029,
+        "scale": 1.102,
         "lost": [
-          0.0,
-          0.067
+          0.04,
+          0.029
         ]
       },
-      "sha256": "a7fbe67b966c9f0933df09487c65b028f088b05d532a56bc4f37525999b13080",
+      "sha256": "4c2ace9f6c64303f11aaebefec4d5c14ded912baaffe3692ea0fc7a669bbd2a2",
       "photos": [
         707531758
       ],
@@ -512,7 +503,7 @@
       },
       "prompts": 3,
       "setting": "perch",
-      "markings": "The body, neck and tail are black; the back and folded wings carry silver-white streaks and spots; the eye is red, stitched in red thread with a small black centre. The bird is small in the badge and sits in its middle, with plain twill to the left of its bill and to the right of its tail, each as wide as its head. For this bird the badge is taller than usual, four units wide to three units tall, and is not stretched along the bird.",
+      "markings": "The body, neck and tail are black; the back and folded wings carry silver-white streaks and spots; the eye is red, stitched in red thread with a small black centre. The neck is long, thin and snake-like and the bill a long straight dagger; the body is black with silvery-white streaks and spots on the back and wings; there is no white chest and no red band. The bird is small in the badge and sits in its middle, with plain twill to the left of its bill and to the right of its tail, each as wide as its head. For this bird the badge is taller than usual, four units wide to three units tall, and is not stretched along the bird.",
       "canvas": [
         960,
         864
@@ -520,7 +511,7 @@
       "defaults": [
         "long birds on water"
       ],
-      "review": "rejected",
+      "review": "pending",
       "rejected_seeds": [
         1361757664
       ],
@@ -624,29 +615,29 @@
     },
     "antigone-canadensis": {
       "common_name": "Sandhill Crane",
-      "seed": 1061981388,
+      "seed": 1212922970,
       "dark": false,
       "measure": {
-        "iou": 0.616,
-        "dE_mean": 19.7,
-        "dE_p95": 36.5,
-        "dL": 10.7,
-        "dC": -2.4,
-        "faithful": false
+        "iou": 0.813,
+        "dE_mean": 6.9,
+        "dE_p95": 12.1,
+        "dL": 4.1,
+        "dC": -0.6,
+        "faithful": true
       },
       "card_at_edge": 0.0,
       "attempts": 1,
-      "shape_fit": 0.977,
-      "aspect": 1.381,
+      "shape_fit": 0.979,
+      "aspect": 1.422,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.082,
+        "scale": 1.065,
         "lost": [
-          0.015,
-          0.027
+          0.033,
+          0.0
         ]
       },
-      "sha256": "c9bcaf6f45b67ba5eada033348fa53c7c3e2b5b596cb9c380c29688a3f705f66",
+      "sha256": "5aaa50e944af0d6bff84369c69869fef3210a6ae670c5fe5eea8b89b326d81b3",
       "photos": [
         764878923
       ],
@@ -664,17 +655,8 @@
       },
       "prompts": 3,
       "setting": "ground",
-      "markings": "The forehead and crown are bare bright red skin; the cheeks and throat are white; the body and neck are grey, washed rusty-brown on the back.",
-      "crop": [
-        0.0,
-        0.0,
-        1.0,
-        1.0
-      ],
-      "defaults": [
-        "herons, egrets and cranes, cropped in close"
-      ],
-      "review": "rejected",
+      "markings": "The forehead and crown are bare bright red skin; the cheeks and throat are white; the body and neck are grey, washed rusty-brown on the back. The bird is tall and grey, on very long dark legs, with a long straight neck, a small head with a bare red forehead and a pale cheek, a straight dark pointed bill, and a bustle of drooping grey feathers over the tail.",
+      "review": "pending",
       "rejected_seeds": [
         1061981388
       ],
@@ -1057,29 +1039,29 @@
     },
     "athene-cunicularia": {
       "common_name": "Burrowing Owl",
-      "seed": 3458950374,
+      "seed": 3106690164,
       "dark": false,
       "measure": {
-        "iou": 0.623,
-        "dE_mean": 20.6,
-        "dE_p95": 41.3,
-        "dL": 15.5,
-        "dC": 6.8,
+        "iou": 0.695,
+        "dE_mean": 15.7,
+        "dE_p95": 30.3,
+        "dL": 9.8,
+        "dC": 5.2,
         "faithful": false
       },
       "card_at_edge": 0.0,
       "attempts": 2,
-      "shape_fit": 0.977,
-      "aspect": 1.439,
+      "shape_fit": 0.983,
+      "aspect": 1.317,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.07,
+        "scale": 1.028,
         "lost": [
-          0.044,
-          0.0
+          0.0,
+          0.058
         ]
       },
-      "sha256": "1f076bc1ddeefbac68e212169d5f1dfb80726850d34801b57a0eecaa86c2448f",
+      "sha256": "e13d8931efb79cf380959ed1ee0a52512b29448044220c6056298259d1b08de9",
       "photos": [
         693657278
       ],
@@ -1097,6 +1079,7 @@
       },
       "prompts": 3,
       "setting": "ground",
+      "markings": "A round head with no ear tufts, big yellow eyes under white brows, brown back spotted with white, a barred breast, and long bare pale legs.",
       "crop": [
         0.0,
         0.0,
@@ -1106,7 +1089,7 @@
       "defaults": [
         "owls, cropped in close"
       ],
-      "review": "rejected",
+      "review": "pending",
       "rejected_seeds": [
         3458950374
       ],
@@ -1386,29 +1369,29 @@
     },
     "bombycilla-cedrorum": {
       "common_name": "Cedar Waxwing",
-      "seed": 2562772933,
+      "seed": 4022861654,
       "dark": false,
       "measure": {
-        "iou": 0.725,
-        "dE_mean": 11.8,
-        "dE_p95": 23.1,
-        "dL": 7.1,
-        "dC": 0.8,
-        "faithful": false
+        "iou": 0.894,
+        "dE_mean": 8.6,
+        "dE_p95": 17.1,
+        "dL": 3.5,
+        "dC": -0.0,
+        "faithful": true
       },
       "card_at_edge": 0.0,
-      "attempts": 3,
-      "shape_fit": 0.981,
-      "aspect": 1.391,
+      "attempts": 2,
+      "shape_fit": 0.986,
+      "aspect": 1.414,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.062,
+        "scale": 1.078,
         "lost": [
-          0.027,
-          0.015
+          0.042,
+          0.0
         ]
       },
-      "sha256": "a2c44106ec6c23279f43a4caaf1a44ff3eda479b152145f86789d549af024d07",
+      "sha256": "b05373f2ef1a9f9f028cdfde8828e19cc06129782467c686149b5af6cc3573e1",
       "photos": [
         764029674
       ],
@@ -1426,7 +1409,8 @@
       },
       "prompts": 3,
       "setting": "perch",
-      "review": "rejected",
+      "markings": "Its feet grip a short, plain branch that runs under them from side to side, stitched in brown thread, so the bird clearly sits on it.",
+      "review": "pending",
       "rejected_seeds": [
         2562772933
       ],
@@ -3136,31 +3120,31 @@
     },
     "chlidonias-niger": {
       "common_name": "Black Tern",
-      "seed": 47727931,
+      "seed": 1977578926,
       "dark": false,
       "measure": {
-        "iou": 0.909,
-        "dE_mean": 16.5,
-        "dE_p95": 30.5,
-        "dL": -16.1,
-        "dC": -1.4,
-        "faithful": false
+        "iou": 0.93,
+        "dE_mean": 9.5,
+        "dE_p95": 21.5,
+        "dL": -8.0,
+        "dC": -0.3,
+        "faithful": true
       },
-      "card_at_edge": 0.0,
-      "attempts": 1,
-      "shape_fit": 0.975,
-      "aspect": 1.454,
+      "card_at_edge": 0.0053,
+      "attempts": 2,
+      "shape_fit": 0.974,
+      "aspect": 1.513,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.115,
+        "scale": 1.148,
         "lost": [
-          0.065,
+          0.098,
           0.0
         ]
       },
-      "sha256": "4c18ba0d16cfdd0c5c232113f436729390e9c126dcab9442e5ef0025181ce6a7",
+      "sha256": "0b6f6b6c2d7150e45448cc1946ffe7376f6f6400ac5b621dd4659dbd72871863",
       "photos": [
-        701698666
+        702897057
       ],
       "isolate_seed": 49,
       "workflow": "patch-art@1",
@@ -3175,9 +3159,9 @@
         ]
       },
       "prompts": 3,
-      "setting": "flight",
+      "setting": "shore",
       "markings": "The head, neck and body are black; the back, wings and tail are slate grey; only the area under the tail is white; the bill is black.",
-      "review": "rejected",
+      "review": "pending",
       "rejected_seeds": [
         47727931
       ],
@@ -3693,31 +3677,31 @@
     },
     "coragyps-atratus": {
       "common_name": "Black Vulture",
-      "seed": 2464587881,
+      "seed": 3856765183,
       "dark": false,
       "measure": {
-        "iou": 0.713,
-        "dE_mean": 12.0,
-        "dE_p95": 33.7,
-        "dL": 3.2,
-        "dC": -1.3,
-        "faithful": false
+        "iou": 0.871,
+        "dE_mean": 9.7,
+        "dE_p95": 25.5,
+        "dL": 9.3,
+        "dC": 1.0,
+        "faithful": true
       },
-      "card_at_edge": 0.0,
+      "card_at_edge": 0.0073,
       "attempts": 2,
-      "shape_fit": 0.982,
-      "aspect": 1.448,
+      "shape_fit": 0.984,
+      "aspect": 1.542,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.109,
+        "scale": 1.169,
         "lost": [
-          0.06,
+          0.118,
           0.0
         ]
       },
-      "sha256": "da989dc5eb9c6ec1c1c36611cea90ddac5fe10df41812c461c4a7715247a9e23",
+      "sha256": "ce2b3fc4d85f30e3f1d9db5f15d31d64d2f788a8e9cd2f69788c964ee0860ba9",
       "photos": [
-        705534534
+        708151303
       ],
       "isolate_seed": 49,
       "workflow": "patch-art@1",
@@ -3732,18 +3716,9 @@
         ]
       },
       "prompts": 3,
-      "setting": "ground",
+      "setting": "perch",
       "markings": "The body, wings and tail are black, in matte black thread with no white, grey or pale thread on them: no pale fringe, bar or feather edge on the folded wing. The bare wrinkled head and neck are dark grey; the legs pale grey.",
-      "crop": [
-        0.0,
-        0.0,
-        1.0,
-        0.72
-      ],
-      "defaults": [
-        "raptors, cropped in close"
-      ],
-      "review": "rejected",
+      "review": "pending",
       "rejected_seeds": [
         2464587881
       ],
@@ -3751,29 +3726,29 @@
     },
     "corthylio-calendula": {
       "common_name": "Ruby-crowned Kinglet",
-      "seed": 3709352294,
+      "seed": 1141991647,
       "dark": false,
       "measure": {
-        "iou": 0.86,
-        "dE_mean": 10.0,
-        "dE_p95": 21.2,
+        "iou": 0.899,
+        "dE_mean": 7.1,
+        "dE_p95": 11.8,
         "dL": 2.5,
-        "dC": -2.7,
+        "dC": -2.6,
         "faithful": true
       },
       "card_at_edge": 0.0,
-      "attempts": 2,
-      "shape_fit": 0.977,
-      "aspect": 1.631,
+      "attempts": 1,
+      "shape_fit": 0.978,
+      "aspect": 1.466,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.249,
+        "scale": 1.138,
         "lost": [
-          0.182,
+          0.086,
           0.0
         ]
       },
-      "sha256": "dd528f826c929f04f3636ac89896d14f97d88f4f635509196b6b7edcad0925ba",
+      "sha256": "d3877edcb04dbbb9896312d5f7832650fa250b1dcb1f8264f59b7addb8c221a9",
       "photos": [
         732782894
       ],
@@ -3791,7 +3766,12 @@
       },
       "prompts": 3,
       "setting": "perch",
-      "review": "rejected",
+      "markings": "The bird is small in the badge: from the tip of its bill to the tip of its tail it spans no more than half the badge's width, and it sits in the middle with wide plain twill on every side. For this bird the badge is taller than usual, four units wide to three units tall, and is not stretched along the bird. Its feet grip a short, plain branch that runs under them from side to side, stitched in brown thread, so the bird clearly sits on it.",
+      "canvas": [
+        864,
+        1152
+      ],
+      "review": "pending",
       "rejected_seeds": [
         2854160883,
         3709352294
@@ -4395,29 +4375,29 @@
     },
     "egretta-caerulea": {
       "common_name": "Little Blue Heron",
-      "seed": 645308076,
+      "seed": 1366404669,
       "dark": true,
       "measure": {
-        "iou": 0.612,
-        "dE_mean": 30.4,
-        "dE_p95": 55.8,
-        "dL": 27.2,
-        "dC": 9.5,
+        "iou": 0.507,
+        "dE_mean": 31.2,
+        "dE_p95": 62.4,
+        "dL": 26.9,
+        "dC": 11.0,
         "faithful": false
       },
       "card_at_edge": 0.0,
-      "attempts": 2,
-      "shape_fit": 0.977,
-      "aspect": 1.433,
+      "attempts": 1,
+      "shape_fit": 0.983,
+      "aspect": 1.367,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.056,
+        "scale": 1.049,
         "lost": [
-          0.032,
-          0.0
+          0.0,
+          0.01
         ]
       },
-      "sha256": "876dba08023df58eb895600de55567198960fd50057a305a37269784c9321939",
+      "sha256": "9478f93c3eff9c8159bf022c0e53c51c9c0b529f137bc21a6ffff2bdaa13f6c5",
       "photos": [
         702339527
       ],
@@ -4435,7 +4415,7 @@
       },
       "prompts": 3,
       "setting": "wade",
-      "markings": "The body, wings and tail are dark slate blue; the head and neck are maroon-purple; the bill is pale blue-grey with a black tip; the legs are dark greenish grey. There is no gold, brown or orange thread on the bird.",
+      "markings": "The body, wings and tail are dark slate blue; the head and neck are maroon-purple; the bill is pale blue-grey with a black tip; the legs are dark greenish grey. There is no gold, brown or orange thread on the bird. The body, back and wings are dark slate blue all over, with no white anywhere; the head and neck are maroon-purple; the bill is pale grey-blue with a black tip; the legs are dark.",
       "crop": [
         0.0,
         0.0,
@@ -4445,7 +4425,7 @@
       "defaults": [
         "herons, egrets and cranes, cropped in close"
       ],
-      "review": "rejected",
+      "review": "pending",
       "rejected_seeds": [
         645308076
       ],
@@ -4552,29 +4532,29 @@
     },
     "empidonax-minimus": {
       "common_name": "Least Flycatcher",
-      "seed": 2340884905,
+      "seed": 4236255537,
       "dark": false,
       "measure": {
-        "iou": 0.856,
-        "dE_mean": 13.3,
-        "dE_p95": 22.8,
-        "dL": -11.3,
-        "dC": 3.5,
+        "iou": 0.904,
+        "dE_mean": 12.8,
+        "dE_p95": 23.8,
+        "dL": -6.7,
+        "dC": 4.3,
         "faithful": false
       },
-      "card_at_edge": 0.0,
-      "attempts": 3,
-      "shape_fit": 0.983,
-      "aspect": 1.397,
+      "card_at_edge": 0.0044,
+      "attempts": 1,
+      "shape_fit": 0.981,
+      "aspect": 1.386,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.02,
+        "scale": 1.045,
         "lost": [
-          0.007,
-          0.0
+          0.015,
+          0.017
         ]
       },
-      "sha256": "e7a37b45978018aa74a9b50eeaa208614069901fdb37da76ad273bd89b41861b",
+      "sha256": "21262978a62d105f81ecb5f82a59b2e3d68bddcc9b5001fdf06d969358d949d9",
       "photos": [
         671372609
       ],
@@ -4592,7 +4572,8 @@
       },
       "prompts": 3,
       "setting": "perch",
-      "review": "rejected",
+      "markings": "The underparts are white to very pale grey, with no green or yellow; the back is olive-grey; a bold white ring round the eye and two white wing bars.",
+      "review": "pending",
       "rejected_seeds": [
         2340884905
       ],
@@ -4881,31 +4862,31 @@
     },
     "falco-mexicanus": {
       "common_name": "Prairie Falcon",
-      "seed": 514457285,
+      "seed": 1773063763,
       "dark": false,
       "measure": {
-        "iou": 0.889,
-        "dE_mean": 19.2,
-        "dE_p95": 35.4,
-        "dL": 13.2,
-        "dC": 8.0,
-        "faithful": false
+        "iou": 0.983,
+        "dE_mean": 6.0,
+        "dE_p95": 9.9,
+        "dL": -0.0,
+        "dC": 4.6,
+        "faithful": true
       },
       "card_at_edge": 0.0,
       "attempts": 1,
-      "shape_fit": 0.967,
-      "aspect": 1.439,
+      "shape_fit": 0.987,
+      "aspect": 1.359,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.101,
+        "scale": 1.028,
         "lost": [
-          0.037,
-          0.0
+          0.0,
+          0.025
         ]
       },
-      "sha256": "b0d86ab373956d7dc54124e07e122b564282495f3bbc2f35228cf48916ccf779",
+      "sha256": "e412a17184fa8eedecd336174a397aa242969801357b5a364ba3e0a5c06a60ec",
       "photos": [
-        711265742
+        542081847
       ],
       "isolate_seed": 49,
       "workflow": "patch-art@1",
@@ -4920,18 +4901,9 @@
         ]
       },
       "prompts": 3,
-      "setting": "flight",
+      "setting": "perch",
       "markings": "The back and wings are pale sandy grey-brown; the underparts are white with brown spots; a thin dark moustache stripe runs down from the eye.",
-      "crop": [
-        0.0,
-        0.0,
-        1.0,
-        0.72
-      ],
-      "defaults": [
-        "raptors, cropped in close"
-      ],
-      "review": "rejected",
+      "review": "pending",
       "rejected_seeds": [
         514457285
       ],
@@ -5360,31 +5332,31 @@
     },
     "haliaeetus-leucocephalus": {
       "common_name": "Bald Eagle",
-      "seed": 4101160848,
+      "seed": 2205519641,
       "dark": true,
       "measure": {
-        "iou": 0.578,
-        "dE_mean": 24.4,
-        "dE_p95": 62.8,
-        "dL": 17.1,
-        "dC": 5.0,
+        "iou": 0.624,
+        "dE_mean": 11.5,
+        "dE_p95": 20.8,
+        "dL": -6.7,
+        "dC": 4.3,
         "faithful": false
       },
       "card_at_edge": 0.0,
-      "attempts": 2,
-      "shape_fit": 0.972,
-      "aspect": 1.439,
+      "attempts": 1,
+      "shape_fit": 0.975,
+      "aspect": 1.559,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.096,
+        "scale": 1.259,
         "lost": [
-          0.056,
+          0.151,
           0.0
         ]
       },
-      "sha256": "82c8a093908c9336d4f3d175e794fe617d88678fee9e3e603801f2c8359d2961",
+      "sha256": "26c7e2cab1b00bcd9686e294f3f5a1e409c3be9297548b9ce4f3efaec23e874b",
       "photos": [
-        714156933
+        715406168
       ],
       "isolate_seed": 49,
       "workflow": "patch-art@1",
@@ -5399,18 +5371,9 @@
         ]
       },
       "prompts": 3,
-      "setting": "perch",
-      "markings": "The body and both wings are plain dark blackish brown from base to tip, with no white, grey or pale feathers, spots or streaks. Only the head and the tail are pure white. The bill and feet are yellow and the eye is small and pale yellow.",
-      "crop": [
-        0.0,
-        0.0,
-        1.0,
-        0.72
-      ],
-      "defaults": [
-        "raptors, cropped in close"
-      ],
-      "review": "rejected",
+      "setting": "flight",
+      "markings": "The body and both wings are plain dark blackish brown from base to tip, with no white, grey or pale feathers, spots or streaks. Only the head and the tail are pure white. The bill and feet are yellow and the eye is small and pale yellow. It soars with both wings spread wide and flat.",
+      "review": "pending",
       "rejected_seeds": [
         4101160848
       ],
@@ -5564,29 +5527,29 @@
     },
     "icteria-virens": {
       "common_name": "Yellow-breasted Chat",
-      "seed": 75835880,
+      "seed": 2643228756,
       "dark": false,
       "measure": {
-        "iou": 0.871,
-        "dE_mean": 17.9,
-        "dE_p95": 42.6,
-        "dL": -4.5,
-        "dC": -2.4,
+        "iou": 0.796,
+        "dE_mean": 17.3,
+        "dE_p95": 32.3,
+        "dL": -5.5,
+        "dC": -7.4,
         "faithful": false
       },
       "card_at_edge": 0.0,
-      "attempts": 1,
-      "shape_fit": 0.973,
-      "aspect": 1.705,
+      "attempts": 3,
+      "shape_fit": 0.981,
+      "aspect": 1.482,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.41,
+        "scale": 1.133,
         "lost": [
-          0.25,
+          0.076,
           0.0
         ]
       },
-      "sha256": "d7872163f610d0691cf31cc0dadd85cb2ff542eb80bbd288fcb87a48e3d3f5e6",
+      "sha256": "8aea1bd281f3be45c2493aa5ffa14af94f733e661b1449b7d0af4690b70c2321",
       "photos": [
         697851392
       ],
@@ -5604,7 +5567,12 @@
       },
       "prompts": 3,
       "setting": "perch",
-      "review": "rejected",
+      "markings": "The bird is small in the badge: from the tip of its bill to the tip of its tail it spans no more than half the badge's width, and it sits in the middle with wide plain twill on every side. For this bird the badge is taller than usual, four units wide to three units tall, and is not stretched along the bird.",
+      "canvas": [
+        864,
+        1152
+      ],
+      "review": "pending",
       "rejected_seeds": [
         1937906046,
         75835880
@@ -5748,31 +5716,31 @@
     },
     "ixoreus-naevius": {
       "common_name": "Varied Thrush",
-      "seed": 1690453392,
-      "dark": true,
+      "seed": 331707672,
+      "dark": false,
       "measure": {
-        "iou": 0.893,
-        "dE_mean": 8.8,
-        "dE_p95": 21.1,
-        "dL": 4.3,
-        "dC": -0.4,
-        "faithful": true
+        "iou": 0.865,
+        "dE_mean": 21.8,
+        "dE_p95": 41.3,
+        "dL": 9.3,
+        "dC": 11.0,
+        "faithful": false
       },
       "card_at_edge": 0.0,
-      "attempts": 3,
-      "shape_fit": 0.98,
-      "aspect": 1.416,
+      "attempts": 1,
+      "shape_fit": 0.981,
+      "aspect": 1.389,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.07,
+        "scale": 1.065,
         "lost": [
           0.036,
-          0.0
+          0.029
         ]
       },
-      "sha256": "b3bec5ef624abdada11d0fad49c77320951d2d0b9e38f5eae6b649ba6ce1f400",
+      "sha256": "1ab695ed6761ef8617cdac4d50c50910d3783bdcb249a6bc862a4264fe1ef0a2",
       "photos": [
-        709190247
+        676793348
       ],
       "isolate_seed": 49,
       "workflow": "patch-art@1",
@@ -5788,7 +5756,8 @@
       },
       "prompts": 3,
       "setting": "perch",
-      "review": "rejected",
+      "markings": "The breast and a stripe over the eye are bright orange; a dark band crosses the breast; the back is slate grey; the wings carry orange bars.",
+      "review": "pending",
       "rejected_seeds": [
         1690453392
       ],
@@ -5796,31 +5765,31 @@
     },
     "junco-hyemalis": {
       "common_name": "Dark-eyed Junco",
-      "seed": 2991076915,
+      "seed": 3310290600,
       "dark": false,
       "measure": {
-        "iou": 0.926,
-        "dE_mean": 18.4,
-        "dE_p95": 24.5,
-        "dL": 3.5,
-        "dC": -15.2,
+        "iou": 0.882,
+        "dE_mean": 11.2,
+        "dE_p95": 27.4,
+        "dL": -5.2,
+        "dC": -0.8,
         "faithful": false
       },
       "card_at_edge": 0.0,
-      "attempts": 3,
-      "shape_fit": 0.98,
-      "aspect": 1.365,
+      "attempts": 2,
+      "shape_fit": 0.974,
+      "aspect": 1.344,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.063,
+        "scale": 1.052,
         "lost": [
-          0.0,
-          0.029
+          0.015,
+          0.017
         ]
       },
-      "sha256": "44c0d52c328ef43cbf7994bdc782f786b65fb9e4b999fdfc212a294a9b883d70",
+      "sha256": "f4d91f838edfb888ae928f8c5fbdf2064b501596c367ac7c0f4bdab805481371",
       "photos": [
-        720505898
+        748134786
       ],
       "isolate_seed": 49,
       "workflow": "patch-art@1",
@@ -5837,7 +5806,7 @@
       "prompts": 3,
       "setting": "perch",
       "markings": "The hood, back, shoulders and wings are all one slate grey, with no brown or tan; only the belly is white; the small bill is pale pink.",
-      "review": "rejected",
+      "review": "pending",
       "rejected_seeds": [
         2991076915
       ],
@@ -6117,29 +6086,29 @@
     },
     "larus-marinus": {
       "common_name": "Great Black-backed Gull",
-      "seed": 262407505,
+      "seed": 2023962056,
       "dark": false,
       "measure": {
-        "iou": 0.939,
-        "dE_mean": 8.1,
-        "dE_p95": 18.5,
-        "dL": -1.4,
-        "dC": 0.3,
-        "faithful": true
+        "iou": 0.935,
+        "dE_mean": 13.2,
+        "dE_p95": 33.6,
+        "dL": 5.1,
+        "dC": 1.0,
+        "faithful": false
       },
       "card_at_edge": 0.0,
-      "attempts": 1,
-      "shape_fit": 0.988,
-      "aspect": 1.448,
+      "attempts": 2,
+      "shape_fit": 0.967,
+      "aspect": 1.457,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.088,
+        "scale": 1.137,
         "lost": [
-          0.062,
-          0.0
+          0.07,
+          0.015
         ]
       },
-      "sha256": "9dac3d03c85cd228e07a382c60aa9b1cde97eeca2bdde6885a0ce1e934f0b9d4",
+      "sha256": "067ee62a42487653549acfae92bfa59212352de7932df722c8802f6302806f70",
       "photos": [
         694494491
       ],
@@ -6157,8 +6126,8 @@
       },
       "prompts": 3,
       "setting": "rock",
-      "markings": "The head, neck and underparts are pure white; the back and folded wings are slate black, not brown; the heavy bill is yellow with a red spot near the tip and the legs are pale pink.",
-      "review": "rejected",
+      "markings": "The head, neck and underparts are pure white; the back and folded wings are slate black, not brown; the heavy bill is yellow with a red spot near the tip and the legs are pale pink. The back and wings are one solid blackish slate, with no white blotches; only the wingtips have small white spots; the head, neck, underparts and tail are white; the bill is yellow with a red spot; the legs are pale pink.",
+      "review": "pending",
       "rejected_seeds": [
         262407505
       ],
@@ -6575,29 +6544,29 @@
     },
     "loxia-curvirostra": {
       "common_name": "Red Crossbill",
-      "seed": 1115084970,
+      "seed": 896657468,
       "dark": false,
       "measure": {
-        "iou": 0.916,
-        "dE_mean": 13.2,
-        "dE_p95": 24.9,
-        "dL": -4.2,
-        "dC": -4.5,
+        "iou": 0.653,
+        "dE_mean": 21.8,
+        "dE_p95": 43.3,
+        "dL": -8.1,
+        "dC": -0.1,
         "faithful": false
       },
       "card_at_edge": 0.0,
       "attempts": 1,
-      "shape_fit": 0.976,
-      "aspect": 1.439,
+      "shape_fit": 0.975,
+      "aspect": 1.376,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.086,
+        "scale": 1.075,
         "lost": [
-          0.041,
-          0.0
+          0.025,
+          0.015
         ]
       },
-      "sha256": "2e5bfafa8cc22da921be2cc05156dbf81e5ff2a2cfb00a40fb6d0c31b312a3b0",
+      "sha256": "56f3c59da31ce0e5c1c9ad3d5ac92129ad421497588c2040922f3006282ed2c4",
       "photos": [
         448305756
       ],
@@ -6615,8 +6584,8 @@
       },
       "prompts": 3,
       "setting": "perch",
-      "markings": "The tips of the bill cross over each other.",
-      "review": "rejected",
+      "markings": "The tips of the bill cross over each other. The body is brick red to orange-red; the wings and tail are dark brown-black with no wing bars.",
+      "review": "pending",
       "rejected_seeds": [
         1115084970
       ],
@@ -6770,31 +6739,31 @@
     },
     "megascops-asio": {
       "common_name": "Eastern Screech Owl",
-      "seed": 2614141919,
+      "seed": 3973550923,
       "dark": false,
       "measure": {
-        "iou": 0.757,
-        "dE_mean": 11.9,
-        "dE_p95": 20.1,
-        "dL": -1.2,
-        "dC": 6.3,
+        "iou": 0.573,
+        "dE_mean": 23.2,
+        "dE_p95": 40.9,
+        "dL": 15.9,
+        "dC": 0.9,
         "faithful": false
       },
       "card_at_edge": 0.0,
-      "attempts": 3,
-      "shape_fit": 0.981,
-      "aspect": 1.414,
+      "attempts": 1,
+      "shape_fit": 0.975,
+      "aspect": 1.389,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.083,
+        "scale": 1.057,
         "lost": [
-          0.051,
-          0.0
+          0.022,
+          0.015
         ]
       },
-      "sha256": "33c1095c7594c90374ea0ec5844cb457a8e708cc4255c7584858949ca9e5fb9d",
+      "sha256": "167cc7f5abe5f851127093a0f2ac898bb24cae723c483aa3e9c7bf7e42130ee0",
       "photos": [
-        678590688
+        678589116
       ],
       "isolate_seed": 49,
       "workflow": "patch-art@1",
@@ -6811,7 +6780,16 @@
       "prompts": 3,
       "setting": "perch",
       "markings": "The eyes are bright yellow, stitched in yellow thread with a black centre; the bill is pale greenish.",
-      "review": "rejected",
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        0.9
+      ],
+      "defaults": [
+        "owls, cropped in close"
+      ],
+      "review": "pending",
       "rejected_seeds": [
         2614141919
       ],
@@ -6953,29 +6931,29 @@
     },
     "melanitta-deglandi": {
       "common_name": "White-winged Scoter",
-      "seed": 3462377240,
+      "seed": 1465319085,
       "dark": true,
       "measure": {
-        "iou": 0.967,
-        "dE_mean": 10.2,
-        "dE_p95": 20.1,
-        "dL": 0.1,
-        "dC": 5.8,
-        "faithful": false
+        "iou": 0.951,
+        "dE_mean": 7.3,
+        "dE_p95": 16.1,
+        "dL": 0.6,
+        "dC": 3.5,
+        "faithful": true
       },
       "card_at_edge": 0.0,
-      "attempts": 3,
-      "shape_fit": 0.981,
-      "aspect": 1.474,
+      "attempts": 2,
+      "shape_fit": 0.986,
+      "aspect": 1.418,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.125,
+        "scale": 1.08,
         "lost": [
-          0.083,
+          0.043,
           0.0
         ]
       },
-      "sha256": "02a970c6440026a5bbb348255a9958365140c9e55d15ebf9be2cd27f52e25f50",
+      "sha256": "7a74a64a3702e4e1e5f3fd29c6cd39a9249b00ffe2ec7f000f080b6a99998b6d",
       "photos": [
         657460434
       ],
@@ -6993,7 +6971,7 @@
       },
       "prompts": 3,
       "setting": "water",
-      "markings": "The body is plain dark sooty brown with no white on the breast, flanks or back; a pale patch sits in front of the eye and another behind it. The bird is small in the badge and sits in its middle, with plain twill to the left of its bill and to the right of its tail, each as wide as its head. For this bird the badge is taller than usual, four units wide to three units tall, and is not stretched along the bird.",
+      "markings": "The body is plain dark sooty brown with no white on the breast, flanks or back; a pale patch sits in front of the eye and another behind it. The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border. The bird is small in the badge and sits in its middle, with plain twill to the left of its bill and to the right of its tail, each as wide as its head. For this bird the badge is taller than usual, four units wide to three units tall, and is not stretched along the bird.",
       "canvas": [
         960,
         864
@@ -7001,7 +6979,7 @@
       "defaults": [
         "long birds on water"
       ],
-      "review": "rejected",
+      "review": "pending",
       "rejected_seeds": [
         3109592960,
         3462377240
@@ -7010,29 +6988,29 @@
     },
     "melanitta-perspicillata": {
       "common_name": "Surf Scoter",
-      "seed": 387768111,
+      "seed": 1612443580,
       "dark": false,
       "measure": {
-        "iou": 0.915,
-        "dE_mean": 15.8,
-        "dE_p95": 41.0,
-        "dL": 14.1,
-        "dC": -2.7,
-        "faithful": false
+        "iou": 0.952,
+        "dE_mean": 9.2,
+        "dE_p95": 23.6,
+        "dL": 7.7,
+        "dC": -2.4,
+        "faithful": true
       },
-      "card_at_edge": 0.0126,
-      "attempts": 3,
-      "shape_fit": 0.966,
-      "aspect": 1.462,
+      "card_at_edge": 0.0,
+      "attempts": 2,
+      "shape_fit": 0.973,
+      "aspect": 1.358,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.12,
+        "scale": 1.057,
         "lost": [
-          0.063,
-          0.0
+          0.015,
+          0.035
         ]
       },
-      "sha256": "419b916c7f2200189f285f62af23879984c32bec8eb273868c8e601e50b15722",
+      "sha256": "c1bdac4d20bf57e72e901d051b5f1526f4ded44c10efd5b68d29bc0efc054d83",
       "photos": [
         694250874
       ],
@@ -7050,7 +7028,7 @@
       },
       "prompts": 3,
       "setting": "water",
-      "markings": "The whole body is matte black with no white on the breast, flanks or wings; the only white is a patch on the forehead and a patch on the back of the neck; the large swollen bill is orange, white and black; the eye is white. The bird is small in the badge and sits in its middle, with plain twill to the left of its bill and to the right of its tail, each as wide as its head. For this bird the badge is taller than usual, four units wide to three units tall, and is not stretched along the bird.",
+      "markings": "The whole body is matte black with no white on the breast, flanks or wings; the only white is a patch on the forehead and a patch on the back of the neck; the large swollen bill is orange, white and black; the eye is white. The drake is black all over, head, neck, breast, flanks, back and wings, in matte black thread with no white on the body; only a white patch on the forehead and a white patch on the nape; the bill is orange, white and black. The bird is small in the badge and sits in its middle, with plain twill to the left of its bill and to the right of its tail, each as wide as its head. For this bird the badge is taller than usual, four units wide to three units tall, and is not stretched along the bird.",
       "canvas": [
         960,
         864
@@ -7058,7 +7036,7 @@
       "defaults": [
         "long birds on water"
       ],
-      "review": "rejected",
+      "review": "pending",
       "rejected_seeds": [
         387768111
       ],
@@ -7199,31 +7177,31 @@
     },
     "melospiza-melodia": {
       "common_name": "Song Sparrow",
-      "seed": 992456907,
+      "seed": 1277198431,
       "dark": false,
       "measure": {
-        "iou": 0.906,
-        "dE_mean": 6.2,
-        "dE_p95": 15.8,
-        "dL": -1.5,
-        "dC": 1.5,
-        "faithful": true
+        "iou": 0.966,
+        "dE_mean": 10.1,
+        "dE_p95": 15.9,
+        "dL": 7.5,
+        "dC": 4.4,
+        "faithful": false
       },
       "card_at_edge": 0.0,
-      "attempts": 3,
-      "shape_fit": 0.988,
-      "aspect": 1.451,
+      "attempts": 1,
+      "shape_fit": 0.986,
+      "aspect": 1.442,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.073,
+        "scale": 1.083,
         "lost": [
           0.052,
           0.0
         ]
       },
-      "sha256": "fd0994ca6e71bdc85e551eec1cc0b628d0d3b23cdf00a84a63d540e231df479e",
+      "sha256": "66b497b1b9f0751dc32b94ecb9e189e5acc3ab02b52944e9d0cbc718aed051bd",
       "photos": [
-        754198889
+        739812861
       ],
       "isolate_seed": 49,
       "workflow": "patch-art@1",
@@ -7239,7 +7217,7 @@
       },
       "prompts": 3,
       "setting": "perch",
-      "review": "rejected",
+      "review": "pending",
       "rejected_seeds": [
         992456907
       ],
@@ -7299,29 +7277,29 @@
     },
     "mimus-polyglottos": {
       "common_name": "Northern Mockingbird",
-      "seed": 2654256803,
+      "seed": 3912470073,
       "dark": false,
       "measure": {
-        "iou": 0.714,
-        "dE_mean": 16.3,
-        "dE_p95": 28.1,
-        "dL": -7.4,
-        "dC": -10.1,
+        "iou": 0.906,
+        "dE_mean": 19.3,
+        "dE_p95": 30.6,
+        "dL": -12.4,
+        "dC": -9.8,
         "faithful": false
       },
       "card_at_edge": 0.0,
       "attempts": 3,
-      "shape_fit": 0.974,
-      "aspect": 1.484,
+      "shape_fit": 0.98,
+      "aspect": 1.408,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.154,
+        "scale": 1.078,
         "lost": [
-          0.096,
+          0.039,
           0.0
         ]
       },
-      "sha256": "7626bdbaed96982c6dbd496ce86ca13216a25405137ee478199235e743d2558c",
+      "sha256": "9b393ad48b56da8c1f410995bc348c0f62cfdf663ede7a0ff05a35ca835ad6ac",
       "photos": [
         729350794
       ],
@@ -7339,8 +7317,12 @@
       },
       "prompts": 3,
       "setting": "perch",
-      "markings": "The upperparts are plain mid grey and the underparts pale grey-white; the wings and tail are dark grey with a white patch on the wing and white outer tail feathers. There is no brown, mauve, purple or blue thread on it. The eye is pale yellow.",
-      "review": "rejected",
+      "markings": "The upperparts are plain mid grey and the underparts pale grey-white; the wings and tail are dark grey with a white patch on the wing and white outer tail feathers. There is no brown, mauve, purple or blue thread on it. The eye is pale yellow. The bird is small in the badge: from the tip of its bill to the tip of its tail it spans no more than half the badge's width, and it sits in the middle with wide plain twill on every side. For this bird the badge is taller than usual, four units wide to three units tall, and is not stretched along the bird.",
+      "canvas": [
+        864,
+        1152
+      ],
+      "review": "pending",
       "rejected_seeds": [
         2654256803
       ],
@@ -7348,29 +7330,29 @@
     },
     "mniotilta-varia": {
       "common_name": "Black-and-white Warbler",
-      "seed": 2374351044,
+      "seed": 344779130,
       "dark": false,
       "measure": {
-        "iou": 0.954,
-        "dE_mean": 7.5,
-        "dE_p95": 15.7,
-        "dL": 2.9,
-        "dC": -1.3,
+        "iou": 0.953,
+        "dE_mean": 4.3,
+        "dE_p95": 10.6,
+        "dL": 0.6,
+        "dC": 0.4,
         "faithful": true
       },
       "card_at_edge": 0.0,
       "attempts": 3,
-      "shape_fit": 0.975,
-      "aspect": 1.738,
+      "shape_fit": 0.982,
+      "aspect": 1.306,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.317,
+        "scale": 1.025,
         "lost": [
-          0.225,
-          0.0
+          0.0,
+          0.042
         ]
       },
-      "sha256": "c46a8438a270f28ae772f0e8969bf18a9c5ee7717a3650f41328ef148a92ecc1",
+      "sha256": "82893b0d7b8fb7bbc0fc6baeef834a567321461694182b10861966b86ef49a42",
       "photos": [
         767934138
       ],
@@ -7388,8 +7370,12 @@
       },
       "prompts": 3,
       "setting": "perch",
-      "markings": "The whole bird is striped black and white from crown to tail, with a white stripe over the eye and two white wing bars; there is no brown, chestnut or yellow anywhere.",
-      "review": "rejected",
+      "markings": "The whole bird is striped black and white from crown to tail, with a white stripe over the eye and two white wing bars; there is no brown, chestnut or yellow anywhere. The bird is small in the badge: from the tip of its bill to the tip of its tail it spans no more than half the badge's width, and it sits in the middle with wide plain twill on every side. For this bird the badge is taller than usual, four units wide to three units tall, and is not stretched along the bird.",
+      "canvas": [
+        864,
+        1152
+      ],
+      "review": "pending",
       "rejected_seeds": [
         4202858582,
         2374351044
@@ -7728,29 +7714,29 @@
     },
     "numenius-hudsonicus": {
       "common_name": "Hudsonian Whimbrel",
-      "seed": 1705461815,
+      "seed": 312506529,
       "dark": true,
       "measure": {
-        "iou": 0.875,
-        "dE_mean": 24.7,
-        "dE_p95": 44.5,
-        "dL": 23.2,
-        "dC": 0.9,
+        "iou": 0.887,
+        "dE_mean": 23.9,
+        "dE_p95": 31.3,
+        "dL": 18.1,
+        "dC": 14.8,
         "faithful": false
       },
       "card_at_edge": 0.0,
       "attempts": 1,
-      "shape_fit": 0.973,
-      "aspect": 1.326,
+      "shape_fit": 0.979,
+      "aspect": 1.383,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.045,
+        "scale": 1.042,
         "lost": [
           0.015,
-          0.058
+          0.023
         ]
       },
-      "sha256": "0a71cc150951c500ecfbc90e561c1a3751f61b8d21845c9c3ecb4807ae3ba703",
+      "sha256": "beba99e45571d3f40156e1975a8500fbef8d5c1fb5b81548e7902624125ed111",
       "photos": [
         709168135
       ],
@@ -7768,7 +7754,8 @@
       },
       "prompts": 3,
       "setting": "shore",
-      "review": "rejected",
+      "markings": "The whole bird is brown and buff, mottled with darker brown, with no black or white patches; the crown has dark and pale stripes; the long bill curves down.",
+      "review": "pending",
       "rejected_seeds": [
         1705461815
       ],
@@ -8312,29 +8299,29 @@
     },
     "phalaropus-tricolor": {
       "common_name": "Wilson's Phalarope",
-      "seed": 2393498688,
+      "seed": 396408199,
       "dark": false,
       "measure": {
-        "iou": 0.855,
-        "dE_mean": 8.8,
-        "dE_p95": 20.8,
-        "dL": 0.7,
-        "dC": 4.0,
+        "iou": 0.978,
+        "dE_mean": 4.4,
+        "dE_p95": 8.7,
+        "dL": -0.5,
+        "dC": 2.0,
         "faithful": true
       },
       "card_at_edge": 0.0,
-      "attempts": 2,
-      "shape_fit": 0.934,
-      "aspect": 1.584,
+      "attempts": 3,
+      "shape_fit": 0.979,
+      "aspect": 1.377,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.401,
+        "scale": 1.076,
         "lost": [
-          0.255,
-          0.099
+          0.021,
+          0.015
         ]
       },
-      "sha256": "68f61b72c82c2e2a24565a36697c11bdbd8169c7103277694bb7bb91bab16ed4",
+      "sha256": "272a1828042127ce01a258f4d22a58f270f60c9d9af4aadf19451015c3898c24",
       "photos": [
         694772426
       ],
@@ -8352,7 +8339,12 @@
       },
       "prompts": 3,
       "setting": "wade",
-      "review": "rejected",
+      "markings": "The bird is small in the badge: from the tip of its bill to the tip of its tail it spans no more than half the badge's width, and it sits in the middle with wide plain twill on every side. For this bird the badge is taller than usual, four units wide to three units tall, and is not stretched along the bird.",
+      "canvas": [
+        864,
+        1152
+      ],
+      "review": "pending",
       "rejected_seeds": [
         4188984491,
         2393498688
@@ -8928,29 +8920,29 @@
     },
     "podiceps-grisegena": {
       "common_name": "Red-necked Grebe",
-      "seed": 349005294,
+      "seed": 1674204537,
       "dark": false,
       "measure": {
-        "iou": 0.713,
-        "dE_mean": 15.3,
-        "dE_p95": 35.2,
-        "dL": -2.5,
-        "dC": -2.3,
+        "iou": 0.912,
+        "dE_mean": 11.4,
+        "dE_p95": 19.3,
+        "dL": -8.5,
+        "dC": -4.0,
         "faithful": false
       },
       "card_at_edge": 0.0,
-      "attempts": 1,
-      "shape_fit": 0.978,
-      "aspect": 1.421,
+      "attempts": 2,
+      "shape_fit": 0.982,
+      "aspect": 1.335,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.125,
+        "scale": 1.033,
         "lost": [
-          0.064,
-          0.0
+          0.0,
+          0.031
         ]
       },
-      "sha256": "b90b4b0ef4dad434047a4f321f0460ca5ac618494b96946c6e36f6458153b2c7",
+      "sha256": "7b0313fb5d5c6d540289e5321e213a2a62b6ebd4eb524ce9b8973f47f29e5373",
       "photos": [
         709197120
       ],
@@ -8968,7 +8960,7 @@
       },
       "prompts": 3,
       "setting": "water",
-      "markings": "The bird is small in the badge and sits in its middle, with plain twill to the left of its bill and to the right of its tail, each as wide as its head. For this bird the badge is taller than usual, four units wide to three units tall, and is not stretched along the bird.",
+      "markings": "The bill is long, straight and pointed, yellow at its base; the cap is black; the cheeks and throat are pale grey-white; the neck is rusty red; the back is dark grey-brown. The bird is small in the badge and sits in its middle, with plain twill to the left of its bill and to the right of its tail, each as wide as its head. For this bird the badge is taller than usual, four units wide to three units tall, and is not stretched along the bird.",
       "canvas": [
         960,
         864
@@ -8976,7 +8968,7 @@
       "defaults": [
         "long birds on water"
       ],
-      "review": "rejected",
+      "review": "pending",
       "rejected_seeds": [
         349005294
       ],
@@ -9593,29 +9585,29 @@
     },
     "regulus-satrapa": {
       "common_name": "Golden-crowned Kinglet",
-      "seed": 2001889870,
+      "seed": 3998956536,
       "dark": false,
       "measure": {
-        "iou": 0.927,
-        "dE_mean": 7.8,
-        "dE_p95": 14.0,
-        "dL": -5.6,
-        "dC": 4.5,
+        "iou": 0.884,
+        "dE_mean": 5.4,
+        "dE_p95": 9.8,
+        "dL": -4.8,
+        "dC": 0.5,
         "faithful": true
       },
       "card_at_edge": 0.0,
       "attempts": 3,
-      "shape_fit": 0.98,
-      "aspect": 1.805,
+      "shape_fit": 0.974,
+      "aspect": 1.656,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.419,
+        "scale": 1.329,
         "lost": [
-          0.268,
+          0.215,
           0.0
         ]
       },
-      "sha256": "37b5b8b7f522a0ac7441b0fade87da6cfd54577d11b77420a88b26a53c33748e",
+      "sha256": "851ac5ceb206bd5b7a18503f3470a6212cfa2b3483cab749f9a8ba10ea5d854c",
       "photos": [
         652918882
       ],
@@ -9633,7 +9625,12 @@
       },
       "prompts": 3,
       "setting": "perch",
-      "review": "rejected",
+      "markings": "The bird is small in the badge: from the tip of its bill to the tip of its tail it spans no more than half the badge's width, and it sits in the middle with wide plain twill on every side. For this bird the badge is taller than usual, four units wide to three units tall, and is not stretched along the bird.",
+      "canvas": [
+        864,
+        1152
+      ],
+      "review": "pending",
       "rejected_seeds": [
         5593818,
         2001889870
@@ -9730,29 +9727,29 @@
     },
     "sayornis-nigricans": {
       "common_name": "Black Phoebe",
-      "seed": 3058535955,
+      "seed": 3242901126,
       "dark": false,
       "measure": {
-        "iou": 0.911,
-        "dE_mean": 31.5,
-        "dE_p95": 51.5,
-        "dL": -30.3,
-        "dC": -3.2,
+        "iou": 0.917,
+        "dE_mean": 39.6,
+        "dE_p95": 72.6,
+        "dL": -38.5,
+        "dC": -6.1,
         "faithful": false
       },
       "card_at_edge": 0.0,
-      "attempts": 2,
-      "shape_fit": 0.983,
-      "aspect": 1.417,
+      "attempts": 3,
+      "shape_fit": 0.973,
+      "aspect": 1.378,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.076,
+        "scale": 1.058,
         "lost": [
-          0.036,
-          0.0
+          0.029,
+          0.04
         ]
       },
-      "sha256": "3af778e68800663a0dc64a1a3b31ca6bec4d5e5832dbfdeb2e752fb273ca99c6",
+      "sha256": "93d13c75df23f71758273991190401b0250218fe746ea06c6fcf7957ef13142a",
       "photos": [
         709466331
       ],
@@ -9770,8 +9767,8 @@
       },
       "prompts": 3,
       "setting": "perch",
-      "markings": "The head, neck, breast, back, wings and tail are all very dark sooty black thread; only the lower belly is white.",
-      "review": "rejected",
+      "markings": "The head, neck, breast, back, wings and tail are all very dark sooty black thread; only the lower belly is white. The head, breast, back, wings and tail are solid black in black thread, with no white streaks or pale flecks; only the belly and under the tail are white.",
+      "review": "pending",
       "rejected_seeds": [
         3058535955
       ],
@@ -9956,29 +9953,29 @@
     },
     "selasphorus-rufus": {
       "common_name": "Rufous Hummingbird",
-      "seed": 3073366985,
+      "seed": 3223907168,
       "dark": false,
       "measure": {
-        "iou": 0.567,
-        "dE_mean": 30.1,
-        "dE_p95": 58.3,
-        "dL": 13.5,
-        "dC": -4.4,
+        "iou": 0.816,
+        "dE_mean": 31.4,
+        "dE_p95": 63.2,
+        "dL": 8.1,
+        "dC": -3.8,
         "faithful": false
       },
       "card_at_edge": 0.0,
-      "attempts": 1,
-      "shape_fit": 0.976,
-      "aspect": 1.436,
+      "attempts": 2,
+      "shape_fit": 0.975,
+      "aspect": 1.331,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.088,
+        "scale": 1.03,
         "lost": [
-          0.045,
-          0.0
+          0.0,
+          0.058
         ]
       },
-      "sha256": "41387481ed8c6d85143f0686e6864f3053ae9a78bdfa13462e9d3fbb59e39b80",
+      "sha256": "adbdb770ccc7a92340b5053bd0de8ebadc3e00b3e49b0dde7d44032ee43f071f",
       "photos": [
         706475975
       ],
@@ -9996,8 +9993,8 @@
       },
       "prompts": 3,
       "setting": "perch",
-      "markings": "The crown, back, flanks and tail are bright rufous orange-brown; the throat is a fiery orange-red gorget; the breast below it is white; the long straight bill is black.",
-      "review": "rejected",
+      "markings": "The crown, back, flanks and tail are bright rufous orange-brown; the throat is a fiery orange-red gorget; the breast below it is white; the long straight bill is black. The bird is tiny, with a long thin straight bill as long as its head, a small round body, very short legs tucked under it and pointed wings folded over the tail.",
+      "review": "pending",
       "rejected_seeds": [
         3073366985
       ],
@@ -10237,29 +10234,29 @@
     },
     "setophaga-dominica": {
       "common_name": "Yellow-throated Warbler",
-      "seed": 1397118693,
+      "seed": 3394176865,
       "dark": false,
       "measure": {
-        "iou": 0.925,
-        "dE_mean": 9.8,
-        "dE_p95": 19.5,
-        "dL": 5.1,
-        "dC": 2.6,
-        "faithful": true
+        "iou": 0.668,
+        "dE_mean": 16.4,
+        "dE_p95": 37.5,
+        "dL": 3.5,
+        "dC": 5.6,
+        "faithful": false
       },
       "card_at_edge": 0.0,
-      "attempts": 1,
-      "shape_fit": 0.987,
-      "aspect": 1.805,
+      "attempts": 3,
+      "shape_fit": 0.971,
+      "aspect": 1.704,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.368,
+        "scale": 1.356,
         "lost": [
-          0.263,
+          0.221,
           0.0
         ]
       },
-      "sha256": "7b17fd9ada7ddfc9748ce1de1d566dae2a53ae27e1228643764da714d268513c",
+      "sha256": "623fbb010264b24a415b9d44ee79301d42e1a11cb4e151e8fc17f5f510af2da7",
       "photos": [
         708670675
       ],
@@ -10277,7 +10274,12 @@
       },
       "prompts": 3,
       "setting": "perch",
-      "review": "rejected",
+      "markings": "The bird is small in the badge: from the tip of its bill to the tip of its tail it spans no more than half the badge's width, and it sits in the middle with wide plain twill on every side. For this bird the badge is taller than usual, four units wide to three units tall, and is not stretched along the bird.",
+      "canvas": [
+        864,
+        1152
+      ],
+      "review": "pending",
       "rejected_seeds": [
         608265844,
         1397118693
@@ -10517,29 +10519,29 @@
     },
     "setophaga-ruticilla": {
       "common_name": "American Redstart",
-      "seed": 2410869700,
+      "seed": 381395578,
       "dark": false,
       "measure": {
-        "iou": 0.962,
-        "dE_mean": 9.6,
-        "dE_p95": 23.3,
-        "dL": -2.8,
-        "dC": -5.1,
-        "faithful": true
+        "iou": 0.81,
+        "dE_mean": 13.1,
+        "dE_p95": 27.5,
+        "dL": -0.8,
+        "dC": -7.7,
+        "faithful": false
       },
       "card_at_edge": 0.0,
       "attempts": 3,
-      "shape_fit": 0.977,
-      "aspect": 1.679,
+      "shape_fit": 0.971,
+      "aspect": 1.45,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.254,
+        "scale": 1.088,
         "lost": [
-          0.181,
+          0.053,
           0.0
         ]
       },
-      "sha256": "ea09c3b786526bfa6bf45c5443f5a8861efee910cde2af67c4261affe5f39099",
+      "sha256": "95340b363bd6cf365538922497c968b440ddb3e159d7c17d70e8d6b1eed2760a",
       "photos": [
         760259194
       ],
@@ -10557,8 +10559,12 @@
       },
       "prompts": 3,
       "setting": "perch",
-      "markings": "The head, back, breast, wings and tail are black, in black thread, not navy or blue; bright orange patches mark the sides of the breast, the wing and the base of the tail; the belly is white. The bird sits on a branch that passes directly under its body; both feet are closed around that branch.",
-      "review": "rejected",
+      "markings": "The head, back, breast, wings and tail are black, in black thread, not navy or blue; bright orange patches mark the sides of the breast, the wing and the base of the tail; the belly is white. The bird sits on a branch that passes directly under its body; both feet are closed around that branch. The bird is small in the badge: from the tip of its bill to the tip of its tail it spans no more than half the badge's width, and it sits in the middle with wide plain twill on every side. For this bird the badge is taller than usual, four units wide to three units tall, and is not stretched along the bird. Its feet grip a short, plain branch that runs under them from side to side, stitched in brown thread, so the bird clearly sits on it.",
+      "canvas": [
+        864,
+        1152
+      ],
+      "review": "pending",
       "rejected_seeds": [
         4172661588,
         2410869700
@@ -10790,29 +10796,29 @@
     },
     "sitta-canadensis": {
       "common_name": "Red-breasted Nuthatch",
-      "seed": 1576273385,
+      "seed": 720582015,
       "dark": false,
       "measure": {
-        "iou": 0.787,
-        "dE_mean": 10.0,
-        "dE_p95": 27.4,
-        "dL": 0.1,
-        "dC": 0.8,
+        "iou": 0.973,
+        "dE_mean": 3.3,
+        "dE_p95": 8.5,
+        "dL": -1.7,
+        "dC": 0.1,
         "faithful": true
       },
       "card_at_edge": 0.0,
       "attempts": 1,
-      "shape_fit": 0.982,
-      "aspect": 1.35,
+      "shape_fit": 0.979,
+      "aspect": 1.375,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.031,
+        "scale": 1.047,
         "lost": [
           0.015,
-          0.044
+          0.017
         ]
       },
-      "sha256": "8fd4f318c05bd0b834dbaa62840b31b5d7edd17efee1020e821ead8373eda77a",
+      "sha256": "a7b0ab85acdc46f5a8c9b4e4f1927dbd562ad35043cd591e96ffe8c239f2c4af",
       "photos": [
         704311519
       ],
@@ -10830,7 +10836,8 @@
       },
       "prompts": 3,
       "setting": "trunk",
-      "review": "rejected",
+      "markings": "The tree trunk stands upright at the right-hand side of the badge, and the bird clings to its bark there, its feet on the trunk and its head pointing down and to the left, away from it.",
+      "review": "pending",
       "rejected_seeds": [
         1576273385
       ],
@@ -10994,29 +11001,29 @@
     },
     "spatula-discors": {
       "common_name": "Blue-winged Teal",
-      "seed": 793646534,
+      "seed": 1481188692,
       "dark": false,
       "measure": {
-        "iou": 0.906,
-        "dE_mean": 6.8,
-        "dE_p95": 20.4,
-        "dL": -1.3,
-        "dC": 1.7,
+        "iou": 0.927,
+        "dE_mean": 6.4,
+        "dE_p95": 13.7,
+        "dL": -0.4,
+        "dC": 2.6,
         "faithful": true
       },
       "card_at_edge": 0.0,
       "attempts": 2,
-      "shape_fit": 0.972,
-      "aspect": 1.499,
+      "shape_fit": 0.979,
+      "aspect": 1.343,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.139,
+        "scale": 1.042,
         "lost": [
-          0.079,
-          0.0
+          0.015,
+          0.054
         ]
       },
-      "sha256": "94eaa45e216dd3410c47cbea7af940d52ce2a2feecd1712045d302814d822e9b",
+      "sha256": "4fe35af35089d83d78be5e4020a23e6f12c8b935d0a9c52c546abb04940c3cc9",
       "photos": [
         763965106
       ],
@@ -11034,7 +11041,7 @@
       },
       "prompts": 3,
       "setting": "water",
-      "markings": "The bird is small in the badge and sits in its middle, with plain twill to the left of its bill and to the right of its tail, each as wide as its head. For this bird the badge is taller than usual, four units wide to three units tall, and is not stretched along the bird.",
+      "markings": "The drake's head is blue-grey, not black, with a bold white crescent in front of the eye; the breast and flanks are tan, spotted with dark brown; a white patch on the flank before the tail; the bill is dark. The bird is small in the badge and sits in its middle, with plain twill to the left of its bill and to the right of its tail, each as wide as its head. For this bird the badge is taller than usual, four units wide to three units tall, and is not stretched along the bird.",
       "canvas": [
         960,
         864
@@ -11042,7 +11049,7 @@
       "defaults": [
         "long birds on water"
       ],
-      "review": "rejected",
+      "review": "pending",
       "rejected_seeds": [
         793646534
       ],
@@ -11095,29 +11102,29 @@
     },
     "spinus-pinus": {
       "common_name": "Pine Siskin",
-      "seed": 2203350368,
+      "seed": 4099098103,
       "dark": false,
       "measure": {
-        "iou": 0.909,
-        "dE_mean": 8.0,
-        "dE_p95": 14.0,
-        "dL": 5.7,
-        "dC": 2.4,
+        "iou": 0.855,
+        "dE_mean": 7.9,
+        "dE_p95": 15.6,
+        "dL": 3.8,
+        "dC": 3.6,
         "faithful": true
       },
       "card_at_edge": 0.0,
-      "attempts": 1,
-      "shape_fit": 0.984,
-      "aspect": 1.414,
+      "attempts": 2,
+      "shape_fit": 0.974,
+      "aspect": 1.524,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.065,
+        "scale": 1.15,
         "lost": [
-          0.03,
+          0.107,
           0.0
         ]
       },
-      "sha256": "d0c4ef8a70cd1113e4cade754a8f80e66f526cd0c0533c509cfa5ceceac97649",
+      "sha256": "ee85695197ae3ec2c0c168bc88bf5082502b6130332d633bdb5fe1c8eec94392",
       "photos": [
         704621705
       ],
@@ -11135,7 +11142,8 @@
       },
       "prompts": 3,
       "setting": "perch",
-      "review": "rejected",
+      "markings": "Its feet grip a short, plain branch that runs under them from side to side, stitched in brown thread, so the bird clearly sits on it.",
+      "review": "pending",
       "rejected_seeds": [
         2203350368
       ],
@@ -12453,29 +12461,29 @@
     },
     "tyto-furcata": {
       "common_name": "American Barn Owl",
-      "seed": 912261424,
+      "seed": 1097281976,
       "dark": false,
       "measure": {
-        "iou": 0.682,
-        "dE_mean": 24.4,
-        "dE_p95": 45.3,
-        "dL": -8.1,
-        "dC": 3.5,
+        "iou": 0.703,
+        "dE_mean": 25.0,
+        "dE_p95": 45.9,
+        "dL": -0.7,
+        "dC": 3.9,
         "faithful": false
       },
       "card_at_edge": 0.0,
-      "attempts": 3,
-      "shape_fit": 0.984,
-      "aspect": 1.342,
+      "attempts": 1,
+      "shape_fit": 0.973,
+      "aspect": 1.349,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.016,
+        "scale": 1.039,
         "lost": [
-          0.0,
-          0.03
+          0.015,
+          0.044
         ]
       },
-      "sha256": "8d5335aea44dd76f1a1d1a20675b2c2e666ed6e362249827316e48d55b042992",
+      "sha256": "9f213ad42722004abfee30d7dc62a7534980239ad0e97105e3ccbe8368e337b7",
       "photos": [
         707047725
       ],
@@ -12493,6 +12501,7 @@
       },
       "prompts": 3,
       "setting": "perch",
+      "markings": "A white heart-shaped facial disc with small dark eyes and no ear tufts; the back and wings are golden-buff and soft grey, finely speckled; the underparts are white with a few small dark spots; long feathered legs.",
       "crop": [
         0.0,
         0.0,
@@ -12502,7 +12511,7 @@
       "defaults": [
         "owls, cropped in close"
       ],
-      "review": "rejected",
+      "review": "pending",
       "rejected_seeds": [
         912261424
       ],

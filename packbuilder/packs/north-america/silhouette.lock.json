@@ -1156,20 +1156,20 @@
     "chlidonias-niger": {
       "common_name": "Black Tern",
       "photos": [
-        701698666
+        702897057
       ],
       "isolate_seed": 49,
       "workflow": "silhouette@1",
-      "sha256": "5769ed131620a626ae4720001c196c2150c2b13a2abdae199969bb90fba3e80b",
-      "width": 151,
-      "height": 180,
-      "bytes": 2097,
+      "sha256": "b86c4dbce94efc8034d11300c3b3ab00a54ed2a124c5b595f692b509253ead22",
+      "width": 180,
+      "height": 101,
+      "bytes": 1383,
       "measure": {
-        "bird_pixels": 744,
+        "bird_pixels": 805,
         "holes_filled": 0,
         "cut": []
       },
-      "review": "approved"
+      "review": "pending"
     },
     "chondestes-grammacus": {
       "common_name": "Lark Sparrow",
@@ -1372,20 +1372,20 @@
     "coragyps-atratus": {
       "common_name": "Black Vulture",
       "photos": [
-        705534534
+        708151303
       ],
       "isolate_seed": 49,
       "workflow": "silhouette@1",
-      "sha256": "6a1eb7fbf37f0b45acefc22050996c149dafc23d1105bc6df9d02f8f102372a8",
-      "width": 113,
-      "height": 180,
-      "bytes": 1871,
+      "sha256": "ae1305e0d8ac214780804b89c8480745cd508813256030186a691754de7f9802",
+      "width": 180,
+      "height": 120,
+      "bytes": 1868,
       "measure": {
-        "bird_pixels": 844,
-        "holes_filled": 3,
+        "bird_pixels": 635,
+        "holes_filled": 0,
         "cut": []
       },
-      "review": "approved"
+      "review": "pending"
     },
     "corthylio-calendula": {
       "common_name": "Ruby-crowned Kinglet",
@@ -1804,20 +1804,20 @@
     "falco-mexicanus": {
       "common_name": "Prairie Falcon",
       "photos": [
-        711265742
+        542081847
       ],
       "isolate_seed": 49,
       "workflow": "silhouette@1",
-      "sha256": "a2ec9e268b77dc85d4883a7035caae5c39032e05bdd1fa9af3596e0221d00305",
-      "width": 84,
+      "sha256": "2b8979d4db0a799901746bd44cb1619e252f7670db2745b4e1c7360b8c88ed91",
+      "width": 149,
       "height": 180,
-      "bytes": 1569,
+      "bytes": 1922,
       "measure": {
-        "bird_pixels": 909,
+        "bird_pixels": 903,
         "holes_filled": 0,
         "cut": []
       },
-      "review": "approved"
+      "review": "pending"
     },
     "falco-peregrinus": {
       "common_name": "Peregrine Falcon",
@@ -1984,20 +1984,20 @@
     "haliaeetus-leucocephalus": {
       "common_name": "Bald Eagle",
       "photos": [
-        714156933
+        715406168
       ],
       "isolate_seed": 49,
       "workflow": "silhouette@1",
-      "sha256": "7637013b6cc0a15e94b8f8f98a37264291831bef0ba0ba46c6862b185c0292d2",
-      "width": 75,
-      "height": 180,
-      "bytes": 1420,
+      "sha256": "b419d06319b0f6b985cb65acc5c7787598a233db84b8852de14c9d98ccd842b3",
+      "width": 180,
+      "height": 103,
+      "bytes": 1478,
       "measure": {
-        "bird_pixels": 860,
-        "holes_filled": 1,
+        "bird_pixels": 428,
+        "holes_filled": 5,
         "cut": []
       },
-      "review": "approved"
+      "review": "pending"
     },
     "himantopus-mexicanus": {
       "common_name": "Black-necked Stilt",
@@ -2128,38 +2128,38 @@
     "ixoreus-naevius": {
       "common_name": "Varied Thrush",
       "photos": [
-        709190247
+        676793348
       ],
       "isolate_seed": 49,
       "workflow": "silhouette@1",
-      "sha256": "b7d2351cf96651b290d6dd6f2bb802699de4d6f910f82dbfa95bf9bd26726155",
-      "width": 180,
-      "height": 168,
-      "bytes": 2206,
+      "sha256": "7ced3e941500bcc04baafb035cd29d5f96387320005f9651629d397713f002ad",
+      "width": 163,
+      "height": 180,
+      "bytes": 2316,
       "measure": {
-        "bird_pixels": 626,
+        "bird_pixels": 729,
         "holes_filled": 0,
         "cut": []
       },
-      "review": "approved"
+      "review": "pending"
     },
     "junco-hyemalis": {
       "common_name": "Dark-eyed Junco",
       "photos": [
-        720505898
+        748134786
       ],
       "isolate_seed": 49,
       "workflow": "silhouette@1",
-      "sha256": "ef2c554e9737aefe7b8ec2fc7b08c2d1644e8b631f94938065c3d4477d098931",
-      "width": 79,
-      "height": 180,
-      "bytes": 1590,
+      "sha256": "a59b99e2d76460ddcece4a24bc14b7e8a9a43cd437a48d5ff2dac43f5b706d1f",
+      "width": 180,
+      "height": 142,
+      "bytes": 1917,
       "measure": {
-        "bird_pixels": 883,
-        "holes_filled": 1,
+        "bird_pixels": 703,
+        "holes_filled": 0,
         "cut": []
       },
-      "review": "approved"
+      "review": "pending"
     },
     "lanius-borealis": {
       "common_name": "Northern Shrike",
@@ -2524,20 +2524,20 @@
     "megascops-asio": {
       "common_name": "Eastern Screech Owl",
       "photos": [
-        678590688
+        678589116
       ],
       "isolate_seed": 49,
       "workflow": "silhouette@1",
-      "sha256": "430ec8b301847e843a9ed537bec51653c18887171d70d01988e432e8c3aecd2b",
-      "width": 180,
-      "height": 167,
-      "bytes": 1993,
+      "sha256": "875cf7653397bcf89f5f5588e1ff897cbd2aeb6d8caa44eb89a8c37630f9e40b",
+      "width": 82,
+      "height": 180,
+      "bytes": 1349,
       "measure": {
-        "bird_pixels": 557,
+        "bird_pixels": 975,
         "holes_filled": 0,
         "cut": []
       },
-      "review": "approved"
+      "review": "pending"
     },
     "megascops-kennicottii": {
       "common_name": "Western Screech Owl",
@@ -2688,21 +2688,20 @@
     "melospiza-melodia": {
       "common_name": "Song Sparrow",
       "photos": [
-        754198889
+        739812861
       ],
       "isolate_seed": 49,
       "workflow": "silhouette@1",
-      "sha256": "1a8dc5f9c69d22012c1a1193dd5943149e37908b4b708b7a27e82682addc3596",
-      "width": 180,
-      "height": 168,
-      "bytes": 2241,
+      "sha256": "e4505645bd78e1d86c2b709d30165113a5e492449c4e060d3462fc26fe757177",
+      "width": 164,
+      "height": 180,
+      "bytes": 2148,
       "measure": {
-        "bird_pixels": 718,
+        "bird_pixels": 544,
         "holes_filled": 0,
         "cut": []
       },
-      "review": "rejected",
-      "why": "maintainer, round 1-2 review: \"need to find a reference without a bug in the mouth\""
+      "review": "pending"
     },
     "mergus-serrator": {
       "common_name": "Red-breasted Merganser",
