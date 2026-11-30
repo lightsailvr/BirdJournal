@@ -326,6 +326,24 @@ def test_a_patch_can_be_painted_from_part_of_its_reference_bird(tmp_path, comfy)
     assert entry["crop"] == [0.0, 0.0, 1.0, 0.6]
 
 
+def test_a_crop_wider_than_the_bird_gives_it_white_room_round_it():
+    """Round 3 and 4 of #217 (the maintainer: nothing may touch the border): the model keeps the reference bird's scale,
+    so words asking for a small bird left a warbler's tail under the border. A crop past the bird's own box (fractions
+    below 0 or above 1) leaves the bird smaller in the picture the model is given, on white, never on black."""
+    from packbuilder.patch_art import cropped_in
+
+    bird = Image.new("RGB", (400, 300), "white")
+    bird.paste((30, 60, 90), (20, 100, 380, 200))  # a long dark bird that reaches the picture's sides
+    padded = cropped_in(bird, (-0.5, -0.5, 1.5, 1.5))
+    pixels = np.asarray(padded).astype(int)
+    ink = ~np.all(pixels > 235, axis=-1)
+    columns = np.flatnonzero(ink.any(0))
+    assert padded.size == bird.size
+    assert (columns[-1] - columns[0] + 1) / padded.width == pytest.approx(0.88 / 2, abs=0.02), "half the width it filled"
+    assert not np.all(pixels[~ink] < 20, axis=-1).any(), "the room round it is white, not the black past the photo's edge"
+    assert np.all(pixels[0, 0] > 235) and np.all(pixels[-1, -1] > 235)
+
+
 def test_a_bird_can_be_painted_on_a_canvas_of_its_own(tmp_path, comfy):  # noqa: F811
     """A long bird on water pulls the badge wide (the Mallard, 1.63 to 1.74 over six seeds): on a narrower card there is
     no room for a wide badge. `art.patch.canvas` in `overrides.json`; the lock says what it was painted on."""
@@ -425,6 +443,28 @@ def test_a_painting_the_exact_shape_would_cut_much_of_is_painted_again_with_the_
     entry = PatchLock.load(tmp_path / "patch.lock.json").species[FINCH]
     assert len(seeds) == 2 and entry["seed"] == seeds[1] and entry["attempts"] == 2
     assert max(entry["fit"]["lost"]) < 0.03 and painter.flags(entry) == []
+
+
+def test_a_painting_whose_bird_touches_the_border_is_painted_again_with_the_next_seed(tmp_path, comfy, gold_cord):  # noqa: F811
+    """The maintainer's test for every patch (#217, rounds 3 and 4): no bill, head, tail or wingtip touches the border.
+    The fit scales a painting up to its outline, so a bird the model drew from its own cord to its own cord ends under
+    the drawn border; the painter tries the next seed, as for a cord left showing, and the lock says the bird is clear."""
+    comfy.patch_boxes = [(0.70, 0.66, 1.0), (0.70, 0.66, 0.5)]
+    painter = continental_artist(tmp_path, comfy)
+    painter.paint([FINCH])
+    seeds = [job.seed for job in comfy.paintings]
+    entry = PatchLock.load(tmp_path / "patch.lock.json").species[FINCH]
+    assert len(seeds) == 2 and entry["seed"] == seeds[1] and entry["attempts"] == 2
+    assert entry["bird_clear"] is True and "BIRD AT BORDER" not in painter.flags(entry)
+
+
+def test_a_bird_still_at_the_border_after_every_seed_is_marked_on_the_sheet(tmp_path, comfy, gold_cord):  # noqa: F811
+    comfy.patch_boxes = [(0.70, 0.66, 1.0)] * 3
+    painter = continental_artist(tmp_path, comfy)
+    painter.paint([FINCH])
+    entry = PatchLock.load(tmp_path / "patch.lock.json").species[FINCH]
+    assert len(comfy.paintings) == 3, "three seeds tried"
+    assert entry["bird_clear"] is False and "BIRD AT BORDER" in painter.flags(entry)
 
 
 def older_fit(lock_path: Path, species_id: str, sha256: str | None = None) -> dict:

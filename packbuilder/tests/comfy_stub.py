@@ -75,7 +75,9 @@ class StubComfy:
     cover_drift: int = 0
     patch_boxes: list[tuple[float, float]] = field(default_factory=list)
     """The next patches painted, in order, as rounded rectangles taking this share of the canvas's width and of its
-    height: the model fits a badge to its picture, so a wide canvas gives a wide patch (#213). Round ones once it's empty."""
+    height: the model fits a badge to its picture, so a wide canvas gives a wide patch (#213). Round ones once it's empty.
+    A third share, when given, is the bird's width as a share of the patch's: 1.0 paints a bird from border to border
+    (#217: the maintainer's test, that nothing of the bird touches the border)."""
 
     @property
     def paintings(self) -> list[Job]:
@@ -141,7 +143,14 @@ def patch_on_card(size: tuple[int, int], bird: Image.Image, box: tuple[float, fl
         draw.rounded_rectangle((cx - half_width, cy - half_height, cx + half_width, cy + half_height), corner, fill=PATCH_CORD)
         draw.rounded_rectangle((cx - half_width + cord, cy - half_height + cord, cx + half_width - cord, cy + half_height - cord), corner - cord, fill=PATCH_TWILL)
     small = bird.copy()
-    small.thumbnail((int(r * 1.1), int(r * 1.1)))
+    if box is not None and len(box) > 2:  # a bird this share of the patch's width, its ink reaching across it
+        ink = ~np.all(np.asarray(small).astype(int) > 235, axis=-1)
+        rows, columns = np.flatnonzero(ink.any(1)), np.flatnonzero(ink.any(0))
+        small = small.crop((columns[0], rows[0], columns[-1] + 1, rows[-1] + 1))
+        span = int(2 * half_width * box[2])
+        small = small.resize((span, half_height))  # a long bird, half the patch's height
+    else:
+        small.thumbnail((int(r * 1.1), int(r * 1.1)))
     pixels = np.asarray(small).astype(int)
     keep = Image.fromarray((~np.all(pixels > 235, axis=-1) * 255).astype(np.uint8))
     card.paste(small, (cx - small.width // 2, cy - small.height // 2), keep)

@@ -56,6 +56,9 @@ PEEL_LIMIT = 0.015
 into the cut (FLUX.3 sometimes paints a lifted corner, about one patch in fifteen on the Los Angeles run), and the patch
 is painted again with the next seed."""
 PEEL_ATTEMPTS = 3
+BIRD_CLEARANCE = 3
+"""Pixels at the edges of the patch's `interior` (which stops 15 px inside the cord's groove at `SIZE`) that the bird may
+not reach: a bill, tail or wingtip there is under or against the border (#217, the maintainer's test for every patch)."""
 SHAPE_LIMIT = 0.88
 """The least `shape_fit` of a patch that is its edition's shape; under it the patch is painted again, as for a peeled corner.
 On the trial patches of #58 the Bay Area's hexagons on their flat measured 0.95 and 0.99 and those on a point 0.80 to 0.85; the
@@ -424,14 +427,18 @@ class PatchArtist:
             # An exact edition's painting is also judged by what its exact shape would take of it (a rim of card under
             # a painting counts in its cut's proportions, so a 1.62 crow measured 1.51), and by a cord left showing.
             fitted = fit_to(cut, self.spec.exact, SIZE) if self.spec.exact is not None else None
+            clear = None
             if fitted is not None:
                 off += max(max(fitted.lost) - CUT_TO_FIT, 0.0) + (1.0 if fitted.cord_inside else 0.0)
+                # The maintainer's test (#217): nothing of the bird under or touching the drawn border.
+                clear = self._bird_clear(fitted.image)
+                off += 0.0 if clear in (True, None) else 1.0
             rank = (True, off) if off > 0 else (False, card)
             if best is None or rank < best[0]:
-                best = (rank, seed + attempt, raw, cut, attempt + 1, card, shape_fitted, fitted)
+                best = (rank, seed + attempt, raw, cut, attempt + 1, card, shape_fitted, fitted, clear)
             if card <= PEEL_LIMIT and off == 0:
                 break
-        _, seed, raw, cut, attempts, card, shape_fitted, fitted = best
+        _, seed, raw, cut, attempts, card, shape_fitted, fitted, clear = best
         result = {"common_name": common_name, "seed": seed, "dark": dark, "measure": None, "card_at_edge": round(card, 4), "attempts": attempts}
         if self.spec.outline:
             result["shape_fit"] = round(shape_fitted, 3)
@@ -441,6 +448,8 @@ class PatchArtist:
             # What was measured above is the painting's own cut; what is kept is the edition's exact patch made from it.
             cut = fitted.image
             result.update({"exact": self.spec.exact.tag, "fit": _fit_record(fitted)})
+            if clear is not None:
+                result["bird_clear"] = clear
         try:
             interior_image = interior(cut)
             bird = self.painter.mask(interior_image, None)
@@ -450,6 +459,19 @@ class PatchArtist:
             log.warning("  %s: not measured: %s", name, error)
         result["sha256"] = self._store(cut, raw)
         return result
+
+    def _bird_clear(self, patch: Image.Image) -> bool | None:
+        """Whether the bird in an exact patch keeps clear of its border: BiRefNet's bird inside the cord (`interior`,
+        which already stops a little inside the groove) reaches none of that picture's edges. None when no bird is found."""
+        try:
+            inside = interior(patch)
+            bird = self.painter.mask(inside, None)
+        except ValueError:
+            return None
+        if not bird.any():
+            return None
+        edge = BIRD_CLEARANCE
+        return not (bird[:edge].any() or bird[-edge:].any() or bird[:, :edge].any() or bird[:, -edge:].any())
 
     def _looked_at(self, species_id: str, entry: dict) -> dict | None:
         """An approved patch from an earlier version of the fit, kept pixel for pixel when it is still right: the same
@@ -549,6 +571,7 @@ class PatchArtist:
             ("WRONG ASPECT", "aspect" in entry and self.spec.aspect_miss(entry["aspect"]) > 0),
             ("CUT TO FIT", max((entry.get("fit") or {}).get("lost", [0])) > CUT_TO_FIT),
             ("CORD INSIDE", bool((entry.get("fit") or {}).get("cord_inside"))),
+            ("BIRD AT BORDER", entry.get("bird_clear") is False),
         ) if raised]
 
 
@@ -643,14 +666,17 @@ def _tall(bird_on_white: Image.Image) -> float:
 
 def cropped_in(bird_on_white: Image.Image, crop: tuple[float, float, float, float], margin: float = 0.06) -> Image.Image:
     """Part of an isolated bird, as fractions of the bird's own box (x0, y0, x1, y1), on white in a picture of the same
-    size, as large as fits with a margin: what `art.patch.crop` paints a patch from."""
+    size, as large as fits with a margin: what `art.patch.crop` paints a patch from. Fractions below 0 or above 1 reach
+    past the bird and give it white room round it, so it is painted smaller (#217: nothing may touch the border)."""
     image = bird_on_white.convert("RGB")
     ink = ~np.all(np.asarray(image).astype(int) > 235, axis=-1)
     rows, columns = np.flatnonzero(ink.any(1)), np.flatnonzero(ink.any(0))
     if not len(rows):
         raise ValueError("no bird on the white")
     left, top, width, height = columns[0], rows[0], columns[-1] + 1 - columns[0], rows[-1] + 1 - rows[0]
-    part = image.crop((round(left + crop[0] * width), round(top + crop[1] * height), round(left + crop[2] * width), round(top + crop[3] * height)))
+    box = (round(left + crop[0] * width), round(top + crop[1] * height), round(left + crop[2] * width), round(top + crop[3] * height))
+    part = Image.new("RGB", (box[2] - box[0], box[3] - box[1]), "white")
+    part.paste(image, (-box[0], -box[1]))  # past the picture's edge is white, as the bird's own ground is
     scale = min(image.width * (1 - 2 * margin) / part.width, image.height * (1 - 2 * margin) / part.height)
     part = part.resize((max(1, round(part.width * scale)), max(1, round(part.height * scale))), Image.Resampling.LANCZOS)
     canvas = Image.new("RGB", image.size, "white")
