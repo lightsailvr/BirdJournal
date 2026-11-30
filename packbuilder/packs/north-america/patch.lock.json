@@ -511,11 +511,12 @@
       "defaults": [
         "long birds on water"
       ],
-      "review": "pending",
+      "review": "rejected",
       "rejected_seeds": [
-        1361757664
+        1361757664,
+        640546122
       ],
-      "why": "maintainer rejected on Claude's note: kingfisher-like with a white chest and a red band"
+      "why": "Claude's round 3 check, before the maintainer saw it: repaint recommended: still a white chest; not snake-necked"
     },
     "anser-albifrons": {
       "common_name": "Greater White-fronted Goose",
@@ -1410,11 +1411,12 @@
       "prompts": 3,
       "setting": "perch",
       "markings": "Its feet grip a short, plain branch that runs under them from side to side, stitched in brown thread, so the bird clearly sits on it.",
-      "review": "pending",
+      "review": "rejected",
       "rejected_seeds": [
-        2562772933
+        2562772933,
+        4022861654
       ],
-      "why": "maintainer, round 1-2 review: \"needs a branch\""
+      "why": "Claude's round 3 check, before the maintainer saw it: on a branch now; the tail tip touches the right border"
     },
     "bonasa-umbellus": {
       "common_name": "Ruffed Grouse",
@@ -3161,11 +3163,12 @@
       "prompts": 3,
       "setting": "shore",
       "markings": "The head, neck and body are black; the back, wings and tail are slate grey; only the area under the tail is white; the bill is black.",
-      "review": "pending",
+      "review": "rejected",
       "rejected_seeds": [
-        47727931
+        47727931,
+        1977578926
       ],
-      "why": "maintainer rejected on Claude's note: contorted bird in flight"
+      "why": "Claude's round 3 check, before the maintainer saw it: the standing adult, right; the tail is cut at the right border (cut 10%)"
     },
     "chondestes-grammacus": {
       "common_name": "Lark Sparrow",
@@ -3718,11 +3721,12 @@
       "prompts": 3,
       "setting": "perch",
       "markings": "The body, wings and tail are black, in matte black thread with no white, grey or pale thread on them: no pale fringe, bar or feather edge on the folded wing. The bare wrinkled head and neck are dark grey; the legs pale grey.",
-      "review": "pending",
+      "review": "rejected",
       "rejected_seeds": [
-        2464587881
+        2464587881,
+        3856765183
       ],
-      "why": "maintainer rejected on Claude's note: crow-shaped with a long tail and white wing panels; the reference is a hunched vulture"
+      "why": "Claude's round 3 check, before the maintainer saw it: reads as a vulture now; the tail is cut at the right border (cut 12%)"
     },
     "corthylio-calendula": {
       "common_name": "Ruby-crowned Kinglet",
@@ -3771,12 +3775,13 @@
         864,
         1152
       ],
-      "review": "pending",
+      "review": "rejected",
       "rejected_seeds": [
         2854160883,
-        3709352294
+        3709352294,
+        1141991647
       ],
-      "why": "maintainer, round 1-2 review: \"need branch to sit on.\""
+      "why": "Claude's round 3 check, before the maintainer saw it: on a branch now; the tail touches the left border"
     },
     "corvus-brachyrhynchos": {
       "common_name": "American Crow",
@@ -4425,11 +4430,12 @@
       "defaults": [
         "herons, egrets and cranes, cropped in close"
       ],
-      "review": "pending",
+      "review": "rejected",
       "rejected_seeds": [
-        645308076
+        645308076,
+        1366404669
       ],
-      "why": "maintainer rejected on Claude's note: white belly and white throat; the adult is slate blue all over with a maroon head and neck"
+      "why": "Claude's round 3 check, before the maintainer saw it: repaint recommended: still a white belly and throat"
     },
     "egretta-thula": {
       "common_name": "Snowy Egret",
@@ -5373,11 +5379,12 @@
       "prompts": 3,
       "setting": "flight",
       "markings": "The body and both wings are plain dark blackish brown from base to tip, with no white, grey or pale feathers, spots or streaks. Only the head and the tail are pure white. The bill and feet are yellow and the eye is small and pale yellow. It soars with both wings spread wide and flat.",
-      "review": "pending",
+      "review": "rejected",
       "rejected_seeds": [
-        4101160848
+        4101160848,
+        2205519641
       ],
-      "why": "maintainer, round 1-2 review: \"bird body is not bald eagle like. try it in flight.\""
+      "why": "Claude's round 3 check, before the maintainer saw it: in flight and reads as an adult eagle; the left wingtip runs into the border (cut 15%)"
     },
     "himantopus-mexicanus": {
       "common_name": "Black-necked Stilt",
@@ -5572,12 +5579,13 @@
         864,
         1152
       ],
-      "review": "pending",
+      "review": "rejected",
       "rejected_seeds": [
         1937906046,
-        75835880
+        75835880,
+        2643228756
       ],
-      "why": "maintainer rejected on Claude's note: the bird fills the badge and its head and tail reach the border (cut 25%)"
+      "why": "Claude's round 3 check, before the maintainer saw it: smaller, but the tail tips reach the left border"
     },
     "icterus-bullockii": {
       "common_name": "Bullock's Oriole",
@@ -5806,11 +5814,12 @@
       "prompts": 3,
       "setting": "perch",
       "markings": "The hood, back, shoulders and wings are all one slate grey, with no brown or tan; only the belly is white; the small bill is pale pink.",
-      "review": "pending",
+      "review": "rejected",
       "rejected_seeds": [
-        2991076915
+        2991076915,
+        3310290600
       ],
-      "why": "maintainer, round 1-2 review: \"use a different reference picture.\""
+      "why": "Claude's round 3 check, before the maintainer saw it: slate grey and white, right; the tail tip reaches the lower-left border"
     },
     "lanius-borealis": {
       "common_name": "Northern Shrike",
@@ -6127,11 +6136,12 @@
       "prompts": 3,
       "setting": "rock",
       "markings": "The head, neck and underparts are pure white; the back and folded wings are slate black, not brown; the heavy bill is yellow with a red spot near the tip and the legs are pale pink. The back and wings are one solid blackish slate, with no white blotches; only the wingtips have small white spots; the head, neck, underparts and tail are white; the bill is yellow with a red spot; the legs are pale pink.",
-      "review": "pending",
+      "review": "rejected",
       "rejected_seeds": [
-        262407505
+        262407505,
+        2023962056
       ],
-      "why": "maintainer rejected on Claude's note: blotchy black and white wings; the back and wings are one solid blackish slate"
+      "why": "Claude's round 3 check, before the maintainer saw it: repaint recommended: still blotchy black and white wings"
     },
     "larus-smithsonianus": {
       "common_name": "American Herring Gull",
@@ -6789,11 +6799,12 @@
       "defaults": [
         "owls, cropped in close"
       ],
-      "review": "pending",
+      "review": "rejected",
       "rejected_seeds": [
-        2614141919
+        2614141919,
+        3973550923
       ],
-      "why": "maintainer rejected on Claude's note: a green, two-headed mess, not an owl"
+      "why": "Claude's round 3 check, before the maintainer saw it: repaint recommended: a songbird, not an owl; the new reference's isolated bird came out green"
     },
     "megascops-kennicottii": {
       "common_name": "Western Screech Owl",
@@ -7036,11 +7047,12 @@
       "defaults": [
         "long birds on water"
       ],
-      "review": "pending",
+      "review": "rejected",
       "rejected_seeds": [
-        387768111
+        387768111,
+        1612443580
       ],
-      "why": "maintainer rejected on Claude's note: white patterning on the body; the drake is black all over with white only on the forehead and nape"
+      "why": "Claude's round 3 check, before the maintainer saw it: repaint recommended: still white on the breast and flanks"
     },
     "meleagris-gallopavo": {
       "common_name": "Wild Turkey",
@@ -7217,11 +7229,12 @@
       },
       "prompts": 3,
       "setting": "perch",
-      "review": "pending",
+      "review": "rejected",
       "rejected_seeds": [
-        992456907
+        992456907,
+        1277198431
       ],
-      "why": "maintainer, round 1-2 review: \"need to find a reference without a bug in the mouth\""
+      "why": "Claude's round 3 check, before the maintainer saw it: no bug, but the tail tip reaches the lower-left border; the new silhouette (from 739812861) is a whole sparrow side-on, though its small bill barely shows"
     },
     "mergus-serrator": {
       "common_name": "Red-breasted Merganser",
@@ -7322,11 +7335,12 @@
         864,
         1152
       ],
-      "review": "pending",
+      "review": "rejected",
       "rejected_seeds": [
-        2654256803
+        2654256803,
+        3912470073
       ],
-      "why": "maintainer, round 1-2 review: \"need to make bird smaller to not cut off beak and tail\""
+      "why": "Claude's round 3 check, before the maintainer saw it: bill clear; the tail tip reaches the right border"
     },
     "mniotilta-varia": {
       "common_name": "Black-and-white Warbler",
@@ -7375,12 +7389,13 @@
         864,
         1152
       ],
-      "review": "pending",
+      "review": "rejected",
       "rejected_seeds": [
         4202858582,
-        2374351044
+        2374351044,
+        344779130
       ],
-      "why": "maintainer, round 1-2 review: \"beak is cut off on right\""
+      "why": "Claude's round 3 check, before the maintainer saw it: the tail tip touches the left border; the bill is clear"
     },
     "molothrus-ater": {
       "common_name": "Brown-headed Cowbird",
@@ -9630,12 +9645,13 @@
         864,
         1152
       ],
-      "review": "pending",
+      "review": "rejected",
       "rejected_seeds": [
         5593818,
-        2001889870
+        2001889870,
+        3998956536
       ],
-      "why": "maintainer rejected on Claude's note: the bill reaches the border (cut 27%)"
+      "why": "Claude's round 3 check, before the maintainer saw it: repaint recommended: still cut 21%, bill and tail at the border"
     },
     "riparia-riparia": {
       "common_name": "Sand Martin",
@@ -9768,11 +9784,12 @@
       "prompts": 3,
       "setting": "perch",
       "markings": "The head, neck, breast, back, wings and tail are all very dark sooty black thread; only the lower belly is white. The head, breast, back, wings and tail are solid black in black thread, with no white streaks or pale flecks; only the belly and under the tail are white.",
-      "review": "pending",
+      "review": "rejected",
       "rejected_seeds": [
-        3058535955
+        3058535955,
+        3242901126
       ],
-      "why": "maintainer rejected on Claude's note: white streaks on the wings and pale flecks on the black head; the bird is black with a white belly only"
+      "why": "Claude's round 3 check, before the maintainer saw it: repaint recommended: still white streaks on the wings and flecks on the crown"
     },
     "sayornis-phoebe": {
       "common_name": "Eastern Phoebe",
@@ -9994,11 +10011,12 @@
       "prompts": 3,
       "setting": "perch",
       "markings": "The crown, back, flanks and tail are bright rufous orange-brown; the throat is a fiery orange-red gorget; the breast below it is white; the long straight bill is black. The bird is tiny, with a long thin straight bill as long as its head, a small round body, very short legs tucked under it and pointed wings folded over the tail.",
-      "review": "pending",
+      "review": "rejected",
       "rejected_seeds": [
-        3073366985
+        3073366985,
+        3223907168
       ],
-      "why": "maintainer rejected on Claude's note: a songbird's body with a hummingbird's bill"
+      "why": "Claude's round 3 check, before the maintainer saw it: repaint recommended: still a songbird's body"
     },
     "setophaga-aestiva": {
       "common_name": "American Yellow Warbler",
@@ -10279,12 +10297,13 @@
         864,
         1152
       ],
-      "review": "pending",
+      "review": "rejected",
       "rejected_seeds": [
         608265844,
-        1397118693
+        1397118693,
+        3394176865
       ],
-      "why": "maintainer rejected on Claude's note: the bird reaches the borders (cut 26%)"
+      "why": "Claude's round 3 check, before the maintainer saw it: repaint recommended: still cut 22%, bill and tail at the border"
     },
     "setophaga-magnolia": {
       "common_name": "Magnolia Warbler",
@@ -10564,12 +10583,13 @@
         864,
         1152
       ],
-      "review": "pending",
+      "review": "rejected",
       "rejected_seeds": [
         4172661588,
-        2410869700
+        2410869700,
+        381395578
       ],
-      "why": "maintainer, round 1-2 review: \"shrink the bird so the beak and tail aren't cut off. need branch\""
+      "why": "Claude's round 3 check, before the maintainer saw it: on a branch now; the tail tip reaches the right border"
     },
     "setophaga-townsendi": {
       "common_name": "Townsend's Warbler",
@@ -11049,11 +11069,12 @@
       "defaults": [
         "long birds on water"
       ],
-      "review": "pending",
+      "review": "rejected",
       "rejected_seeds": [
-        793646534
+        793646534,
+        1481188692
       ],
-      "why": "maintainer rejected on Claude's note: the head came out black with a big white cheek, like a goose, not blue-grey with a white crescent; the reference's pose is awkward"
+      "why": "Claude's round 3 check, before the maintainer saw it: repaint recommended: still a black head with a white cheek, the same picture as before; the only drake photo has its head down"
     },
     "sphyrapicus-varius": {
       "common_name": "Yellow-bellied Sapsucker",
@@ -11143,11 +11164,12 @@
       "prompts": 3,
       "setting": "perch",
       "markings": "Its feet grip a short, plain branch that runs under them from side to side, stitched in brown thread, so the bird clearly sits on it.",
-      "review": "pending",
+      "review": "rejected",
       "rejected_seeds": [
-        2203350368
+        2203350368,
+        4099098103
       ],
-      "why": "maintainer, round 1-2 review: \"need branch like in reference photo\""
+      "why": "Claude's round 3 check, before the maintainer saw it: on a branch now; the tail is cut at the left border (cut 11%)"
     },
     "spinus-psaltria": {
       "common_name": "Lesser Goldfinch",
@@ -12511,11 +12533,12 @@
       "defaults": [
         "owls, cropped in close"
       ],
-      "review": "pending",
+      "review": "rejected",
       "rejected_seeds": [
-        912261424
+        912261424,
+        1097281976
       ],
-      "why": "maintainer rejected on Claude's note: painted as a sparrow-like songbird, not an owl"
+      "why": "Claude's round 3 check, before the maintainer saw it: repaint recommended: still a songbird with a pale face, not an owl"
     },
     "vireo-flavifrons": {
       "common_name": "Yellow-throated Vireo",
