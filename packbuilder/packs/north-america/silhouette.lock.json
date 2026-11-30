@@ -220,20 +220,20 @@
     "anhinga-anhinga": {
       "common_name": "Anhinga",
       "photos": [
-        707531758
+        709767941
       ],
       "isolate_seed": 49,
       "workflow": "silhouette@1",
-      "sha256": "6b0e1166810e42dd73605f0edc58d3a5310a7f35ddad07c2a0a37e397c9711a2",
-      "width": 169,
+      "sha256": "29de8640a54951141c74883d2d0f0a244930299df5b888ab92e05572bb3f26e9",
+      "width": 125,
       "height": 180,
-      "bytes": 1889,
+      "bytes": 1765,
       "measure": {
-        "bird_pixels": 730,
-        "holes_filled": 1,
+        "bird_pixels": 809,
+        "holes_filled": 2,
         "cut": []
       },
-      "review": "approved"
+      "review": "pending"
     },
     "anser-albifrons": {
       "common_name": "Greater White-fronted Goose",
@@ -1878,20 +1878,20 @@
     "egretta-caerulea": {
       "common_name": "Little Blue Heron",
       "photos": [
-        702339527
+        699169541
       ],
-      "isolate_seed": 49,
+      "isolate_seed": 50,
       "workflow": "silhouette@1",
-      "sha256": "07f23250d697faf659ef200ff3d36c964ee844f791fdd2a2bfa343d331c14efc",
-      "width": 93,
+      "sha256": "8379984078263cd4b10bcb1164dc3b0b8b640c97a26ff474444555e2ad530c22",
+      "width": 114,
       "height": 180,
-      "bytes": 1692,
+      "bytes": 1734,
       "measure": {
-        "bird_pixels": 920,
-        "holes_filled": 0,
+        "bird_pixels": 933,
+        "holes_filled": 1,
         "cut": []
       },
-      "review": "approved"
+      "review": "pending"
     },
     "egretta-thula": {
       "common_name": "Snowy Egret",
@@ -2580,20 +2580,20 @@
     "larus-marinus": {
       "common_name": "Great Black-backed Gull",
       "photos": [
-        694494491
+        700736377
       ],
       "isolate_seed": 49,
       "workflow": "silhouette@1",
-      "sha256": "9f0539ca7e8ba1e3d2b58a0c67d645cb4266631635df9fd370c0e5d33955b3ba",
+      "sha256": "77f3b026f4becbc3e28913e4ce47152dbc8c12b559c97246e7cf8424c95b06ba",
       "width": 180,
-      "height": 137,
-      "bytes": 1710,
+      "height": 172,
+      "bytes": 2325,
       "measure": {
-        "bird_pixels": 346,
+        "bird_pixels": 657,
         "holes_filled": 0,
         "cut": []
       },
-      "review": "approved"
+      "review": "pending"
     },
     "larus-smithsonianus": {
       "common_name": "American Herring Gull",
@@ -2868,16 +2868,16 @@
     "megascops-asio": {
       "common_name": "Eastern Screech Owl",
       "photos": [
-        678589116
+        670211110
       ],
       "isolate_seed": 49,
       "workflow": "silhouette@1",
-      "sha256": "875cf7653397bcf89f5f5588e1ff897cbd2aeb6d8caa44eb89a8c37630f9e40b",
-      "width": 82,
+      "sha256": "0d71c70fd1fb0fa4b7f784e883e856a23afb57b1170f57702f45291555727da5",
+      "width": 98,
       "height": 180,
-      "bytes": 1349,
+      "bytes": 1599,
       "measure": {
-        "bird_pixels": 975,
+        "bird_pixels": 1011,
         "holes_filled": 0,
         "cut": []
       },
@@ -2976,20 +2976,20 @@
     "melanitta-perspicillata": {
       "common_name": "Surf Scoter",
       "photos": [
-        694250874
+        709325905
       ],
       "isolate_seed": 49,
       "workflow": "silhouette@1",
-      "sha256": "4c5b6bac3127129a26cb8eb54931c8a6335321bc7123eef8261d90d2867fda7c",
+      "sha256": "a41fc82b1fd3dc4c433b59de720e1c24263a3994f79014f3c6ecd721b3fa8cda",
       "width": 180,
-      "height": 131,
-      "bytes": 1490,
+      "height": 87,
+      "bytes": 1262,
       "measure": {
-        "bird_pixels": 596,
-        "holes_filled": 0,
+        "bird_pixels": 818,
+        "holes_filled": 49,
         "cut": []
       },
-      "review": "approved"
+      "review": "pending"
     },
     "meleagris-gallopavo": {
       "common_name": "Wild Turkey",
@@ -3536,16 +3536,16 @@
     "phalaropus-lobatus": {
       "common_name": "Red-necked Phalarope",
       "photos": [
-        671997944
+        671997961
       ],
       "isolate_seed": 49,
       "workflow": "silhouette@1",
-      "sha256": "604e2cffb3e5f763876a2fca22be38c765dc15b044d241879cf64d0957df037b",
+      "sha256": "fc1063170580630222185cde51453e1d6e7c419688ba4295bacda560f52a68a7",
       "width": 180,
-      "height": 133,
-      "bytes": 1978,
+      "height": 81,
+      "bytes": 1228,
       "measure": {
-        "bird_pixels": 656,
+        "bird_pixels": 688,
         "holes_filled": 0,
         "cut": []
       },
@@ -4148,20 +4148,20 @@
     "sayornis-nigricans": {
       "common_name": "Black Phoebe",
       "photos": [
-        709466331
+        709618150
       ],
       "isolate_seed": 49,
       "workflow": "silhouette@1",
-      "sha256": "2b869e979fc7242d88423e7044a44936519ddce26094ceda536808ac3ea4c063",
+      "sha256": "8cb795092e95bcbdddcba66568a830c99fb310baa0f845bcccf17115b7854cc8",
       "width": 180,
-      "height": 144,
-      "bytes": 2060,
+      "height": 115,
+      "bytes": 1732,
       "measure": {
-        "bird_pixels": 795,
-        "holes_filled": 816,
+        "bird_pixels": 712,
+        "holes_filled": 0,
         "cut": []
       },
-      "review": "approved"
+      "review": "pending"
     },
     "sayornis-phoebe": {
       "common_name": "Eastern Phoebe",
@@ -4238,20 +4238,20 @@
     "selasphorus-rufus": {
       "common_name": "Rufous Hummingbird",
       "photos": [
-        706475975
+        702007677
       ],
       "isolate_seed": 49,
       "workflow": "silhouette@1",
-      "sha256": "af6d0d27356cd86bab719c30443300c1344c746f8395b76dfb5b3d7677f1da56",
-      "width": 168,
+      "sha256": "4b95db748358dd584e4639da8af6a88df320f98253605e8a6eaaca405201a7a2",
+      "width": 160,
       "height": 180,
-      "bytes": 1776,
+      "bytes": 1805,
       "measure": {
-        "bird_pixels": 740,
+        "bird_pixels": 793,
         "holes_filled": 0,
         "cut": []
       },
-      "review": "approved"
+      "review": "pending"
     },
     "setophaga-aestiva": {
       "common_name": "American Yellow Warbler",
@@ -4634,20 +4634,20 @@
     "spatula-discors": {
       "common_name": "Blue-winged Teal",
       "photos": [
-        763965106
+        764027628
       ],
       "isolate_seed": 49,
       "workflow": "silhouette@1",
-      "sha256": "2649d6efedbf9cc092d2c24b88b9f0f94f9f4db9cdf58aa0e61193f58092ef44",
+      "sha256": "4ee32ca7171a5d8c1a7a9fdcc1d62205c27925c487dd55d1de5927ea517b12af",
       "width": 180,
-      "height": 113,
-      "bytes": 1645,
+      "height": 102,
+      "bytes": 1509,
       "measure": {
-        "bird_pixels": 654,
-        "holes_filled": 0,
+        "bird_pixels": 512,
+        "holes_filled": 2,
         "cut": []
       },
-      "review": "approved"
+      "review": "pending"
     },
     "sphyrapicus-varius": {
       "common_name": "Yellow-bellied Sapsucker",
@@ -5210,20 +5210,20 @@
     "tyto-furcata": {
       "common_name": "American Barn Owl",
       "photos": [
-        707047725
+        656145757
       ],
       "isolate_seed": 49,
       "workflow": "silhouette@1",
-      "sha256": "393bcb93d85eb37d9f42eb9a96cee40c4bdcb18bd271c4b9305329f543c5269a",
-      "width": 101,
+      "sha256": "1b406d69ce48e8aa42e13da0aee19a265c9382b975e718b44e5f02291f19c8fb",
+      "width": 85,
       "height": 180,
-      "bytes": 1642,
+      "bytes": 1501,
       "measure": {
-        "bird_pixels": 829,
-        "holes_filled": 0,
+        "bird_pixels": 745,
+        "holes_filled": 1,
         "cut": []
       },
-      "review": "approved"
+      "review": "pending"
     },
     "vireo-flavifrons": {
       "common_name": "Yellow-throated Vireo",
