@@ -323,7 +323,7 @@ def test_the_committed_lock_covers_its_pack_and_follows_its_pins(pack_dir):
     lock = SilhouetteLock.load(pack_dir / "silhouette.lock.json").species
     overrides = json.loads((pack_dir / "overrides.json").read_text())
     if pack_dir.name in BEING_BUILT:
-        assert set(lock) < {entry.id for entry in species}, "it holds the birds built so far, and nothing the pack doesn't list"
+        assert set(lock) <= {entry.id for entry in species}, "it holds the birds built so far (all of them once every one is), and nothing the pack doesn't list"
     else:
         assert {entry.id for entry in species} == set(lock)
     for entry in species:
