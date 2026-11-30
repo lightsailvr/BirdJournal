@@ -107,6 +107,10 @@ class PatchPin:
     defaults: bool = True
     """False for a bird its edition's defaults (`PatchSpec.defaults`) should leave alone (`art.patch.defaults: false`)."""
 
+    margin: float = 0.0
+    """How much smaller the kept patch's picture is drawn inside its badge, the band round it painted on
+    (`art.patch.margin`, `patch_margin`): a bird the model paints from border to border (#217)."""
+
     attempts: int = 0
     """Seeds this bird may take before the closest painting is kept (`art.patch.attempts`), in place of `PEEL_ATTEMPTS`
     when more: a bird whose paintings keep touching the border (#217)."""
@@ -117,7 +121,7 @@ class PatchPin:
         box, crop, canvas = patch.get("box"), patch.get("crop"), patch.get("canvas")
         return cls(art.get("setting") or DEFAULT_SETTING, patch.get("reference"), patch.get("markings"), tuple(box) if box else None, patch.get("dark_clause", True),
                    tuple(float(part) for part in crop) if crop else None, tuple(int(side) for side in canvas) if canvas else None, patch.get("defaults", True),
-                   int(patch.get("attempts", 0)))
+                   float(patch.get("margin", 0.0)), int(patch.get("attempts", 0)))
 
 
 @dataclass(frozen=True)
@@ -453,6 +457,13 @@ class PatchArtist:
             # What was measured above is the painting's own cut; what is kept is the edition's exact patch made from it.
             cut = fitted.image
             result.update({"exact": self.spec.exact.tag, "fit": _fit_record(fitted)})
+            if pin.margin:
+                from packbuilder.patch_margin import outpaint, prompt_for
+
+                cut = outpaint(cut, self.spec.exact, self.spec.exact.strip(), pin.margin, self.client, Workflow.load("patch-outpaint"),
+                               prompt_for(self.spec.twill, self.spec.motif), seed)
+                result["margin"] = pin.margin
+                clear = self._bird_clear(cut)
             if clear is not None:
                 result["bird_clear"] = clear
         try:
