@@ -1600,7 +1600,7 @@
     "coragyps-atratus": {
       "common_name": "Black Vulture",
       "photos": [
-        705534534
+        708151303
       ],
       "isolate": "bird-isolate@1",
       "first_isolate_seed": 49,
@@ -1608,11 +1608,11 @@
       "faithful": true,
       "fidelity": {
         "isolated": {
-          "iou": 0.977,
-          "dE_mean": 1.6,
-          "dE_p95": 4.0,
-          "dL": -0.0,
-          "dC": -0.0,
+          "iou": 0.985,
+          "dE_mean": 0.9,
+          "dE_p95": 2.5,
+          "dL": 0.2,
+          "dC": 0.1,
           "faithful": true
         }
       },
@@ -2104,7 +2104,7 @@
     "falco-mexicanus": {
       "common_name": "Prairie Falcon",
       "photos": [
-        711265742
+        542081847
       ],
       "isolate": "bird-isolate@1",
       "first_isolate_seed": 49,
@@ -2112,11 +2112,11 @@
       "faithful": true,
       "fidelity": {
         "isolated": {
-          "iou": 0.984,
-          "dE_mean": 3.0,
-          "dE_p95": 7.5,
-          "dL": -0.1,
-          "dC": 0.0,
+          "iou": 0.961,
+          "dE_mean": 3.2,
+          "dE_p95": 7.4,
+          "dL": -0.5,
+          "dC": -0.0,
           "faithful": true
         }
       },
@@ -2314,7 +2314,7 @@
     "haliaeetus-leucocephalus": {
       "common_name": "Bald Eagle",
       "photos": [
-        714156933
+        715406168
       ],
       "isolate": "bird-isolate@1",
       "first_isolate_seed": 49,
@@ -2322,11 +2322,11 @@
       "faithful": true,
       "fidelity": {
         "isolated": {
-          "iou": 0.993,
-          "dE_mean": 2.8,
-          "dE_p95": 7.0,
+          "iou": 0.973,
+          "dE_mean": 2.6,
+          "dE_p95": 7.3,
           "dL": -0.3,
-          "dC": -0.1,
+          "dC": -0.0,
           "faithful": true
         }
       },
@@ -2482,7 +2482,7 @@
     "ixoreus-naevius": {
       "common_name": "Varied Thrush",
       "photos": [
-        709190247
+        676793348
       ],
       "isolate": "bird-isolate@1",
       "first_isolate_seed": 49,
@@ -2490,11 +2490,11 @@
       "faithful": true,
       "fidelity": {
         "isolated": {
-          "iou": 0.96,
-          "dE_mean": 2.2,
-          "dE_p95": 5.9,
-          "dL": -0.3,
-          "dC": 0.1,
+          "iou": 0.967,
+          "dE_mean": 2.5,
+          "dE_p95": 5.8,
+          "dL": -0.0,
+          "dC": -0.2,
           "faithful": true
         }
       },
@@ -2503,7 +2503,7 @@
     "junco-hyemalis": {
       "common_name": "Dark-eyed Junco",
       "photos": [
-        720505898
+        748134786
       ],
       "isolate": "bird-isolate@1",
       "first_isolate_seed": 49,
@@ -2511,11 +2511,11 @@
       "faithful": true,
       "fidelity": {
         "isolated": {
-          "iou": 0.755,
-          "dE_mean": 3.4,
-          "dE_p95": 8.4,
-          "dL": 2.5,
-          "dC": 1.0,
+          "iou": 0.948,
+          "dE_mean": 4.0,
+          "dE_p95": 9.2,
+          "dL": -0.1,
+          "dC": -0.2,
           "faithful": true
         }
       },
@@ -2944,7 +2944,7 @@
     "megascops-asio": {
       "common_name": "Eastern Screech Owl",
       "photos": [
-        678590688
+        678589116
       ],
       "isolate": "bird-isolate@1",
       "first_isolate_seed": 49,
@@ -2952,11 +2952,11 @@
       "faithful": true,
       "fidelity": {
         "isolated": {
-          "iou": 0.94,
-          "dE_mean": 5.5,
-          "dE_p95": 13.1,
-          "dL": 0.1,
-          "dC": 0.2,
+          "iou": 0.862,
+          "dE_mean": 3.2,
+          "dE_p95": 7.4,
+          "dL": -0.1,
+          "dC": -0.8,
           "faithful": true
         }
       },
@@ -3133,7 +3133,7 @@
     "melospiza-melodia": {
       "common_name": "Song Sparrow",
       "photos": [
-        754198889
+        739812861
       ],
       "isolate": "bird-isolate@1",
       "first_isolate_seed": 49,
@@ -3141,11 +3141,11 @@
       "faithful": true,
       "fidelity": {
         "isolated": {
-          "iou": 0.954,
+          "iou": 0.982,
           "dE_mean": 3.0,
-          "dE_p95": 7.0,
-          "dL": -0.2,
-          "dC": -0.1,
+          "dE_p95": 7.9,
+          "dL": 0.1,
+          "dC": -0.0,
           "faithful": true
         }
       },
