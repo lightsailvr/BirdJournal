@@ -2364,20 +2364,20 @@
     "icteria-virens": {
       "common_name": "Yellow-breasted Chat",
       "photos": [
-        697851392
+        761045589
       ],
       "isolate_seed": 49,
       "workflow": "silhouette@1",
-      "sha256": "1526d45ad663721ceb1b352bed07aabb684a0fe2f4bbbe2862eb9d3aa8bbc25d",
+      "sha256": "5faaf04c83a3fc3de1a9fa6e2ff904a566c1a8a16972dffd70a17eba840b18c6",
       "width": 180,
-      "height": 83,
-      "bytes": 1242,
+      "height": 150,
+      "bytes": 2043,
       "measure": {
-        "bird_pixels": 704,
-        "holes_filled": 0,
+        "bird_pixels": 794,
+        "holes_filled": 3,
         "cut": []
       },
-      "review": "approved"
+      "review": "pending"
     },
     "icterus-bullockii": {
       "common_name": "Bullock's Oriole",
@@ -2976,18 +2976,20 @@
     "melanitta-perspicillata": {
       "common_name": "Surf Scoter",
       "photos": [
-        709325905
+        660166054
       ],
       "isolate_seed": 49,
       "workflow": "silhouette@1",
-      "sha256": "a41fc82b1fd3dc4c433b59de720e1c24263a3994f79014f3c6ecd721b3fa8cda",
-      "width": 180,
-      "height": 87,
-      "bytes": 1262,
+      "sha256": "9d7e84a5a631867ec2b70418612a1e528948c87d90912ee2736e1d06c507c133",
+      "width": 135,
+      "height": 180,
+      "bytes": 1571,
       "measure": {
-        "bird_pixels": 818,
-        "holes_filled": 49,
-        "cut": []
+        "bird_pixels": 1096,
+        "holes_filled": 0,
+        "cut": [
+          "right"
+        ]
       },
       "review": "pending"
     },

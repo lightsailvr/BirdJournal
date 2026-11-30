@@ -63,29 +63,30 @@
     },
     "accipiter-striatus": {
       "common_name": "Sharp-shinned Hawk",
-      "seed": 983144539,
+      "seed": 2744175073,
       "dark": true,
       "measure": {
-        "iou": 0.567,
-        "dE_mean": 28.6,
-        "dE_p95": 64.8,
-        "dL": -0.3,
-        "dC": 7.5,
+        "iou": 0.588,
+        "dE_mean": 23.6,
+        "dE_p95": 49.9,
+        "dL": 4.4,
+        "dC": 4.7,
         "faithful": false
       },
-      "card_at_edge": 0.0,
+      "card_at_edge": 0.01,
       "attempts": 1,
-      "shape_fit": 0.964,
-      "aspect": 1.352,
+      "shape_fit": 0.971,
+      "aspect": 1.469,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.078,
+        "scale": 1.115,
         "lost": [
-          0.029,
-          0.049
+          0.056,
+          0.0
         ]
       },
-      "sha256": "da5af2cc0949ef2804a967335848d17ec2ce338daadbc5014268ee9c782f5cad",
+      "bird_clear": false,
+      "sha256": "4061035857ed9174ad03ba190040f7adf9b37a8e81e586c809b187d4bf6fc40d",
       "photos": [
         709167474
       ],
@@ -103,12 +104,19 @@
       },
       "prompts": 3,
       "setting": "perch",
-      "markings": "The breast is white with dense rufous-orange bars; the back and wings are blue-grey; the eye is deep orange-red; the legs and feet are yellow. The bill is short, dark and sharply hooked, with a yellow cere at its base; the eye is red; the tail is long, narrow and square-tipped, barred grey and black.",
+      "markings": "The breast is white with dense rufous-orange bars; the back and wings are blue-grey; the eye is deep orange-red; the legs and feet are yellow. The bill is short, dark and sharply hooked, with a yellow cere at its base; the eye is red; the tail is long, narrow and square-tipped, barred grey and black. It perches upright and faces forward, as in the reference. The bird is stitched in its own thread colours only, with no dark outline or black edge drawn round it or round its feathers; its colours meet the twill directly, as on the edition's other patches. The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border.",
+      "crop": [
+        -0.3,
+        -0.15,
+        1.3,
+        1.15
+      ],
       "review": "pending",
       "rejected_seeds": [
-        1302243534
+        1302243534,
+        983144539
       ],
-      "why": "maintainer rejected on Claude's note: painted as a songbird (straight yellow bill, no hooked raptor bill, robin-like body); the reference is from behind"
+      "why": "maintainer, round 3 review: \"dark outlines doesn't match teh style of other patches. make this match the reference better, even if the bird is smaller\""
     },
     "actitis-macularius": {
       "common_name": "Spotted Sandpiper",
@@ -6587,32 +6595,32 @@
     },
     "icteria-virens": {
       "common_name": "Yellow-breasted Chat",
-      "seed": 3934996676,
+      "seed": 1961876840,
       "dark": false,
       "measure": {
-        "iou": 0.906,
-        "dE_mean": 13.2,
-        "dE_p95": 23.8,
-        "dL": -3.4,
-        "dC": 1.5,
+        "iou": 0.857,
+        "dE_mean": 12.3,
+        "dE_p95": 22.8,
+        "dL": 8.3,
+        "dC": 4.8,
         "faithful": false
       },
       "card_at_edge": 0.0,
-      "attempts": 1,
-      "shape_fit": 0.971,
-      "aspect": 1.071,
+      "attempts": 2,
+      "shape_fit": 0.984,
+      "aspect": 1.484,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.099,
+        "scale": 1.166,
         "lost": [
-          0.0,
-          0.267
+          0.099,
+          0.0
         ]
       },
-      "bird_clear": true,
-      "sha256": "0ac20fc17de9a9270baeb32cc717f2108a0b1e5aa345c46ccf515bcd40bbccdb",
+      "bird_clear": false,
+      "sha256": "33aead9871175f08dec6660c89aa0e13c86fb94f3d91b4554f940e6cbad2fa9a",
       "photos": [
-        697851392
+        761045589
       ],
       "isolate_seed": 49,
       "workflow": "patch-art@1",
@@ -6628,24 +6636,21 @@
       },
       "prompts": 3,
       "setting": "perch",
-      "markings": "The bird is small in the badge: from the tip of its bill to the tip of its tail it spans no more than 40% of the badge's width, with clear plain twill between the tip of its tail and the border and between the tip of its bill and the border. For this bird the badge is much taller than usual, five units wide to four units tall, almost square, with wide plain twill above and below the bird; the badge is not stretched along the bird.",
+      "markings": "Its feet grip the twig plainly, both feet showing. The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border.",
       "crop": [
-        -0.4,
-        -0.3,
-        1.4,
-        1.3
-      ],
-      "canvas": [
-        864,
-        1152
+        -0.25,
+        -0.15,
+        1.25,
+        1.15
       ],
       "review": "pending",
       "rejected_seeds": [
         1937906046,
         75835880,
-        2643228756
+        2643228756,
+        3934996676
       ],
-      "why": "Claude's round 3 check, before the maintainer saw it: smaller, but the tail tips reach the left border"
+      "why": "maintainer, round 3 review: \"can we use a different reference. the patch is rejected because the feet are probably not accurate.\""
     },
     "icterus-bullockii": {
       "common_name": "Bullock's Oriole",
@@ -8255,32 +8260,32 @@
     },
     "melanitta-perspicillata": {
       "common_name": "Surf Scoter",
-      "seed": 4178755074,
+      "seed": 2383777431,
       "dark": false,
       "measure": {
-        "iou": 0.953,
-        "dE_mean": 13.6,
-        "dE_p95": 22.3,
-        "dL": -12.1,
-        "dC": -2.7,
-        "faithful": false
+        "iou": 0.787,
+        "dE_mean": 4.7,
+        "dE_p95": 12.3,
+        "dL": 3.2,
+        "dC": 0.1,
+        "faithful": true
       },
       "card_at_edge": 0.0,
-      "attempts": 2,
-      "shape_fit": 0.986,
-      "aspect": 1.076,
+      "attempts": 1,
+      "shape_fit": 0.979,
+      "aspect": 1.379,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.043,
+        "scale": 1.054,
         "lost": [
-          0.0,
-          0.242
+          0.015,
+          0.019
         ]
       },
-      "bird_clear": true,
-      "sha256": "e8351f21012df83e5b140f66126290d7e29b6a893d279c175a1100afd30942d9",
+      "bird_clear": false,
+      "sha256": "c19e115e3eaa728646f94c07bb1c8dd89c96ab7f9d49505029c62ce02fb7e68a",
       "photos": [
-        709325905
+        660166054
       ],
       "isolate_seed": 49,
       "workflow": "patch-art@1",
@@ -8295,24 +8300,22 @@
         ]
       },
       "prompts": 3,
-      "setting": "water",
-      "markings": "The drake is black all over, head, neck, breast, flanks, back and wings, in matte black thread with no white on the body; only a white patch on the forehead and a white patch on the nape; the large swollen bill is orange, white and black; the eye is white. The bird is small in the badge: from the tip of its bill to the tip of its tail it spans no more than 40% of the badge's width, with clear plain twill between the tip of its tail and the border and between the tip of its bill and the border. For this bird the badge is much taller than usual, five units wide to four units tall, almost square, with wide plain twill above and below the bird; the badge is not stretched along the bird.",
-      "crop": [
-        -0.4,
-        -0.3,
-        1.4,
-        1.3
-      ],
+      "setting": "rock",
+      "markings": "The drake is black all over, head, neck, breast, flanks, back and wings, in matte black thread with no white on the body; only a white patch on the forehead and a white patch on the nape; the large swollen bill is orange, white and black; the eye is white. The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border. The bird is small in the badge and sits in its middle, with plain twill to the left of its bill and to the right of its tail, each as wide as its head. For this bird the badge is taller than usual, four units wide to three units tall, and is not stretched along the bird.",
       "canvas": [
-        864,
-        1152
+        960,
+        864
+      ],
+      "defaults": [
+        "long birds on water"
       ],
       "review": "pending",
       "rejected_seeds": [
         387768111,
-        1612443580
+        1612443580,
+        4178755074
       ],
-      "why": "Claude's round 3 check, before the maintainer saw it: repaint recommended: still white on the breast and flanks"
+      "why": "maintainer, round 3 review: \"find a different reference photo\""
     },
     "meleagris-gallopavo": {
       "common_name": "Wild Turkey",

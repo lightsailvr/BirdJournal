@@ -2398,20 +2398,20 @@
     "icteria-virens": {
       "common_name": "Yellow-breasted Chat",
       "photos": [
-        697851392
+        761045589
       ],
       "isolate": "bird-isolate@1",
       "first_isolate_seed": 49,
       "isolate_seed": 49,
-      "faithful": true,
+      "faithful": false,
       "fidelity": {
         "isolated": {
-          "iou": 0.959,
-          "dE_mean": 4.0,
-          "dE_p95": 9.3,
-          "dL": -0.2,
-          "dC": -0.3,
-          "faithful": true
+          "iou": 0.511,
+          "dE_mean": 15.1,
+          "dE_p95": 35.0,
+          "dL": 2.7,
+          "dC": -0.6,
+          "faithful": false
         }
       },
       "review": "reference"
@@ -3049,7 +3049,7 @@
     "melanitta-perspicillata": {
       "common_name": "Surf Scoter",
       "photos": [
-        709325905
+        660166054
       ],
       "isolate": "bird-isolate@1",
       "first_isolate_seed": 49,
@@ -3057,11 +3057,11 @@
       "faithful": true,
       "fidelity": {
         "isolated": {
-          "iou": 0.926,
-          "dE_mean": 4.6,
-          "dE_p95": 12.4,
-          "dL": -0.3,
-          "dC": 0.2,
+          "iou": 0.985,
+          "dE_mean": 1.7,
+          "dE_p95": 5.4,
+          "dL": -0.4,
+          "dC": -0.0,
           "faithful": true
         }
       },
