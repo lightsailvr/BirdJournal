@@ -193,20 +193,20 @@
     "anhinga-anhinga": {
       "common_name": "Anhinga",
       "photos": [
-        707531758
+        709767941
       ],
       "isolate": "bird-isolate@1",
       "first_isolate_seed": 49,
       "isolate_seed": 49,
-      "faithful": false,
+      "faithful": true,
       "fidelity": {
         "isolated": {
-          "iou": 0.682,
-          "dE_mean": 10.1,
-          "dE_p95": 27.2,
-          "dL": 5.2,
+          "iou": 0.971,
+          "dE_mean": 2.3,
+          "dE_p95": 5.9,
+          "dL": -0.0,
           "dC": 0.0,
-          "faithful": false
+          "faithful": true
         }
       },
       "review": "reference"
@@ -1894,20 +1894,20 @@
     "egretta-caerulea": {
       "common_name": "Little Blue Heron",
       "photos": [
-        702339527
+        699169541
       ],
       "isolate": "bird-isolate@1",
       "first_isolate_seed": 49,
-      "isolate_seed": 49,
-      "faithful": true,
+      "isolate_seed": 50,
+      "faithful": false,
       "fidelity": {
         "isolated": {
-          "iou": 0.976,
-          "dE_mean": 1.7,
-          "dE_p95": 6.4,
-          "dL": 0.4,
-          "dC": 0.1,
-          "faithful": true
+          "iou": 0.751,
+          "dE_mean": 12.0,
+          "dE_p95": 25.5,
+          "dL": -1.1,
+          "dC": -0.3,
+          "faithful": false
         }
       },
       "review": "reference"
@@ -2650,7 +2650,7 @@
     "larus-marinus": {
       "common_name": "Great Black-backed Gull",
       "photos": [
-        694494491
+        700736377
       ],
       "isolate": "bird-isolate@1",
       "first_isolate_seed": 49,
@@ -2658,10 +2658,10 @@
       "faithful": true,
       "fidelity": {
         "isolated": {
-          "iou": 0.9,
-          "dE_mean": 3.3,
-          "dE_p95": 6.6,
-          "dL": -0.5,
+          "iou": 0.947,
+          "dE_mean": 2.9,
+          "dE_p95": 7.9,
+          "dL": -0.4,
           "dC": -0.1,
           "faithful": true
         }
@@ -2944,7 +2944,7 @@
     "megascops-asio": {
       "common_name": "Eastern Screech Owl",
       "photos": [
-        678589116
+        670211110
       ],
       "isolate": "bird-isolate@1",
       "first_isolate_seed": 49,
@@ -2952,11 +2952,11 @@
       "faithful": true,
       "fidelity": {
         "isolated": {
-          "iou": 0.862,
-          "dE_mean": 3.2,
-          "dE_p95": 7.4,
-          "dL": -0.1,
-          "dC": -0.8,
+          "iou": 0.881,
+          "dE_mean": 2.8,
+          "dE_p95": 6.8,
+          "dL": 1.0,
+          "dC": 0.0,
           "faithful": true
         }
       },
@@ -3049,7 +3049,7 @@
     "melanitta-perspicillata": {
       "common_name": "Surf Scoter",
       "photos": [
-        694250874
+        709325905
       ],
       "isolate": "bird-isolate@1",
       "first_isolate_seed": 49,
@@ -3057,11 +3057,11 @@
       "faithful": true,
       "fidelity": {
         "isolated": {
-          "iou": 0.952,
-          "dE_mean": 3.0,
-          "dE_p95": 9.7,
-          "dL": -0.1,
-          "dC": 0.3,
+          "iou": 0.926,
+          "dE_mean": 4.6,
+          "dE_p95": 12.4,
+          "dL": -0.3,
+          "dC": 0.2,
           "faithful": true
         }
       },
@@ -4246,7 +4246,7 @@
     "sayornis-nigricans": {
       "common_name": "Black Phoebe",
       "photos": [
-        709466331
+        709618150
       ],
       "isolate": "bird-isolate@1",
       "first_isolate_seed": 49,
@@ -4254,11 +4254,11 @@
       "faithful": true,
       "fidelity": {
         "isolated": {
-          "iou": 0.884,
-          "dE_mean": 4.0,
-          "dE_p95": 9.5,
+          "iou": 0.917,
+          "dE_mean": 4.5,
+          "dE_p95": 10.9,
           "dL": -0.6,
-          "dC": 0.2,
+          "dC": 0.1,
           "faithful": true
         }
       },
@@ -4351,7 +4351,7 @@
     "selasphorus-rufus": {
       "common_name": "Rufous Hummingbird",
       "photos": [
-        706475975
+        702007677
       ],
       "isolate": "bird-isolate@1",
       "first_isolate_seed": 49,
@@ -4359,11 +4359,11 @@
       "faithful": true,
       "fidelity": {
         "isolated": {
-          "iou": 0.896,
-          "dE_mean": 8.7,
-          "dE_p95": 17.5,
-          "dL": 0.8,
-          "dC": 4.1,
+          "iou": 0.929,
+          "dE_mean": 4.6,
+          "dE_p95": 9.5,
+          "dL": -1.4,
+          "dC": -0.5,
           "faithful": true
         }
       },
@@ -4813,7 +4813,7 @@
     "spatula-discors": {
       "common_name": "Blue-winged Teal",
       "photos": [
-        763965106
+        764027628
       ],
       "isolate": "bird-isolate@1",
       "first_isolate_seed": 49,
@@ -4821,11 +4821,11 @@
       "faithful": true,
       "fidelity": {
         "isolated": {
-          "iou": 0.934,
-          "dE_mean": 3.9,
-          "dE_p95": 10.2,
-          "dL": -0.2,
-          "dC": 0.2,
+          "iou": 0.907,
+          "dE_mean": 4.6,
+          "dE_p95": 10.1,
+          "dL": -0.1,
+          "dC": -0.5,
           "faithful": true
         }
       },
@@ -5485,7 +5485,7 @@
     "tyto-furcata": {
       "common_name": "American Barn Owl",
       "photos": [
-        707047725
+        656145757
       ],
       "isolate": "bird-isolate@1",
       "first_isolate_seed": 49,
@@ -5493,11 +5493,11 @@
       "faithful": true,
       "fidelity": {
         "isolated": {
-          "iou": 0.96,
-          "dE_mean": 3.0,
-          "dE_p95": 6.7,
-          "dL": -0.4,
-          "dC": -0.0,
+          "iou": 0.955,
+          "dE_mean": 2.5,
+          "dE_p95": 5.6,
+          "dL": -0.1,
+          "dC": 0.0,
           "faithful": true
         }
       },
@@ -6178,7 +6178,7 @@
     "phalaropus-lobatus": {
       "common_name": "Red-necked Phalarope",
       "photos": [
-        671997944
+        671997961
       ],
       "isolate": "bird-isolate@1",
       "first_isolate_seed": 49,
@@ -6186,11 +6186,11 @@
       "faithful": true,
       "fidelity": {
         "isolated": {
-          "iou": 0.935,
-          "dE_mean": 2.0,
-          "dE_p95": 5.6,
+          "iou": 0.96,
+          "dE_mean": 3.0,
+          "dE_p95": 7.5,
           "dL": 0.3,
-          "dC": -0.0,
+          "dC": -0.1,
           "faithful": true
         }
       },
