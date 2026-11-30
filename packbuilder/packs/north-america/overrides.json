@@ -304,7 +304,10 @@
   "_why": "photo review (#216), excluded: a gosling; photo review (#216), excluded: a part-grown gosling lying down",
   "art": {
    "setting": "ground",
-   "reference": 764054436
+   "reference": 764054436,
+   "patch": {
+    "markings": "The head and the long neck are solid black, with a broad white chinstrap from cheek to cheek under the chin; the black neck ends sharply against a pale grey-brown breast; the back and wings are brown with pale feather edges; the rear is white; the bill and legs are black."
+   }
   }
  },
  "Haliaeetus leucocephalus": {
@@ -314,7 +317,7 @@
   "_why": "photo review (#216), excluded: a brown immature where adults are in the pool",
   "art": {
    "setting": "perch",
-   "reference": 750331143,
+   "reference": 714156933,
    "patch": {
     "markings": "The body and both wings are plain dark blackish brown from base to tip, with no white, grey or pale feathers, spots or streaks. Only the head and the tail are pure white. The bill and feet are yellow and the eye is small and pale yellow."
    }
@@ -2171,8 +2174,10 @@
   "art": {
    "setting": "ground",
    "patch": {
-    "markings": "The bird is warm brown, paler buff on the throat and breast, with darker brown wings and a long dark tail; the eye is pale yellow."
-   }
+    "markings": "The whole bird is glossy black with a purple-blue sheen, in black and very dark thread with no white, grey, brown or pale thread anywhere on it; the long tail is keel-shaped; the eye is pale yellow.",
+    "dark_clause": false
+   },
+   "reference": 707992768
   }
  },
  "Spinus psaltria": {
@@ -2463,7 +2468,11 @@
  },
  "Megaceryle alcyon": {
   "art": {
-   "setting": "perch"
+   "setting": "perch",
+   "reference": 705671954,
+   "patch": {
+    "markings": "The crest, head, back and wings are slate blue-grey, not black; a white collar circles the neck; one slate blue-grey band crosses the white breast; a small white spot sits in front of the eye; the bill is long, heavy and black."
+   }
   }
  },
  "Charadrius vociferus": {
@@ -2474,7 +2483,10 @@
  "Spinus tristis": {
   "art": {
    "setting": "perch",
-   "reference": 753850408
+   "reference": 712308911,
+   "patch": {
+    "markings": "The body is bright lemon yellow, not brown; a black cap covers the forehead; the wings are black with white bars and edges; the tail is black; the bill is pale orange."
+   }
   }
  },
  "Molothrus ater": {
@@ -3045,7 +3057,8 @@
    "setting": "flight",
    "patch": {
     "markings": "The whole bird is plain sooty grey-brown, only a little paler on the throat; there is no white patch on the face, throat or wings."
-   }
+   },
+   "reference": 709638448
   }
  },
  "Spizelloides arborea": {
