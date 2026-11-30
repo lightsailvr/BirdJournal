@@ -1,12 +1,18 @@
 {
- "_comment": "North America (#206). The first ten birds were built for the tracer, issue #215, on 2026-11-26: every photo here was looked at on the build's review sheets. The newest photos of late November are winter birds, so each species' three photos are pinned (`include`, the hero first), and its patch is painted from the one `art.reference` names: a well-lit adult, whole, feet showing, standing where the bird lives. The patches are pending the maintainer's review.",
+ "_comment": "North America (#206). The first ten birds were built for the tracer, issue #215, on 2026-11-26: every photo here was looked at on the build's review sheets. The newest photos of late November are winter birds, so each species' three photos are pinned (`include`, the hero first), and its patch is painted from the one `art.reference` names: a well-lit adult, whole, feet showing, standing where the bird lives. The patches are pending the maintainer's review. The other birds' patch settings, references and markings (`art`) were set for the full run, issue #217, round 1 (2026-11-29): each bird's reference is the best-lit whole adult among its three photos, standing where it lives (ducks, geese, grebes and loons on water, shorebirds on sand or mud, herons wading, woodpeckers and nuthatches on bark); `markings` carry the plumage facts the regional packs' reviews found the thread getting wrong, and black birds are \"solid black, no white\" with `dark_clause: false`.",
  "Pyrocephalus rubinus": {
   "exclude": [
    695334659,
    698458033
   ],
   "_why": "BirdNET calls it Scarlet Flycatcher, Pyrocephalus rubinus; Wikipedia's Vermilion flycatcher article is Pyrocephalus obscurus after the split, and is the bird of the United States (as in Los Angeles and four other packs, whose lore it then shares); photo review (#216), excluded: lying on the ground with spread wings; a dark shape against the sky (the red male is in the pool)",
-  "trust_article": true
+  "trust_article": true,
+  "art": {
+   "setting": "perch",
+   "patch": {
+    "markings": "The crown, throat, breast and belly are bright scarlet red, in true red thread, not orange or salmon; a dark brown-black mask runs through the eye; the back, wings and tail are dark brown-black."
+   }
+  }
  },
  "Numenius hudsonicus": {
   "sounds": {
@@ -14,7 +20,11 @@
     "Numenius phaeopus"
    ]
   },
-  "_why": "BirdNET+ carries both halves of the whimbrel split and hears American recordings as Numenius phaeopus (#41), as in the Los Angeles, San Diego and Bay Area packs"
+  "_why": "BirdNET+ carries both halves of the whimbrel split and hears American recordings as Numenius phaeopus (#41), as in the Los Angeles, San Diego and Bay Area packs",
+  "art": {
+   "setting": "shore",
+   "reference": 709168135
+  }
  },
  "Buteo jamaicensis": {
   "include": [
@@ -259,32 +269,56 @@
    755286060,
    707223830
   ],
-  "_why": "photo review (#216), excluded: two fledglings with their backs turned; photo review (#216), excluded: a brown juvenile; photo review (#216), excluded: a grey-brown young bird lying in the leaves"
+  "_why": "photo review (#216), excluded: two fledglings with their backs turned; photo review (#216), excluded: a brown juvenile; photo review (#216), excluded: a grey-brown young bird lying in the leaves",
+  "art": {
+   "setting": "ground",
+   "patch": {
+    "markings": "The plumage is glossy black with a purple and green sheen and a few tiny pale spots; the bill is yellow and the legs pinkish red."
+   }
+  }
  },
  "Colaptes auratus": {
   "exclude": [
    708749609
   ],
-  "_why": "photo review (#216), excluded: dim, two birds low in grass"
+  "_why": "photo review (#216), excluded: dim, two birds low in grass",
+  "art": {
+   "setting": "ground"
+  }
  },
  "Falco sparverius": {
   "exclude": [
    707930468
   ],
-  "_why": "photo review (#216), excluded: a downy fledgling, not the adult's look"
+  "_why": "photo review (#216), excluded: a downy fledgling, not the adult's look",
+  "art": {
+   "setting": "perch",
+   "reference": 707520415
+  }
  },
  "Branta canadensis": {
   "exclude": [
    763973569,
    766019760
   ],
-  "_why": "photo review (#216), excluded: a gosling; photo review (#216), excluded: a part-grown gosling lying down"
+  "_why": "photo review (#216), excluded: a gosling; photo review (#216), excluded: a part-grown gosling lying down",
+  "art": {
+   "setting": "ground",
+   "reference": 764054436
+  }
  },
  "Haliaeetus leucocephalus": {
   "exclude": [
    713430616
   ],
-  "_why": "photo review (#216), excluded: a brown immature where adults are in the pool"
+  "_why": "photo review (#216), excluded: a brown immature where adults are in the pool",
+  "art": {
+   "setting": "perch",
+   "reference": 750331143,
+   "patch": {
+    "markings": "The body and both wings are plain dark blackish brown from base to tip, with no white, grey or pale feathers, spots or streaks. Only the head and the tail are pure white. The bill and feet are yellow and the eye is small and pale yellow."
+   }
+  }
  },
  "Bubo virginianus": {
   "exclude": [
@@ -294,7 +328,14 @@
    697818842,
    705572069
   ],
-  "_why": "photo review (#216), excluded: an owlet; the back of a bird with no face; photo review (#216), excluded: dark and hidden in leaves; photo review (#216), excluded: the back with no face; a close-up of feathers"
+  "_why": "photo review (#216), excluded: an owlet; the back of a bird with no face; photo review (#216), excluded: dark and hidden in leaves; photo review (#216), excluded: the back with no face; a close-up of feathers",
+  "art": {
+   "setting": "perch",
+   "reference": 698748305,
+   "patch": {
+    "markings": "The plumage is warm grey-brown mottled with dark brown, finely barred across the breast; the facial disc is rusty-buff rimmed in black; a white throat patch; long ear tufts; the eyes are yellow."
+   }
+  }
  },
  "Astur cooperii": {
   "include": [
@@ -319,45 +360,86 @@
   "exclude": [
    745655275
   ],
-  "_why": "photo review (#216), excluded: dark, head down, a silhouette on the ground"
+  "_why": "photo review (#216), excluded: dark, head down, a silhouette on the ground",
+  "art": {
+   "setting": "ground",
+   "patch": {
+    "dark_clause": false,
+    "markings": "The body and folded wings are dark blackish brown thread, with no white, cream or grey patches on the back or wings; the small bare head is red and the bill pale ivory."
+   }
+  }
  },
  "Melospiza melodia": {
   "exclude": [
    711923414,
    713975590
   ],
-  "_why": "photo review (#216), excluded: a streaky fledgling; a plain brown long-tailed bird that is not clearly this species"
+  "_why": "photo review (#216), excluded: a streaky fledgling; a plain brown long-tailed bird that is not clearly this species",
+  "art": {
+   "setting": "perch"
+  }
  },
  "Circus hudsonius": {
   "exclude": [
    708217375
   ],
-  "_why": "photo review (#216), excluded: a silhouette from below"
+  "_why": "photo review (#216), excluded: a silhouette from below",
+  "art": {
+   "setting": "flight",
+   "patch": {
+    "markings": "The bird is warm brown above and buff below, streaked brown on the breast, with a white band across the rump and a long barred tail; it has no black-and-white plumage."
+   }
+  }
  },
  "Bombycilla cedrorum": {
   "exclude": [
    725739893
   ],
-  "_why": "photo review (#216), excluded: a silhouette behind branches"
+  "_why": "photo review (#216), excluded: a silhouette behind branches",
+  "art": {
+   "setting": "perch",
+   "reference": 764029674
+  }
  },
  "Nannopterum auritum": {
   "exclude": [
    746629009,
    764475876
   ],
-  "_why": "photo review (#216), excluded: the back of a dark body, no head; photo review (#216), excluded: a distant flock on a rock"
+  "_why": "photo review (#216), excluded: the back of a dark body, no head; photo review (#216), excluded: a distant flock on a rock",
+  "art": {
+   "setting": "rock",
+   "reference": 730235814,
+   "patch": {
+    "dark_clause": false,
+    "markings": "The whole bird is black with a faint bronze sheen, in matte black thread with no white, grey or pale thread anywhere on it. Only the bare skin of the throat and face is orange-yellow."
+   }
+  }
  },
  "Podilymbus podiceps": {
   "exclude": [
    703071545
   ],
-  "_why": "photo review (#216), excluded: a pale young bird, soft"
+  "_why": "photo review (#216), excluded: a pale young bird, soft",
+  "art": {
+   "setting": "water",
+   "reference": 702254035,
+   "patch": {
+    "markings": "The body is dull grey-brown with no blue or purple thread anywhere; the chin and throat are black; the short pale bill has a black ring round its middle; the eye is dark."
+   }
+  }
  },
  "Fulica americana": {
   "exclude": [
    764027594
   ],
-  "_why": "photo review (#216), excluded: a pale brown bird with spread wings and no head showing, not clearly a coot"
+  "_why": "photo review (#216), excluded: a pale brown bird with spread wings and no head showing, not clearly a coot",
+  "art": {
+   "setting": "water",
+   "patch": {
+    "markings": "The head and neck are solid black, the bill is white and the eye is red; the body and wings are plain dark slate grey, with no white or pale patches."
+   }
+  }
  },
  "Meleagris gallopavo": {
   "exclude": [
@@ -365,26 +447,47 @@
    749899766,
    720626069
   ],
-  "_why": "photo review (#216), excluded: hidden in branches; from behind with the head away; in deep shade"
+  "_why": "photo review (#216), excluded: hidden in branches; from behind with the head away; in deep shade",
+  "art": {
+   "setting": "ground",
+   "patch": {
+    "dark_clause": false,
+    "markings": "The body is dark bronze-brown with a coppery sheen, each feather edged black; only the flight feathers of the wing are barred black and white; the bare head and neck are blue and red."
+   }
+  }
  },
  "Accipiter striatus": {
   "exclude": [
    535973947
   ],
-  "_why": "photo review (#216), excluded: a wing and tail held in a hand: in-hand is allowed, but the bird isn't shown"
+  "_why": "photo review (#216), excluded: a wing and tail held in a hand: in-hand is allowed, but the bird isn't shown",
+  "art": {
+   "setting": "perch",
+   "reference": 709167474,
+   "patch": {
+    "markings": "The breast is white with dense rufous-orange bars; the back and wings are blue-grey; the eye is deep orange-red; the legs and feet are yellow."
+   }
+  }
  },
  "Spizella passerina": {
   "exclude": [
    720863649
   ],
-  "_why": "photo review (#216), excluded: a streaked juvenile"
+  "_why": "photo review (#216), excluded: a streaked juvenile",
+  "art": {
+   "setting": "ground"
+  }
  },
  "Anas crecca": {
   "exclude": [
    708477246,
    670997298
   ],
-  "_why": "photo review (#216), excluded: head tucked away, a body with no head; photo review (#216), excluded: far-off, tiny ducks in reeds"
+  "_why": "photo review (#216), excluded: head tucked away, a body with no head; photo review (#216), excluded: far-off, tiny ducks in reeds",
+  "art": {
+   "setting": "water",
+   "reference": 679413625
+  }
  },
  "Cyanocitta cristata": {
   "include": [
@@ -402,26 +505,46 @@
   "exclude": [
    758911051
   ],
-  "_why": "photo review (#216), excluded: the crop is on a larger grey bird bathing, the junco is behind it"
+  "_why": "photo review (#216), excluded: the crop is on a larger grey bird bathing, the junco is behind it",
+  "art": {
+   "setting": "perch",
+   "reference": 720505898,
+   "patch": {
+    "markings": "The hood, back, shoulders and wings are all one slate grey, with no brown or tan; only the belly is white; the small bill is pale pink."
+   }
+  }
  },
  "Setophaga coronata": {
   "exclude": [
    726030148
   ],
-  "_why": "photo review (#216), excluded: a scruffy fledgling"
+  "_why": "photo review (#216), excluded: a scruffy fledgling",
+  "art": {
+   "setting": "perch"
+  }
  },
  "Quiscalus quiscula": {
   "exclude": [
    713936420,
    706726100
   ],
-  "_why": "photo review (#216), excluded: brown juveniles where glossy adults are in the pool"
+  "_why": "photo review (#216), excluded: brown juveniles where glossy adults are in the pool",
+  "art": {
+   "setting": "ground",
+   "patch": {
+    "dark_clause": false,
+    "markings": "The whole bird is black, with a purple-blue gloss on the head and a bronze sheen on the body, in black and very dark thread. Any sheen is stitched in dark thread, never in white, grey or pale thread; there are no pale patches, bars or feather edges. The eye is pale yellow."
+   }
+  }
  },
  "Streptopelia decaocto": {
   "exclude": [
    708217943
   ],
-  "_why": "photo review (#216), excluded: an all-white dove, leucistic or domestic, not the species' look"
+  "_why": "photo review (#216), excluded: an all-white dove, leucistic or domestic, not the species' look",
+  "art": {
+   "setting": "ground"
+  }
  },
  "Passerculus sandwichensis": {
   "exclude": [
@@ -429,13 +552,24 @@
    709460457,
    728332230
   ],
-  "_why": "photo review (#216), excluded: the back of a bird filling the frame, no face; photo review (#216), excluded: a close-up of the breast with the head cut off; a fluffed fledgling"
+  "_why": "photo review (#216), excluded: the back of a bird filling the frame, no face; photo review (#216), excluded: a close-up of the breast with the head cut off; a fluffed fledgling",
+  "art": {
+   "setting": "perch",
+   "reference": 703069232
+  }
  },
  "Dryocopus pileatus": {
   "exclude": [
    701790225
   ],
-  "_why": "photo review (#216), excluded: dark, back turned, in shade"
+  "_why": "photo review (#216), excluded: dark, back turned, in shade",
+  "art": {
+   "setting": "trunk",
+   "reference": 711638270,
+   "patch": {
+    "markings": "The body, back, folded wing and tail are solid black, not grey; the crest is red, the moustache red, and a white stripe runs from the bill down the side of the neck."
+   }
+  }
  },
  "Lophodytes cucullatus": {
   "exclude": [
@@ -448,32 +582,52 @@
   "exclude": [
    704189336
   ],
-  "_why": "photo review (#216), excluded: the bird is lost in the leaves, soft"
+  "_why": "photo review (#216), excluded: the bird is lost in the leaves, soft",
+  "art": {
+   "setting": "perch"
+  }
  },
  "Oxyura jamaicensis": {
   "exclude": [
    706660561
   ],
-  "_why": "photo review (#216), excluded: preening with its head tucked, the shape unreadable"
+  "_why": "photo review (#216), excluded: preening with its head tucked, the shape unreadable",
+  "art": {
+   "setting": "water",
+   "reference": 709365209,
+   "patch": {
+    "markings": "The body is rich chestnut red-brown, the cap black, the cheek bright white and the bill sky blue."
+   }
+  }
  },
  "Pandion haliaetus": {
   "exclude": [
    720863562
   ],
-  "_why": "photo review (#216), excluded: the frame cuts both wings"
+  "_why": "photo review (#216), excluded: the frame cuts both wings",
+  "art": {
+   "setting": "flight"
+  }
  },
  "Hirundo rustica": {
   "exclude": [
    726994965,
    726995030
   ],
-  "_why": "photo review (#216), excluded: fledglings, one flapping and one from behind"
+  "_why": "photo review (#216), excluded: fledglings, one flapping and one from behind",
+  "art": {
+   "setting": "rock"
+  }
  },
  "Gallinago delicata": {
   "exclude": [
    686306306
   ],
-  "_why": "photo review (#216), excluded: a close-up of feathers, no bird to read"
+  "_why": "photo review (#216), excluded: a close-up of feathers, no bird to read",
+  "art": {
+   "setting": "ground",
+   "reference": 696689085
+  }
  },
  "Certhia americana": {
   "exclude": [
@@ -481,13 +635,23 @@
    707931545,
    692287872
   ],
-  "_why": "photo review (#216), excluded: a close-up of the back with the head cut off; small and dim on a wide trunk; photo review (#216), excluded: a dark close-up of the back"
+  "_why": "photo review (#216), excluded: a close-up of the back with the head cut off; small and dim on a wide trunk; photo review (#216), excluded: a dark close-up of the back",
+  "art": {
+   "setting": "trunk"
+  }
  },
  "Aythya affinis": {
   "exclude": [
    699965002
   ],
-  "_why": "photo review (#216), excluded: a small bird in flight over bushes, not a scaup"
+  "_why": "photo review (#216), excluded: a small bird in flight over bushes, not a scaup",
+  "art": {
+   "setting": "water",
+   "reference": 764702426,
+   "patch": {
+    "markings": "The eye is bright golden yellow. The head is black with a purple gloss; the bill is pale blue-grey with a small black tip; the back is finely barred grey and the flanks white."
+   }
+  }
  },
  "Zonotrichia leucophrys": {
   "exclude": [
@@ -497,13 +661,20 @@
    708217161,
    708216850
   ],
-  "_why": "photo review (#216), excluded: streaked brown-headed young birds where crowned adults are in the pool; photo review (#216), excluded: from behind and dark; a fluffed young bird with its head cut off; photo review (#216), excluded: fluffed, from behind, no head"
+  "_why": "photo review (#216), excluded: streaked brown-headed young birds where crowned adults are in the pool; photo review (#216), excluded: from behind and dark; a fluffed young bird with its head cut off; photo review (#216), excluded: fluffed, from behind, no head",
+  "art": {
+   "setting": "ground",
+   "reference": 729141522
+  }
  },
  "Actitis macularius": {
   "exclude": [
    720939088
   ],
-  "_why": "photo review (#216), excluded: a rock in the water: no bird"
+  "_why": "photo review (#216), excluded: a rock in the water: no bird",
+  "art": {
+   "setting": "rock"
+  }
  },
  "Catharus guttatus": {
   "exclude": [
@@ -511,13 +682,26 @@
    708689201,
    680417292
   ],
-  "_why": "photo review (#216), excluded: a close-up of a mottled back, head cut off; photo review (#216), excluded: a blue-grey spotted young bird, not a Hermit Thrush; photo review (#216), excluded: a close-up from below"
+  "_why": "photo review (#216), excluded: a close-up of a mottled back, head cut off; photo review (#216), excluded: a blue-grey spotted young bird, not a Hermit Thrush; photo review (#216), excluded: a close-up from below",
+  "art": {
+   "setting": "perch",
+   "patch": {
+    "markings": "The breast is white with bold dark brown spots; the back and head are olive-brown; the tail is rufous; a thin white eye ring."
+   }
+  }
  },
  "Troglodytes aedon": {
   "exclude": [
    707651493
   ],
-  "_why": "photo review (#216), excluded: a dark bird behind leaves"
+  "_why": "photo review (#216), excluded: a dark bird behind leaves",
+  "art": {
+   "setting": "perch",
+   "reference": 751433800,
+   "patch": {
+    "markings": "The bird is warm brown above with fine dark bars on the wings and the cocked tail, and pale buff-grey below. There is no black or dark grey plumage."
+   }
+  }
  },
  "Aythya americana": {
   "exclude": [
@@ -527,7 +711,14 @@
    703701323,
    696273371
   ],
-  "_why": "photo review (#216), excluded: the same brown bird on the mud three times; drakes are in the pool; photo review (#216), excluded: a distant duck flapping; photo review (#216), excluded: from behind in the water; the same brown bird on the mud again"
+  "_why": "photo review (#216), excluded: the same brown bird on the mud three times; drakes are in the pool; photo review (#216), excluded: a distant duck flapping; photo review (#216), excluded: from behind in the water; the same brown bird on the mud again",
+  "art": {
+   "setting": "water",
+   "reference": 682407295,
+   "patch": {
+    "markings": "The head and neck are rich rusty red; the eye is yellow; the breast is black; the back and flanks are pale grey; the bill is pale blue-grey with a white ring and a black tip."
+   }
+  }
  },
  "Dumetella carolinensis": {
   "include": [
@@ -547,7 +738,11 @@
    703953286,
    703953392
   ],
-  "_why": "photo review (#216), excluded: a blur of wings taking off; a streaked juvenile; photo review (#216), excluded: a dull juvenile on a roof"
+  "_why": "photo review (#216), excluded: a blur of wings taking off; a streaked juvenile; photo review (#216), excluded: a dull juvenile on a roof",
+  "art": {
+   "setting": "perch",
+   "reference": 705687006
+  }
  },
  "Bucephala clangula": {
   "exclude": [
@@ -555,13 +750,25 @@
    709196868,
    707052912
   ],
-  "_why": "photo review (#216), excluded: a far-off hen with ducklings, tiny; a downy young bird; photo review (#216), excluded: flying away, soft"
+  "_why": "photo review (#216), excluded: a far-off hen with ducklings, tiny; a downy young bird; photo review (#216), excluded: flying away, soft",
+  "art": {
+   "setting": "water",
+   "patch": {
+    "markings": "The eye is pale golden yellow."
+   }
+  }
  },
  "Polioptila caerulea": {
   "exclude": [
    723716499
   ],
-  "_why": "photo review (#216), excluded: hidden by leaves, only the tail shows"
+  "_why": "photo review (#216), excluded: hidden by leaves, only the tail shows",
+  "art": {
+   "setting": "perch",
+   "patch": {
+    "markings": "The upperparts are blue-grey and the underparts whitish, with a white ring around the eye; the long tail is black with white outer feathers. It perches on the twig, both feet gripping it."
+   }
+  }
  },
  "Leiothlypis celata": {
   "exclude": [
@@ -569,7 +776,13 @@
    676767603,
    675791080
   ],
-  "_why": "photo review (#216), excluded: wings spread in a blur, the bird behind twigs; photo review (#216), excluded: hidden behind twigs; photo review (#216), excluded: a dark shape in the branches"
+  "_why": "photo review (#216), excluded: wings spread in a blur, the bird behind twigs; photo review (#216), excluded: hidden behind twigs; photo review (#216), excluded: a dark shape in the branches",
+  "art": {
+   "setting": "perch",
+   "patch": {
+    "markings": "The whole bird is olive green, yellower below, in olive-green and olive-yellow thread, not tan, beige or brown; faint blurred streaks on the breast; a thin yellowish arc around the eye."
+   }
+  }
  },
  "Sphyrapicus varius": {
   "exclude": [
@@ -580,7 +793,13 @@
    691077873,
    706078012
   ],
-  "_why": "photo review (#216), excluded: close-ups of a back and of a dark young bird, no head in either; photo review (#216), excluded: a trunk with sap wells and no bird; a bird lying on paving, dead or stunned; photo review (#216), excluded: a silhouette on a trunk; dark and hidden"
+  "_why": "photo review (#216), excluded: close-ups of a back and of a dark young bird, no head in either; photo review (#216), excluded: a trunk with sap wells and no bird; a bird lying on paving, dead or stunned; photo review (#216), excluded: a silhouette on a trunk; dark and hidden",
+  "art": {
+   "setting": "trunk",
+   "patch": {
+    "markings": "The crown is red, the face boldly striped black and white, and a black band crosses the upper breast below the throat; the belly is pale yellow; the back is barred black and white, and the folded wing has a long white stripe along its edge."
+   }
+  }
  },
  "Petrochelidon pyrrhonota": {
   "include": [
@@ -599,7 +818,11 @@
   "exclude": [
    702713063
   ],
-  "_why": "photo review (#216), excluded: a dark silhouette"
+  "_why": "photo review (#216), excluded: a dark silhouette",
+  "art": {
+   "setting": "perch",
+   "reference": 694962758
+  }
  },
  "Nycticorax nycticorax": {
   "exclude": [
@@ -608,7 +831,14 @@
    706757242,
    709321292
   ],
-  "_why": "photo review (#216), excluded: a close-up of the back with no head; from behind with wings spread; photo review (#216), excluded: flying away, dark; photo review (#216), excluded: hidden in a bush"
+  "_why": "photo review (#216), excluded: a close-up of the back with no head; from behind with wings spread; photo review (#216), excluded: flying away, dark; photo review (#216), excluded: hidden in a bush",
+  "art": {
+   "setting": "wade",
+   "reference": 708610951,
+   "patch": {
+    "markings": "The eye is red, stitched in red thread with a small black centre."
+   }
+  }
  },
  "Chroicocephalus philadelphia": {
   "include": [
@@ -627,13 +857,22 @@
   "exclude": [
    695998946
   ],
-  "_why": "photo review (#216), excluded: a young bird flapping, face hidden"
+  "_why": "photo review (#216), excluded: a young bird flapping, face hidden",
+  "art": {
+   "setting": "water",
+   "patch": {
+    "markings": "The head and neck are rich chestnut red with a long sloping black bill; the eye is red; the breast and tail end are black; the back and flanks are white."
+   }
+  }
  },
  "Porzana carolina": {
   "exclude": [
    683692124
   ],
-  "_why": "photo review (#216), excluded: hidden in dead reeds"
+  "_why": "photo review (#216), excluded: hidden in dead reeds",
+  "art": {
+   "setting": "wade"
+  }
  },
  "Rallus limicola": {
   "exclude": [
@@ -641,19 +880,38 @@
    586463238,
    596789790
   ],
-  "_why": "photo review (#216), excluded: behind grass blades; a dark juvenile; photo review (#216), excluded: in shade behind grass"
+  "_why": "photo review (#216), excluded: behind grass blades; a dark juvenile; photo review (#216), excluded: in shade behind grass",
+  "art": {
+   "setting": "wade",
+   "patch": {
+    "markings": "Its plumage is dull and earthy: the back dark brown with blackish streaks, the breast and neck rusty cinnamon, the cheek grey. There is no blue, pink or purple thread on it. It stands on both of its long dull reddish-brown legs."
+   }
+  }
  },
  "Loxia curvirostra": {
   "exclude": [
    677876269
   ],
-  "_why": "photo review (#216), excluded: a streaked juvenile from below"
+  "_why": "photo review (#216), excluded: a streaked juvenile from below",
+  "art": {
+   "setting": "perch",
+   "reference": 673515966,
+   "patch": {
+    "markings": "The tips of the bill cross over each other."
+   }
+  }
  },
  "Podiceps auritus": {
   "exclude": [
    671991998
   ],
-  "_why": "photo review (#216), excluded: a distant dark silhouette"
+  "_why": "photo review (#216), excluded: a distant dark silhouette",
+  "art": {
+   "setting": "water",
+   "patch": {
+    "markings": "The eye is red."
+   }
+  }
  },
  "Passerina cyanea": {
   "include": [
@@ -676,19 +934,39 @@
    526200132,
    653158226
   ],
-  "_why": "photo review (#216), excluded: a silhouette on a pole; the underside with the frame cutting the wings; photo review (#216), excluded: flight silhouettes; photo review (#216), excluded: a flight silhouette"
+  "_why": "photo review (#216), excluded: a silhouette on a pole; the underside with the frame cutting the wings; photo review (#216), excluded: flight silhouettes; photo review (#216), excluded: a flight silhouette",
+  "art": {
+   "setting": "perch",
+   "reference": 539823880,
+   "patch": {
+    "markings": "The whole bird is dark brown, with golden-tawny feathers on the back of the head and neck; the hooked bill is dark with a yellow base and the feet are yellow."
+   }
+  }
  },
  "Aythya marila": {
   "exclude": [
    567030423
   ],
-  "_why": "photo review (#216), excluded: a chestnut-brown duck, not clearly this species"
+  "_why": "photo review (#216), excluded: a chestnut-brown duck, not clearly this species",
+  "art": {
+   "setting": "water",
+   "patch": {
+    "markings": "The eye is bright yellow, stitched in yellow thread with a small black centre."
+   }
+  }
  },
  "Progne subis": {
   "exclude": [
    710578161
   ],
-  "_why": "photo review (#216), excluded: preening against the light, head hidden"
+  "_why": "photo review (#216), excluded: preening against the light, head hidden",
+  "art": {
+   "setting": "perch",
+   "reference": 731807285,
+   "patch": {
+    "markings": "The tail is forked."
+   }
+  }
  },
  "Vireo olivaceus": {
   "include": [
@@ -711,13 +989,27 @@
    705672021,
    701903058
   ],
-  "_why": "photo review (#216), excluded: a body close-up with no head; a brown-washed juvenile; photo review (#216), excluded: a blurred flight shot with colour fringes"
+  "_why": "photo review (#216), excluded: a body close-up with no head; a brown-washed juvenile; photo review (#216), excluded: a blurred flight shot with colour fringes",
+  "art": {
+   "setting": "shore",
+   "reference": 705672035,
+   "patch": {
+    "markings": "It stands on both legs: two orange-red legs and feet show. The back and wings are pale silver-grey, the underparts pure white, with a black cap; the bill is orange with a black tip."
+   }
+  }
  },
  "Xanthocephalus xanthocephalus": {
   "exclude": [
    700641909
   ],
-  "_why": "photo review (#216), excluded: tiny and distant"
+  "_why": "photo review (#216), excluded: tiny and distant",
+  "art": {
+   "setting": "perch",
+   "reference": 698738658,
+   "patch": {
+    "markings": "The head and breast are rich golden yellow, with a black patch around the eye and bill; the rest of the body, wings and tail are black, with only a small white patch at the bend of the wing; there are no other white or pale marks."
+   }
+  }
  },
  "Vireo gilvus": {
   "exclude": [
@@ -725,27 +1017,47 @@
    696817606,
    657612948
   ],
-  "_why": "photo review (#216), excluded: a backlit silhouette; from below with the head hidden; photo review (#216), excluded: small and hidden among leaves"
+  "_why": "photo review (#216), excluded: a backlit silhouette; from below with the head hidden; photo review (#216), excluded: small and hidden among leaves",
+  "art": {
+   "setting": "perch"
+  }
  },
  "Riparia riparia": {
   "exclude": [
    763169918
   ],
-  "_why": "photo review (#216), excluded: the underside close up, no head"
+  "_why": "photo review (#216), excluded: the underside close up, no head",
+  "art": {
+   "setting": "ground"
+  }
  },
  "Podiceps nigricollis": {
   "exclude": [
    709452288,
    709452040
   ],
-  "_why": "photo review (#216), excluded: dull birds out of breeding plumage where golden-eared adults are in the pool"
+  "_why": "photo review (#216), excluded: dull birds out of breeding plumage where golden-eared adults are in the pool",
+  "art": {
+   "setting": "water",
+   "reference": 709452292,
+   "patch": {
+    "markings": "The eye is bright red; the head, neck and back are black, with a fan of golden plumes behind the eye; the flanks are chestnut."
+   }
+  }
  },
  "Cairina moschata": {
   "exclude": [
    746414687,
    675229233
   ],
-  "_why": "photo review (#216), excluded: a white-bodied bird with its head out of the picture; photo review (#216), excluded: ducklings"
+  "_why": "photo review (#216), excluded: a white-bodied bird with its head out of the picture; photo review (#216), excluded: ducklings",
+  "art": {
+   "setting": "water",
+   "reference": 767373384,
+   "patch": {
+    "markings": "The body is glossy black with a green sheen and a white patch on the wing; the face is bare red skin."
+   }
+  }
  },
  "Astur atricapillus": {
   "include": [
@@ -770,7 +1082,10 @@
    703701271,
    703711809
   ],
-  "_why": "photo review (#216), excluded: a dark group behind reeds; a dark blur in flight"
+  "_why": "photo review (#216), excluded: a dark group behind reeds; a dark blur in flight",
+  "art": {
+   "setting": "wade"
+  }
  },
  "Poecile carolinensis": {
   "include": [
@@ -790,7 +1105,14 @@
   "exclude": [
    707092130
   ],
-  "_why": "photo review (#216), excluded: a fluffed grey juvenile"
+  "_why": "photo review (#216), excluded: a fluffed grey juvenile",
+  "art": {
+   "setting": "perch",
+   "reference": 703835840,
+   "patch": {
+    "markings": "The whole bird is clear sky blue, brightest on the back, wings and tail and paler powder blue on the breast, fading to white under the tail; there is no grey, slate or brown thread; the bill and legs are black."
+   }
+  }
  },
  "Egretta caerulea": {
   "exclude": [
@@ -800,13 +1122,26 @@
    706171344,
    702207746
   ],
-  "_why": "photo review (#216), excluded: a close-up with no head; an all-white immature and a pied immature where blue adults are in the pool; photo review (#216), excluded: dark and hidden; a close-up of a white bird with no head"
+  "_why": "photo review (#216), excluded: a close-up with no head; an all-white immature and a pied immature where blue adults are in the pool; photo review (#216), excluded: dark and hidden; a close-up of a white bird with no head",
+  "art": {
+   "setting": "wade",
+   "reference": 702339527,
+   "patch": {
+    "markings": "The body, wings and tail are dark slate blue; the head and neck are maroon-purple; the bill is pale blue-grey with a black tip; the legs are dark greenish grey. There is no gold, brown or orange thread on the bird."
+   }
+  }
  },
  "Piranga ludoviciana": {
   "exclude": [
    705455989
   ],
-  "_why": "photo review (#216), excluded: from behind, dull"
+  "_why": "photo review (#216), excluded: from behind, dull",
+  "art": {
+   "setting": "perch",
+   "patch": {
+    "markings": "The body, rump and underparts are bright lemon yellow, not olive; the head is red-orange; the back, wings and tail are black, with one yellow and one white wing bar."
+   }
+  }
  },
  "Coccyzus americanus": {
   "exclude": [
@@ -814,14 +1149,27 @@
    718201183,
    688094357
   ],
-  "_why": "photo review (#216), excluded: hidden, only the tail shows; backlit from below; photo review (#216), excluded: hidden behind a limb"
+  "_why": "photo review (#216), excluded: hidden, only the tail shows; backlit from below; photo review (#216), excluded: hidden behind a limb",
+  "art": {
+   "setting": "perch",
+   "patch": {
+    "markings": "The crown, back and folded wings are plain grey-brown, not black, with rufous edges to the folded flight feathers; the underparts are clean white; the long tail is black underneath with large white spots; the lower half of the curved bill is yellow."
+   }
+  }
  },
  "Sialia mexicana": {
   "exclude": [
    707414258,
    705456084
   ],
-  "_why": "photo review (#216), excluded: a spotted juvenile; clinging in shadow with the face dark"
+  "_why": "photo review (#216), excluded: a spotted juvenile; clinging in shadow with the face dark",
+  "art": {
+   "setting": "perch",
+   "reference": 745740082,
+   "patch": {
+    "markings": "The head, throat, wings and tail are blue; the breast and a patch on the upper back are rusty orange; the belly is pale grey-white."
+   }
+  }
  },
  "Psaltriparus minimus": {
   "exclude": [
@@ -829,27 +1177,52 @@
    719276419,
    709362735
   ],
-  "_why": "photo review (#216), excluded: a white underside with no face; a mossy trunk or nest with no bird to see; photo review (#216), excluded: a close-up of the belly with the head cut off"
+  "_why": "photo review (#216), excluded: a white underside with no face; a mossy trunk or nest with no bird to see; photo review (#216), excluded: a close-up of the belly with the head cut off",
+  "art": {
+   "setting": "perch",
+   "reference": 701995346
+  }
  },
  "Selasphorus rufus": {
   "exclude": [
    698473320,
    698734553
   ],
-  "_why": "photo review (#216), excluded: a close-up of the back, no head; photo review (#216), excluded: the head out of the picture"
+  "_why": "photo review (#216), excluded: a close-up of the back, no head; photo review (#216), excluded: the head out of the picture",
+  "art": {
+   "setting": "perch",
+   "reference": 706475975,
+   "patch": {
+    "dark_clause": false,
+    "markings": "The crown, back, flanks and tail are bright rufous orange-brown; the throat is a fiery orange-red gorget; the breast below it is white; the long straight bill is black."
+   }
+  }
  },
  "Icterus spurius": {
   "exclude": [
    695490128,
    764770881
   ],
-  "_why": "photo review (#216), excluded: a silhouette from below; a close-up of the belly with no head"
+  "_why": "photo review (#216), excluded: a silhouette from below; a close-up of the belly with no head",
+  "art": {
+   "setting": "perch",
+   "reference": 694477139,
+   "patch": {
+    "markings": "The head, throat, back, wings and tail are black; the breast, belly and rump are deep chestnut; the wing has a white bar."
+   }
+  }
  },
  "Tachycineta thalassina": {
   "exclude": [
    697803424
   ],
-  "_why": "photo review (#216), excluded: a blur in flight over water"
+  "_why": "photo review (#216), excluded: a blur in flight over water",
+  "art": {
+   "setting": "perch",
+   "patch": {
+    "markings": "The crown and back are glossy green and the rump violet; the face, throat and underparts are pure white, the white reaching above the eye."
+   }
+  }
  },
  "Sayornis nigricans": {
   "exclude": [
@@ -857,7 +1230,14 @@
    709486207,
    710058837
   ],
-  "_why": "photo review (#216), excluded: a spread wing with no head; from behind against the sky, dark; photo review (#216), excluded: from below among branches"
+  "_why": "photo review (#216), excluded: a spread wing with no head; from behind against the sky, dark; photo review (#216), excluded: from below among branches",
+  "art": {
+   "setting": "perch",
+   "reference": 709466331,
+   "patch": {
+    "markings": "The head, neck, breast, back, wings and tail are all very dark sooty black thread; only the lower belly is white."
+   }
+  }
  },
  "Setophaga dominica": {
   "exclude": [
@@ -866,13 +1246,21 @@
    680850569,
    659408952
   ],
-  "_why": "photo review (#216), excluded: in deep shade, too dark to read; dark and hidden; photo review (#216), excluded: a brown streaked bird behind twigs, not this warbler; hidden"
+  "_why": "photo review (#216), excluded: in deep shade, too dark to read; dark and hidden; photo review (#216), excluded: a brown streaked bird behind twigs, not this warbler; hidden",
+  "art": {
+   "setting": "perch",
+   "reference": 708670675
+  }
  },
  "Vireo flavifrons": {
   "exclude": [
    608920913
   ],
-  "_why": "photo review (#216), excluded: backlit from below"
+  "_why": "photo review (#216), excluded: backlit from below",
+  "art": {
+   "setting": "perch",
+   "reference": 744106270
+  }
  },
  "Calypte anna": {
   "exclude": [
@@ -880,7 +1268,13 @@
    704079529,
    704027854
   ],
-  "_why": "photo review (#216), excluded: a close-up of back feathers with no head; a silhouette; photo review (#216), excluded: from below, the head cut off"
+  "_why": "photo review (#216), excluded: a close-up of back feathers with no head; a silhouette; photo review (#216), excluded: from below, the head cut off",
+  "art": {
+   "setting": "perch",
+   "patch": {
+    "markings": "The throat is a large iridescent rose-pink patch; the back and flanks are green and the breast and belly grey."
+   }
+  }
  },
  "Poecile gambeli": {
   "include": [
@@ -899,13 +1293,26 @@
    707449567,
    719841867
   ],
-  "_why": "photo review (#216), excluded: from behind with drooped wings, head hidden; photo review (#216), excluded: an olive back with no head, not clearly this heron"
+  "_why": "photo review (#216), excluded: from behind with drooped wings, head hidden; photo review (#216), excluded: an olive back with no head, not clearly this heron",
+  "art": {
+   "setting": "wade",
+   "patch": {
+    "markings": "The body is smooth grey with black-centred scaled feathers on the back and wings; the face is black with a white cheek patch and a pale crown; the eye is orange-red, stitched in that colour with a small black centre."
+   }
+  }
  },
  "Icterus bullockii": {
   "exclude": [
    693812116
   ],
-  "_why": "photo review (#216), excluded: backlit from below"
+  "_why": "photo review (#216), excluded: backlit from below",
+  "art": {
+   "setting": "perch",
+   "reference": 697215748,
+   "patch": {
+    "markings": "The face and underparts are bright orange; the crown, a line through the eye, the throat and the back are black; the black wing has a large white patch."
+   }
+  }
  },
  "Scolopax minor": {
   "exclude": [
@@ -913,27 +1320,49 @@
    608719200,
    536986505
   ],
-  "_why": "photo review (#216), excluded: soft behind leaves; hidden in vegetation; photo review (#216), excluded: dark, from behind"
+  "_why": "photo review (#216), excluded: soft behind leaves; hidden in vegetation; photo review (#216), excluded: dark, from behind",
+  "art": {
+   "setting": "ground",
+   "reference": 686965916
+  }
  },
  "Numenius americanus": {
   "exclude": [
    695502542
   ],
-  "_why": "photo review (#216), excluded: a dark silhouette"
+  "_why": "photo review (#216), excluded: a dark silhouette",
+  "art": {
+   "setting": "wade",
+   "reference": 697410079,
+   "patch": {
+    "markings": "Both legs are plain blue-grey with no rings or bands; the bird is cinnamon-buff, finely mottled brown above; the very long bill curves down."
+   }
+  }
  },
  "Catherpes mexicanus": {
   "exclude": [
    676380723,
    544454922
   ],
-  "_why": "photo review (#216), excluded: a strong blue cast; wings a blur from behind"
+  "_why": "photo review (#216), excluded: a strong blue cast; wings a blur from behind",
+  "art": {
+   "setting": "rock",
+   "reference": 512679791
+  }
  },
  "Columbina passerina": {
   "exclude": [
    522509610,
    674137767
   ],
-  "_why": "photo review (#216), excluded: a scaly grey dove that is not clearly this species; photo review (#216), excluded: a plain grey dove on pavement that is not clearly this species"
+  "_why": "photo review (#216), excluded: a scaly grey dove that is not clearly this species; photo review (#216), excluded: a plain grey dove on pavement that is not clearly this species",
+  "art": {
+   "setting": "perch",
+   "reference": 523803662,
+   "patch": {
+    "markings": "The wing spots are dark chestnut and black, not blue; the bill is pinkish red with a dark tip; the breast is pinkish grey with a scaly pattern."
+   }
+  }
  },
  "Acanthis flammea": {
   "include": [
@@ -951,32 +1380,50 @@
   "exclude": [
    695626614
   ],
-  "_why": "photo review (#216), excluded: an all-yellow bird singing on a spruce: not a Dickcissel"
+  "_why": "photo review (#216), excluded: an all-yellow bird singing on a spruce: not a Dickcissel",
+  "art": {
+   "setting": "perch",
+   "reference": 704170716
+  }
  },
  "Myiarchus cinerascens": {
   "exclude": [
    741346042
   ],
-  "_why": "photo review (#216), excluded: a dark-capped, pale-bellied bird that is not clearly this species"
+  "_why": "photo review (#216), excluded: a dark-capped, pale-bellied bird that is not clearly this species",
+  "art": {
+   "setting": "perch"
+  }
  },
  "Perisoreus canadensis": {
   "exclude": [
    698782746
   ],
-  "_why": "photo review (#216), excluded: a close-up of the back, no head"
+  "_why": "photo review (#216), excluded: a close-up of the back, no head",
+  "art": {
+   "setting": "perch"
+  }
  },
  "Ixoreus naevius": {
   "exclude": [
    684933305
   ],
-  "_why": "photo review (#216), excluded: hidden among twigs on the ground"
+  "_why": "photo review (#216), excluded: hidden among twigs on the ground",
+  "art": {
+   "setting": "perch",
+   "reference": 709190247
+  }
  },
  "Callipepla californica": {
   "exclude": [
    744149866,
    744149671
   ],
-  "_why": "photo review (#216), excluded: a hen and chick dim in the brush; photo review (#216), excluded: a close-up with the head half cut"
+  "_why": "photo review (#216), excluded: a hen and chick dim in the brush; photo review (#216), excluded: a close-up with the head half cut",
+  "art": {
+   "setting": "ground",
+   "reference": 764878164
+  }
  },
  "Botaurus exilis": {
   "exclude": [
@@ -985,6 +1432,10 @@
   "_why": "photo review (#216), excluded: a blue cast over the whole picture; sounds: xeno-canto files it as Ixobrychus exilis, so a search under BirdNET's name found nothing (#216)",
   "sounds": {
    "xeno_canto_name": "Ixobrychus exilis"
+  },
+  "art": {
+   "setting": "wade",
+   "reference": 750469830
   }
  },
  "Athene cunicularia": {
@@ -992,7 +1443,11 @@
    698853101,
    696162710
   ],
-  "_why": "photo review (#216), excluded: from behind; photo review (#216), excluded: the body close up, the head against the frame"
+  "_why": "photo review (#216), excluded: from behind; photo review (#216), excluded: the body close up, the head against the frame",
+  "art": {
+   "setting": "ground",
+   "reference": 693657278
+  }
  },
  "Gavia stellata": {
   "exclude": [
@@ -1009,7 +1464,13 @@
    699169344,
    738969302
   ],
-  "_why": "photo review (#216), excluded: wings a blur, the bird low in grass; photo review (#216), excluded: from behind on a trunk, dark"
+  "_why": "photo review (#216), excluded: wings a blur, the bird low in grass; photo review (#216), excluded: from behind on a trunk, dark",
+  "art": {
+   "setting": "perch",
+   "patch": {
+    "markings": "The body, neck and tail are black; the back and folded wings carry silver-white streaks and spots; the eye is red, stitched in red thread with a small black centre."
+   }
+  }
  },
  "Dryobates scalaris": {
   "include": [
@@ -1028,7 +1489,10 @@
   "exclude": [
    706867298
   ],
-  "_why": "photo review (#216), excluded: a dark bird in shade that is not clearly this finch"
+  "_why": "photo review (#216), excluded: a dark bird in shade that is not clearly this finch",
+  "art": {
+   "setting": "perch"
+  }
  },
  "Melanitta americana": {
   "exclude": [
@@ -1044,33 +1508,61 @@
    696196528,
    678402134
   ],
-  "_why": "photo review (#216), excluded: dark with the head down; a dark flight shot low over grass; half hidden behind a rock"
+  "_why": "photo review (#216), excluded: dark with the head down; a dark flight shot low over grass; half hidden behind a rock",
+  "art": {
+   "setting": "perch",
+   "patch": {
+    "dark_clause": false,
+    "markings": "The whole bird is black with only a faint bronze sheen on the back and wings, in matte black thread with no white, grey, blue or pale thread anywhere on it: no pale patch, bar, streak, eyebrow or feather edge. Only the small bare throat patch is dull yellow-brown."
+   }
+  }
  },
  "Botaurus lentiginosus": {
   "exclude": [
    673758575
   ],
-  "_why": "photo review (#216), excluded: the back of the bird, no head"
+  "_why": "photo review (#216), excluded: the back of the bird, no head",
+  "art": {
+   "setting": "wade",
+   "reference": 702887645
+  }
  },
  "Chondestes grammacus": {
   "exclude": [
    703346858,
    703346854
   ],
-  "_why": "photo review (#216), excluded: a streaked juvenile; photo review (#216), excluded: a close-up from below, the face pattern hidden"
+  "_why": "photo review (#216), excluded: a streaked juvenile; photo review (#216), excluded: a close-up from below, the face pattern hidden",
+  "art": {
+   "setting": "perch",
+   "reference": 707415157
+  }
  },
  "Hydroprogne caspia": {
   "exclude": [
    717628166,
    709452267
   ],
-  "_why": "photo review (#216), excluded: a distant colony; a flight close-up with both wings cut"
+  "_why": "photo review (#216), excluded: a distant colony; a flight close-up with both wings cut",
+  "art": {
+   "setting": "shore",
+   "patch": {
+    "markings": "The bill is thick and deep red with a dark tip, not orange; the cap is black; the back and folded wings are pale grey; the neck, breast and belly are plain white; the legs are black."
+   }
+  }
  },
  "Recurvirostra americana": {
   "exclude": [
    708390798
   ],
-  "_why": "photo review (#216), excluded: a close-up of the body with the head down and cut off"
+  "_why": "photo review (#216), excluded: a close-up of the body with the head down and cut off",
+  "art": {
+   "setting": "wade",
+   "reference": 751454606,
+   "patch": {
+    "markings": "The long legs are pale blue-grey, not cream or yellow; the head and neck are cinnamon-rust; the body is white, the wings black and white; the long thin bill curves upward."
+   }
+  }
  },
  "Ardea ibis": {
   "exclude": [
@@ -1079,60 +1571,100 @@
   "_why": "photo review (#216), excluded: flying away behind branches; sounds: xeno-canto files it as Bubulcus ibis, so a search under BirdNET's name found nothing (#216)",
   "sounds": {
    "xeno_canto_name": "Bubulcus ibis"
+  },
+  "art": {
+   "setting": "ground",
+   "reference": 697253013,
+   "patch": {
+    "markings": "The body, wings and neck are pure bright white thread, not grey; the crown, the back of the neck, the breast and the plumes on the back are warm orange-buff; the bill is orange-yellow and the legs dark."
+   }
   }
  },
  "Cardellina pusilla": {
   "exclude": [
    694839502
   ],
-  "_why": "photo review (#216), excluded: from below, the black cap hidden"
+  "_why": "photo review (#216), excluded: from below, the black cap hidden",
+  "art": {
+   "setting": "perch",
+   "patch": {
+    "markings": "The face and underparts are bright lemon yellow, the back and wings olive green, and the crown a small round glossy black cap."
+   }
+  }
  },
  "Calidris alpina": {
   "exclude": [
    664685650
   ],
-  "_why": "photo review (#216), excluded: a flock in flight, no bird to read"
+  "_why": "photo review (#216), excluded: a flock in flight, no bird to read",
+  "art": {
+   "setting": "shore"
+  }
  },
  "Pluvialis squatarola": {
   "exclude": [
    706228319,
    695591576
   ],
-  "_why": "photo review (#216), excluded: in flight from behind; photo review (#216), excluded: a close-up among other birds, the head hidden"
+  "_why": "photo review (#216), excluded: in flight from behind; photo review (#216), excluded: a close-up among other birds, the head hidden",
+  "art": {
+   "setting": "shore",
+   "patch": {
+    "markings": "Two black legs show, and each ends in a black foot with three toes standing on top of the sand, in full view."
+   }
+  }
  },
  "Seiurus aurocapilla": {
   "exclude": [
    676744913,
    698083394
   ],
-  "_why": "photo review (#216), excluded: small and hidden at the foot of a trunk; photo review (#216), excluded: a dark spotted bird in shade that is not clearly an Ovenbird"
+  "_why": "photo review (#216), excluded: small and hidden at the foot of a trunk; photo review (#216), excluded: a dark spotted bird in shade that is not clearly an Ovenbird",
+  "art": {
+   "setting": "perch",
+   "reference": 676171236
+  }
  },
  "Icteria virens": {
   "exclude": [
    686481210,
    701019461
   ],
-  "_why": "photo review (#216), excluded: a close-up of the breast with the head half out of the picture; photo review (#216), excluded: underexposed"
+  "_why": "photo review (#216), excluded: a close-up of the breast with the head half out of the picture; photo review (#216), excluded: underexposed",
+  "art": {
+   "setting": "perch",
+   "reference": 697851392
+  }
  },
  "Tyrannus verticalis": {
   "exclude": [
    703835429
   ],
-  "_why": "photo review (#216), excluded: from below, the head cut off"
+  "_why": "photo review (#216), excluded: from below, the head cut off",
+  "art": {
+   "setting": "perch",
+   "reference": 705816120
+  }
  },
  "Calidris pusilla": {
   "exclude": [
    686280698,
    683160443
   ],
-  "_why": "photo review (#216), excluded: the same close-up twice, the bird behind reeds with its head half cut"
+  "_why": "photo review (#216), excluded: the same close-up twice, the bird behind reeds with its head half cut",
+  "art": {
+   "setting": "wade"
+  }
  },
  "Catharus ustulatus": {
   "exclude": [
    694391592,
    760227966
   ],
-  "_why": "photo review (#216), excluded: a plain dark-brown bird that is not clearly this thrush; photo review (#216), excluded: a close-up of a spotted young bird with a green cast"
+  "_why": "photo review (#216), excluded: a plain dark-brown bird that is not clearly this thrush; photo review (#216), excluded: a close-up of a spotted young bird with a green cast",
+  "art": {
+   "setting": "perch"
+  }
  },
  "Cygnus olor": {
   "exclude": [
@@ -1140,7 +1672,13 @@
    704217763,
    708532851
   ],
-  "_why": "photo review (#216), excluded: behind branches; photo review (#216), excluded: the head and neck out of the picture; a dark shape with its head down"
+  "_why": "photo review (#216), excluded: behind branches; photo review (#216), excluded: the head and neck out of the picture; a dark shape with its head down",
+  "art": {
+   "setting": "water",
+   "patch": {
+    "markings": "The whole bird is pure bright white thread, with no cream, beige, tan or grey anywhere; the bill is orange with a black knob at its base and black skin between the bill and the eye."
+   }
+  }
  },
  "Tringa semipalmata": {
   "exclude": [
@@ -1148,66 +1686,118 @@
    705672324,
    708453405
   ],
-  "_why": "photo review (#216), excluded: a close-up of the body with the head turned away; a godwit fills the front of the picture; photo review (#216), excluded: a close-up with the head down and cut"
+  "_why": "photo review (#216), excluded: a close-up of the body with the head turned away; a godwit fills the front of the picture; photo review (#216), excluded: a close-up with the head down and cut",
+  "art": {
+   "setting": "shore",
+   "patch": {
+    "markings": "The bird is plain grey-brown above and white below, in grey, brown and white thread only: no blue, teal or green thread anywhere on it, legs included. The bill is straight and dark; the legs are plain mid grey."
+   }
+  }
  },
  "Parkesia noveboracensis": {
   "exclude": [
    666832103,
    683785981
   ],
-  "_why": "photo review (#216), excluded: hidden in dead reeds; a plain grey-brown bird on a spruce that is not clearly a waterthrush"
+  "_why": "photo review (#216), excluded: hidden in dead reeds; a plain grey-brown bird on a spruce that is not clearly a waterthrush",
+  "art": {
+   "setting": "shore",
+   "reference": 662796715
+  }
  },
  "Himantopus mexicanus": {
   "exclude": [
    709361929,
    709920788
   ],
-  "_why": "photo review (#216), excluded: a flight close-up cut by the frame; photo review (#216), excluded: legs and belly only, the head out of the picture"
+  "_why": "photo review (#216), excluded: a flight close-up cut by the frame; photo review (#216), excluded: legs and belly only, the head out of the picture",
+  "art": {
+   "setting": "wade",
+   "reference": 705815804,
+   "patch": {
+    "markings": "The neck, breast, belly and the spot over the eye are pure bright white, not cream or beige; the back of the head, the back of the neck and the wings are glossy black; the long legs are bright pink-red."
+   }
+  }
  },
  "Leucophaeus pipixcan": {
   "exclude": [
    710727461
   ],
-  "_why": "photo review (#216), excluded: a brown-washed young bird"
+  "_why": "photo review (#216), excluded: a brown-washed young bird",
+  "art": {
+   "setting": "rock",
+   "patch": {
+    "markings": "The head is a black hood with thick white crescents above and below the eye; the bill and legs are red; the back and folded wings are dark grey; the neck, breast and belly are pure white."
+   }
+  }
  },
  "Melanitta perspicillata": {
   "exclude": [
    688222693
   ],
-  "_why": "photo review (#216), excluded: a dark bird on a log from behind"
+  "_why": "photo review (#216), excluded: a dark bird on a log from behind",
+  "art": {
+   "setting": "water",
+   "reference": 694250874,
+   "patch": {
+    "dark_clause": false,
+    "markings": "The whole body is matte black with no white on the breast, flanks or wings; the only white is a patch on the forehead and a patch on the back of the neck; the large swollen bill is orange, white and black; the eye is white."
+   }
+  }
  },
  "Limnodromus griseus": {
   "exclude": [
    658595680
   ],
-  "_why": "photo review (#216), excluded: dark and hidden in grass"
+  "_why": "photo review (#216), excluded: dark and hidden in grass",
+  "art": {
+   "setting": "shore"
+  }
  },
  "Larus fuscus": {
   "exclude": [
    514965449,
    516397438
   ],
-  "_why": "photo review (#216), excluded: a brown immature where adults are in the pool; photo review (#216), excluded: a brown immature flying away"
+  "_why": "photo review (#216), excluded: a brown immature where adults are in the pool; photo review (#216), excluded: a brown immature flying away",
+  "art": {
+   "setting": "shore",
+   "reference": 685291517,
+   "patch": {
+    "markings": "The back and folded wings are dark slate grey, the head and body white, the wingtips black with small white spots; the bill is yellow with a red spot near the tip and the legs are yellow. There is no blue or brown on it."
+   }
+  }
  },
  "Phalaropus tricolor": {
   "exclude": [
    687985466,
    764004284
   ],
-  "_why": "photo review (#216), excluded: flying away, from behind; photo review (#216), excluded: wings up, a blur"
+  "_why": "photo review (#216), excluded: flying away, from behind; photo review (#216), excluded: wings up, a blur",
+  "art": {
+   "setting": "wade",
+   "reference": 694772426
+  }
  },
  "Leiothlypis peregrina": {
   "exclude": [
    717367791,
    669102089
   ],
-  "_why": "photo review (#216), excluded: a fluffy young bird (in the hand, which is allowed; the bird is the trouble); photo review (#216), excluded: a black-and-white bird that is not clearly this warbler"
+  "_why": "photo review (#216), excluded: a fluffy young bird (in the hand, which is allowed; the bird is the trouble); photo review (#216), excluded: a black-and-white bird that is not clearly this warbler",
+  "art": {
+   "setting": "perch",
+   "reference": 760808514
+  }
  },
  "Sterna hirundo": {
   "exclude": [
    708420588
   ],
-  "_why": "photo review (#216), excluded: a young bird lying on the sand"
+  "_why": "photo review (#216), excluded: a young bird lying on the sand",
+  "art": {
+   "setting": "flight"
+  }
  },
  "Anser rossii": {
   "include": [
@@ -1227,50 +1817,85 @@
    695040687,
    695039102
   ],
-  "_why": "photo review (#216), excluded: from below, the head against the frame"
+  "_why": "photo review (#216), excluded: from below, the head against the frame",
+  "art": {
+   "setting": "perch"
+  }
  },
  "Chlidonias niger": {
   "exclude": [
    701698755
   ],
-  "_why": "photo review (#216), excluded: a blur of wings"
+  "_why": "photo review (#216), excluded: a blur of wings",
+  "art": {
+   "setting": "flight",
+   "reference": 701698666,
+   "patch": {
+    "markings": "The head, neck and body are black; the back, wings and tail are slate grey; only the area under the tail is white; the bill is black."
+   }
+  }
  },
  "Clangula hyemalis": {
   "exclude": [
    675476718
   ],
-  "_why": "photo review (#216), excluded: a downy young bird"
+  "_why": "photo review (#216), excluded: a downy young bird",
+  "art": {
+   "setting": "water",
+   "reference": 655095124
+  }
  },
  "Contopus cooperi": {
   "exclude": [
    692454097
   ],
-  "_why": "photo review (#216), excluded: a dark shape against the sky"
+  "_why": "photo review (#216), excluded: a dark shape against the sky",
+  "art": {
+   "setting": "perch"
+  }
  },
  "Dolichonyx oryzivorus": {
   "exclude": [
    765577792
   ],
-  "_why": "photo review (#216), excluded: a close-up of the back with the head cut off"
+  "_why": "photo review (#216), excluded: a close-up of the back with the head cut off",
+  "art": {
+   "setting": "perch"
+  }
  },
  "Setophaga pensylvanica": {
   "exclude": [
    746175207
   ],
-  "_why": "photo review (#216), excluded: hidden among dead leaves"
+  "_why": "photo review (#216), excluded: hidden among dead leaves",
+  "art": {
+   "setting": "perch",
+   "reference": 693684157,
+   "patch": {
+    "markings": "The crown is bright yellow-green; a black line runs through the eye and down the cheek; the white flanks carry a long chestnut stripe; the back is streaked yellow-green and black and the wing has two pale yellow bars."
+   }
+  }
  },
  "Limosa fedoa": {
   "exclude": [
    709375029
   ],
-  "_why": "photo review (#216), excluded: a close-up of the body with the bill out of the picture"
+  "_why": "photo review (#216), excluded: a close-up of the body with the bill out of the picture",
+  "art": {
+   "setting": "wade",
+   "reference": 708391173
+  }
  },
  "Pluvialis dominica": {
   "exclude": [
    292621424,
    196933674
   ],
-  "_why": "photo review (#216), excluded: a blurred close-up of the body with no head; soft and dull"
+  "_why": "photo review (#216), excluded: a blurred close-up of the body with no head; soft and dull",
+  "art": {
+   "setting": "shore",
+   "reference": 652577770
+  }
  },
  "Tyto furcata": {
   "exclude": [
@@ -1278,45 +1903,86 @@
    728353831,
    716128124
   ],
-  "_why": "photo review (#216), excluded: on the grass with its face to the ground, likely unwell; photo review (#216), excluded: a close-up of the back with no face; hidden in a tree"
+  "_why": "photo review (#216), excluded: on the grass with its face to the ground, likely unwell; photo review (#216), excluded: a close-up of the back with no face; hidden in a tree",
+  "art": {
+   "setting": "perch"
+  }
  },
  "Corvus corax": {
   "exclude": [
    712547024
   ],
-  "_why": "photo review (#216), excluded: from behind with a blue-grey sheen, no head"
+  "_why": "photo review (#216), excluded: from behind with a blue-grey sheen, no head",
+  "art": {
+   "setting": "ground",
+   "reference": 746139894,
+   "patch": {
+    "dark_clause": false,
+    "markings": "The whole bird is black from head to tail, bill and legs too, in matte black thread with no white, grey, blue or pale thread anywhere on it: no pale patch, bar, streak, eyebrow or feather edge. The feathers are told apart only by the direction of the black stitches."
+   }
+  }
  },
  "Strix varia": {
   "exclude": [
    710699117,
    739014851
   ],
-  "_why": "photo review (#216), excluded: a close-up of the back with no face; too dark to read"
+  "_why": "photo review (#216), excluded: a close-up of the back with no face; too dark to read",
+  "art": {
+   "setting": "perch",
+   "patch": {
+    "markings": "The eyes are dark brown, almost black, with no yellow."
+   }
+  }
  },
  "Melanerpes carolinus": {
   "exclude": [
    706308309
   ],
-  "_why": "photo review (#216), excluded: in deep shade on the ground"
+  "_why": "photo review (#216), excluded: in deep shade on the ground",
+  "art": {
+   "setting": "trunk",
+   "reference": 709767866,
+   "patch": {
+    "markings": "The crown and nape are red from the base of the bill to the back of the neck; the face and underparts are plain pale grey-buff; the back and wings are barred black and white; the bill is dark."
+   }
+  }
  },
  "Thryothorus ludovicianus": {
   "exclude": [
    726021818,
    697948491
   ],
-  "_why": "photo review (#216), excluded: the belly from below, no head; photo review (#216), excluded: a close-up of the back, no head"
+  "_why": "photo review (#216), excluded: the belly from below, no head; photo review (#216), excluded: a close-up of the back, no head",
+  "art": {
+   "setting": "perch",
+   "reference": 702178710,
+   "patch": {
+    "markings": "The back, wings and tail are warm rufous-brown with fine dark bars on the wings and tail; a long white eyebrow runs above the eye over a dark line through it; the throat is white and the breast and belly rich warm buff."
+   }
+  }
  },
  "Sturnella magna": {
   "exclude": [
    686886611
   ],
-  "_why": "photo review (#216), excluded: dark, from behind on gravel"
+  "_why": "photo review (#216), excluded: dark, from behind on gravel",
+  "art": {
+   "setting": "perch",
+   "reference": 682328027,
+   "patch": {
+    "markings": "The throat, breast and belly are bright lemon yellow with a bold black V across the breast; the head is striped dark brown and white; the back and wings are streaked brown and buff."
+   }
+  }
  },
  "Melanerpes erythrocephalus": {
   "exclude": [
    711273883
   ],
-  "_why": "photo review (#216), excluded: tiny and distant"
+  "_why": "photo review (#216), excluded: tiny and distant",
+  "art": {
+   "setting": "trunk"
+  }
  },
  "Baeolophus bicolor": {
   "include": [
@@ -1337,58 +2003,109 @@
    751558806,
    751558773
   ],
-  "_why": "photo review (#216), excluded: hidden in leaves; a brown juvenile; photo review (#216), excluded: a brown juvenile"
+  "_why": "photo review (#216), excluded: hidden in leaves; a brown juvenile; photo review (#216), excluded: a brown juvenile",
+  "art": {
+   "setting": "perch",
+   "reference": 703445165,
+   "patch": {
+    "markings": "The head, throat, breast, back and tail are black; the sides are rufous orange and the belly white; there is a white patch on the folded wing. The eye is red, stitched in red thread with a small black centre."
+   }
+  }
  },
  "Pipilo maculatus": {
   "exclude": [
    705493617
   ],
-  "_why": "photo review (#216), excluded: dark, from behind on the ground"
+  "_why": "photo review (#216), excluded: dark, from behind on the ground",
+  "art": {
+   "setting": "ground",
+   "patch": {
+    "markings": "The whole head, throat, upper breast and back are solid black, with no white on the face, cheek, throat or collar; white spots show only on the folded wings and shoulders; the flanks are bright rufous-orange and the centre of the belly is white; the eye is red."
+   }
+  }
  },
  "Spizella pusilla": {
   "exclude": [
    687597522,
    720864038
   ],
-  "_why": "photo review (#216), excluded: a dark bird in shade that is not clearly this sparrow; photo review (#216), excluded: a rosy finch-like bird, not this sparrow"
+  "_why": "photo review (#216), excluded: a dark bird in shade that is not clearly this sparrow; photo review (#216), excluded: a rosy finch-like bird, not this sparrow",
+  "art": {
+   "setting": "perch"
+  }
  },
  "Megascops asio": {
   "exclude": [
    681261990
   ],
-  "_why": "photo review (#216), excluded: lost among the leaves"
+  "_why": "photo review (#216), excluded: lost among the leaves",
+  "art": {
+   "setting": "perch",
+   "patch": {
+    "markings": "The eyes are bright yellow, stitched in yellow thread with a black centre; the bill is pale greenish."
+   }
+  }
  },
  "Coragyps atratus": {
   "exclude": [
    705996946
   ],
-  "_why": "photo review (#216), excluded: a close-up of the back, no head"
+  "_why": "photo review (#216), excluded: a close-up of the back, no head",
+  "art": {
+   "setting": "ground",
+   "reference": 705534534,
+   "patch": {
+    "dark_clause": false,
+    "markings": "The body, wings and tail are black, in matte black thread with no white, grey or pale thread on them: no pale fringe, bar or feather edge on the folded wing. The bare wrinkled head and neck are dark grey; the legs pale grey."
+   }
+  }
  },
  "Setophaga pinus": {
   "exclude": [
    701159318,
    672314610
   ],
-  "_why": "photo review (#216), excluded: dark and hidden in pine needles; photo review (#216), excluded: a yellow bird with dark wings on a post that is not clearly this warbler"
+  "_why": "photo review (#216), excluded: dark and hidden in pine needles; photo review (#216), excluded: a yellow bird with dark wings on a post that is not clearly this warbler",
+  "art": {
+   "setting": "perch",
+   "reference": 664192675,
+   "patch": {
+    "markings": "The head, back and wings are olive green and the throat and breast yellow; the grey wings have two white bars; there is no black on it."
+   }
+  }
  },
  "Setophaga americana": {
   "exclude": [
    679696517,
    684766674
   ],
-  "_why": "photo review (#216), excluded: hidden behind leaves; photo review (#216), excluded: a silhouette"
+  "_why": "photo review (#216), excluded: hidden behind leaves; photo review (#216), excluded: a silhouette",
+  "art": {
+   "setting": "perch",
+   "patch": {
+    "markings": "The throat and breast are bright yellow, crossed by a narrow dark band; the back is blue-grey with a green patch, the wing has two white bars, and white arcs sit above and below the eye."
+   }
+  }
  },
  "Colinus virginianus": {
   "exclude": [
    704688804
   ],
-  "_why": "photo review (#216), excluded: a close-up of the back, no head"
+  "_why": "photo review (#216), excluded: a close-up of the back, no head",
+  "art": {
+   "setting": "ground",
+   "reference": 687598979
+  }
  },
  "Sayornis saya": {
   "exclude": [
    706116696
   ],
-  "_why": "photo review (#216), excluded: backlit and fluffed, the colours lost"
+  "_why": "photo review (#216), excluded: backlit and fluffed, the colours lost",
+  "art": {
+   "setting": "perch",
+   "reference": 706817627
+  }
  },
  "Icterus galbula": {
   "exclude": [
@@ -1396,28 +2113,48 @@
    705465493,
    709275998
   ],
-  "_why": "photo review (#216), excluded: a blur behind leaves; tiny and distant in a pine; photo review (#216), excluded: preening, the head hidden"
+  "_why": "photo review (#216), excluded: a blur behind leaves; tiny and distant in a pine; photo review (#216), excluded: preening, the head hidden",
+  "art": {
+   "setting": "perch",
+   "reference": 704241510,
+   "patch": {
+    "markings": "The head, throat and back are black; the breast, belly and rump are bright flame orange; the black wings have a white wing bar."
+   }
+  }
  },
  "Myadestes townsendi": {
   "exclude": [
    675346470,
    722519872
   ],
-  "_why": "photo review (#216), excluded: from below behind branches; a scaly juvenile"
+  "_why": "photo review (#216), excluded: from below behind branches; a scaly juvenile",
+  "art": {
+   "setting": "perch",
+   "reference": 670719781
+  }
  },
  "Quiscalus mexicanus": {
   "exclude": [
    705815953,
    699201496
   ],
-  "_why": "photo review (#216), excluded: two birds scuffling, wings a blur; photo review (#216), excluded: two young birds squabbling on mud"
+  "_why": "photo review (#216), excluded: two birds scuffling, wings a blur; photo review (#216), excluded: two young birds squabbling on mud",
+  "art": {
+   "setting": "ground",
+   "patch": {
+    "markings": "The bird is warm brown, paler buff on the throat and breast, with darker brown wings and a long dark tail; the eye is pale yellow."
+   }
+  }
  },
  "Spinus psaltria": {
   "exclude": [
    704671629,
    708793003
   ],
-  "_why": "photo review (#216), excluded: preening with the head hidden; a close-up of the back with the head cut off"
+  "_why": "photo review (#216), excluded: preening with the head hidden; a close-up of the back with the head cut off",
+  "art": {
+   "setting": "perch"
+  }
  },
  "Piranga rubra": {
   "exclude": [
@@ -1425,44 +2162,81 @@
    710500657,
    707390381
   ],
-  "_why": "photo review (#216), excluded: from below with the head cut off; bathing, half hidden by grass; photo review (#216), excluded: no bird to be seen"
+  "_why": "photo review (#216), excluded: from below with the head cut off; bathing, half hidden by grass; photo review (#216), excluded: no bird to be seen",
+  "art": {
+   "setting": "perch",
+   "reference": 756765971,
+   "patch": {
+    "markings": "The whole bird is rose red, head, body, wings and tail, in true red thread, not salmon, coral, orange or maroon; the wings are only slightly deeper red; the bill is pale."
+   }
+  }
  },
  "Passerina caerulea": {
   "exclude": [
    688085283
   ],
-  "_why": "photo review (#216), excluded: small and dark at the water's edge"
+  "_why": "photo review (#216), excluded: small and dark at the water's edge",
+  "art": {
+   "setting": "perch"
+  }
  },
  "Aechmophorus occidentalis": {
   "exclude": [
    684381024
   ],
-  "_why": "photo review (#216), excluded: two birds on rocks with their heads down, cut by the frame"
+  "_why": "photo review (#216), excluded: two birds on rocks with their heads down, cut by the frame",
+  "art": {
+   "setting": "water",
+   "reference": 708047076,
+   "patch": {
+    "markings": "The cap is black and sleek, reaching down to just above the eye, and runs down the back of the neck; the eye is red; the face, front of the neck and breast are white; the back and flanks are dark grey with no brown; the long thin bill is greenish-yellow."
+   }
+  }
  },
  "Falco mexicanus": {
   "exclude": [
    676322158
   ],
-  "_why": "photo review (#216), excluded: mantling over prey, a blur of wings"
+  "_why": "photo review (#216), excluded: mantling over prey, a blur of wings",
+  "art": {
+   "setting": "flight",
+   "patch": {
+    "markings": "The back and wings are pale sandy grey-brown; the underparts are white with brown spots; a thin dark moustache stripe runs down from the eye."
+   }
+  }
  },
  "Vireo solitarius": {
   "exclude": [
    661650229
   ],
-  "_why": "photo review (#216), excluded: a close-up from below in shade"
+  "_why": "photo review (#216), excluded: a close-up from below in shade",
+  "art": {
+   "setting": "perch",
+   "reference": 661857326
+  }
  },
  "Gallinula galeata": {
   "exclude": [
    704795198
   ],
-  "_why": "photo review (#216), excluded: a dark young bird without the red shield"
+  "_why": "photo review (#216), excluded: a dark young bird without the red shield",
+  "art": {
+   "setting": "wade",
+   "reference": 709414906,
+   "patch": {
+    "markings": "The head, neck and underparts are slate black-grey and the back and folded wing dark olive-brown, not orange; a broken white stripe runs along the flank; the frontal shield and bill are red, the bill tip yellow."
+   }
+  }
  },
  "Buteo swainsoni": {
   "exclude": [
    709138497,
    764024301
   ],
-  "_why": "photo review (#216), excluded: a dark flapping shape; photo review (#216), excluded: a flight silhouette"
+  "_why": "photo review (#216), excluded: a dark flapping shape; photo review (#216), excluded: a flight silhouette",
+  "art": {
+   "setting": "perch"
+  }
  },
  "Vireo griseus": {
   "exclude": [
@@ -1470,19 +2244,40 @@
    696249351,
    691726343
   ],
-  "_why": "photo review (#216), excluded: hidden in shade; from below; photo review (#216), excluded: from below, hidden by twigs"
+  "_why": "photo review (#216), excluded: hidden in shade; from below; photo review (#216), excluded: from below, hidden by twigs",
+  "art": {
+   "setting": "perch",
+   "reference": 694008137,
+   "patch": {
+    "markings": "The back and head are olive green; the throat is white and the sides and flanks bright yellow; yellow spectacles run from the bill around the eye; the wings are dark with two white wing bars; the eye is white, stitched in white thread with a tiny black centre."
+   }
+  }
  },
  "Larus californicus": {
   "exclude": [
    703015443
   ],
-  "_why": "photo review (#216), excluded: a flight close-up cut by the frame"
+  "_why": "photo review (#216), excluded: a flight close-up cut by the frame",
+  "art": {
+   "setting": "shore",
+   "reference": 705671994,
+   "patch": {
+    "markings": "The head, breast, belly and tail are pure white; the back and wings are mid grey with black wingtips spotted white; the yellow bill has a red spot and a black spot near the tip; the legs and feet are greenish-yellow, not black; the eye is dark."
+   }
+  }
  },
  "Dryobates villosus": {
   "sounds": {
    "xeno_canto_name": "Leuconotopicus villosus"
   },
-  "_why": "sounds: xeno-canto files it as Leuconotopicus villosus, so a search under BirdNET's name found nothing (#216)"
+  "_why": "sounds: xeno-canto files it as Leuconotopicus villosus, so a search under BirdNET's name found nothing (#216)",
+  "art": {
+   "setting": "trunk",
+   "reference": 751870836,
+   "patch": {
+    "markings": "The tree trunk rises along the right side of the badge, in front of the bird's breast and belly; the bird faces it and both feet grip its bark on that side. Behind the bird's back there is only open background, no trunk."
+   }
+  }
  },
  "Passer domesticus": {
   "include": [
@@ -1618,5 +2413,799 @@
    528698998
   ],
   "_why": "photo review (#216), round 1 verdict: photo 2 (528698998) rejected, A (588671662) in its place"
+ },
+ "Ardea herodias": {
+  "art": {
+   "setting": "wade",
+   "reference": 764018689
+  }
+ },
+ "Megaceryle alcyon": {
+  "art": {
+   "setting": "perch"
+  }
+ },
+ "Charadrius vociferus": {
+  "art": {
+   "setting": "ground"
+  }
+ },
+ "Spinus tristis": {
+  "art": {
+   "setting": "perch",
+   "reference": 753850408
+  }
+ },
+ "Molothrus ater": {
+  "art": {
+   "setting": "ground",
+   "reference": 764032884,
+   "patch": {
+    "dark_clause": false,
+    "markings": "The head and neck are chocolate brown. The rest of the bird, its back, shoulder, folded wing, belly and tail, is black, in matte black thread with no white, grey, blue or pale thread anywhere on it: no pale patch, bar, streak or feather edge."
+   }
+  }
+ },
+ "Larus delawarensis": {
+  "art": {
+   "setting": "shore",
+   "patch": {
+    "markings": "The head, neck, tail and underparts are pure white, with no cream or beige; the back and wings are pale silver-grey; the wingtips are black with small white spots; the yellow bill has a black ring near the tip; the eye is pale yellow; the legs are yellow."
+   }
+  }
+ },
+ "Sitta carolinensis": {
+  "art": {
+   "setting": "trunk"
+  }
+ },
+ "Sitta canadensis": {
+  "art": {
+   "setting": "trunk",
+   "reference": 704311519
+  }
+ },
+ "Eremophila alpestris": {
+  "art": {
+   "setting": "ground",
+   "reference": 709298401
+  }
+ },
+ "Spinus pinus": {
+  "art": {
+   "setting": "perch",
+   "reference": 704621705
+  }
+ },
+ "Spatula clypeata": {
+  "art": {
+   "setting": "water",
+   "reference": 691502783,
+   "patch": {
+    "markings": "The head and neck are glossy dark green with no white spots; the eye is yellow; the long spoon-shaped bill is plain black; the breast is white and the flanks chestnut."
+   }
+  }
+ },
+ "Aythya collaris": {
+  "art": {
+   "setting": "water",
+   "reference": 698579747,
+   "patch": {
+    "markings": "The head, neck, breast and back are glossy black, not brown; the sides are pale grey with a white wedge at the front; the bill is grey with a white ring and a black tip; the eye is yellow, stitched in yellow thread with a small black centre."
+   }
+  }
+ },
+ "Mimus polyglottos": {
+  "art": {
+   "setting": "perch",
+   "patch": {
+    "markings": "The upperparts are plain mid grey and the underparts pale grey-white; the wings and tail are dark grey with a white patch on the wing and white outer tail feathers. There is no brown, mauve, purple or blue thread on it. The eye is pale yellow."
+   }
+  }
+ },
+ "Falco columbarius": {
+  "art": {
+   "setting": "perch"
+  }
+ },
+ "Mareca americana": {
+  "art": {
+   "setting": "water",
+   "reference": 683949430,
+   "patch": {
+    "markings": "The crown and forehead are white; a broad glossy green band sweeps back from the eye; the cheeks and neck are speckled grey; the breast and flanks are pinkish-brown; the rear end is black with a white patch in front of it; the bill is pale blue-grey with a black tip."
+   }
+  }
+ },
+ "Tachycineta bicolor": {
+  "art": {
+   "setting": "perch",
+   "reference": 763959366,
+   "patch": {
+    "markings": "The upperparts from the crown to the tail are glossy iridescent blue-green, not black; the throat, breast and belly are pure white; the eye is small and dark."
+   }
+  }
+ },
+ "Corthylio calendula": {
+  "art": {
+   "setting": "perch",
+   "reference": 732782894
+  }
+ },
+ "Tringa melanoleuca": {
+  "art": {
+   "setting": "shore",
+   "reference": 709718414,
+   "patch": {
+    "markings": "The head, neck and breast are finely streaked grey-brown and white, with no blue; the back is grey-brown spotted white; the long legs are bright yellow and it stands on both."
+   }
+  }
+ },
+ "Ardea alba": {
+  "art": {
+   "setting": "wade",
+   "patch": {
+    "markings": "The whole bird is pure bright white thread, with no cream, beige, grey or blue anywhere; the bill is yellow and the legs and feet black."
+   }
+  }
+ },
+ "Anas acuta": {
+  "art": {
+   "setting": "water",
+   "reference": 707203379
+  }
+ },
+ "Spatula discors": {
+  "art": {
+   "setting": "water",
+   "reference": 763965106
+  }
+ },
+ "Falco peregrinus": {
+  "art": {
+   "setting": "perch",
+   "reference": 699331404,
+   "patch": {
+    "markings": "The head and a broad moustache are slate black; the back and folded wings are blue-grey; the throat and upper breast are white and the lower breast finely barred; the feet are yellow."
+   }
+  }
+ },
+ "Zonotrichia albicollis": {
+  "art": {
+   "setting": "perch",
+   "reference": 704624752
+  }
+ },
+ "Regulus satrapa": {
+  "art": {
+   "setting": "perch",
+   "reference": 652918882
+  }
+ },
+ "Buteo lineatus": {
+  "art": {
+   "setting": "perch",
+   "reference": 705364517,
+   "patch": {
+    "markings": "The breast and belly are rufous orange, barred with fine white bars; the shoulder of the folded wing is rufous; the wings and tail are black with bold white bars and checks; the head is brown-grey; the legs yellow."
+   }
+  }
+ },
+ "Bucephala albeola": {
+  "art": {
+   "setting": "water",
+   "reference": 671991987,
+   "patch": {
+    "markings": "The bill is short, grey and closed; the eye is small and dark; a large white patch wraps the back of the head; the rest of the head is glossy black; the breast and flanks are white and the back black."
+   }
+  }
+ },
+ "Larus smithsonianus": {
+  "art": {
+   "setting": "shore",
+   "reference": 704831795,
+   "patch": {
+    "markings": "The head, neck and underparts are pure white; the back and folded wings are pale silver grey with black wingtips spotted white; the bill is yellow with a red spot near the tip; the eye is small and pale yellow and the legs pink."
+   }
+  }
+ },
+ "Sayornis phoebe": {
+  "art": {
+   "setting": "perch",
+   "reference": 709209673,
+   "patch": {
+    "markings": "The head is dark sooty grey-brown, darker than the back; the back, wings and tail are dull grey-brown with no blue or teal; the throat and underparts are off-white; the bill is black."
+   }
+  }
+ },
+ "Calidris minutilla": {
+  "art": {
+   "setting": "shore",
+   "patch": {
+    "markings": "The legs are yellowish green; it stands on both, and each foot has three slim toes pointing forward."
+   }
+  }
+ },
+ "Cistothorus palustris": {
+  "art": {
+   "setting": "perch",
+   "reference": 541426247,
+   "patch": {
+    "markings": "A bold white eyebrow runs over the eye below a dark brown cap; the upper back is black with fine white streaks; the wings and tail are warm rufous brown barred dark and the underparts pale buff. It clings to the stem with both feet."
+   }
+  }
+ },
+ "Gavia immer": {
+  "art": {
+   "setting": "water",
+   "patch": {
+    "markings": "The eye is red, stitched in red thread with a small black centre."
+   }
+  }
+ },
+ "Toxostoma rufum": {
+  "art": {
+   "setting": "perch",
+   "patch": {
+    "markings": "The eye is bright yellow, stitched in yellow thread with a small black centre. The upperparts are rufous, the underparts white with bold dark streaks, and the wings carry two white wing bars."
+   }
+  }
+ },
+ "Tringa flavipes": {
+  "art": {
+   "setting": "wade",
+   "reference": 670333112,
+   "patch": {
+    "markings": "The long legs are bright yellow; it stands on both."
+   }
+  }
+ },
+ "Stelgidopteryx serripennis": {
+  "art": {
+   "setting": "perch",
+   "reference": 702347811
+  }
+ },
+ "Pelecanus erythrorhynchos": {
+  "art": {
+   "setting": "water",
+   "patch": {
+    "markings": "The whole bird is bright pure white thread, with no grey on the body, and the long bill is orange."
+   }
+  }
+ },
+ "Lanius ludovicianus": {
+  "art": {
+   "setting": "perch",
+   "reference": 696698746,
+   "patch": {
+    "markings": "The head, back and rump are pale grey; a broad black mask runs through the eye; the wings are black with a white patch; the tail is black with white edges; the underparts are white, with no blue tint."
+   }
+  }
+ },
+ "Antigone canadensis": {
+  "art": {
+   "setting": "ground",
+   "reference": 764878923,
+   "patch": {
+    "markings": "The forehead and crown are bare bright red skin; the cheeks and throat are white; the body and neck are grey, washed rusty-brown on the back."
+   }
+  }
+ },
+ "Butorides virescens": {
+  "art": {
+   "setting": "wade",
+   "reference": 710316901
+  }
+ },
+ "Melospiza lincolnii": {
+  "art": {
+   "setting": "ground",
+   "reference": 685640618
+  }
+ },
+ "Anthus rubescens": {
+  "art": {
+   "setting": "rock",
+   "reference": 544183600
+  }
+ },
+ "Mergus serrator": {
+  "art": {
+   "setting": "shore",
+   "reference": 691728446
+  }
+ },
+ "Euphagus cyanocephalus": {
+  "art": {
+   "setting": "ground",
+   "reference": 731429310,
+   "patch": {
+    "dark_clause": false,
+    "markings": "The whole bird is matte black thread with no white, grey, blue or pale thread anywhere; the only pale mark is the eye, which is pale yellow. The bill and legs are black."
+   }
+  }
+ },
+ "Passerella iliaca": {
+  "art": {
+   "setting": "perch",
+   "reference": 682093328
+  }
+ },
+ "Mniotilta varia": {
+  "art": {
+   "setting": "perch",
+   "reference": 767934138,
+   "patch": {
+    "markings": "The whole bird is striped black and white from crown to tail, with a white stripe over the eye and two white wing bars; there is no brown, chestnut or yellow anywhere."
+   }
+  }
+ },
+ "Tringa solitaria": {
+  "art": {
+   "setting": "wade",
+   "reference": 700982032
+  }
+ },
+ "Setophaga ruticilla": {
+  "art": {
+   "setting": "perch",
+   "reference": 760259194,
+   "patch": {
+    "markings": "The head, back, breast, wings and tail are black, in black thread, not navy or blue; bright orange patches mark the sides of the breast, the wing and the base of the tail; the belly is white. The bird sits on a branch that passes directly under its body; both feet are closed around that branch."
+   }
+  }
+ },
+ "Anser albifrons": {
+  "art": {
+   "setting": "ground",
+   "reference": 458961897
+  }
+ },
+ "Limnodromus scolopaceus": {
+  "art": {
+   "setting": "shore",
+   "reference": 695344417
+  }
+ },
+ "Tyrannus tyrannus": {
+  "art": {
+   "setting": "perch",
+   "reference": 764018827,
+   "patch": {
+    "markings": "The head and back are slate black, darkest on the head; the throat and underparts are pure white; the black tail has a clean white band across its tip. There is no brown on it."
+   }
+  }
+ },
+ "Egretta thula": {
+  "art": {
+   "setting": "wade",
+   "reference": 708453063,
+   "patch": {
+    "markings": "The whole bird is pure bright white thread, with no cream, beige, grey or blue anywhere; the bill and legs are black, the bare skin in front of the eye and the feet bright yellow."
+   }
+  }
+ },
+ "Charadrius semipalmatus": {
+  "art": {
+   "setting": "shore"
+  }
+ },
+ "Calidris melanotos": {
+  "art": {
+   "setting": "shore",
+   "reference": 695344793
+  }
+ },
+ "Leiothlypis ruficapilla": {
+  "art": {
+   "setting": "perch",
+   "reference": 758170127,
+   "patch": {
+    "markings": "The head is grey with a white ring around the eye; the back is olive green; the throat and underparts are yellow."
+   }
+  }
+ },
+ "Chordeiles minor": {
+  "art": {
+   "setting": "perch",
+   "reference": 708621367
+  }
+ },
+ "Buteo platypterus": {
+  "art": {
+   "setting": "perch",
+   "reference": 706321032
+  }
+ },
+ "Euphagus carolinus": {
+  "art": {
+   "setting": "ground",
+   "reference": 379332471,
+   "patch": {
+    "dark_clause": false,
+    "markings": "The whole bird is black with only a faint dark sheen, in matte black thread with no white, grey or pale thread on its breast, belly, wings or back. The eye is pale yellow, stitched in yellow thread with a small black centre."
+   }
+  }
+ },
+ "Pheucticus ludovicianus": {
+  "art": {
+   "setting": "perch",
+   "reference": 756131080,
+   "patch": {
+    "markings": "The head, back, wings and tail are black, with white patches on the wings; a rose-red triangle covers the middle of the breast; the belly and sides are white; the thick bill is pale."
+   }
+  }
+ },
+ "Branta hutchinsii": {
+  "art": {
+   "setting": "ground",
+   "reference": 214460122
+  }
+ },
+ "Ammodramus savannarum": {
+  "art": {
+   "setting": "perch",
+   "reference": 694840952
+  }
+ },
+ "Setophaga palmarum": {
+  "art": {
+   "setting": "perch"
+  }
+ },
+ "Asio flammeus": {
+  "art": {
+   "setting": "perch",
+   "reference": 432420106,
+   "patch": {
+    "markings": "The eyes are yellow, set in black patches."
+   }
+  }
+ },
+ "Cygnus columbianus": {
+  "art": {
+   "setting": "water",
+   "patch": {
+    "markings": "The whole bird is pure bright white thread with no grey, cream or beige; the bill is black, with a small yellow spot in front of the eye."
+   }
+  }
+ },
+ "Calidris mauri": {
+  "art": {
+   "setting": "wade",
+   "reference": 756535987,
+   "patch": {
+    "markings": "The legs and feet are black; the black bill droops slightly at the tip; the back has rusty and black feathers and the underparts are white with small dark spots on the breast. There is no blue thread anywhere on the bird."
+   }
+  }
+ },
+ "Calidris alba": {
+  "art": {
+   "setting": "shore"
+  }
+ },
+ "Empidonax minimus": {
+  "art": {
+   "setting": "perch"
+  }
+ },
+ "Calcarius lapponicus": {
+  "art": {
+   "setting": "rock",
+   "reference": 459061283
+  }
+ },
+ "Spizella pallida": {
+  "art": {
+   "setting": "perch",
+   "reference": 704195715
+  }
+ },
+ "Melanitta deglandi": {
+  "art": {
+   "setting": "water",
+   "patch": {
+    "markings": "The body is plain dark sooty brown with no white on the breast, flanks or back; a pale patch sits in front of the eye and another behind it."
+   }
+  }
+ },
+ "Setophaga magnolia": {
+  "art": {
+   "setting": "perch",
+   "reference": 704605279
+  }
+ },
+ "Calidris himantopus": {
+  "art": {
+   "setting": "wade"
+  }
+ },
+ "Calidris bairdii": {
+  "art": {
+   "setting": "shore"
+  }
+ },
+ "Larus glaucoides": {
+  "art": {
+   "setting": "shore",
+   "reference": 524513352
+  }
+ },
+ "Sialia sialis": {
+  "art": {
+   "setting": "perch",
+   "reference": 707418819,
+   "patch": {
+    "markings": "The head, back, wings and tail are vivid deep royal blue thread, not lavender, grey or purple; the throat and breast are rusty orange; the belly white."
+   }
+  }
+ },
+ "Archilochus colubris": {
+  "art": {
+   "setting": "perch",
+   "reference": 745016674,
+   "patch": {
+    "markings": "The throat is glittering ruby red; the crown and back are metallic green; the underparts are whitish."
+   }
+  }
+ },
+ "Thryomanes bewickii": {
+  "art": {
+   "setting": "perch",
+   "reference": 699945014
+  }
+ },
+ "Buteo lagopus": {
+  "art": {
+   "setting": "perch",
+   "reference": 28357808
+  }
+ },
+ "Bonasa umbellus": {
+  "art": {
+   "setting": "ground"
+  }
+ },
+ "Zenaida asiatica": {
+  "art": {
+   "setting": "perch",
+   "reference": 702416009,
+   "patch": {
+    "markings": "The eye is small and orange-red, in a ring of bare blue skin; it is not a large black eye. A white stripe edges the folded wing."
+   }
+  }
+ },
+ "Troglodytes hiemalis": {
+  "art": {
+   "setting": "perch",
+   "reference": 465016873
+  }
+ },
+ "Spatula cyanoptera": {
+  "art": {
+   "setting": "water",
+   "patch": {
+    "markings": "The eye is bright red, stitched in red thread with a small black centre. The long flat bill is black and closed. The head, neck and body are deep cinnamon red, with no green on the face or bill."
+   }
+  }
+ },
+ "Chaetura pelagica": {
+  "art": {
+   "setting": "flight",
+   "patch": {
+    "markings": "The whole bird is plain sooty grey-brown, only a little paler on the throat; there is no white patch on the face, throat or wings."
+   }
+  }
+ },
+ "Spizelloides arborea": {
+  "art": {
+   "setting": "perch",
+   "reference": 591124688
+  }
+ },
+ "Cygnus buccinator": {
+  "art": {
+   "setting": "water",
+   "reference": 765199656,
+   "patch": {
+    "markings": "The whole bird is pure bright white thread with no cream, beige or grey; the bill and the bare skin from the bill to the eye are black."
+   }
+  }
+ },
+ "Anas rubripes": {
+  "art": {
+   "setting": "water",
+   "reference": 703175850,
+   "patch": {
+    "markings": "The body is dark chocolate brown, the head and neck paler grey-brown; the bill is olive-yellow; a violet-blue patch shows on the folded wing."
+   }
+  }
+ },
+ "Cyanocitta stelleri": {
+  "art": {
+   "setting": "perch",
+   "patch": {
+    "markings": "The head, crest, throat and upper breast are sooty black; the body, wings and tail are deep blue, darker on the back, with fine black bars on the wings and tail; there is no teal, green or grey."
+   }
+  }
+ },
+ "Myiarchus crinitus": {
+  "art": {
+   "setting": "perch",
+   "reference": 700902498
+  }
+ },
+ "Salpinctes obsoletus": {
+  "art": {
+   "setting": "rock",
+   "reference": 683839339
+  }
+ },
+ "Aegolius acadicus": {
+  "art": {
+   "setting": "perch"
+  }
+ },
+ "Podiceps grisegena": {
+  "art": {
+   "setting": "water",
+   "reference": 709197120
+  }
+ },
+ "Setophaga virens": {
+  "art": {
+   "setting": "perch"
+  }
+ },
+ "Pica hudsonia": {
+  "art": {
+   "setting": "ground",
+   "reference": 706682654,
+   "patch": {
+    "markings": "The head, breast, back and long tail are black with a blue-green sheen on the wings and tail; the belly and a long patch on the shoulder are pure white; the bill is black."
+   }
+  }
+ },
+ "Contopus virens": {
+  "art": {
+   "setting": "perch"
+  }
+ },
+ "Leucophaeus atricilla": {
+  "art": {
+   "setting": "rock",
+   "reference": 722654230,
+   "patch": {
+    "markings": "The head is a black hood with thin white crescents above and below the eye; the bill is dark red; the neck, breast, belly and tail are pure bright white, not cream; the back and folded wings are dark slate grey with black wingtips; the legs are dark red-black."
+   }
+  }
+ },
+ "Arenaria interpres": {
+  "art": {
+   "setting": "shore"
+  }
+ },
+ "Lanius borealis": {
+  "art": {
+   "setting": "perch"
+  }
+ },
+ "Corvus ossifragus": {
+  "art": {
+   "setting": "perch",
+   "reference": 674094106,
+   "patch": {
+    "dark_clause": false,
+    "markings": "The whole bird is black from head to tail, bill and legs too, in matte black thread with no white, grey, blue or pale thread anywhere on it: no pale patch, bar, streak, eyebrow or feather edge. The feathers are told apart only by the direction of the black stitches."
+   }
+  }
+ },
+ "Loxia leucoptera": {
+  "art": {
+   "setting": "perch",
+   "reference": 281943773,
+   "patch": {
+    "markings": "The body is rose-pink red; the wings and tail are black with two bold white wing bars; the tips of the bill cross over each other."
+   }
+  }
+ },
+ "Geococcyx californianus": {
+  "art": {
+   "setting": "ground",
+   "reference": 697328310,
+   "patch": {
+    "markings": "The bird stands on open ground with both feet flat on the ground under its body and its long tail held out behind it; there is no branch or twig under its feet."
+   }
+  }
+ },
+ "Pelecanus occidentalis": {
+  "art": {
+   "setting": "flight"
+  }
+ },
+ "Larus marinus": {
+  "art": {
+   "setting": "rock",
+   "patch": {
+    "markings": "The head, neck and underparts are pure white; the back and folded wings are slate black, not brown; the heavy bill is yellow with a red spot near the tip and the legs are pale pink."
+   }
+  }
+ },
+ "Pheucticus melanocephalus": {
+  "art": {
+   "setting": "perch",
+   "reference": 700953978,
+   "patch": {
+    "markings": "The head is black; the breast, collar and rump are cinnamon orange; the wings are black with white patches; the thick bill is pale."
+   }
+  }
+ },
+ "Egretta tricolor": {
+  "art": {
+   "setting": "wade",
+   "reference": 702153395,
+   "patch": {
+    "markings": "The head, neck, back and wings are slate blue-grey, with a white stripe down the front of the neck; the belly and the underside of the body are clean white."
+   }
+  }
+ },
+ "Setophaga townsendi": {
+  "art": {
+   "setting": "perch",
+   "reference": 598892001
+  }
+ },
+ "Plectrophenax nivalis": {
+  "art": {
+   "setting": "ground",
+   "reference": 661063284
+  }
+ },
+ "Dendrocygna autumnalis": {
+  "art": {
+   "setting": "perch",
+   "reference": 701710585,
+   "patch": {
+    "markings": "The face and upper neck are pale grey with a white eye-ring; the crown, the back of the neck, the breast and the back are rich chestnut; the belly and flanks are black; a broad white stripe runs along the folded wing; the bill is bright coral pink and the legs pink."
+   }
+  }
+ },
+ "Archilochus alexandri": {
+  "art": {
+   "setting": "perch",
+   "reference": 718527545
+  }
+ },
+ "Setophaga nigrescens": {
+  "art": {
+   "setting": "perch",
+   "reference": 521374468,
+   "patch": {
+    "markings": "The eye is dark, almost black; a tiny yellow spot sits just in front of the eye; the crown and cheek are black with a white stripe above the cheek and another below it; the throat is black; the back is grey; the flanks are streaked black on white."
+   }
+  }
+ },
+ "Setophaga discolor": {
+  "art": {
+   "setting": "perch"
+  }
+ },
+ "Megascops kennicottii": {
+  "art": {
+   "setting": "perch",
+   "reference": 462621215,
+   "patch": {
+    "markings": "The eyes are bright yellow with black centres."
+   }
+  }
+ },
+ "Setophaga citrina": {
+  "art": {
+   "setting": "perch",
+   "patch": {
+    "markings": "The face and forehead are bright lemon yellow, framed by a black hood over the crown, nape and throat; the breast and belly are bright lemon yellow, in clear yellow thread, not mustard, ochre or gold; the back, wings and tail are olive green."
+   }
+  }
  }
 }
