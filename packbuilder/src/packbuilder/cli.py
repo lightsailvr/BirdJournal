@@ -366,6 +366,7 @@ def api_metadata(definition: PackDefinition, cache: Path, overrides: dict, licen
         definition.place_ids, cache, created_before=definition.created_before, licenses=licenses,
         wider=wider_places(definition.species, overrides), months=definition.photo_months, any_month=pinned,
         wider_months=definition.photo_months_wider,
+        observations={entry.inat_taxon_id: tuple(int(i) for i in ids) for entry in definition.species if (ids := (overrides.get(entry.scientific_name) or {}).get("include_observations"))},
     )
 
 

@@ -22,6 +22,27 @@
       },
       "review": "reference"
     },
+    "bucephala-clangula": {
+      "common_name": "Common Goldeneye",
+      "photos": [
+        615650112
+      ],
+      "isolate": "bird-isolate@1",
+      "first_isolate_seed": 49,
+      "isolate_seed": 50,
+      "faithful": true,
+      "fidelity": {
+        "isolated": {
+          "iou": 0.971,
+          "dE_mean": 3.7,
+          "dE_p95": 11.3,
+          "dL": -0.1,
+          "dC": -0.2,
+          "faithful": true
+        }
+      },
+      "review": "reference"
+    },
     "buteo-jamaicensis": {
       "common_name": "Red-tailed Hawk",
       "photos": [
@@ -122,6 +143,90 @@
           "dE_p95": 6.0,
           "dL": -0.1,
           "dC": 0.1,
+          "faithful": true
+        }
+      },
+      "review": "reference"
+    },
+    "larus-glaucoides": {
+      "common_name": "Iceland Gull",
+      "photos": [
+        39980635
+      ],
+      "isolate": "bird-isolate@1",
+      "first_isolate_seed": 49,
+      "isolate_seed": 49,
+      "faithful": true,
+      "fidelity": {
+        "isolated": {
+          "iou": 0.986,
+          "dE_mean": 1.6,
+          "dE_p95": 4.1,
+          "dL": -0.1,
+          "dC": 0.1,
+          "faithful": true
+        }
+      },
+      "review": "reference"
+    },
+    "loxia-curvirostra": {
+      "common_name": "Red Crossbill",
+      "photos": [
+        448305756
+      ],
+      "isolate": "bird-isolate@1",
+      "first_isolate_seed": 49,
+      "isolate_seed": 49,
+      "faithful": true,
+      "fidelity": {
+        "isolated": {
+          "iou": 0.937,
+          "dE_mean": 3.0,
+          "dE_p95": 7.0,
+          "dL": 0.8,
+          "dC": 0.2,
+          "faithful": true
+        }
+      },
+      "review": "reference"
+    },
+    "nannopterum-brasilianum": {
+      "common_name": "Neotropic Cormorant",
+      "photos": [
+        455596541
+      ],
+      "isolate": "bird-isolate@1",
+      "first_isolate_seed": 49,
+      "isolate_seed": 49,
+      "faithful": true,
+      "fidelity": {
+        "isolated": {
+          "iou": 0.976,
+          "dE_mean": 2.6,
+          "dE_p95": 6.5,
+          "dL": -0.3,
+          "dC": -0.2,
+          "faithful": true
+        }
+      },
+      "review": "reference"
+    },
+    "passerina-caerulea": {
+      "common_name": "Blue Grosbeak",
+      "photos": [
+        674277451
+      ],
+      "isolate": "bird-isolate@1",
+      "first_isolate_seed": 49,
+      "isolate_seed": 49,
+      "faithful": true,
+      "fidelity": {
+        "isolated": {
+          "iou": 0.953,
+          "dE_mean": 3.5,
+          "dE_p95": 8.0,
+          "dL": 0.3,
+          "dC": 0.4,
           "faithful": true
         }
       },

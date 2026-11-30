@@ -750,13 +750,23 @@
    709196868,
    707052912
   ],
-  "_why": "photo review (#216), excluded: a far-off hen with ducklings, tiny; a downy young bird; photo review (#216), excluded: flying away, soft",
+  "_why": "photo review (#216), excluded: a far-off hen with ducklings, tiny; a downy young bird; photo review (#216), excluded: flying away, soft; photo review round 2 (#217), the maintainer: \"Add better photos. Even if they come from other previously approved patches.\" The only drake among the three was tiny; the Bay Area's approved patch photo, a crisp adult drake swimming (Santa Rosa, Feb 2026), takes the place of the lowest-ranked pick 711878636 (a far-off hen on water); its observation is older than the newest photos the pool reaches",
   "art": {
    "setting": "water",
    "patch": {
-    "markings": "The eye is pale golden yellow."
-   }
-  }
+    "markings": "The eye is pale golden yellow.",
+    "reference": 615650112
+   },
+   "reference": 615650112
+  },
+  "include": [
+   694377240,
+   707059851,
+   615650112
+  ],
+  "include_observations": [
+   338521852
+  ]
  },
  "Polioptila caerulea": {
   "exclude": [
@@ -892,14 +902,23 @@
   "exclude": [
    677876269
   ],
-  "_why": "photo review (#216), excluded: a streaked juvenile from below",
+  "_why": "photo review (#216), excluded: a streaked juvenile from below; photo review round 2 (#217), the maintainer: \"Add better photos. Even if they come from other previously approved patches.\" No red male among the three; the Pacific Northwest's approved patch photo, an adult male side-on on a twig (WA, Nov 2024), takes the place of the lowest-ranked pick 671781131 (a female at a feeder); its observation is older than the newest photos the pool reaches",
   "art": {
    "setting": "perch",
-   "reference": 673515966,
+   "reference": 448305756,
    "patch": {
-    "markings": "The tips of the bill cross over each other."
+    "markings": "The tips of the bill cross over each other.",
+    "reference": 448305756
    }
-  }
+  },
+  "include": [
+   704812931,
+   673515966,
+   448305756
+  ],
+  "include_observations": [
+   250640545
+  ]
  },
  "Podiceps auritus": {
   "exclude": [
@@ -1508,14 +1527,24 @@
    696196528,
    678402134
   ],
-  "_why": "photo review (#216), excluded: dark with the head down; a dark flight shot low over grass; half hidden behind a rock",
+  "_why": "photo review (#216), excluded: dark with the head down; a dark flight shot low over grass; half hidden behind a rock; photo review round 2 (#217), the maintainer: \"Add better photos. Even if they come from other previously approved patches.\" The reference was a bird drying its spread wings, which patches paint badly (Los Angeles' cormorant came out as several birds); South Louisiana's approved patch photo, an adult perched side-on (Lake Arthur, LA, Dec 2024), takes the place of the lowest-ranked pick 698657476 (wings spread on a post in the water); its observation is older than the newest photos the pool reaches",
   "art": {
    "setting": "perch",
    "patch": {
     "dark_clause": false,
-    "markings": "The whole bird is black with only a faint bronze sheen on the back and wings, in matte black thread with no white, grey, blue or pale thread anywhere on it: no pale patch, bar, streak, eyebrow or feather edge. Only the small bare throat patch is dull yellow-brown."
-   }
-  }
+    "markings": "The whole bird is black with only a faint bronze sheen on the back and wings, in matte black thread with no white, grey, blue or pale thread anywhere on it: no pale patch, bar, streak, eyebrow or feather edge. Only the small bare throat patch is dull yellow-brown.",
+    "reference": 455596541
+   },
+   "reference": 455596541
+  },
+  "include": [
+   675098107,
+   699202011,
+   455596541
+  ],
+  "include_observations": [
+   254363542
+  ]
  },
  "Botaurus lentiginosus": {
   "exclude": [
@@ -2175,10 +2204,22 @@
   "exclude": [
    688085283
   ],
-  "_why": "photo review (#216), excluded: small and dark at the water's edge",
+  "_why": "photo review (#216), excluded: small and dark at the water's edge; photo review round 2 (#217), the maintainer: \"Add better photos. Even if they come from other previously approved patches.\" No adult male among the three; South Louisiana's approved patch photo, a blue male (Baton Rouge, Apr 2026), takes the place of the lowest-ranked pick 702474030 (small and dark in reeds); its observation is older than the newest photos the pool reaches",
   "art": {
-   "setting": "perch"
-  }
+   "setting": "perch",
+   "reference": 674277451,
+   "patch": {
+    "reference": 674277451
+   }
+  },
+  "include": [
+   720962398,
+   696129214,
+   674277451
+  ],
+  "include_observations": [
+   369146061
+  ]
  },
  "Aechmophorus occidentalis": {
   "exclude": [
@@ -2929,8 +2970,17 @@
  "Larus glaucoides": {
   "art": {
    "setting": "shore",
-   "reference": 524513352
-  }
+   "reference": 39980635,
+   "patch": {
+    "reference": 39980635
+   }
+  },
+  "include": [
+   287189806,
+   395481117,
+   39980635
+  ],
+  "_why": "photo review round 2 (#217), the maintainer: \"Add better photos.\" No other pack has the bird and the three are white-winged young birds; an adult from the pool's own May to July (Tommy Thompson Park, Toronto, 25 May 2019: pale grey back, yellow bill, grey-black wingtips, pink legs, standing on a beach rock) takes the place of the lowest-ranked pick 524513352 (a white young bird on a beach)"
  },
  "Sialia sialis": {
   "art": {
