@@ -111,7 +111,7 @@
         1.3,
         1.15
       ],
-      "review": "pending",
+      "review": "approved",
       "rejected_seeds": [
         1302243534,
         983144539,
@@ -377,7 +377,7 @@
       "defaults": [
         "long birds on water"
       ],
-      "review": "pending"
+      "review": "approved"
     },
     "ammodramus-savannarum": {
       "common_name": "Grasshopper Sparrow",
@@ -865,7 +865,7 @@
       "defaults": [
         "long birds on water"
       ],
-      "review": "pending"
+      "review": "approved"
     },
     "anthus-rubescens": {
       "common_name": "American Pipit",
@@ -954,7 +954,7 @@
       "prompts": 3,
       "setting": "ground",
       "markings": "The forehead and crown are bare bright red skin; the cheeks and throat are white; the body and neck are grey, washed rusty-brown on the back. The bird is tall and grey, on very long dark legs, with a long straight neck, a small head with a bare red forehead and a pale cheek, a straight dark pointed bill, and a bustle of drooping grey feathers over the tail.",
-      "review": "pending",
+      "review": "approved",
       "rejected_seeds": [
         1061981388
       ],
@@ -1507,7 +1507,7 @@
       "defaults": [
         "owls, cropped in close"
       ],
-      "review": "pending",
+      "review": "approved",
       "rejected_seeds": [
         3458950374
       ],
@@ -1839,7 +1839,7 @@
         864,
         1152
       ],
-      "review": "pending",
+      "review": "approved",
       "rejected_seeds": [
         1377304840
       ],
@@ -2092,7 +2092,7 @@
       "defaults": [
         "long birds on water"
       ],
-      "review": "pending",
+      "review": "approved",
       "rejected_seeds": [
         832689422,
         1185342873
@@ -5458,7 +5458,7 @@
       "prompts": 3,
       "setting": "perch",
       "markings": "The underparts are white to very pale grey, with no green or yellow; the back is olive-grey; a bold white ring round the eye and two white wing bars.",
-      "review": "pending",
+      "review": "approved",
       "rejected_seeds": [
         2340884905
       ],
@@ -5694,7 +5694,7 @@
         864,
         1152
       ],
-      "review": "pending",
+      "review": "approved",
       "rejected_seeds": [
         4001718668,
         2575454494
@@ -5788,7 +5788,7 @@
       "prompts": 3,
       "setting": "perch",
       "markings": "The back and wings are pale sandy grey-brown; the underparts are white with brown spots; a thin dark moustache stripe runs down from the eye.",
-      "review": "pending",
+      "review": "approved",
       "rejected_seeds": [
         514457285
       ],
@@ -6132,7 +6132,7 @@
       "defaults": [
         "long birds on water"
       ],
-      "review": "pending"
+      "review": "approved"
     },
     "geococcyx-californianus": {
       "common_name": "Greater Roadrunner",
@@ -6644,7 +6644,7 @@
         1.6,
         1.45
       ],
-      "review": "pending",
+      "review": "approved",
       "rejected_seeds": [
         1937906046,
         75835880,
@@ -6832,7 +6832,7 @@
       "prompts": 3,
       "setting": "perch",
       "markings": "The breast and a stripe over the eye are bright orange; a dark band crosses the breast; the back is slate grey; the wings carry orange bars.",
-      "review": "pending",
+      "review": "approved",
       "rejected_seeds": [
         1690453392
       ],
@@ -7691,7 +7691,7 @@
       "defaults": [
         "long birds on water"
       ],
-      "review": "pending"
+      "review": "approved"
     },
     "loxia-curvirostra": {
       "common_name": "Red Crossbill",
@@ -7736,7 +7736,7 @@
       "prompts": 3,
       "setting": "perch",
       "markings": "The tips of the bill cross over each other. The body is brick red to orange-red; the wings and tail are dark brown-black with no wing bars.",
-      "review": "pending",
+      "review": "approved",
       "rejected_seeds": [
         1115084970
       ],
@@ -7897,7 +7897,7 @@
         864,
         1152
       ],
-      "review": "pending",
+      "review": "approved",
       "rejected_seeds": [
         3433871465
       ],
@@ -8253,7 +8253,7 @@
       "defaults": [
         "long birds on water"
       ],
-      "review": "pending",
+      "review": "approved",
       "rejected_seeds": [
         3109592960,
         3462377240
@@ -8311,7 +8311,7 @@
       "defaults": [
         "long birds on water"
       ],
-      "review": "pending",
+      "review": "approved",
       "rejected_seeds": [
         387768111,
         1612443580,
@@ -8679,7 +8679,7 @@
         864,
         1152
       ],
-      "review": "pending",
+      "review": "approved",
       "rejected_seeds": [
         2654256803,
         3912470073
@@ -9121,7 +9121,7 @@
       "prompts": 3,
       "setting": "shore",
       "markings": "The whole bird is brown and buff, mottled with darker brown, with no black or white patches; the crown has dark and pale stripes; the long bill curves down.",
-      "review": "pending",
+      "review": "approved",
       "rejected_seeds": [
         1705461815
       ],
@@ -9897,7 +9897,7 @@
         864,
         1152
       ],
-      "review": "pending",
+      "review": "approved",
       "rejected_seeds": [
         3528394541
       ],
@@ -9950,7 +9950,7 @@
         864,
         1152
       ],
-      "review": "pending",
+      "review": "approved",
       "rejected_seeds": [
         4188984491,
         2393498688
@@ -10391,7 +10391,7 @@
         864,
         1152
       ],
-      "review": "pending",
+      "review": "approved",
       "rejected_seeds": [
         883437534,
         1135550280,
@@ -10634,7 +10634,7 @@
       "defaults": [
         "long birds on water"
       ],
-      "review": "pending",
+      "review": "approved",
       "rejected_seeds": [
         349005294
       ],
@@ -10852,7 +10852,7 @@
         864,
         1152
       ],
-      "review": "pending",
+      "review": "approved",
       "rejected_seeds": [
         461724608
       ],
@@ -12671,7 +12671,7 @@
       "prompts": 3,
       "setting": "trunk",
       "markings": "The tree trunk stands upright at the right-hand side of the badge, and the bird clings to its bark there, its feet on the trunk and its head pointing down and to the left, away from it.",
-      "review": "pending",
+      "review": "approved",
       "rejected_seeds": [
         1576273385
       ],
@@ -12887,7 +12887,7 @@
         864,
         1152
       ],
-      "review": "pending",
+      "review": "approved",
       "rejected_seeds": [
         793646534,
         1481188692

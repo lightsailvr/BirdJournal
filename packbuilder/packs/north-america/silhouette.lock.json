@@ -125,7 +125,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "ammodramus-savannarum": {
       "common_name": "Grasshopper Sparrow",
@@ -287,7 +287,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "anthus-rubescens": {
       "common_name": "American Pipit",
@@ -629,7 +629,7 @@
         "holes_filled": 1,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "bombycilla-cedrorum": {
       "common_name": "Cedar Waxwing",
@@ -2071,7 +2071,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "falco-peregrinus": {
       "common_name": "Peregrine Falcon",
@@ -2197,7 +2197,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "geococcyx-californianus": {
       "common_name": "Greater Roadrunner",
@@ -2377,7 +2377,7 @@
         "holes_filled": 3,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "icterus-bullockii": {
       "common_name": "Bullock's Oriole",
@@ -2449,7 +2449,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "junco-hyemalis": {
       "common_name": "Dark-eyed Junco",
@@ -2773,7 +2773,7 @@
         "holes_filled": 1,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "loxia-curvirostra": {
       "common_name": "Red Crossbill",
@@ -2845,7 +2845,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "megaceryle-alcyon": {
       "common_name": "Belted Kingfisher",
@@ -2989,7 +2989,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "meleagris-gallopavo": {
       "common_name": "Wild Turkey",
@@ -3549,7 +3549,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "phalaropus-tricolor": {
       "common_name": "Wilson's Phalarope",
@@ -3891,7 +3891,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "poecile-gambeli": {
       "common_name": "Mountain Chickadee",
@@ -4647,7 +4647,7 @@
         "holes_filled": 2,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "sphyrapicus-varius": {
       "common_name": "Yellow-bellied Sapsucker",
