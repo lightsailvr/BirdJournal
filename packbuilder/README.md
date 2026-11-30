@@ -416,6 +416,12 @@ search" (2026-11-28).
 - **Pins and exclusions**: a photo in `include` is the maintainer's and is never judged. A photo in `exclude` (and
   its observation) leaves the pool, and the rule runs on what is left: that is how a reviewer answers a pick the
   signals can't see (a dull bird, a bird at the nest), and a bird left short by it is widened like any other.
+- **A pin older than the pool** (#217): a bird's queries reach only the newest 200 photos of a window, so an `include`
+  from another pack's approved patch (the Pacific Northwest's red crossbill, uploaded in 2024) can be out of reach
+  and the build says "override includes …, not among the cleared candidates". `include_observations` names its
+  observation, and the build asks iNaturalist for it by id with the pack's own places, licenses, research grade and
+  `inat_created_before`, only while a pin is still missing; one outside those filters (a bird seen in Mexico) stays
+  out.
 - **On the ten tracer birds**, without their pins (`build/pack-art/north-america/photos/tracer-windows.jpg`;
   `tracer-months.jpg` is the newest uploads beside May to July with no rule): the robin's photo of reeds and the
   cardinal's fledgling are gone, both replaced from May to July itself (a robin on a branch; a red male and a
