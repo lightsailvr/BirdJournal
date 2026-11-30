@@ -107,12 +107,17 @@ class PatchPin:
     defaults: bool = True
     """False for a bird its edition's defaults (`PatchSpec.defaults`) should leave alone (`art.patch.defaults: false`)."""
 
+    attempts: int = 0
+    """Seeds this bird may take before the closest painting is kept (`art.patch.attempts`), in place of `PEEL_ATTEMPTS`
+    when more: a bird whose paintings keep touching the border (#217)."""
+
     @classmethod
     def from_art(cls, art: dict) -> "PatchPin":
         patch = art.get("patch") or {}
         box, crop, canvas = patch.get("box"), patch.get("crop"), patch.get("canvas")
         return cls(art.get("setting") or DEFAULT_SETTING, patch.get("reference"), patch.get("markings"), tuple(box) if box else None, patch.get("dark_clause", True),
-                   tuple(float(part) for part in crop) if crop else None, tuple(int(side) for side in canvas) if canvas else None, patch.get("defaults", True))
+                   tuple(float(part) for part in crop) if crop else None, tuple(int(side) for side in canvas) if canvas else None, patch.get("defaults", True),
+                   int(patch.get("attempts", 0)))
 
 
 @dataclass(frozen=True)
@@ -413,7 +418,7 @@ class PatchArtist:
         dark = pin.dark_clause and is_dark(reference.image, self.prompts.dark_lightness)
         prompt = self.prompts.render(self.spec, dark, pin.setting, pin.markings)
         best = None
-        for attempt in range(PEEL_ATTEMPTS):
+        for attempt in range(max(PEEL_ATTEMPTS, pin.attempts)):
             bird = png(reference.image)  # named by its contents too: see `Painter.mask`
             painting = self.client.paint(self.workflow, images=[(f"patch-bird-{reference.photo_id}-{hashlib.sha256(bird).hexdigest()[:12]}.png", bird)], prompt=prompt, seed=seed + attempt,
                                          size=pin.canvas or self.spec.canvas)

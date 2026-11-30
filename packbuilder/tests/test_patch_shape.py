@@ -467,6 +467,20 @@ def test_a_bird_still_at_the_border_after_every_seed_is_marked_on_the_sheet(tmp_
     assert entry["bird_clear"] is False and "BIRD AT BORDER" in painter.flags(entry)
 
 
+def test_a_bird_can_be_given_more_seeds_to_come_out_clear_of_the_border(tmp_path, comfy, gold_cord):  # noqa: F811
+    """`art.patch.attempts` (#217, round 6b): a bird whose painting keeps touching the border gets more seeds than the
+    painter's three, and the first clear one is kept."""
+    from packbuilder.patch_art import PatchPin
+
+    assert PatchPin.from_art({"patch": {"attempts": 6}}).attempts == 6
+    comfy.patch_boxes = [(0.70, 0.66, 1.0)] * 4 + [(0.70, 0.66, 0.5)]
+    painter = continental_artist(tmp_path, comfy)
+    painter.pins = {FINCH: PatchPin(attempts=6)}
+    painter.paint([FINCH])
+    entry = PatchLock.load(tmp_path / "patch.lock.json").species[FINCH]
+    assert len(comfy.paintings) == 5 and entry["attempts"] == 5 and entry["bird_clear"] is True
+
+
 def older_fit(lock_path: Path, species_id: str, sha256: str | None = None) -> dict:
     """Rewrites a lock entry as an earlier version of the fit left it (and, given one, with another file)."""
     lock = PatchLock.load(lock_path)

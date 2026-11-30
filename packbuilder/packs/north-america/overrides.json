@@ -546,16 +546,18 @@
    "setting": "perch",
    "reference": 709167474,
    "patch": {
-    "markings": "The breast is white with dense rufous-orange bars; the back and wings are blue-grey; the eye is deep orange-red; the legs and feet are yellow. The bill is short, dark and sharply hooked, with a yellow cere at its base; the eye is red; the tail is long, narrow and square-tipped, barred grey and black. It perches upright and faces forward, as in the reference. The bird is stitched in its own thread colours only, with no dark outline or black edge drawn round it or round its feathers; its colours meet the twill directly, as on the edition's other patches. The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border.",
+    "markings": "The breast is white with dense rufous-orange bars; the back and wings are blue-grey; the eye is deep orange-red; the legs and feet are yellow. The bill is short, dark and sharply hooked, with a yellow cere at its base; the eye is red; the tail is long, narrow and square-tipped, barred grey and black. It perches bolt upright and faces straight out at the viewer, as in the reference: a small hawk with a round head, a short hooked bill and a long narrow tail hanging straight down below the branch. The breast and belly are white, finely and evenly barred across with thin rufous-orange bars, not spotted. The bird is stitched in its own thread colours only, with no dark outline or black edge drawn round it or round its feathers; its colours meet the twill directly, as on the edition's other patches. The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border.",
     "defaults": false,
     "crop": [
      -0.3,
      -0.15,
      1.3,
      1.15
-    ]
+    ],
+    "dark_clause": false,
+    "attempts": 6
    },
-   "_why": "round 3 (#217): painted as a songbird: the raptor crop took the long tail; no crop, words for the hooked bill and long tail; round 6a (#217), the maintainer: \"dark outlines doesn't match teh style of other patches. make this match the reference better, even if the bird is smaller\": words for no dark outline and the reference's forward-facing pose, white room round the reference bird so it is painted smaller"
+   "_why": "round 3 (#217): painted as a songbird: the raptor crop took the long tail; no crop, words for the hooked bill and long tail; round 6a (#217), the maintainer: \"dark outlines doesn't match teh style of other patches. make this match the reference better, even if the bird is smaller\": words for no dark outline and the reference's forward-facing pose, white room round the reference bird so it is painted smaller; round 6b (#217): no dark clause (its strong contrast is the likely source of the dark outlines), words for the bolt-upright front-facing pose and the fine rufous barring of 709167474, six seeds for a bird clear of the border"
   }
  },
  "Spizella passerina": {
@@ -2095,12 +2097,13 @@
     "crop": [
      -0.25,
      -0.15,
-     1.25,
-     1.15
+     1.6,
+     1.45
     ],
-    "defaults": false
+    "defaults": false,
+    "attempts": 6
    },
-   "_why": "round 3 (#217): the bird was cut by the border; an upright 864 x 1152 card and words for a small bird spanning half the badge, with the long birds' taller-badge words (tried first on 111, 107 and 287: the card on its own and the words on their own didn't do it); round 4 fix (#217): the bird still touched the border in round 3; words for a bird no more than 40% of the badge's width (60% wingtip to wingtip for the eagle) with clear twill at both ends, on the upright card; round 5 (#217): the bird touched the border; the clear-of-border painter, words for a nearly square badge with the bird under 40% of its width, and white room round the reference bird (art.patch.crop past its box), tried on 111 and 256; round 6a (#217), the maintainer: \"can we use a different reference. the patch is rejected because the feet are probably not accurate. the silhouette is rejected because missing feet.\": 761045589, one of its pack photos, the whole bird side-on on a twig with both feet gripping, for the patch and the silhouette",
+   "_why": "round 3 (#217): the bird was cut by the border; an upright 864 x 1152 card and words for a small bird spanning half the badge, with the long birds' taller-badge words (tried first on 111, 107 and 287: the card on its own and the words on their own didn't do it); round 4 fix (#217): the bird still touched the border in round 3; words for a bird no more than 40% of the badge's width (60% wingtip to wingtip for the eagle) with clear twill at both ends, on the upright card; round 5 (#217): the bird touched the border; the clear-of-border painter, words for a nearly square badge with the bird under 40% of its width, and white room round the reference bird (art.patch.crop past its box), tried on 111 and 256; round 6a (#217), the maintainer: \"can we use a different reference. the patch is rejected because the feet are probably not accurate. the silhouette is rejected because missing feet.\": 761045589, one of its pack photos, the whole bird side-on on a twig with both feet gripping, for the patch and the silhouette; round 6b (#217): more white room on the tail side (right and below) so the long tail ends in twill, six seeds; its silhouette stands",
    "silhouette": {
     "reference": 761045589
    }
@@ -2205,26 +2208,27 @@
   "exclude": [
    688222693
   ],
-  "_why": "photo review (#216), excluded: a dark bird on a log from behind; photo review round 3 (#217): the drake low in the water painted twice with a white body pattern; a drake swimming close and side-on, bill and white patches sharp (16 May 2026, the pool); it takes the place of the lowest-ranked pick 694250874; photo review (#217), round 6a: the maintainer rejected the patch and silhouette from 709325905 (\"find a different reference photo\"); an adult drake sitting on a rock, well lit, whole with its feet showing, nothing in its bill (14 May 2026, the May to July pool) takes its place",
+  "_why": "photo review (#216), excluded: a dark bird on a log from behind; photo review round 3 (#217): the drake low in the water painted twice with a white body pattern; a drake swimming close and side-on, bill and white patches sharp (16 May 2026, the pool); it takes the place of the lowest-ranked pick 694250874; photo review (#217), round 6a: the maintainer rejected the patch and silhouette from 709325905 (\"find a different reference photo\"); an adult drake sitting on a rock, well lit, whole with its feet showing, nothing in its bill (14 May 2026, the May to July pool) takes its place; round 6b (#217): 660166054's detector box cut off the drake's rear, so its isolated bird, patch and silhouette had none; the maintainer's \"even if they come from other previously approved patches\": 687327830, the swimming drake behind the Bay Area's approved patch, takes its place",
   "art": {
-   "setting": "rock",
-   "reference": 660166054,
+   "setting": "water",
+   "reference": 687327830,
    "patch": {
     "dark_clause": false,
-    "markings": "The drake is black all over, head, neck, breast, flanks, back and wings, in matte black thread with no white on the body; only a white patch on the forehead and a white patch on the nape; the large swollen bill is orange, white and black; the eye is white. The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border."
+    "markings": "The drake is black all over, head, neck, breast, flanks, back and wings, in matte black thread with no white on the body; only a white patch on the forehead and a white patch on the nape; the large swollen bill is orange, white and black; the eye is white. The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border.",
+    "attempts": 6
    },
-   "_why": "round 3 (#217): white pattern on the body; round 4 fix (#217): came out wrong in round 3 too: the drake low in the water painted twice with a white body pattern; a drake swimming close and side-on, bill and white patches sharp (16 May 2026, the pool); round 5 (#217): the bird touched the border; the clear-of-border painter, words for a nearly square badge with the bird under 40% of its width, and white room round the reference bird (art.patch.crop past its box), tried on 111 and 256; round 6a (#217): the new reference 660166054 for the patch and the silhouette; the edition's long-bird card and words again",
+   "_why": "round 3 (#217): white pattern on the body; round 4 fix (#217): came out wrong in round 3 too: the drake low in the water painted twice with a white body pattern; a drake swimming close and side-on, bill and white patches sharp (16 May 2026, the pool); round 5 (#217): the bird touched the border; the clear-of-border painter, words for a nearly square badge with the bird under 40% of its width, and white room round the reference bird (art.patch.crop past its box), tried on 111 and 256; round 6a (#217): the new reference 660166054 for the patch and the silhouette; the edition's long-bird card and words again; round 6b (#217): reference 687327830 for the patch and the silhouette, on water, six seeds",
    "silhouette": {
-    "reference": 660166054
+    "reference": 687327830
    }
   },
   "include": [
    699967221,
    705672252,
-   660166054
+   687327830
   ],
   "include_observations": [
-   361721883
+   375948779
   ]
  },
  "Limnodromus griseus": {

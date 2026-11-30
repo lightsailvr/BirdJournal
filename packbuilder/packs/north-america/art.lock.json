@@ -3049,7 +3049,7 @@
     "melanitta-perspicillata": {
       "common_name": "Surf Scoter",
       "photos": [
-        660166054
+        687327830
       ],
       "isolate": "bird-isolate@1",
       "first_isolate_seed": 49,
@@ -3057,11 +3057,11 @@
       "faithful": true,
       "fidelity": {
         "isolated": {
-          "iou": 0.985,
+          "iou": 0.959,
           "dE_mean": 1.7,
-          "dE_p95": 5.4,
-          "dL": -0.4,
-          "dC": -0.0,
+          "dE_p95": 5.5,
+          "dL": -0.0,
+          "dC": 0.1,
           "faithful": true
         }
       },

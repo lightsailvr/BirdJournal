@@ -2976,20 +2976,18 @@
     "melanitta-perspicillata": {
       "common_name": "Surf Scoter",
       "photos": [
-        660166054
+        687327830
       ],
       "isolate_seed": 49,
       "workflow": "silhouette@1",
-      "sha256": "9d7e84a5a631867ec2b70418612a1e528948c87d90912ee2736e1d06c507c133",
-      "width": 135,
-      "height": 180,
-      "bytes": 1571,
+      "sha256": "ac03032ad6b481defdf1cf5995d02003735bac2d0923d8e1f63a093e4ad08cd2",
+      "width": 180,
+      "height": 66,
+      "bytes": 1143,
       "measure": {
-        "bird_pixels": 1096,
+        "bird_pixels": 690,
         "holes_filled": 0,
-        "cut": [
-          "right"
-        ]
+        "cut": []
       },
       "review": "pending"
     },
