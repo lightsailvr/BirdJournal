@@ -1285,19 +1285,19 @@
     "chaetura-pelagica": {
       "common_name": "Chimney Swift",
       "photos": [
-        709638400
+        709638448
       ],
       "isolate": "bird-isolate@1",
       "first_isolate_seed": 49,
-      "isolate_seed": 51,
+      "isolate_seed": 49,
       "faithful": true,
       "fidelity": {
         "isolated": {
-          "iou": 0.976,
-          "dE_mean": 2.5,
-          "dE_p95": 7.1,
-          "dL": 0.7,
-          "dC": -0.2,
+          "iou": 0.99,
+          "dE_mean": 2.6,
+          "dE_p95": 7.0,
+          "dL": 0.1,
+          "dC": 0.5,
           "faithful": true
         }
       },
@@ -2314,7 +2314,7 @@
     "haliaeetus-leucocephalus": {
       "common_name": "Bald Eagle",
       "photos": [
-        750331143
+        714156933
       ],
       "isolate": "bird-isolate@1",
       "first_isolate_seed": 49,
@@ -2322,11 +2322,11 @@
       "faithful": true,
       "fidelity": {
         "isolated": {
-          "iou": 0.963,
-          "dE_mean": 2.2,
-          "dE_p95": 5.3,
-          "dL": -0.6,
-          "dC": 0.1,
+          "iou": 0.993,
+          "dE_mean": 2.8,
+          "dE_p95": 7.0,
+          "dL": -0.3,
+          "dC": -0.1,
           "faithful": true
         }
       },
@@ -2923,7 +2923,7 @@
     "megaceryle-alcyon": {
       "common_name": "Belted Kingfisher",
       "photos": [
-        707326110
+        705671954
       ],
       "isolate": "bird-isolate@1",
       "first_isolate_seed": 49,
@@ -2931,11 +2931,11 @@
       "faithful": true,
       "fidelity": {
         "isolated": {
-          "iou": 0.984,
-          "dE_mean": 2.5,
-          "dE_p95": 6.0,
-          "dL": 0.4,
-          "dC": -0.1,
+          "iou": 0.969,
+          "dE_mean": 1.7,
+          "dE_p95": 4.1,
+          "dL": 0.1,
+          "dC": 0.1,
           "faithful": true
         }
       },
@@ -4099,7 +4099,7 @@
     "quiscalus-mexicanus": {
       "common_name": "Great-tailed Grackle",
       "photos": [
-        698698134
+        707992768
       ],
       "isolate": "bird-isolate@1",
       "first_isolate_seed": 49,
@@ -4107,10 +4107,10 @@
       "faithful": true,
       "fidelity": {
         "isolated": {
-          "iou": 0.966,
-          "dE_mean": 2.1,
-          "dE_p95": 6.1,
-          "dL": 0.2,
+          "iou": 0.976,
+          "dE_mean": 2.2,
+          "dE_p95": 5.7,
+          "dL": -0.1,
           "dC": 0.1,
           "faithful": true
         }
@@ -4897,7 +4897,7 @@
     "spinus-tristis": {
       "common_name": "American Goldfinch",
       "photos": [
-        753850408
+        712308911
       ],
       "isolate": "bird-isolate@1",
       "first_isolate_seed": 49,
@@ -4905,10 +4905,10 @@
       "faithful": true,
       "fidelity": {
         "isolated": {
-          "iou": 0.907,
-          "dE_mean": 6.0,
-          "dE_p95": 14.2,
-          "dL": -0.8,
+          "iou": 0.973,
+          "dE_mean": 4.0,
+          "dE_p95": 9.7,
+          "dL": -0.3,
           "dC": -0.0,
           "faithful": true
         }

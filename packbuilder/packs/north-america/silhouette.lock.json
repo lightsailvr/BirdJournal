@@ -634,16 +634,16 @@
     "bucephala-clangula": {
       "common_name": "Common Goldeneye",
       "photos": [
-        711878636
+        615650112
       ],
-      "isolate_seed": 49,
+      "isolate_seed": 50,
       "workflow": "silhouette@1",
-      "sha256": "e340c5d3c2f0e300be9b5660ee85680ac3c1a1fca694f0e6d264a556afabe379",
+      "sha256": "5a8344a60deb353f5f0a07d463ea37ce614d161f51b9362128cf44be3d14f468",
       "width": 180,
-      "height": 118,
-      "bytes": 1345,
+      "height": 74,
+      "bytes": 1147,
       "measure": {
-        "bird_pixels": 426,
+        "bird_pixels": 726,
         "holes_filled": 0,
         "cut": []
       },
@@ -1102,17 +1102,17 @@
     "chaetura-pelagica": {
       "common_name": "Chimney Swift",
       "photos": [
-        709638400
+        709638448
       ],
-      "isolate_seed": 51,
+      "isolate_seed": 49,
       "workflow": "silhouette@1",
-      "sha256": "b47f02e1645931d94e440e4235372f32c520b1474657ab9e64817a3a2fd7bb36",
-      "width": 180,
-      "height": 38,
-      "bytes": 856,
+      "sha256": "8a5f196dc8cf305cbae8e74e9384648db1a6a3e8d728ebd9d5fb2cfc345d9cfc",
+      "width": 90,
+      "height": 180,
+      "bytes": 1418,
       "measure": {
-        "bird_pixels": 661,
-        "holes_filled": 0,
+        "bird_pixels": 746,
+        "holes_filled": 2,
         "cut": []
       },
       "review": "pending"
@@ -1984,16 +1984,16 @@
     "haliaeetus-leucocephalus": {
       "common_name": "Bald Eagle",
       "photos": [
-        750331143
+        714156933
       ],
       "isolate_seed": 49,
       "workflow": "silhouette@1",
-      "sha256": "af813a8918d57ba24aa017eeae20e6b3c5a9ddc8ab9270ef334f6faac734095e",
-      "width": 129,
+      "sha256": "7637013b6cc0a15e94b8f8f98a37264291831bef0ba0ba46c6862b185c0292d2",
+      "width": 75,
       "height": 180,
-      "bytes": 2057,
+      "bytes": 1420,
       "measure": {
-        "bird_pixels": 949,
+        "bird_pixels": 860,
         "holes_filled": 1,
         "cut": []
       },
@@ -2254,16 +2254,16 @@
     "larus-glaucoides": {
       "common_name": "Iceland Gull",
       "photos": [
-        524513352
+        39980635
       ],
       "isolate_seed": 49,
       "workflow": "silhouette@1",
-      "sha256": "c3451d03b8e60a913e8b00ba40acc15df5ce6833ebe62825f3cd5fd37ca873e1",
-      "width": 180,
-      "height": 133,
-      "bytes": 1846,
+      "sha256": "6d710eb3dd6ac58e76c342db160ae9e45472e2603a2dfa35d1655a0d1928a154",
+      "width": 131,
+      "height": 180,
+      "bytes": 1871,
       "measure": {
-        "bird_pixels": 683,
+        "bird_pixels": 754,
         "holes_filled": 0,
         "cut": []
       },
@@ -2452,17 +2452,17 @@
     "loxia-curvirostra": {
       "common_name": "Red Crossbill",
       "photos": [
-        673515966
+        448305756
       ],
       "isolate_seed": 49,
       "workflow": "silhouette@1",
-      "sha256": "cb82c5f7df0e1ad5dbbe190443437561fac03541ace234fff84c7186479b4ad7",
-      "width": 180,
-      "height": 98,
-      "bytes": 1498,
+      "sha256": "3295f52398a7b6271f86dfd680d982405a24bcfc6c91c2ecfee379f5789e249e",
+      "width": 117,
+      "height": 180,
+      "bytes": 1810,
       "measure": {
-        "bird_pixels": 785,
-        "holes_filled": 0,
+        "bird_pixels": 802,
+        "holes_filled": 2,
         "cut": []
       },
       "review": "pending"
@@ -2506,17 +2506,17 @@
     "megaceryle-alcyon": {
       "common_name": "Belted Kingfisher",
       "photos": [
-        707326110
+        705671954
       ],
       "isolate_seed": 49,
       "workflow": "silhouette@1",
-      "sha256": "e3733d783df815d75028c617908f5b8a6db0e32352fa555fb95a69fcad4fd627",
-      "width": 180,
-      "height": 115,
-      "bytes": 1548,
+      "sha256": "afd70f13f30083cef636ee11e0ecc3f74db7596e73764604db07bcc81018c34d",
+      "width": 163,
+      "height": 180,
+      "bytes": 2194,
       "measure": {
-        "bird_pixels": 649,
-        "holes_filled": 2,
+        "bird_pixels": 560,
+        "holes_filled": 65,
         "cut": []
       },
       "review": "pending"
@@ -2850,16 +2850,16 @@
     "nannopterum-brasilianum": {
       "common_name": "Neotropic Cormorant",
       "photos": [
-        675098107
+        455596541
       ],
       "isolate_seed": 49,
       "workflow": "silhouette@1",
-      "sha256": "189d8ea238be18219913e824db1507b8f04471c6a78977b3efa38aca0131e269",
-      "width": 180,
-      "height": 123,
-      "bytes": 2242,
+      "sha256": "98bda1f3591ac17773a636765ed69d83c7326bb136bdf21d5a0170fb276441ab",
+      "width": 171,
+      "height": 180,
+      "bytes": 2010,
       "measure": {
-        "bird_pixels": 657,
+        "bird_pixels": 813,
         "holes_filled": 1,
         "cut": []
       },
@@ -3030,16 +3030,16 @@
     "passerina-caerulea": {
       "common_name": "Blue Grosbeak",
       "photos": [
-        720962398
+        674277451
       ],
       "isolate_seed": 49,
       "workflow": "silhouette@1",
-      "sha256": "c55037acc7f0a9b369de2b6292d4624e915ce40ea10bd30dfc868027c087725c",
-      "width": 160,
-      "height": 180,
-      "bytes": 2045,
+      "sha256": "a0ef96a3392152434b5e94f35d6356fe06a398dc289f9730279ca6abc1872b83",
+      "width": 180,
+      "height": 164,
+      "bytes": 2004,
       "measure": {
-        "bird_pixels": 563,
+        "bird_pixels": 704,
         "holes_filled": 0,
         "cut": []
       },
@@ -3516,16 +3516,16 @@
     "quiscalus-mexicanus": {
       "common_name": "Great-tailed Grackle",
       "photos": [
-        698698134
+        707992768
       ],
       "isolate_seed": 49,
       "workflow": "silhouette@1",
-      "sha256": "f44d047350886eabe5f6759fba8946e61b3313a729b94a49af7a1af682a7106e",
-      "width": 180,
-      "height": 132,
-      "bytes": 1952,
+      "sha256": "828899e92685b9b5c29716e3fcc802f8817113268cddaffc91b578efccf0834c",
+      "width": 97,
+      "height": 180,
+      "bytes": 1816,
       "measure": {
-        "bird_pixels": 657,
+        "bird_pixels": 924,
         "holes_filled": 0,
         "cut": []
       },
@@ -4200,16 +4200,16 @@
     "spinus-tristis": {
       "common_name": "American Goldfinch",
       "photos": [
-        753850408
+        712308911
       ],
       "isolate_seed": 49,
       "workflow": "silhouette@1",
-      "sha256": "49ffe84d0dd8242c2b1373aecc3c77d90ee7dea226b484737ff5a8016d698f44",
-      "width": 100,
+      "sha256": "1783b0e034ac35c44e9ed82996430a11ccb934a05b0d37c621b20ec3419b3cb8",
+      "width": 156,
       "height": 180,
-      "bytes": 1714,
+      "bytes": 2178,
       "measure": {
-        "bird_pixels": 807,
+        "bird_pixels": 722,
         "holes_filled": 1,
         "cut": []
       },
