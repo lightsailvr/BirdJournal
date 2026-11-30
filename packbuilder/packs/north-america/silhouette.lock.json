@@ -1,6 +1,24 @@
 {
   "comment": "True silhouettes (#150), written by `packbuilder silhouettes` and `packbuilder silhouette-review`; review on the contact sheets in build/pack-art/<pack id>/silhouettes/. Per species: the reference photo and isolation seed, the recipe's version, the picture's SHA-256 (its file in <cache>/art/silhouettes/), its size, what the recipe noticed (the bird's size in the isolated picture, holes filled, sides the frame cuts) and the review: pending, approved (in the pack), rejected (it stays out until art.silhouette.reference in overrides.json gives another bird) or gap (no silhouette; the app keeps its glyph; why).",
   "species": {
+    "acanthis-flammea": {
+      "common_name": "Redpoll",
+      "photos": [
+        678786555
+      ],
+      "isolate_seed": 49,
+      "workflow": "silhouette@1",
+      "sha256": "37e14cffb5fb78b59ec3d359a6e11589f832f512387cc9be7ffa100fd005c9fc",
+      "width": 180,
+      "height": 126,
+      "bytes": 1696,
+      "measure": {
+        "bird_pixels": 826,
+        "holes_filled": 0,
+        "cut": []
+      },
+      "review": "pending"
+    },
     "accipiter-striatus": {
       "common_name": "Sharp-shinned Hawk",
       "photos": [
@@ -72,6 +90,42 @@
         "cut": []
       },
       "review": "approved"
+    },
+    "agelaius-phoeniceus": {
+      "common_name": "Red-winged Blackbird",
+      "photos": [
+        761044034
+      ],
+      "isolate_seed": 49,
+      "workflow": "silhouette@1",
+      "sha256": "89290eff2a311abaec6daaaa5977e886f162a8a713efaeb1e865f0bf76c0919a",
+      "width": 180,
+      "height": 139,
+      "bytes": 1705,
+      "measure": {
+        "bird_pixels": 655,
+        "holes_filled": 0,
+        "cut": []
+      },
+      "review": "pending"
+    },
+    "aix-sponsa": {
+      "common_name": "Wood Duck",
+      "photos": [
+        719877685
+      ],
+      "isolate_seed": 49,
+      "workflow": "silhouette@1",
+      "sha256": "06c8b3ea934f5c871a8977702e4845d6c0d57f8a55360525741ef34849dfe7dc",
+      "width": 180,
+      "height": 138,
+      "bytes": 2041,
+      "measure": {
+        "bird_pixels": 735,
+        "holes_filled": 0,
+        "cut": []
+      },
+      "review": "pending"
     },
     "ammodramus-savannarum": {
       "common_name": "Grasshopper Sparrow",
@@ -198,6 +252,42 @@
         "cut": []
       },
       "review": "approved"
+    },
+    "anser-caerulescens": {
+      "common_name": "Snow Goose",
+      "photos": [
+        680112199
+      ],
+      "isolate_seed": 49,
+      "workflow": "silhouette@1",
+      "sha256": "3632e4a38ff5fbd8869ea779ab32e1f3de382d7ba9b5097e1f50149a3a7b6349",
+      "width": 163,
+      "height": 180,
+      "bytes": 2205,
+      "measure": {
+        "bird_pixels": 757,
+        "holes_filled": 0,
+        "cut": []
+      },
+      "review": "pending"
+    },
+    "anser-rossii": {
+      "common_name": "Ross's Goose",
+      "photos": [
+        536162826
+      ],
+      "isolate_seed": 49,
+      "workflow": "silhouette@1",
+      "sha256": "df27006ce2162bece261ba79ee4be96c0ffd1fc94578abe3de192c257be4e5cd",
+      "width": 180,
+      "height": 161,
+      "bytes": 1819,
+      "measure": {
+        "bird_pixels": 669,
+        "holes_filled": 0,
+        "cut": []
+      },
+      "review": "pending"
     },
     "anthus-rubescens": {
       "common_name": "American Pipit",
@@ -379,6 +469,42 @@
       },
       "review": "approved"
     },
+    "astur-atricapillus": {
+      "common_name": "American Goshawk",
+      "photos": [
+        252293127
+      ],
+      "isolate_seed": 49,
+      "workflow": "silhouette@1",
+      "sha256": "85fb343831b4f3a2bdabe374ba0e4f80f45331f4bb42bf934f6a23be2bdea2ab",
+      "width": 156,
+      "height": 180,
+      "bytes": 1858,
+      "measure": {
+        "bird_pixels": 412,
+        "holes_filled": 2,
+        "cut": []
+      },
+      "review": "pending"
+    },
+    "astur-cooperii": {
+      "common_name": "Cooper's Hawk",
+      "photos": [
+        709200662
+      ],
+      "isolate_seed": 49,
+      "workflow": "silhouette@1",
+      "sha256": "cb4d28584716c1b710123afdd7cf395eeda7d19e24736fb7ded8e1eb4eee4cd6",
+      "width": 150,
+      "height": 180,
+      "bytes": 2021,
+      "measure": {
+        "bird_pixels": 762,
+        "holes_filled": 0,
+        "cut": []
+      },
+      "review": "pending"
+    },
     "athene-cunicularia": {
       "common_name": "Burrowing Owl",
       "photos": [
@@ -486,6 +612,24 @@
         "cut": []
       },
       "review": "approved"
+    },
+    "baeolophus-bicolor": {
+      "common_name": "Tufted Titmouse",
+      "photos": [
+        704063486
+      ],
+      "isolate_seed": 51,
+      "workflow": "silhouette@1",
+      "sha256": "e00bc2b4039157decc3344eca44f2b4f117d9e9b398bc8349a2af824e3692f40",
+      "width": 180,
+      "height": 115,
+      "bytes": 1562,
+      "measure": {
+        "bird_pixels": 721,
+        "holes_filled": 1,
+        "cut": []
+      },
+      "review": "pending"
     },
     "bombycilla-cedrorum": {
       "common_name": "Cedar Waxwing",
@@ -720,6 +864,24 @@
         "cut": []
       },
       "review": "approved"
+    },
+    "buteo-regalis": {
+      "common_name": "Ferruginous Hawk",
+      "photos": [
+        588671662
+      ],
+      "isolate_seed": 49,
+      "workflow": "silhouette@1",
+      "sha256": "21a5bd52a3fd522f01792ce34cb7272347484bed1eaec84410d1caeda3dc5bfd",
+      "width": 96,
+      "height": 180,
+      "bytes": 1643,
+      "measure": {
+        "bird_pixels": 949,
+        "holes_filled": 0,
+        "cut": []
+      },
+      "review": "pending"
     },
     "buteo-swainsoni": {
       "common_name": "Swainson's Hawk",
@@ -1207,6 +1369,24 @@
       },
       "review": "approved"
     },
+    "chroicocephalus-philadelphia": {
+      "common_name": "Bonaparte's Gull",
+      "photos": [
+        700739027
+      ],
+      "isolate_seed": 49,
+      "workflow": "silhouette@1",
+      "sha256": "5f6ef36745e14f0dde6ff9ac60cf8cce3c5e74cbe77b1fdaad57338919db01b0",
+      "width": 180,
+      "height": 147,
+      "bytes": 2042,
+      "measure": {
+        "bird_pixels": 639,
+        "holes_filled": 0,
+        "cut": []
+      },
+      "review": "pending"
+    },
     "circus-hudsonius": {
       "common_name": "Northern Harrier",
       "photos": [
@@ -1314,6 +1494,24 @@
         "cut": []
       },
       "review": "approved"
+    },
+    "columba-livia": {
+      "common_name": "Rock Dove",
+      "photos": [
+        766912693
+      ],
+      "isolate_seed": 49,
+      "workflow": "silhouette@1",
+      "sha256": "74dfc44faca85ae7a4fed48b3605e432e45de35d1e37ac6396eb5cfbd45926bd",
+      "width": 180,
+      "height": 120,
+      "bytes": 1782,
+      "measure": {
+        "bird_pixels": 474,
+        "holes_filled": 0,
+        "cut": []
+      },
+      "review": "pending"
     },
     "columbina-passerina": {
       "common_name": "Common Ground Dove",
@@ -1459,6 +1657,24 @@
       },
       "review": "approved"
     },
+    "cyanocitta-cristata": {
+      "common_name": "Blue Jay",
+      "photos": [
+        751434197
+      ],
+      "isolate_seed": 49,
+      "workflow": "silhouette@1",
+      "sha256": "5e8f0cdbf4097de9a3010be5965d93b08204f2ca2d2a174f5769b90afa0832bb",
+      "width": 99,
+      "height": 180,
+      "bytes": 1851,
+      "measure": {
+        "bird_pixels": 859,
+        "holes_filled": 0,
+        "cut": []
+      },
+      "review": "pending"
+    },
     "cyanocitta-stelleri": {
       "common_name": "Steller's Jay",
       "photos": [
@@ -1585,6 +1801,24 @@
       },
       "review": "approved"
     },
+    "dryobates-scalaris": {
+      "common_name": "Ladder-backed Woodpecker",
+      "photos": [
+        662422218
+      ],
+      "isolate_seed": 49,
+      "workflow": "silhouette@1",
+      "sha256": "6d30efbd65f57d73d353821f442f80b06e703503d206ad5b437a9e44a8a9c830",
+      "width": 94,
+      "height": 180,
+      "bytes": 1672,
+      "measure": {
+        "bird_pixels": 788,
+        "holes_filled": 0,
+        "cut": []
+      },
+      "review": "pending"
+    },
     "dryobates-villosus": {
       "common_name": "Hairy Woodpecker",
       "photos": [
@@ -1620,6 +1854,26 @@
         "cut": []
       },
       "review": "approved"
+    },
+    "dumetella-carolinensis": {
+      "common_name": "Grey Catbird",
+      "photos": [
+        711837902
+      ],
+      "isolate_seed": 49,
+      "workflow": "silhouette@1",
+      "sha256": "ee203a8c9ae1263905419f8ea3403c7d203792dbe72bcc187aebc03e6db1c1fd",
+      "width": 160,
+      "height": 180,
+      "bytes": 2162,
+      "measure": {
+        "bird_pixels": 975,
+        "holes_filled": 1,
+        "cut": [
+          "right"
+        ]
+      },
+      "review": "pending"
     },
     "egretta-caerulea": {
       "common_name": "Little Blue Heron",
@@ -1927,6 +2181,24 @@
       },
       "review": "approved"
     },
+    "gavia-stellata": {
+      "common_name": "Red-throated Loon",
+      "photos": [
+        676908932
+      ],
+      "isolate_seed": 49,
+      "workflow": "silhouette@1",
+      "sha256": "aef67a34796af4962b81ccb10bf166b063139d441711f98952a81204be6957a8",
+      "width": 180,
+      "height": 59,
+      "bytes": 873,
+      "measure": {
+        "bird_pixels": 699,
+        "holes_filled": 0,
+        "cut": []
+      },
+      "review": "pending"
+    },
     "geococcyx-californianus": {
       "common_name": "Greater Roadrunner",
       "photos": [
@@ -1980,6 +2252,42 @@
         "cut": []
       },
       "review": "approved"
+    },
+    "haemorhous-mexicanus": {
+      "common_name": "House Finch",
+      "photos": [
+        744149623
+      ],
+      "isolate_seed": 49,
+      "workflow": "silhouette@1",
+      "sha256": "388d39a36a082a57dd25f08db4e198f1e9ba7232a7bc4c582afe90910dcc8f38",
+      "width": 115,
+      "height": 180,
+      "bytes": 1924,
+      "measure": {
+        "bird_pixels": 855,
+        "holes_filled": 0,
+        "cut": []
+      },
+      "review": "pending"
+    },
+    "haemorhous-purpureus": {
+      "common_name": "Purple Finch",
+      "photos": [
+        758371005
+      ],
+      "isolate_seed": 49,
+      "workflow": "silhouette@1",
+      "sha256": "1ca428b0823bc5b0304b51a4ce719776a5030f189f51eeced8e94d18f82a894d",
+      "width": 180,
+      "height": 121,
+      "bytes": 1709,
+      "measure": {
+        "bird_pixels": 738,
+        "holes_filled": 0,
+        "cut": []
+      },
+      "review": "pending"
     },
     "haliaeetus-leucocephalus": {
       "common_name": "Bald Eagle",
@@ -2449,6 +2757,24 @@
       },
       "review": "approved"
     },
+    "lophodytes-cucullatus": {
+      "common_name": "Hooded Merganser",
+      "photos": [
+        709045575
+      ],
+      "isolate_seed": 50,
+      "workflow": "silhouette@1",
+      "sha256": "af5dd6acb3809000dd3ced17fde76cc917dd0f25807ed1af193c4b3bc95b2c80",
+      "width": 180,
+      "height": 78,
+      "bytes": 1170,
+      "measure": {
+        "bird_pixels": 612,
+        "holes_filled": 1,
+        "cut": []
+      },
+      "review": "pending"
+    },
     "loxia-curvirostra": {
       "common_name": "Red Crossbill",
       "photos": [
@@ -2502,6 +2828,24 @@
         "cut": []
       },
       "review": "approved"
+    },
+    "mareca-strepera": {
+      "common_name": "Gadwall",
+      "photos": [
+        680626955
+      ],
+      "isolate_seed": 49,
+      "workflow": "silhouette@1",
+      "sha256": "7c2be443be2621232717119c6486fe8646fd10a4ea56406ca80a7821710ea7dc",
+      "width": 180,
+      "height": 78,
+      "bytes": 1207,
+      "measure": {
+        "bird_pixels": 704,
+        "holes_filled": 0,
+        "cut": []
+      },
+      "review": "pending"
     },
     "megaceryle-alcyon": {
       "common_name": "Belted Kingfisher",
@@ -2592,6 +2936,24 @@
         "cut": []
       },
       "review": "approved"
+    },
+    "melanitta-americana": {
+      "common_name": "Black Scoter",
+      "photos": [
+        674226088
+      ],
+      "isolate_seed": 49,
+      "workflow": "silhouette@1",
+      "sha256": "a89675b3344d54d245ee500659b12a21d75806ec5ba66db0bff220eafdcc0451",
+      "width": 180,
+      "height": 85,
+      "bytes": 1151,
+      "measure": {
+        "bird_pixels": 428,
+        "holes_filled": 0,
+        "cut": []
+      },
+      "review": "pending"
     },
     "melanitta-deglandi": {
       "common_name": "White-winged Scoter",
@@ -2699,6 +3061,24 @@
       "measure": {
         "bird_pixels": 544,
         "holes_filled": 0,
+        "cut": []
+      },
+      "review": "pending"
+    },
+    "mergus-merganser": {
+      "common_name": "Common Merganser",
+      "photos": [
+        706475770
+      ],
+      "isolate_seed": 49,
+      "workflow": "silhouette@1",
+      "sha256": "bcaba77ab0fee77b9f32daa67517cc0b1e4ba5e55c36676e54db5bc1e723e9aa",
+      "width": 180,
+      "height": 101,
+      "bytes": 1505,
+      "measure": {
+        "bird_pixels": 717,
+        "holes_filled": 2,
         "cut": []
       },
       "review": "pending"
@@ -2991,6 +3371,24 @@
       },
       "review": "approved"
     },
+    "passer-domesticus": {
+      "common_name": "House Sparrow",
+      "photos": [
+        764071833
+      ],
+      "isolate_seed": 50,
+      "workflow": "silhouette@1",
+      "sha256": "2c851be1b31dded49d412aa01ff99e1cc922db0b85ba7d37e482db14e3d1df18",
+      "width": 180,
+      "height": 88,
+      "bytes": 1507,
+      "measure": {
+        "bird_pixels": 792,
+        "holes_filled": 0,
+        "cut": []
+      },
+      "review": "pending"
+    },
     "passerculus-sandwichensis": {
       "common_name": "Savannah Sparrow",
       "photos": [
@@ -3044,6 +3442,24 @@
         "cut": []
       },
       "review": "approved"
+    },
+    "passerina-cyanea": {
+      "common_name": "Indigo Bunting",
+      "photos": [
+        701213034
+      ],
+      "isolate_seed": 49,
+      "workflow": "silhouette@1",
+      "sha256": "f13d8684a922eeb62365fed12250596d1b949cb99e230c509ccbe21314512b43",
+      "width": 180,
+      "height": 145,
+      "bytes": 2123,
+      "measure": {
+        "bird_pixels": 658,
+        "holes_filled": 0,
+        "cut": []
+      },
+      "review": "pending"
     },
     "pelecanus-erythrorhynchos": {
       "common_name": "American White Pelican",
@@ -3099,6 +3515,42 @@
       },
       "review": "approved"
     },
+    "petrochelidon-pyrrhonota": {
+      "common_name": "American Cliff Swallow",
+      "photos": [
+        706232785
+      ],
+      "isolate_seed": 49,
+      "workflow": "silhouette@1",
+      "sha256": "efd0eff37bd3095d3d9c34ee4482b07f3b4e1938d9bf199e141a57fe6f37c4e9",
+      "width": 180,
+      "height": 127,
+      "bytes": 1710,
+      "measure": {
+        "bird_pixels": 672,
+        "holes_filled": 0,
+        "cut": []
+      },
+      "review": "pending"
+    },
+    "phalaropus-lobatus": {
+      "common_name": "Red-necked Phalarope",
+      "photos": [
+        671997944
+      ],
+      "isolate_seed": 49,
+      "workflow": "silhouette@1",
+      "sha256": "604e2cffb3e5f763876a2fca22be38c765dc15b044d241879cf64d0957df037b",
+      "width": 180,
+      "height": 133,
+      "bytes": 1978,
+      "measure": {
+        "bird_pixels": 656,
+        "holes_filled": 0,
+        "cut": []
+      },
+      "review": "pending"
+    },
     "phalaropus-tricolor": {
       "common_name": "Wilson's Phalarope",
       "photos": [
@@ -3116,6 +3568,24 @@
         "cut": []
       },
       "review": "approved"
+    },
+    "phasianus-colchicus": {
+      "common_name": "Common Pheasant",
+      "photos": [
+        767736197
+      ],
+      "isolate_seed": 49,
+      "workflow": "silhouette@1",
+      "sha256": "63aeda509405f2d8ffb15c27d28c80ed764c5dcf813e979ad8c18f8bf8d10199",
+      "width": 93,
+      "height": 180,
+      "bytes": 1474,
+      "measure": {
+        "bird_pixels": 905,
+        "holes_filled": 0,
+        "cut": []
+      },
+      "review": "pending"
     },
     "pheucticus-ludovicianus": {
       "common_name": "Rose-breasted Grosbeak",
@@ -3404,6 +3874,42 @@
         "cut": []
       },
       "review": "approved"
+    },
+    "poecile-carolinensis": {
+      "common_name": "Carolina Chickadee",
+      "photos": [
+        705114396
+      ],
+      "isolate_seed": 49,
+      "workflow": "silhouette@1",
+      "sha256": "e7151f5fa2d97da392fc1f5f3dbddf890ee82c4069f7f329673fdaac6349dfb0",
+      "width": 180,
+      "height": 105,
+      "bytes": 1432,
+      "measure": {
+        "bird_pixels": 260,
+        "holes_filled": 0,
+        "cut": []
+      },
+      "review": "pending"
+    },
+    "poecile-gambeli": {
+      "common_name": "Mountain Chickadee",
+      "photos": [
+        692484919
+      ],
+      "isolate_seed": 49,
+      "workflow": "silhouette@1",
+      "sha256": "9416a555ecdeb01c915139742793ee39ebccb050263a193a1a61f04be4e8b145",
+      "width": 180,
+      "height": 127,
+      "bytes": 1752,
+      "measure": {
+        "bird_pixels": 653,
+        "holes_filled": 0,
+        "cut": []
+      },
+      "review": "pending"
     },
     "polioptila-caerulea": {
       "common_name": "Blue-grey Gnatcatcher",
@@ -4773,6 +5279,24 @@
       },
       "review": "approved"
     },
+    "vireo-olivaceus": {
+      "common_name": "Red-eyed Vireo",
+      "photos": [
+        664131949
+      ],
+      "isolate_seed": 51,
+      "workflow": "silhouette@1",
+      "sha256": "423c3c0d2d36206a75aa87ee8608b0f5b33d504052a1c318e47b99eb4e11bac2",
+      "width": 136,
+      "height": 180,
+      "bytes": 1749,
+      "measure": {
+        "bird_pixels": 851,
+        "holes_filled": 0,
+        "cut": []
+      },
+      "review": "pending"
+    },
     "vireo-solitarius": {
       "common_name": "Blue-headed Vireo",
       "photos": [
@@ -4826,6 +5350,24 @@
         "cut": []
       },
       "review": "approved"
+    },
+    "zenaida-macroura": {
+      "common_name": "Mourning Dove",
+      "photos": [
+        745737285
+      ],
+      "isolate_seed": 49,
+      "workflow": "silhouette@1",
+      "sha256": "18bdf5d0256b2bf9672c62f90e415f0cb3e5cf1078ac237e51285c090eb2a10e",
+      "width": 163,
+      "height": 180,
+      "bytes": 1965,
+      "measure": {
+        "bird_pixels": 660,
+        "holes_filled": 0,
+        "cut": []
+      },
+      "review": "pending"
     },
     "zonotrichia-albicollis": {
       "common_name": "White-throated Sparrow",
