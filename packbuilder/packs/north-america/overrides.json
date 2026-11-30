@@ -370,6 +370,11 @@
   "_why": "photo review (#216), excluded: the bird is behind a limb with its head cut off; the bird is mostly behind a trunk; photo review (#216), excluded: preening in a ball, no head; photo review (#216), excluded: dark and hidden; sounds: xeno-canto files it as Accipiter cooperii, so a search under BirdNET's name found nothing (#216); photo review (#216), round 1 verdict: photo 2 (708062270) rejected, A (720864734) in its place; photo 3 (709920303) rejected, D (713528332) in its place",
   "sounds": {
    "xeno_canto_name": "Accipiter cooperii"
+  },
+  "art": {
+   "reference": 709200662,
+   "setting": "perch",
+   "_why": "round 4 (#217): the reference and setting for its first patch, after photo review round 2"
   }
  },
  "Cathartes aura": {
@@ -526,7 +531,15 @@
    708612682,
    708518205
   ],
-  "_why": "photo review (#216), excluded: the crop is on a brown bird, not a Blue Jay; photo review (#216), round 1 verdict: photo 2 (708518205) rejected, B (751434197) in its place"
+  "_why": "photo review (#216), excluded: the crop is on a brown bird, not a Blue Jay; photo review (#216), round 1 verdict: photo 2 (708518205) rejected, B (751434197) in its place",
+  "art": {
+   "reference": 751434197,
+   "setting": "perch",
+   "_why": "round 4 (#217): the reference and setting for its first patch, after photo review round 2",
+   "patch": {
+    "markings": "Its feet grip a short, plain branch that runs under them from side to side, stitched in brown thread, so the bird clearly sits on it."
+   }
+  }
  },
  "Junco hyemalis": {
   "exclude": [
@@ -604,7 +617,15 @@
    709045830,
    693611121
   ],
-  "_why": "photo review (#216), excluded: a pale young bird on a bank; photo review (#216), round 1 verdict: photo 3 (693611121) rejected, the build finds another"
+  "_why": "photo review (#216), excluded: a pale young bird on a bank; photo review (#216), round 1 verdict: photo 3 (693611121) rejected, the build finds another",
+  "art": {
+   "reference": 709045575,
+   "setting": "water",
+   "_why": "round 4 (#217): the reference and setting for its first patch, after photo review round 2",
+   "patch": {
+    "markings": "The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border."
+   }
+  }
  },
  "Geothlypis trichas": {
   "exclude": [
@@ -758,7 +779,15 @@
    710462766,
    708513654
   ],
-  "_why": "photo review (#216), excluded: the dark underside of a bird in shade, head hidden; photo review (#216), round 1 verdict: photo 1 (708513654) rejected, C (711837902) in its place"
+  "_why": "photo review (#216), excluded: the dark underside of a bird in shade, head hidden; photo review (#216), round 1 verdict: photo 1 (708513654) rejected, C (711837902) in its place",
+  "art": {
+   "reference": 711837902,
+   "setting": "perch",
+   "_why": "round 4 (#217): the reference and setting for its first patch, after photo review round 2",
+   "patch": {
+    "markings": "Its feet grip a short, plain branch that runs under them from side to side, stitched in brown thread, so the bird clearly sits on it."
+   }
+  }
  },
  "Melospiza georgiana": {
   "exclude": [
@@ -850,7 +879,19 @@
    754965398,
    706951564
   ],
-  "_why": "photo review (#216), excluded: a nestling in the nest; a fledgling; photo review (#216), round 1 verdict: photo 1 (754965398) rejected, A (706232785) in its place; photo 3 (706951564) rejected, the build finds another"
+  "_why": "photo review (#216), excluded: a nestling in the nest; a fledgling; photo review (#216), round 1 verdict: photo 1 (754965398) rejected, A (706232785) in its place; photo 3 (706951564) rejected, the build finds another",
+  "art": {
+   "reference": 706232785,
+   "setting": "perch",
+   "_why": "round 4 (#217): the reference and setting for its first patch, after photo review round 2",
+   "patch": {
+    "canvas": [
+     864,
+     1152
+    ],
+    "markings": "The bird is small in the badge: from the tip of its bill to the tip of its tail it spans no more than half the badge's width, and it sits in the middle with wide plain twill on every side. For this bird the badge is taller than usual, four units wide to three units tall, and is not stretched along the bird. Its feet grip a short, plain branch that runs under them from side to side, stitched in brown thread, so the bird clearly sits on it."
+   }
+  }
  },
  "Pooecetes gramineus": {
   "exclude": [
@@ -889,7 +930,19 @@
    704953188,
    696822367
   ],
-  "_why": "photo review (#216), excluded: a wing close-up and a back close-up, no head in either; photo review (#216), round 1 verdict: photo 1 (696822367) rejected, C (702899137) in its place"
+  "_why": "photo review (#216), excluded: a wing close-up and a back close-up, no head in either; photo review (#216), round 1 verdict: photo 1 (696822367) rejected, C (702899137) in its place",
+  "art": {
+   "reference": 700739027,
+   "setting": "shore",
+   "_why": "round 4 (#217): the reference and setting for its first patch, after photo review round 2",
+   "patch": {
+    "canvas": [
+     864,
+     1152
+    ],
+    "markings": "The bird is small in the badge: from the tip of its bill to the tip of its tail it spans no more than half the badge's width, and it sits in the middle with wide plain twill on every side. For this bird the badge is taller than usual, four units wide to three units tall, and is not stretched along the bird."
+   }
+  }
  },
  "Aythya valisineria": {
   "exclude": [
@@ -972,7 +1025,19 @@
    745009099,
    706364128
   ],
-  "_why": "photo review (#216), excluded: behind a branch with the head hidden; a body close-up with the head hidden; photo review (#216), round 1 verdict: photo 1 (706364128) rejected, B (701213034) in its place"
+  "_why": "photo review (#216), excluded: behind a branch with the head hidden; a body close-up with the head hidden; photo review (#216), round 1 verdict: photo 1 (706364128) rejected, B (701213034) in its place",
+  "art": {
+   "reference": 701213034,
+   "setting": "perch",
+   "_why": "round 4 (#217): the reference and setting for its first patch, after photo review round 2",
+   "patch": {
+    "canvas": [
+     864,
+     1152
+    ],
+    "markings": "The bird is small in the badge: from the tip of its bill to the tip of its tail it spans no more than half the badge's width, and it sits in the middle with wide plain twill on every side. For this bird the badge is taller than usual, four units wide to three units tall, and is not stretched along the bird. Its feet grip a short, plain branch that runs under them from side to side, stitched in brown thread, so the bird clearly sits on it."
+   }
+  }
  },
  "Aquila chrysaetos": {
   "exclude": [
@@ -1029,7 +1094,15 @@
    698083401,
    706247969
   ],
-  "_why": "photo review (#216), excluded: from below in a cedar with the head hidden; soft and turned away; photo review (#216), excluded: a grey-brown bird that is not clearly this species; soft, a twig across the face; photo review (#216), round 1 verdict: photo 1 (706247969) rejected, C (664131949) in its place"
+  "_why": "photo review (#216), excluded: from below in a cedar with the head hidden; soft and turned away; photo review (#216), excluded: a grey-brown bird that is not clearly this species; soft, a twig across the face; photo review (#216), round 1 verdict: photo 1 (706247969) rejected, C (664131949) in its place",
+  "art": {
+   "reference": 664131949,
+   "setting": "perch",
+   "_why": "round 4 (#217): the reference and setting for its first patch, after photo review round 2",
+   "patch": {
+    "markings": "Its feet grip a short, plain branch that runs under them from side to side, stitched in brown thread, so the bird clearly sits on it."
+   }
+  }
  },
  "Sterna forsteri": {
   "exclude": [
@@ -1123,6 +1196,14 @@
   "_why": "photo review (#216), excluded: small behind spruce boughs; a pale young bird half hidden by branches; photo review (#216), excluded: hidden behind leaves, twice; sounds: xeno-canto still lumps it in the Northern Goshawk, Accipiter gentilis (no recording under Astur or Accipiter atricapillus), and searches the United States and Canada first, where every goshawk is this one; BirdNET hears a Eurasian bird as Astur gentilis (#216); photo review (#216), round 1 verdict: photo 3 (453158093) rejected, D (704195890) in its place",
   "sounds": {
    "xeno_canto_name": "Accipiter gentilis"
+  },
+  "art": {
+   "reference": 252293127,
+   "setting": "flight",
+   "patch": {
+    "markings": "It glides with both wings spread smoothly and evenly."
+   },
+   "_why": "round 4 (#217): the reference and setting for its first patch, after photo review round 2"
   }
  },
  "Plegadis chihi": {
@@ -1147,7 +1228,19 @@
    696876554,
    696249633
   ],
-  "_why": "photo review (#216), excluded: an apparent white eyebrow, not clearly this species; dark and distant; photo review (#216), excluded: from behind on a feeder, grey and soft; photo review (#216), round 1 verdict: photo 3 (696249633) rejected, A (712150408) in its place"
+  "_why": "photo review (#216), excluded: an apparent white eyebrow, not clearly this species; dark and distant; photo review (#216), excluded: from behind on a feeder, grey and soft; photo review (#216), round 1 verdict: photo 3 (696249633) rejected, A (712150408) in its place",
+  "art": {
+   "reference": 705114396,
+   "setting": "perch",
+   "_why": "round 4 (#217): the reference and setting for its first patch, after photo review round 2",
+   "patch": {
+    "canvas": [
+     864,
+     1152
+    ],
+    "markings": "The bird is small in the badge: from the tip of its bill to the tip of its tail it spans no more than half the badge's width, and it sits in the middle with wide plain twill on every side. For this bird the badge is taller than usual, four units wide to three units tall, and is not stretched along the bird. Its feet grip a short, plain branch that runs under them from side to side, stitched in brown thread, so the bird clearly sits on it."
+   }
+  }
  },
  "Sialia currucoides": {
   "exclude": [
@@ -1345,7 +1438,19 @@
    696977117,
    707931524
   ],
-  "_why": "photo review (#216), excluded: underexposed with a blue cast; photo review (#216), round 1 verdict: photo 3 (707931524) rejected, D (692484919) in its place"
+  "_why": "photo review (#216), excluded: underexposed with a blue cast; photo review (#216), round 1 verdict: photo 3 (707931524) rejected, D (692484919) in its place",
+  "art": {
+   "reference": 692484919,
+   "setting": "perch",
+   "_why": "round 4 (#217): the reference and setting for its first patch, after photo review round 2",
+   "patch": {
+    "canvas": [
+     864,
+     1152
+    ],
+    "markings": "The bird is small in the badge: from the tip of its bill to the tip of its tail it spans no more than half the badge's width, and it sits in the middle with wide plain twill on every side. For this bird the badge is taller than usual, four units wide to three units tall, and is not stretched along the bird. Its feet grip a short, plain branch that runs under them from side to side, stitched in brown thread, so the bird clearly sits on it."
+   }
+  }
  },
  "Nyctanassa violacea": {
   "exclude": [
@@ -1433,7 +1538,19 @@
    654782931,
    292425093
   ],
-  "_why": "photo review (#216), excluded: a dark close-up that is not clearly a redpoll; photo review (#216), round 1 verdict: photo 2 (292425093) rejected, A (563371221) in its place"
+  "_why": "photo review (#216), excluded: a dark close-up that is not clearly a redpoll; photo review (#216), round 1 verdict: photo 2 (292425093) rejected, A (563371221) in its place",
+  "art": {
+   "reference": 678786555,
+   "setting": "perch",
+   "_why": "round 4 (#217): the reference and setting for its first patch, after photo review round 2",
+   "patch": {
+    "canvas": [
+     864,
+     1152
+    ],
+    "markings": "The bird is small in the badge: from the tip of its bill to the tip of its tail it spans no more than half the badge's width, and it sits in the middle with wide plain twill on every side. For this bird the badge is taller than usual, four units wide to three units tall, and is not stretched along the bird. Its feet grip a short, plain branch that runs under them from side to side, stitched in brown thread, so the bird clearly sits on it."
+   }
+  }
  },
  "Spiza americana": {
   "exclude": [
@@ -1524,7 +1641,15 @@
    660518757,
    669920167
   ],
-  "_why": "photo review (#216), excluded: dark on the nest; two grey birds out of breeding plumage where red-throated adults are in the pool; photo review (#216), excluded: dark and preening; photo review (#216), round 1 verdict: photo 1 (669920167) rejected, the build finds another"
+  "_why": "photo review (#216), excluded: dark on the nest; two grey birds out of breeding plumage where red-throated adults are in the pool; photo review (#216), excluded: dark and preening; photo review (#216), round 1 verdict: photo 1 (669920167) rejected, the build finds another",
+  "art": {
+   "reference": 676908932,
+   "setting": "water",
+   "_why": "round 4 (#217): the reference and setting for its first patch, after photo review round 2",
+   "patch": {
+    "markings": "The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border."
+   }
+  }
  },
  "Anhinga anhinga": {
   "exclude": [
@@ -1551,7 +1676,12 @@
    661594479,
    585843149
   ],
-  "_why": "photo review (#216), excluded: mostly hidden behind a suet cage; photo review (#216), excluded: a close-up of the back, no head; photo review (#216), round 1 verdict: photo 1 (585843149) rejected, D (662422218) in its place"
+  "_why": "photo review (#216), excluded: mostly hidden behind a suet cage; photo review (#216), excluded: a close-up of the back, no head; photo review (#216), round 1 verdict: photo 1 (585843149) rejected, D (662422218) in its place",
+  "art": {
+   "reference": 662422218,
+   "setting": "trunk",
+   "_why": "round 4 (#217): the reference and setting for its first patch, after photo review round 2"
+  }
  },
  "Haemorhous cassinii": {
   "exclude": [
@@ -1568,7 +1698,16 @@
    680016719,
    705436937
   ],
-  "_why": "photo review (#216), excluded: a photo of a camera's screen; photo review (#216), excluded: a blur of wings, no head; photo review (#216), round 1 verdict: photo 3 (705436937) rejected, the build finds another"
+  "_why": "photo review (#216), excluded: a photo of a camera's screen; photo review (#216), excluded: a blur of wings, no head; photo review (#216), round 1 verdict: photo 3 (705436937) rejected, the build finds another",
+  "art": {
+   "reference": 674226088,
+   "setting": "water",
+   "patch": {
+    "markings": "The drake is black all over, head, neck, body and wings, in matte black thread with no white or pale thread; only the knob at the base of the bill is bright orange-yellow. The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border.",
+    "dark_clause": false
+   },
+   "_why": "round 4 (#217): the reference and setting for its first patch, after photo review round 2"
+  }
  },
  "Nannopterum brasilianum": {
   "exclude": [
@@ -1905,7 +2044,15 @@
    498942830,
    128287960
   ],
-  "_why": "photo review (#216), excluded: a group in orange evening light, the colours false; photo review (#216), excluded: the head out of the picture; photo review (#216), round 1 verdict: photo 3 (128287960) rejected, C (536162826) in its place"
+  "_why": "photo review (#216), excluded: a group in orange evening light, the colours false; photo review (#216), excluded: the head out of the picture; photo review (#216), round 1 verdict: photo 3 (128287960) rejected, C (536162826) in its place",
+  "art": {
+   "reference": 536162826,
+   "setting": "ground",
+   "_why": "round 4 (#217): the reference and setting for its first patch, after photo review round 2",
+   "patch": {
+    "markings": "The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border."
+   }
+  }
  },
  "Empidonax traillii": {
   "exclude": [
@@ -2102,7 +2249,19 @@
    706279842,
    707552578
   ],
-  "_why": "photo review (#216), excluded: dark and hidden among leaves; photo review (#216), excluded: through a feeder, blurred, the head cut off; photo review (#216), round 1 verdict: photo 3 (707552578) rejected, C (708531777) in its place"
+  "_why": "photo review (#216), excluded: dark and hidden among leaves; photo review (#216), excluded: through a feeder, blurred, the head cut off; photo review (#216), round 1 verdict: photo 3 (707552578) rejected, C (708531777) in its place",
+  "art": {
+   "reference": 704063486,
+   "setting": "perch",
+   "_why": "round 4 (#217): the reference and setting for its first patch, after photo review round 2",
+   "patch": {
+    "canvas": [
+     864,
+     1152
+    ],
+    "markings": "The bird is small in the badge: from the tip of its bill to the tip of its tail it spans no more than half the badge's width, and it sits in the middle with wide plain twill on every side. For this bird the badge is taller than usual, four units wide to three units tall, and is not stretched along the bird. Its feet grip a short, plain branch that runs under them from side to side, stitched in brown thread, so the bird clearly sits on it."
+   }
+  }
  },
  "Pipilo erythrophthalmus": {
   "exclude": [
@@ -2421,7 +2580,19 @@
   "exclude": [
    765710909
   ],
-  "_why": "photo review (#216), round 1 verdict: photo 2 (765710909) rejected, D (764071832) in its place"
+  "_why": "photo review (#216), round 1 verdict: photo 2 (765710909) rejected, D (764071832) in its place",
+  "art": {
+   "reference": 764071833,
+   "setting": "ground",
+   "_why": "round 4 (#217): the reference and setting for its first patch, after photo review round 2",
+   "patch": {
+    "canvas": [
+     864,
+     1152
+    ],
+    "markings": "The bird is small in the badge: from the tip of its bill to the tip of its tail it spans no more than half the badge's width, and it sits in the middle with wide plain twill on every side. For this bird the badge is taller than usual, four units wide to three units tall, and is not stretched along the bird."
+   }
+  }
  },
  "Zenaida macroura": {
   "include": [
@@ -2432,7 +2603,12 @@
   "exclude": [
    753290532
   ],
-  "_why": "photo review (#216), round 1 verdict: photo 3 (753290532) rejected, D (745737285) in its place"
+  "_why": "photo review (#216), round 1 verdict: photo 3 (753290532) rejected, D (745737285) in its place",
+  "art": {
+   "reference": 745737285,
+   "setting": "perch",
+   "_why": "round 4 (#217): the reference and setting for its first patch, after photo review round 2"
+  }
  },
  "Agelaius phoeniceus": {
   "include": [
@@ -2444,7 +2620,20 @@
    763985520,
    767739963
   ],
-  "_why": "photo review (#216), round 1 verdict: photo 1 (766119042) rejected, A (754875725) in its place; photo 2 (763985520) rejected, C (763991556) in its place; photo 3 (767739963) rejected, the build finds another"
+  "_why": "photo review (#216), round 1 verdict: photo 1 (766119042) rejected, A (754875725) in its place; photo 2 (763985520) rejected, C (763991556) in its place; photo 3 (767739963) rejected, the build finds another",
+  "art": {
+   "reference": 761044034,
+   "setting": "perch",
+   "patch": {
+    "markings": "The whole bird is glossy black in black thread, with no white, grey or pale thread on it, except a red shoulder patch edged in yellow. The bird is small in the badge: from the tip of its bill to the tip of its tail it spans no more than half the badge's width, and it sits in the middle with wide plain twill on every side. For this bird the badge is taller than usual, four units wide to three units tall, and is not stretched along the bird. Its feet grip a short, plain branch that runs under them from side to side, stitched in brown thread, so the bird clearly sits on it.",
+    "dark_clause": false,
+    "canvas": [
+     864,
+     1152
+    ]
+   },
+   "_why": "round 4 (#217): the reference and setting for its first patch, after photo review round 2"
+  }
  },
  "Columba livia": {
   "include": [
@@ -2454,13 +2643,40 @@
    767042712,
    767037240
   ],
-  "_why": "photo review (#216), round 1 verdict: photo 1 (767042712) rejected, the build finds another; photo 3 (767037240) rejected, C (716104313) in its place (C is pinned alone, so it comes first: photo 2, 766912693, is of November, and pinning it would ask about any month in the first window; the build's rule keeps it, as before, from the widest window)"
+  "_why": "photo review (#216), round 1 verdict: photo 1 (767042712) rejected, the build finds another; photo 3 (767037240) rejected, C (716104313) in its place (C is pinned alone, so it comes first: photo 2, 766912693, is of November, and pinning it would ask about any month in the first window; the build's rule keeps it, as before, from the widest window)",
+  "art": {
+   "reference": 767631103,
+   "setting": "ground",
+   "_why": "round 4 (#217): the reference and setting for its first patch, after photo review round 2; the drake/grey bird shares its photo with another bird, so the patch is painted from its box (art.patch.reference and box)",
+   "patch": {
+    "canvas": [
+     864,
+     1152
+    ],
+    "markings": "The bird is small in the badge: from the tip of its bill to the tip of its tail it spans no more than half the badge's width, and it sits in the middle with wide plain twill on every side. For this bird the badge is taller than usual, four units wide to three units tall, and is not stretched along the bird.",
+    "reference": 766912693,
+    "box": [
+     0.31,
+     0.33,
+     0.79,
+     0.71
+    ]
+   }
+  }
  },
  "Haemorhous mexicanus": {
   "exclude": [
    744149291
   ],
-  "_why": "photo review (#216), round 1 verdict: photo 1 (744149291) rejected, the build finds another"
+  "_why": "photo review (#216), round 1 verdict: photo 1 (744149291) rejected, the build finds another",
+  "art": {
+   "reference": 744149623,
+   "setting": "perch",
+   "_why": "round 4 (#217): the reference and setting for its first patch, after photo review round 2",
+   "patch": {
+    "markings": "Its feet grip a short, plain branch that runs under them from side to side, stitched in brown thread, so the bird clearly sits on it."
+   }
+  }
  },
  "Aix sponsa": {
   "include": [
@@ -2471,7 +2687,22 @@
   "exclude": [
    740753044
   ],
-  "_why": "photo review (#216), round 1 verdict: photo 1 (740753044) rejected, B (719877685) in its place"
+  "_why": "photo review (#216), round 1 verdict: photo 1 (740753044) rejected, B (719877685) in its place",
+  "art": {
+   "reference": 721863061,
+   "setting": "water",
+   "patch": {
+    "markings": "The drake's head is glossy green and purple with a swept-back crest and white bridle lines; the eye and the base of the bill are red; the breast is chestnut, the flanks buff. The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border.",
+    "reference": 719877685,
+    "box": [
+     0.19,
+     0.29,
+     0.73,
+     0.6
+    ]
+   },
+   "_why": "round 4 (#217): the reference and setting for its first patch, after photo review round 2; the drake/grey bird shares its photo with another bird, so the patch is painted from its box (art.patch.reference and box)"
+  }
  },
  "Mareca strepera": {
   "include": [
@@ -2482,13 +2713,29 @@
   "exclude": [
    709363972
   ],
-  "_why": "photo review (#216), round 1 verdict: photo 2 (709363972) rejected, C (680626955) in its place"
+  "_why": "photo review (#216), round 1 verdict: photo 2 (709363972) rejected, C (680626955) in its place",
+  "art": {
+   "reference": 680626955,
+   "setting": "water",
+   "_why": "round 4 (#217): the reference and setting for its first patch, after photo review round 2",
+   "patch": {
+    "markings": "The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border."
+   }
+  }
  },
  "Mergus merganser": {
   "exclude": [
    704673157
   ],
-  "_why": "photo review (#216), round 1 verdict: photo 3 (704673157) rejected, the build finds another"
+  "_why": "photo review (#216), round 1 verdict: photo 3 (704673157) rejected, the build finds another",
+  "art": {
+   "reference": 706475770,
+   "setting": "water",
+   "_why": "round 4 (#217): the reference and setting for its first patch, after photo review round 2",
+   "patch": {
+    "markings": "The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border."
+   }
+  }
  },
  "Haemorhous purpureus": {
   "include": [
@@ -2500,7 +2747,19 @@
    745249790,
    682034158
   ],
-  "_why": "photo review (#216), round 1 verdict: photo 1 (745249790) rejected, C (668382720) in its place; photo 3 (682034158) rejected, B (706220129) in its place"
+  "_why": "photo review (#216), round 1 verdict: photo 1 (745249790) rejected, C (668382720) in its place; photo 3 (682034158) rejected, B (706220129) in its place",
+  "art": {
+   "reference": 758371005,
+   "setting": "perch",
+   "_why": "round 4 (#217): the reference and setting for its first patch, after photo review round 2",
+   "patch": {
+    "canvas": [
+     864,
+     1152
+    ],
+    "markings": "The bird is small in the badge: from the tip of its bill to the tip of its tail it spans no more than half the badge's width, and it sits in the middle with wide plain twill on every side. For this bird the badge is taller than usual, four units wide to three units tall, and is not stretched along the bird. Its feet grip a short, plain branch that runs under them from side to side, stitched in brown thread, so the bird clearly sits on it."
+   }
+  }
  },
  "Anser caerulescens": {
   "include": [
@@ -2511,7 +2770,15 @@
   "exclude": [
    661041890
   ],
-  "_why": "photo review (#216), round 1 verdict: photo 2 (661041890) rejected, D (653236999) in its place"
+  "_why": "photo review (#216), round 1 verdict: photo 2 (661041890) rejected, D (653236999) in its place",
+  "art": {
+   "reference": 680112199,
+   "setting": "ground",
+   "_why": "round 4 (#217): the reference and setting for its first patch, after photo review round 2",
+   "patch": {
+    "markings": "The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border."
+   }
+  }
  },
  "Phalaropus lobatus": {
   "include": [
@@ -2522,7 +2789,19 @@
   "exclude": [
    671997661
   ],
-  "_why": "photo review (#216), round 1 verdict: photo 2 (671997661) rejected, B (707518890) in its place"
+  "_why": "photo review (#216), round 1 verdict: photo 2 (671997661) rejected, B (707518890) in its place",
+  "art": {
+   "reference": 671997944,
+   "setting": "shore",
+   "_why": "round 4 (#217): the reference and setting for its first patch, after photo review round 2",
+   "patch": {
+    "canvas": [
+     864,
+     1152
+    ],
+    "markings": "The bird is small in the badge: from the tip of its bill to the tip of its tail it spans no more than half the badge's width, and it sits in the middle with wide plain twill on every side. For this bird the badge is taller than usual, four units wide to three units tall, and is not stretched along the bird."
+   }
+  }
  },
  "Phasianus colchicus": {
   "include": [
@@ -2534,7 +2813,12 @@
    682047219,
    721940597
   ],
-  "_why": "photo review (#216), round 1 verdict: photo 1 (682047219) rejected, B (767736197) in its place; photo 3 (721940597) rejected, A (672815339) in its place"
+  "_why": "photo review (#216), round 1 verdict: photo 1 (682047219) rejected, B (767736197) in its place; photo 3 (721940597) rejected, A (672815339) in its place",
+  "art": {
+   "reference": 767736197,
+   "setting": "ground",
+   "_why": "round 4 (#217): the reference and setting for its first patch, after photo review round 2"
+  }
  },
  "Buteo regalis": {
   "include": [
@@ -2545,7 +2829,12 @@
   "exclude": [
    528698998
   ],
-  "_why": "photo review (#216), round 1 verdict: photo 2 (528698998) rejected, A (588671662) in its place"
+  "_why": "photo review (#216), round 1 verdict: photo 2 (528698998) rejected, A (588671662) in its place",
+  "art": {
+   "reference": 588671662,
+   "setting": "perch",
+   "_why": "round 4 (#217): the reference and setting for its first patch, after photo review round 2"
+  }
  },
  "Ardea herodias": {
   "art": {
