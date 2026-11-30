@@ -324,20 +324,21 @@
    "setting": "flight",
    "reference": 715406168,
    "patch": {
-    "markings": "The body and both wings are plain dark blackish brown from base to tip, with no white, grey or pale feathers, spots or streaks. Only the head and the tail are pure white. The bill and feet are yellow and the eye is small and pale yellow. It soars with both wings spread wide and flat. The bird is small in the badge: from wingtip to wingtip it spans no more than 60% of the badge's width, with clear plain twill between each wingtip and the border, and its tail and head are well inside the border. For this bird the badge is much taller than usual, five units wide to four units tall, almost square, with wide plain twill above and below the bird; the badge is not stretched along the bird.",
-    "canvas": [
-     864,
-     1152
-    ],
+    "markings": "The body and both wings are plain dark blackish brown from base to tip, with no white, grey or pale feathers, spots or streaks. Only the head and the tail are pure white. The bill and feet are yellow and the eye is small and pale yellow. It soars with both wings spread wide and flat. The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border. From wingtip to wingtip the bird stays well inside the border, with plain twill beyond each wingtip. For this bird the badge is much taller than usual, five units wide to four units tall, almost square, with wide plain twill above and below the bird; the badge is not stretched along the bird.",
     "crop": [
-     -0.4,
      -0.3,
-     1.4,
+     -0.3,
+     1.3,
      1.3
     ],
-    "defaults": false
+    "defaults": false,
+    "canvas": [
+     960,
+     864
+    ],
+    "attempts": 6
    },
-   "_why": "; round 4 fix (#217): the bird still touched the border in round 3; words for a bird no more than 40% of the badge's width (60% wingtip to wingtip for the eagle) with clear twill at both ends, on the upright card; round 5 (#217): the bird touched the border; the clear-of-border painter, words for a nearly square badge with the bird under 40% of its width, and white room round the reference bird (art.patch.crop past its box), tried on 111 and 256"
+   "_why": "; round 4 fix (#217): the bird still touched the border in round 3; words for a bird no more than 40% of the badge's width (60% wingtip to wingtip for the eagle) with clear twill at both ends, on the upright card; round 5 (#217): the bird touched the border; the clear-of-border painter, words for a nearly square badge with the bird under 40% of its width, and white room round the reference bird (art.patch.crop past its box), tried on 111 and 256; round 7 (#217), the maintainer's \"Shape by pose\": long horizontal bird: the long-bird card (960 x 864) and the near-square badge words; white room round the reference bird, six seeds for one clear of the border"
   },
   "include": [
    750331143,
@@ -386,20 +387,16 @@
   "art": {
    "reference": 709200662,
    "setting": "perch",
-   "_why": "round 4 (#217): the reference and setting for its first patch, after photo review round 2; round 5 (#217): the bird touched the border; the clear-of-border painter, words for a nearly square badge with the bird under 40% of its width, and white room round the reference bird (art.patch.crop past its box), tried on 111 and 256",
+   "_why": "round 4 (#217): the reference and setting for its first patch, after photo review round 2; round 5 (#217): the bird touched the border; the clear-of-border painter, words for a nearly square badge with the bird under 40% of its width, and white room round the reference bird (art.patch.crop past its box), tried on 111 and 256; round 7 (#217), the maintainer's \"Shape by pose\": upright bird: the edition's wide badge and its own card, so the fit trims plain twill at the sides, not the head or feet; white room round the reference bird, six seeds for one clear of the border",
    "patch": {
-    "markings": "The bird is small in the badge: from the tip of its bill to the tip of its tail it spans no more than 40% of the badge's width, with clear plain twill between the tip of its tail and the border and between the tip of its bill and the border. For this bird the badge is much taller than usual, five units wide to four units tall, almost square, with wide plain twill above and below the bird; the badge is not stretched along the bird.",
-    "canvas": [
-     864,
-     1152
-    ],
+    "markings": "The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border.",
     "crop": [
-     -0.4,
-     -0.3,
-     1.4,
-     1.3
+     -0.35,
+     -0.2,
+     1.35,
+     1.2
     ],
-    "defaults": false
+    "attempts": 6
    }
   }
  },
@@ -428,20 +425,16 @@
    "silhouette": {
     "reference": 739812861
    },
-   "_why": "round 3 (#217): the maintainer: a reference without a bug in the mouth; 739812861, side-on on a rail, bill empty; round 4 fix (#217): the bird still touched the border in round 3; words for a bird no more than 40% of the badge's width (60% wingtip to wingtip for the eagle) with clear twill at both ends, on the upright card; round 5 (#217): the bird touched the border; the clear-of-border painter, words for a nearly square badge with the bird under 40% of its width, and white room round the reference bird (art.patch.crop past its box), tried on 111 and 256",
+   "_why": "round 3 (#217): the maintainer: a reference without a bug in the mouth; 739812861, side-on on a rail, bill empty; round 4 fix (#217): the bird still touched the border in round 3; words for a bird no more than 40% of the badge's width (60% wingtip to wingtip for the eagle) with clear twill at both ends, on the upright card; round 5 (#217): the bird touched the border; the clear-of-border painter, words for a nearly square badge with the bird under 40% of its width, and white room round the reference bird (art.patch.crop past its box), tried on 111 and 256; round 7 (#217), the maintainer's \"Shape by pose\": upright bird: the edition's wide badge and its own card, so the fit trims plain twill at the sides, not the head or feet; white room round the reference bird, six seeds for one clear of the border",
    "patch": {
-    "markings": "The bird is small in the badge: from the tip of its bill to the tip of its tail it spans no more than 40% of the badge's width, with clear plain twill between the tip of its tail and the border and between the tip of its bill and the border. For this bird the badge is much taller than usual, five units wide to four units tall, almost square, with wide plain twill above and below the bird; the badge is not stretched along the bird.",
-    "canvas": [
-     864,
-     1152
-    ],
+    "markings": "The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border.",
     "crop": [
-     -0.4,
-     -0.3,
-     1.4,
-     1.3
+     -0.35,
+     -0.2,
+     1.35,
+     1.2
     ],
-    "defaults": false
+    "attempts": 6
    }
   }
  },
@@ -466,20 +459,16 @@
    "setting": "perch",
    "reference": 764029674,
    "patch": {
-    "markings": "Its feet grip a short, plain branch that runs under them from side to side, stitched in brown thread, so the bird clearly sits on it. The bird is small in the badge: from the tip of its bill to the tip of its tail it spans no more than 40% of the badge's width, with clear plain twill between the tip of its tail and the border and between the tip of its bill and the border. For this bird the badge is much taller than usual, five units wide to four units tall, almost square, with wide plain twill above and below the bird; the badge is not stretched along the bird.",
-    "canvas": [
-     864,
-     1152
-    ],
+    "markings": "Its feet grip a short, plain branch that runs under them from side to side, stitched in brown thread, so the bird clearly sits on it. The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border.",
     "crop": [
-     -0.4,
-     -0.3,
-     1.4,
-     1.3
+     -0.35,
+     -0.2,
+     1.35,
+     1.2
     ],
-    "defaults": false
+    "attempts": 6
    },
-   "_why": "round 3 (#217): the maintainer asked for a branch to perch on; round 4 fix (#217): the bird still touched the border in round 3; words for a bird no more than 40% of the badge's width (60% wingtip to wingtip for the eagle) with clear twill at both ends, on the upright card; round 5 (#217): the bird touched the border; the clear-of-border painter, words for a nearly square badge with the bird under 40% of its width, and white room round the reference bird (art.patch.crop past its box), tried on 111 and 256"
+   "_why": "round 3 (#217): the maintainer asked for a branch to perch on; round 4 fix (#217): the bird still touched the border in round 3; words for a bird no more than 40% of the badge's width (60% wingtip to wingtip for the eagle) with clear twill at both ends, on the upright card; round 5 (#217): the bird touched the border; the clear-of-border painter, words for a nearly square badge with the bird under 40% of its width, and white room round the reference bird (art.patch.crop past its box), tried on 111 and 256; round 7 (#217), the maintainer's \"Shape by pose\": upright bird: the edition's wide badge and its own card, so the fit trims plain twill at the sides, not the head or feet; white room round the reference bird, six seeds for one clear of the border"
   }
  },
  "Nannopterum auritum": {
@@ -594,20 +583,16 @@
   "art": {
    "reference": 751434197,
    "setting": "perch",
-   "_why": "round 4 (#217): the reference and setting for its first patch, after photo review round 2; round 5 (#217): the bird touched the border; the clear-of-border painter, words for a nearly square badge with the bird under 40% of its width, and white room round the reference bird (art.patch.crop past its box), tried on 111 and 256",
+   "_why": "round 4 (#217): the reference and setting for its first patch, after photo review round 2; round 5 (#217): the bird touched the border; the clear-of-border painter, words for a nearly square badge with the bird under 40% of its width, and white room round the reference bird (art.patch.crop past its box), tried on 111 and 256; round 7 (#217), the maintainer's \"Shape by pose\": upright bird: the edition's wide badge and its own card, so the fit trims plain twill at the sides, not the head or feet; white room round the reference bird, six seeds for one clear of the border",
    "patch": {
-    "markings": "Its feet grip a short, plain branch that runs under them from side to side, stitched in brown thread, so the bird clearly sits on it. The bird is small in the badge: from the tip of its bill to the tip of its tail it spans no more than 40% of the badge's width, with clear plain twill between the tip of its tail and the border and between the tip of its bill and the border. For this bird the badge is much taller than usual, five units wide to four units tall, almost square, with wide plain twill above and below the bird; the badge is not stretched along the bird.",
-    "canvas": [
-     864,
-     1152
-    ],
+    "markings": "Its feet grip a short, plain branch that runs under them from side to side, stitched in brown thread, so the bird clearly sits on it. The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border.",
     "crop": [
-     -0.4,
-     -0.3,
-     1.4,
-     1.3
+     -0.35,
+     -0.2,
+     1.35,
+     1.2
     ],
-    "defaults": false
+    "attempts": 6
    }
   }
  },
@@ -620,20 +605,16 @@
    "setting": "perch",
    "reference": 748134786,
    "patch": {
-    "markings": "The hood, back, shoulders and wings are all one slate grey, with no brown or tan; only the belly is white; the small bill is pale pink. The bird is small in the badge: from the tip of its bill to the tip of its tail it spans no more than 40% of the badge's width, with clear plain twill between the tip of its tail and the border and between the tip of its bill and the border. For this bird the badge is much taller than usual, five units wide to four units tall, almost square, with wide plain twill above and below the bird; the badge is not stretched along the bird.",
-    "canvas": [
-     864,
-     1152
-    ],
+    "markings": "The hood, back, shoulders and wings are all one slate grey, with no brown or tan; only the belly is white; the small bill is pale pink. The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border.",
     "crop": [
-     -0.4,
-     -0.3,
-     1.4,
-     1.3
+     -0.35,
+     -0.2,
+     1.35,
+     1.2
     ],
-    "defaults": false
+    "attempts": 6
    },
-   "_why": "round 3 (#217): the maintainer: use a different reference picture; 748134786, side-on on a branch; round 4 fix (#217): the bird still touched the border in round 3; words for a bird no more than 40% of the badge's width (60% wingtip to wingtip for the eagle) with clear twill at both ends, on the upright card; round 5 (#217): the bird touched the border; the clear-of-border painter, words for a nearly square badge with the bird under 40% of its width, and white room round the reference bird (art.patch.crop past its box), tried on 111 and 256"
+   "_why": "round 3 (#217): the maintainer: use a different reference picture; 748134786, side-on on a branch; round 4 fix (#217): the bird still touched the border in round 3; words for a bird no more than 40% of the badge's width (60% wingtip to wingtip for the eagle) with clear twill at both ends, on the upright card; round 5 (#217): the bird touched the border; the clear-of-border painter, words for a nearly square badge with the bird under 40% of its width, and white room round the reference bird (art.patch.crop past its box), tried on 111 and 256; round 7 (#217), the maintainer's \"Shape by pose\": upright bird: the edition's wide badge and its own card, so the fit trims plain twill at the sides, not the head or feet; white room round the reference bird, six seeds for one clear of the border"
   }
  },
  "Setophaga coronata": {
@@ -864,20 +845,16 @@
   "art": {
    "reference": 711837902,
    "setting": "perch",
-   "_why": "round 4 (#217): the reference and setting for its first patch, after photo review round 2; round 5 (#217): the bird touched the border; the clear-of-border painter, words for a nearly square badge with the bird under 40% of its width, and white room round the reference bird (art.patch.crop past its box), tried on 111 and 256",
+   "_why": "round 4 (#217): the reference and setting for its first patch, after photo review round 2; round 5 (#217): the bird touched the border; the clear-of-border painter, words for a nearly square badge with the bird under 40% of its width, and white room round the reference bird (art.patch.crop past its box), tried on 111 and 256; round 7 (#217), the maintainer's \"Shape by pose\": upright bird: the edition's wide badge and its own card, so the fit trims plain twill at the sides, not the head or feet; white room round the reference bird, six seeds for one clear of the border",
    "patch": {
-    "markings": "Its feet grip a short, plain branch that runs under them from side to side, stitched in brown thread, so the bird clearly sits on it. The bird is small in the badge: from the tip of its bill to the tip of its tail it spans no more than 40% of the badge's width, with clear plain twill between the tip of its tail and the border and between the tip of its bill and the border. For this bird the badge is much taller than usual, five units wide to four units tall, almost square, with wide plain twill above and below the bird; the badge is not stretched along the bird.",
-    "canvas": [
-     864,
-     1152
-    ],
+    "markings": "Its feet grip a short, plain branch that runs under them from side to side, stitched in brown thread, so the bird clearly sits on it. The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border.",
     "crop": [
-     -0.4,
-     -0.3,
-     1.4,
-     1.3
+     -0.35,
+     -0.2,
+     1.35,
+     1.2
     ],
-    "defaults": false
+    "attempts": 6
    }
   }
  },
@@ -975,20 +952,16 @@
   "art": {
    "reference": 706232785,
    "setting": "perch",
-   "_why": "round 4 (#217): the reference and setting for its first patch, after photo review round 2; round 5 (#217): the bird touched the border; the clear-of-border painter, words for a nearly square badge with the bird under 40% of its width, and white room round the reference bird (art.patch.crop past its box), tried on 111 and 256",
+   "_why": "round 4 (#217): the reference and setting for its first patch, after photo review round 2; round 5 (#217): the bird touched the border; the clear-of-border painter, words for a nearly square badge with the bird under 40% of its width, and white room round the reference bird (art.patch.crop past its box), tried on 111 and 256; round 7 (#217), the maintainer's \"Shape by pose\": upright bird: the edition's wide badge and its own card, so the fit trims plain twill at the sides, not the head or feet; white room round the reference bird, six seeds for one clear of the border",
    "patch": {
-    "canvas": [
-     864,
-     1152
-    ],
-    "markings": "Its feet grip a short, plain branch that runs under them from side to side, stitched in brown thread, so the bird clearly sits on it. The bird is small in the badge: from the tip of its bill to the tip of its tail it spans no more than 40% of the badge's width, with clear plain twill between the tip of its tail and the border and between the tip of its bill and the border. For this bird the badge is much taller than usual, five units wide to four units tall, almost square, with wide plain twill above and below the bird; the badge is not stretched along the bird.",
+    "markings": "Its feet grip a short, plain branch that runs under them from side to side, stitched in brown thread, so the bird clearly sits on it. The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border.",
     "crop": [
-     -0.4,
-     -0.3,
-     1.4,
-     1.3
+     -0.35,
+     -0.2,
+     1.35,
+     1.2
     ],
-    "defaults": false
+    "attempts": 6
    }
   }
  },
@@ -1033,20 +1006,21 @@
   "art": {
    "reference": 700739027,
    "setting": "shore",
-   "_why": "round 4 (#217): the reference and setting for its first patch, after photo review round 2; round 5 (#217): the bird touched the border; the clear-of-border painter, words for a nearly square badge with the bird under 40% of its width, and white room round the reference bird (art.patch.crop past its box), tried on 111 and 256",
+   "_why": "round 4 (#217): the reference and setting for its first patch, after photo review round 2; round 5 (#217): the bird touched the border; the clear-of-border painter, words for a nearly square badge with the bird under 40% of its width, and white room round the reference bird (art.patch.crop past its box), tried on 111 and 256; round 7 (#217), the maintainer's \"Shape by pose\": long horizontal bird: the long-bird card (960 x 864) and the near-square badge words; white room round the reference bird, six seeds for one clear of the border",
    "patch": {
-    "canvas": [
-     864,
-     1152
-    ],
-    "markings": "The bird is small in the badge: from the tip of its bill to the tip of its tail it spans no more than 40% of the badge's width, with clear plain twill between the tip of its tail and the border and between the tip of its bill and the border. For this bird the badge is much taller than usual, five units wide to four units tall, almost square, with wide plain twill above and below the bird; the badge is not stretched along the bird.",
+    "markings": "The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border. For this bird the badge is much taller than usual, five units wide to four units tall, almost square, with wide plain twill above and below the bird; the badge is not stretched along the bird.",
     "crop": [
-     -0.4,
-     -0.3,
-     1.4,
-     1.3
+     -0.35,
+     -0.2,
+     1.35,
+     1.2
     ],
-    "defaults": false
+    "defaults": false,
+    "canvas": [
+     960,
+     864
+    ],
+    "attempts": 6
    }
   }
  },
@@ -1135,20 +1109,16 @@
   "art": {
    "reference": 701213034,
    "setting": "perch",
-   "_why": "round 4 (#217): the reference and setting for its first patch, after photo review round 2; round 5 (#217): the bird touched the border; the clear-of-border painter, words for a nearly square badge with the bird under 40% of its width, and white room round the reference bird (art.patch.crop past its box), tried on 111 and 256",
+   "_why": "round 4 (#217): the reference and setting for its first patch, after photo review round 2; round 5 (#217): the bird touched the border; the clear-of-border painter, words for a nearly square badge with the bird under 40% of its width, and white room round the reference bird (art.patch.crop past its box), tried on 111 and 256; round 7 (#217), the maintainer's \"Shape by pose\": upright bird: the edition's wide badge and its own card, so the fit trims plain twill at the sides, not the head or feet; white room round the reference bird, six seeds for one clear of the border",
    "patch": {
-    "canvas": [
-     864,
-     1152
-    ],
-    "markings": "Its feet grip a short, plain branch that runs under them from side to side, stitched in brown thread, so the bird clearly sits on it. The bird is small in the badge: from the tip of its bill to the tip of its tail it spans no more than 40% of the badge's width, with clear plain twill between the tip of its tail and the border and between the tip of its bill and the border. For this bird the badge is much taller than usual, five units wide to four units tall, almost square, with wide plain twill above and below the bird; the badge is not stretched along the bird.",
+    "markings": "Its feet grip a short, plain branch that runs under them from side to side, stitched in brown thread, so the bird clearly sits on it. The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border.",
     "crop": [
-     -0.4,
-     -0.3,
-     1.4,
-     1.3
+     -0.35,
+     -0.2,
+     1.35,
+     1.2
     ],
-    "defaults": false
+    "attempts": 6
    }
   }
  },
@@ -1211,20 +1181,16 @@
   "art": {
    "reference": 664131949,
    "setting": "perch",
-   "_why": "round 4 (#217): the reference and setting for its first patch, after photo review round 2; round 5 (#217): the bird touched the border; the clear-of-border painter, words for a nearly square badge with the bird under 40% of its width, and white room round the reference bird (art.patch.crop past its box), tried on 111 and 256",
+   "_why": "round 4 (#217): the reference and setting for its first patch, after photo review round 2; round 5 (#217): the bird touched the border; the clear-of-border painter, words for a nearly square badge with the bird under 40% of its width, and white room round the reference bird (art.patch.crop past its box), tried on 111 and 256; round 7 (#217), the maintainer's \"Shape by pose\": upright bird: the edition's wide badge and its own card, so the fit trims plain twill at the sides, not the head or feet; white room round the reference bird, six seeds for one clear of the border",
    "patch": {
-    "markings": "Its feet grip a short, plain branch that runs under them from side to side, stitched in brown thread, so the bird clearly sits on it. The bird is small in the badge: from the tip of its bill to the tip of its tail it spans no more than 40% of the badge's width, with clear plain twill between the tip of its tail and the border and between the tip of its bill and the border. For this bird the badge is much taller than usual, five units wide to four units tall, almost square, with wide plain twill above and below the bird; the badge is not stretched along the bird.",
-    "canvas": [
-     864,
-     1152
-    ],
+    "markings": "Its feet grip a short, plain branch that runs under them from side to side, stitched in brown thread, so the bird clearly sits on it. The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border.",
     "crop": [
-     -0.4,
-     -0.3,
-     1.4,
-     1.3
+     -0.35,
+     -0.2,
+     1.35,
+     1.2
     ],
-    "defaults": false
+    "attempts": 6
    }
   }
  },
@@ -1325,20 +1291,21 @@
    "reference": 252293127,
    "setting": "flight",
    "patch": {
-    "markings": "It glides with both wings spread smoothly and evenly. The adult's back and wings are blue-grey, its underparts pale grey and finely barred, its cap black over a bold white eyebrow, its eye red. The bird is small in the badge: from wingtip to wingtip it spans no more than 60% of the badge's width, with clear plain twill between each wingtip and the border, and its tail and head are well inside the border. For this bird the badge is much taller than usual, five units wide to four units tall, almost square, with wide plain twill above and below the bird; the badge is not stretched along the bird.",
-    "canvas": [
-     864,
-     1152
-    ],
+    "markings": "It glides with both wings spread smoothly and evenly. The adult's back and wings are blue-grey, its underparts pale grey and finely barred, its cap black over a bold white eyebrow, its eye red. The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border. From wingtip to wingtip the bird stays well inside the border, with plain twill beyond each wingtip. For this bird the badge is much taller than usual, five units wide to four units tall, almost square, with wide plain twill above and below the bird; the badge is not stretched along the bird.",
     "crop": [
-     -0.4,
      -0.3,
-     1.4,
+     -0.3,
+     1.3,
      1.3
     ],
-    "defaults": false
+    "defaults": false,
+    "canvas": [
+     960,
+     864
+    ],
+    "attempts": 6
    },
-   "_why": "round 4 (#217): the reference and setting for its first patch, after photo review round 2; round 5 (#217): the bird touched the border; the clear-of-border painter, words for a nearly square badge with the bird under 40% of its width, and white room round the reference bird (art.patch.crop past its box), tried on 111 and 256"
+   "_why": "round 4 (#217): the reference and setting for its first patch, after photo review round 2; round 5 (#217): the bird touched the border; the clear-of-border painter, words for a nearly square badge with the bird under 40% of its width, and white room round the reference bird (art.patch.crop past its box), tried on 111 and 256; round 7 (#217), the maintainer's \"Shape by pose\": long horizontal bird: the long-bird card (960 x 864) and the near-square badge words; white room round the reference bird, six seeds for one clear of the border"
   }
  },
  "Plegadis chihi": {
@@ -1410,20 +1377,16 @@
    "setting": "wade",
    "reference": 699169541,
    "patch": {
-    "markings": "The body, wings and tail are dark slate blue; the head and neck are maroon-purple; the bill is pale blue-grey with a black tip; the legs are dark greenish grey. There is no gold, brown or orange thread on the bird. The body, back and wings are dark slate blue all over, with no white anywhere; the head and neck are maroon-purple; the bill is pale grey-blue with a black tip; the legs are dark. The bird is small in the badge: from the tip of its bill to the tip of its tail it spans no more than 40% of the badge's width, with clear plain twill between the tip of its tail and the border and between the tip of its bill and the border. For this bird the badge is much taller than usual, five units wide to four units tall, almost square, with wide plain twill above and below the bird; the badge is not stretched along the bird.",
-    "canvas": [
-     864,
-     1152
-    ],
+    "markings": "The body, wings and tail are dark slate blue; the head and neck are maroon-purple; the bill is pale blue-grey with a black tip; the legs are dark greenish grey. There is no gold, brown or orange thread on the bird. The body, back and wings are dark slate blue all over, with no white anywhere; the head and neck are maroon-purple; the bill is pale grey-blue with a black tip; the legs are dark. The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border.",
     "crop": [
-     -0.4,
-     -0.3,
-     1.4,
-     1.3
+     -0.35,
+     -0.2,
+     1.35,
+     1.2
     ],
-    "defaults": false
+    "attempts": 6
    },
-   "_why": "round 3 (#217): white belly and throat; round 4 fix (#217): came out wrong in round 3 too: a backlit dark bird painted twice with a white belly; the well-lit adult side-on among the reeds, from the pack's photos; round 5 (#217): the bird touched the border; the clear-of-border painter, words for a nearly square badge with the bird under 40% of its width, and white room round the reference bird (art.patch.crop past its box), tried on 111 and 256"
+   "_why": "round 3 (#217): white belly and throat; round 4 fix (#217): came out wrong in round 3 too: a backlit dark bird painted twice with a white belly; the well-lit adult side-on among the reeds, from the pack's photos; round 5 (#217): the bird touched the border; the clear-of-border painter, words for a nearly square badge with the bird under 40% of its width, and white room round the reference bird (art.patch.crop past its box), tried on 111 and 256; round 7 (#217), the maintainer's \"Shape by pose\": upright bird: the edition's wide badge and its own card, so the fit trims plain twill at the sides, not the head or feet; white room round the reference bird, six seeds for one clear of the border"
   }
  },
  "Piranga ludoviciana": {
@@ -1489,20 +1452,16 @@
    "reference": 702007677,
    "patch": {
     "dark_clause": false,
-    "markings": "The bird is tiny, with a long thin straight bill as long as its head, a small round body, very short legs tucked under it and pointed wings folded over the tail. The back and crown are bronze-green; the flanks and the base of the tail are rufous; the throat and breast are white, with a few orange-red spots on the throat. The bird is small in the badge: from the tip of its bill to the tip of its tail it spans no more than 40% of the badge's width, with clear plain twill between the tip of its tail and the border and between the tip of its bill and the border. For this bird the badge is much taller than usual, five units wide to four units tall, almost square, with wide plain twill above and below the bird; the badge is not stretched along the bird.",
-    "canvas": [
-     864,
-     1152
-    ],
+    "markings": "The bird is tiny, with a long thin straight bill as long as its head, a small round body, very short legs tucked under it and pointed wings folded over the tail. The back and crown are bronze-green; the flanks and the base of the tail are rufous; the throat and breast are white, with a few orange-red spots on the throat. The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border.",
     "crop": [
-     -0.4,
-     -0.3,
-     1.4,
-     1.3
+     -0.35,
+     -0.2,
+     1.35,
+     1.2
     ],
-    "defaults": false
+    "attempts": 6
    },
-   "_why": "round 3 (#217): a songbird's body; round 4 fix (#217): came out wrong in round 3 too: the male at a feeder painted twice with a songbird's body; the side-on bird on a twig, its tiny body and long bill clear, from the pack's photos; round 5 (#217): the bird touched the border; the clear-of-border painter, words for a nearly square badge with the bird under 40% of its width, and white room round the reference bird (art.patch.crop past its box), tried on 111 and 256"
+   "_why": "round 3 (#217): a songbird's body; round 4 fix (#217): came out wrong in round 3 too: the male at a feeder painted twice with a songbird's body; the side-on bird on a twig, its tiny body and long bill clear, from the pack's photos; round 5 (#217): the bird touched the border; the clear-of-border painter, words for a nearly square badge with the bird under 40% of its width, and white room round the reference bird (art.patch.crop past its box), tried on 111 and 256; round 7 (#217), the maintainer's \"Shape by pose\": upright bird: the edition's wide badge and its own card, so the fit trims plain twill at the sides, not the head or feet; white room round the reference bird, six seeds for one clear of the border"
   }
  },
  "Icterus spurius": {
@@ -1542,20 +1501,16 @@
    "setting": "perch",
    "reference": 709618150,
    "patch": {
-    "markings": "The head, neck, breast, back, wings and tail are all very dark sooty black thread; only the lower belly is white. The head, breast, back, wings and tail are solid black in black thread, with no white streaks or pale flecks; only the belly and under the tail are white. The bird is small in the badge: from the tip of its bill to the tip of its tail it spans no more than 40% of the badge's width, with clear plain twill between the tip of its tail and the border and between the tip of its bill and the border. For this bird the badge is much taller than usual, five units wide to four units tall, almost square, with wide plain twill above and below the bird; the badge is not stretched along the bird.",
-    "canvas": [
-     864,
-     1152
-    ],
+    "markings": "The head, neck, breast, back, wings and tail are all very dark sooty black thread; only the lower belly is white. The head, breast, back, wings and tail are solid black in black thread, with no white streaks or pale flecks; only the belly and under the tail are white. The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border.",
     "crop": [
-     -0.4,
-     -0.3,
-     1.4,
-     1.3
+     -0.35,
+     -0.2,
+     1.35,
+     1.2
     ],
-    "defaults": false
+    "attempts": 6
    },
-   "_why": "round 3 (#217): white streaks on the wings and flecks on the head; round 4 fix (#217): came out wrong in round 3 too: painted twice with white streaks from a pale reference among flowers; the bird side-on on a rail, black with a white belly, from the pack's photos; round 5 (#217): the bird touched the border; the clear-of-border painter, words for a nearly square badge with the bird under 40% of its width, and white room round the reference bird (art.patch.crop past its box), tried on 111 and 256"
+   "_why": "round 3 (#217): white streaks on the wings and flecks on the head; round 4 fix (#217): came out wrong in round 3 too: painted twice with white streaks from a pale reference among flowers; the bird side-on on a rail, black with a white belly, from the pack's photos; round 5 (#217): the bird touched the border; the clear-of-border painter, words for a nearly square badge with the bird under 40% of its width, and white room round the reference bird (art.patch.crop past its box), tried on 111 and 256; round 7 (#217), the maintainer's \"Shape by pose\": upright bird: the edition's wide badge and its own card, so the fit trims plain twill at the sides, not the head or feet; white room round the reference bird, six seeds for one clear of the border"
   }
  },
  "Setophaga dominica": {
@@ -1570,20 +1525,16 @@
    "setting": "perch",
    "reference": 708670675,
    "patch": {
-    "canvas": [
-     864,
-     1152
-    ],
-    "markings": "The bird is small in the badge: from the tip of its bill to the tip of its tail it spans no more than 40% of the badge's width, with clear plain twill between the tip of its tail and the border and between the tip of its bill and the border. For this bird the badge is much taller than usual, five units wide to four units tall, almost square, with wide plain twill above and below the bird; the badge is not stretched along the bird.",
+    "markings": "The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border.",
     "crop": [
      -0.6,
      -0.45,
      1.6,
      1.45
     ],
-    "defaults": false
+    "attempts": 6
    },
-   "_why": "round 3 (#217): the bird was cut by the border; an upright 864 x 1152 card and words for a small bird spanning half the badge, with the long birds' taller-badge words (tried first on 111, 107 and 287: the card on its own and the words on their own didn't do it); round 4 fix (#217): the bird still touched the border in round 3; words for a bird no more than 40% of the badge's width (60% wingtip to wingtip for the eagle) with clear twill at both ends, on the upright card; round 5 (#217): the bird touched the border; the clear-of-border painter, words for a nearly square badge with the bird under 40% of its width, and white room round the reference bird (art.patch.crop past its box), tried on 111 and 256"
+   "_why": "round 3 (#217): the bird was cut by the border; an upright 864 x 1152 card and words for a small bird spanning half the badge, with the long birds' taller-badge words (tried first on 111, 107 and 287: the card on its own and the words on their own didn't do it); round 4 fix (#217): the bird still touched the border in round 3; words for a bird no more than 40% of the badge's width (60% wingtip to wingtip for the eagle) with clear twill at both ends, on the upright card; round 5 (#217): the bird touched the border; the clear-of-border painter, words for a nearly square badge with the bird under 40% of its width, and white room round the reference bird (art.patch.crop past its box), tried on 111 and 256; round 7 (#217), the maintainer's \"Shape by pose\": upright bird: the edition's wide badge and its own card, so the fit trims plain twill at the sides, not the head or feet; white room round the reference bird, six seeds for one clear of the border"
   }
  },
  "Vireo flavifrons": {
@@ -1624,20 +1575,16 @@
   "art": {
    "reference": 692484919,
    "setting": "perch",
-   "_why": "round 4 (#217): the reference and setting for its first patch, after photo review round 2; round 5 (#217): the bird touched the border; the clear-of-border painter, words for a nearly square badge with the bird under 40% of its width, and white room round the reference bird (art.patch.crop past its box), tried on 111 and 256",
+   "_why": "round 4 (#217): the reference and setting for its first patch, after photo review round 2; round 5 (#217): the bird touched the border; the clear-of-border painter, words for a nearly square badge with the bird under 40% of its width, and white room round the reference bird (art.patch.crop past its box), tried on 111 and 256; round 7 (#217), the maintainer's \"Shape by pose\": upright bird: the edition's wide badge and its own card, so the fit trims plain twill at the sides, not the head or feet; white room round the reference bird, six seeds for one clear of the border",
    "patch": {
-    "canvas": [
-     864,
-     1152
-    ],
-    "markings": "Its feet grip a short, plain branch that runs under them from side to side, stitched in brown thread, so the bird clearly sits on it. The bird is small in the badge: from the tip of its bill to the tip of its tail it spans no more than 40% of the badge's width, with clear plain twill between the tip of its tail and the border and between the tip of its bill and the border. For this bird the badge is much taller than usual, five units wide to four units tall, almost square, with wide plain twill above and below the bird; the badge is not stretched along the bird.",
+    "markings": "Its feet grip a short, plain branch that runs under them from side to side, stitched in brown thread, so the bird clearly sits on it. The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border.",
     "crop": [
-     -0.4,
-     -0.3,
-     1.4,
-     1.3
+     -0.35,
+     -0.2,
+     1.35,
+     1.2
     ],
-    "defaults": false
+    "attempts": 6
    }
   }
  },
@@ -1731,20 +1678,16 @@
   "art": {
    "reference": 678786555,
    "setting": "perch",
-   "_why": "round 4 (#217): the reference and setting for its first patch, after photo review round 2; round 5 (#217): the bird touched the border; the clear-of-border painter, words for a nearly square badge with the bird under 40% of its width, and white room round the reference bird (art.patch.crop past its box), tried on 111 and 256",
+   "_why": "round 4 (#217): the reference and setting for its first patch, after photo review round 2; round 5 (#217): the bird touched the border; the clear-of-border painter, words for a nearly square badge with the bird under 40% of its width, and white room round the reference bird (art.patch.crop past its box), tried on 111 and 256; round 7 (#217), the maintainer's \"Shape by pose\": upright bird: the edition's wide badge and its own card, so the fit trims plain twill at the sides, not the head or feet; white room round the reference bird, six seeds for one clear of the border",
    "patch": {
-    "canvas": [
-     864,
-     1152
-    ],
-    "markings": "Its feet grip a short, plain branch that runs under them from side to side, stitched in brown thread, so the bird clearly sits on it. The bird is small in the badge: from the tip of its bill to the tip of its tail it spans no more than 40% of the badge's width, with clear plain twill between the tip of its tail and the border and between the tip of its bill and the border. For this bird the badge is much taller than usual, five units wide to four units tall, almost square, with wide plain twill above and below the bird; the badge is not stretched along the bird.",
+    "markings": "Its feet grip a short, plain branch that runs under them from side to side, stitched in brown thread, so the bird clearly sits on it. The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border.",
     "crop": [
-     -0.4,
-     -0.3,
-     1.4,
-     1.3
+     -0.35,
+     -0.2,
+     1.35,
+     1.2
     ],
-    "defaults": false
+    "attempts": 6
    }
   }
  },
@@ -1856,20 +1799,17 @@
   "art": {
    "setting": "shore",
    "patch": {
-    "markings": "The neck is long, thin and snake-like and the bill a long straight dagger; the head, neck and breast are buff-brown; the body and tail are black, with silvery-white streaks and spots on the back and wings; there is no red band. The bird is small in the badge: from the tip of its bill to the tip of its tail it spans no more than 40% of the badge's width, with clear plain twill between the tip of its tail and the border and between the tip of its bill and the border. For this bird the badge is much taller than usual, five units wide to four units tall, almost square, with wide plain twill above and below the bird; the badge is not stretched along the bird.",
-    "canvas": [
-     864,
-     1152
-    ],
+    "markings": "The neck is long, thin and snake-like and the bill a long straight dagger; the head, neck and breast are buff-brown; the body and tail are black, with silvery-white streaks and spots on the back and wings; there is no red band. The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border.",
     "crop": [
-     -0.4,
-     -0.3,
-     1.4,
-     1.3
+     -0.35,
+     -0.2,
+     1.35,
+     1.2
     ],
-    "defaults": false
+    "defaults": false,
+    "attempts": 6
    },
-   "_why": "round 3 (#217): kingfisher-like with a white chest and red band; round 4 fix (#217): came out wrong in round 3 too: painted twice kingfisher-like; a bird standing side-on on the shore, its long snake-like neck curved (27 Jul 2026, the pool); round 5 (#217): the bird touched the border; the clear-of-border painter, words for a nearly square badge with the bird under 40% of its width, and white room round the reference bird (art.patch.crop past its box), tried on 111 and 256",
+   "_why": "round 3 (#217): kingfisher-like with a white chest and red band; round 4 fix (#217): came out wrong in round 3 too: painted twice kingfisher-like; a bird standing side-on on the shore, its long snake-like neck curved (27 Jul 2026, the pool); round 5 (#217): the bird touched the border; the clear-of-border painter, words for a nearly square badge with the bird under 40% of its width, and white room round the reference bird (art.patch.crop past its box), tried on 111 and 256; round 7 (#217), the maintainer's \"Shape by pose\": upright bird: the edition's wide badge and its own card, so the fit trims plain twill at the sides, not the head or feet; white room round the reference bird, six seeds for one clear of the border",
    "reference": 709767941
   },
   "include": [
@@ -1896,20 +1836,16 @@
   "art": {
    "reference": 662422218,
    "setting": "trunk",
-   "_why": "round 4 (#217): the reference and setting for its first patch, after photo review round 2; round 5 (#217): the bird touched the border; the clear-of-border painter, words for a nearly square badge with the bird under 40% of its width, and white room round the reference bird (art.patch.crop past its box), tried on 111 and 256",
+   "_why": "round 4 (#217): the reference and setting for its first patch, after photo review round 2; round 5 (#217): the bird touched the border; the clear-of-border painter, words for a nearly square badge with the bird under 40% of its width, and white room round the reference bird (art.patch.crop past its box), tried on 111 and 256; round 7 (#217), the maintainer's \"Shape by pose\": upright bird: the edition's wide badge and its own card, so the fit trims plain twill at the sides, not the head or feet; white room round the reference bird, six seeds for one clear of the border",
    "patch": {
-    "markings": "The bird is small in the badge: from the tip of its bill to the tip of its tail it spans no more than 40% of the badge's width, with clear plain twill between the tip of its tail and the border and between the tip of its bill and the border. For this bird the badge is much taller than usual, five units wide to four units tall, almost square, with wide plain twill above and below the bird; the badge is not stretched along the bird.",
-    "canvas": [
-     864,
-     1152
-    ],
+    "markings": "The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border.",
     "crop": [
-     -0.4,
-     -0.3,
-     1.4,
-     1.3
+     -0.35,
+     -0.2,
+     1.35,
+     1.2
     ],
-    "defaults": false
+    "attempts": 6
    }
   }
  },
@@ -1933,21 +1869,22 @@
    "reference": 674226088,
    "setting": "water",
    "patch": {
-    "markings": "The drake is black all over, head, neck, body and wings, in matte black thread with no white or pale thread; only the knob at the base of the bill is bright orange-yellow. There are no pale, brown or white patches on the flanks, back or wings. The bird is small in the badge: from the tip of its bill to the tip of its tail it spans no more than 40% of the badge's width, with clear plain twill between the tip of its tail and the border and between the tip of its bill and the border. For this bird the badge is much taller than usual, five units wide to four units tall, almost square, with wide plain twill above and below the bird; the badge is not stretched along the bird.",
+    "markings": "The drake is black all over, head, neck, body and wings, in matte black thread with no white or pale thread; only the knob at the base of the bill is bright orange-yellow. There are no pale, brown or white patches on the flanks, back or wings. The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border. For this bird the badge is much taller than usual, five units wide to four units tall, almost square, with wide plain twill above and below the bird; the badge is not stretched along the bird.",
     "dark_clause": false,
-    "canvas": [
-     864,
-     1152
-    ],
     "crop": [
-     -0.4,
-     -0.3,
-     1.4,
-     1.3
+     -0.35,
+     -0.2,
+     1.35,
+     1.2
     ],
-    "defaults": false
+    "defaults": false,
+    "canvas": [
+     960,
+     864
+    ],
+    "attempts": 6
    },
-   "_why": "round 4 (#217): the reference and setting for its first patch, after photo review round 2; round 5 (#217): the bird touched the border; the clear-of-border painter, words for a nearly square badge with the bird under 40% of its width, and white room round the reference bird (art.patch.crop past its box), tried on 111 and 256"
+   "_why": "round 4 (#217): the reference and setting for its first patch, after photo review round 2; round 5 (#217): the bird touched the border; the clear-of-border painter, words for a nearly square badge with the bird under 40% of its width, and white room round the reference bird (art.patch.crop past its box), tried on 111 and 256; round 7 (#217), the maintainer's \"Shape by pose\": long horizontal bird: the long-bird card (960 x 864) and the near-square badge words; white room round the reference bird, six seeds for one clear of the border"
   }
  },
  "Nannopterum brasilianum": {
@@ -2333,7 +2270,7 @@
    "setting": "shore",
    "reference": 701698666,
    "patch": {
-    "markings": "The head, neck and body are black; the back, wings and tail are slate grey; only the area under the tail is white; the bill is black. The bird is small in the badge: from the tip of its bill to the tip of its tail it spans no more than 40% of the badge's width, with clear plain twill between the tip of its tail and the border and between the tip of its bill and the border. For this bird the badge is much taller than usual, five units wide to four units tall, almost square, with wide plain twill above and below the bird; the badge is not stretched along the bird.",
+    "markings": "The head, neck and body are black; the back, wings and tail are slate grey; only the area under the tail is white; the bill is black. The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border. For this bird the badge is much taller than usual, five units wide to four units tall, almost square, with wide plain twill above and below the bird; the badge is not stretched along the bird.",
     "reference": 702897057,
     "box": [
      0.46,
@@ -2341,19 +2278,20 @@
      0.99,
      0.77
     ],
-    "canvas": [
-     864,
-     1152
-    ],
     "crop": [
-     -0.4,
-     -0.3,
-     1.4,
-     1.3
+     -0.35,
+     -0.2,
+     1.35,
+     1.2
     ],
-    "defaults": false
+    "defaults": false,
+    "canvas": [
+     960,
+     864
+    ],
+    "attempts": 6
    },
-   "_why": "round 3 (#217): contorted in flight; the breeding adult standing on the shore in 702897057 (the right-hand bird of two), from the pack's photos; round 4 fix (#217): the bird still touched the border in round 3; words for a bird no more than 40% of the badge's width (60% wingtip to wingtip for the eagle) with clear twill at both ends, on the upright card; round 5 (#217): the bird touched the border; the clear-of-border painter, words for a nearly square badge with the bird under 40% of its width, and white room round the reference bird (art.patch.crop past its box), tried on 111 and 256"
+   "_why": "round 3 (#217): contorted in flight; the breeding adult standing on the shore in 702897057 (the right-hand bird of two), from the pack's photos; round 4 fix (#217): the bird still touched the border in round 3; words for a bird no more than 40% of the badge's width (60% wingtip to wingtip for the eagle) with clear twill at both ends, on the upright card; round 5 (#217): the bird touched the border; the clear-of-border painter, words for a nearly square badge with the bird under 40% of its width, and white room round the reference bird (art.patch.crop past its box), tried on 111 and 256; round 7 (#217), the maintainer's \"Shape by pose\": long horizontal bird: the long-bird card (960 x 864) and the near-square badge words; white room round the reference bird, six seeds for one clear of the border"
   }
  },
  "Clangula hyemalis": {
@@ -2428,20 +2366,16 @@
   "art": {
    "setting": "perch",
    "patch": {
-    "markings": "A white heart-shaped facial disc with small dark eyes and no ear tufts; the back and wings are golden-buff and soft grey, finely speckled; the underparts are white with a few small dark spots; long feathered legs. The bird is small in the badge: from the tip of its bill to the tip of its tail it spans no more than 40% of the badge's width, with clear plain twill between the tip of its tail and the border and between the tip of its bill and the border. For this bird the badge is much taller than usual, five units wide to four units tall, almost square, with wide plain twill above and below the bird; the badge is not stretched along the bird.",
-    "canvas": [
-     864,
-     1152
-    ],
+    "markings": "A white heart-shaped facial disc with small dark eyes and no ear tufts; the back and wings are golden-buff and soft grey, finely speckled; the underparts are white with a few small dark spots; long feathered legs. The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border.",
     "crop": [
-     -0.4,
-     -0.3,
-     1.4,
-     1.3
+     -0.35,
+     -0.2,
+     1.35,
+     1.2
     ],
-    "defaults": false
+    "attempts": 6
    },
-   "_why": "round 3 (#217): painted as a songbird; words for its heart-shaped face; round 4 fix (#217): came out wrong in round 3 too: painted twice as a songbird from a dark night photo; a whole bird standing on a ledge in daylight, heart-shaped face and long legs (27 Apr 2026, the pool; none from May to July shows a whole bird in light); round 5 (#217): the bird touched the border; the clear-of-border painter, words for a nearly square badge with the bird under 40% of its width, and white room round the reference bird (art.patch.crop past its box), tried on 111 and 256",
+   "_why": "round 3 (#217): painted as a songbird; words for its heart-shaped face; round 4 fix (#217): came out wrong in round 3 too: painted twice as a songbird from a dark night photo; a whole bird standing on a ledge in daylight, heart-shaped face and long legs (27 Apr 2026, the pool; none from May to July shows a whole bird in light); round 5 (#217): the bird touched the border; the clear-of-border painter, words for a nearly square badge with the bird under 40% of its width, and white room round the reference bird (art.patch.crop past its box), tried on 111 and 256; round 7 (#217), the maintainer's \"Shape by pose\": upright bird: the edition's wide badge and its own card, so the fit trims plain twill at the sides, not the head or feet; white room round the reference bird, six seeds for one clear of the border",
    "reference": 656145757
   },
   "include": [
@@ -2606,21 +2540,17 @@
   "art": {
    "setting": "perch",
    "patch": {
-    "markings": "The plumage is rufous red, finely streaked and barred darker below; short ear tufts stand up from a round head; the eyes are bright yellow, stitched in yellow thread with a black centre; the bill is pale greenish. The bird is small in the badge: from the tip of its bill to the tip of its tail it spans no more than 40% of the badge's width, with clear plain twill between the tip of its tail and the border and between the tip of its bill and the border. For this bird the badge is much taller than usual, five units wide to four units tall, almost square, with wide plain twill above and below the bird; the badge is not stretched along the bird.",
-    "canvas": [
-     864,
-     1152
-    ],
+    "markings": "The plumage is rufous red, finely streaked and barred darker below; short ear tufts stand up from a round head; the eyes are bright yellow, stitched in yellow thread with a black centre; the bill is pale greenish. The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border.",
     "crop": [
-     -0.4,
-     -0.3,
-     1.4,
-     1.3
+     -0.35,
+     -0.2,
+     1.35,
+     1.2
     ],
-    "defaults": false
+    "attempts": 6
    },
    "reference": 670211110,
-   "_why": "round 4 fix (#217): came out wrong in round 3 too: the green-tinged grey bird painted as a songbird; a rufous bird facing out on a branch, ear tufts up and eyes open (30 May 2026, the pool); round 5 (#217): the bird touched the border; the clear-of-border painter, words for a nearly square badge with the bird under 40% of its width, and white room round the reference bird (art.patch.crop past its box), tried on 111 and 256"
+   "_why": "round 4 fix (#217): came out wrong in round 3 too: the green-tinged grey bird painted as a songbird; a rufous bird facing out on a branch, ear tufts up and eyes open (30 May 2026, the pool); round 5 (#217): the bird touched the border; the clear-of-border painter, words for a nearly square badge with the bird under 40% of its width, and white room round the reference bird (art.patch.crop past its box), tried on 111 and 256; round 7 (#217), the maintainer's \"Shape by pose\": upright bird: the edition's wide badge and its own card, so the fit trims plain twill at the sides, not the head or feet; white room round the reference bird, six seeds for one clear of the border"
   },
   "include": [
    674113892,
@@ -2641,20 +2571,16 @@
    "reference": 708151303,
    "patch": {
     "dark_clause": false,
-    "markings": "The body, wings and tail are black, in matte black thread with no white, grey or pale thread on them: no pale fringe, bar or feather edge on the folded wing. The bare wrinkled head and neck are dark grey; the legs pale grey. The bird is small in the badge: from the tip of its bill to the tip of its tail it spans no more than 40% of the badge's width, with clear plain twill between the tip of its tail and the border and between the tip of its bill and the border. For this bird the badge is much taller than usual, five units wide to four units tall, almost square, with wide plain twill above and below the bird; the badge is not stretched along the bird.",
-    "canvas": [
-     864,
-     1152
-    ],
+    "markings": "The body, wings and tail are black, in matte black thread with no white, grey or pale thread on them: no pale fringe, bar or feather edge on the folded wing. The bare wrinkled head and neck are dark grey; the legs pale grey. The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border.",
     "crop": [
-     -0.4,
-     -0.3,
-     1.4,
-     1.3
+     -0.35,
+     -0.2,
+     1.35,
+     1.2
     ],
-    "defaults": false
+    "attempts": 6
    },
-   "_why": "round 3 (#217): crow-shaped from a hunched bird on the ground; 708151303, side-on on a branch, from the pack's photos; round 4 fix (#217): the bird still touched the border in round 3; words for a bird no more than 40% of the badge's width (60% wingtip to wingtip for the eagle) with clear twill at both ends, on the upright card; round 5 (#217): the bird touched the border; the clear-of-border painter, words for a nearly square badge with the bird under 40% of its width, and white room round the reference bird (art.patch.crop past its box), tried on 111 and 256"
+   "_why": "round 3 (#217): crow-shaped from a hunched bird on the ground; 708151303, side-on on a branch, from the pack's photos; round 4 fix (#217): the bird still touched the border in round 3; words for a bird no more than 40% of the badge's width (60% wingtip to wingtip for the eagle) with clear twill at both ends, on the upright card; round 5 (#217): the bird touched the border; the clear-of-border painter, words for a nearly square badge with the bird under 40% of its width, and white room round the reference bird (art.patch.crop past its box), tried on 111 and 256; round 7 (#217), the maintainer's \"Shape by pose\": upright bird: the edition's wide badge and its own card, so the fit trims plain twill at the sides, not the head or feet; white room round the reference bird, six seeds for one clear of the border"
   }
  },
  "Setophaga pinus": {
@@ -2905,20 +2831,16 @@
   "art": {
    "reference": 764071833,
    "setting": "ground",
-   "_why": "round 4 (#217): the reference and setting for its first patch, after photo review round 2; round 5 (#217): the bird touched the border; the clear-of-border painter, words for a nearly square badge with the bird under 40% of its width, and white room round the reference bird (art.patch.crop past its box), tried on 111 and 256",
+   "_why": "round 4 (#217): the reference and setting for its first patch, after photo review round 2; round 5 (#217): the bird touched the border; the clear-of-border painter, words for a nearly square badge with the bird under 40% of its width, and white room round the reference bird (art.patch.crop past its box), tried on 111 and 256; round 7 (#217), the maintainer's \"Shape by pose\": upright bird: the edition's wide badge and its own card, so the fit trims plain twill at the sides, not the head or feet; white room round the reference bird, six seeds for one clear of the border",
    "patch": {
-    "canvas": [
-     864,
-     1152
-    ],
-    "markings": "The bird is small in the badge: from the tip of its bill to the tip of its tail it spans no more than 40% of the badge's width, with clear plain twill between the tip of its tail and the border and between the tip of its bill and the border. For this bird the badge is much taller than usual, five units wide to four units tall, almost square, with wide plain twill above and below the bird; the badge is not stretched along the bird.",
+    "markings": "The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border.",
     "crop": [
-     -0.4,
-     -0.3,
-     1.4,
-     1.3
+     -0.35,
+     -0.2,
+     1.35,
+     1.2
     ],
-    "defaults": false
+    "attempts": 6
    }
   }
  },
@@ -2935,20 +2857,16 @@
   "art": {
    "reference": 745737285,
    "setting": "perch",
-   "_why": "round 4 (#217): the reference and setting for its first patch, after photo review round 2; round 5 (#217): the bird touched the border; the clear-of-border painter, words for a nearly square badge with the bird under 40% of its width, and white room round the reference bird (art.patch.crop past its box), tried on 111 and 256",
+   "_why": "round 4 (#217): the reference and setting for its first patch, after photo review round 2; round 5 (#217): the bird touched the border; the clear-of-border painter, words for a nearly square badge with the bird under 40% of its width, and white room round the reference bird (art.patch.crop past its box), tried on 111 and 256; round 7 (#217), the maintainer's \"Shape by pose\": upright bird: the edition's wide badge and its own card, so the fit trims plain twill at the sides, not the head or feet; white room round the reference bird, six seeds for one clear of the border",
    "patch": {
-    "markings": "The bird is small in the badge: from the tip of its bill to the tip of its tail it spans no more than 40% of the badge's width, with clear plain twill between the tip of its tail and the border and between the tip of its bill and the border. For this bird the badge is much taller than usual, five units wide to four units tall, almost square, with wide plain twill above and below the bird; the badge is not stretched along the bird.",
-    "canvas": [
-     864,
-     1152
-    ],
+    "markings": "The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border.",
     "crop": [
-     -0.4,
-     -0.3,
-     1.4,
-     1.3
+     -0.35,
+     -0.2,
+     1.35,
+     1.2
     ],
-    "defaults": false
+    "attempts": 6
    }
   }
  },
@@ -2967,21 +2885,17 @@
    "reference": 761044034,
    "setting": "perch",
    "patch": {
-    "markings": "The whole bird is glossy black in black thread, with no white, grey or pale thread on it, except a red shoulder patch edged in yellow. Its feet grip a short, plain branch that runs under them from side to side, stitched in brown thread, so the bird clearly sits on it. The bird is small in the badge: from the tip of its bill to the tip of its tail it spans no more than 40% of the badge's width, with clear plain twill between the tip of its tail and the border and between the tip of its bill and the border. For this bird the badge is much taller than usual, five units wide to four units tall, almost square, with wide plain twill above and below the bird; the badge is not stretched along the bird.",
+    "markings": "The whole bird is glossy black in black thread, with no white, grey or pale thread on it, except a red shoulder patch edged in yellow. Its feet grip a short, plain branch that runs under them from side to side, stitched in brown thread, so the bird clearly sits on it. The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border.",
     "dark_clause": false,
-    "canvas": [
-     864,
-     1152
-    ],
     "crop": [
-     -0.4,
-     -0.3,
-     1.4,
-     1.3
+     -0.35,
+     -0.2,
+     1.35,
+     1.2
     ],
-    "defaults": false
+    "attempts": 6
    },
-   "_why": "round 4 (#217): the reference and setting for its first patch, after photo review round 2; round 5 (#217): the bird touched the border; the clear-of-border painter, words for a nearly square badge with the bird under 40% of its width, and white room round the reference bird (art.patch.crop past its box), tried on 111 and 256"
+   "_why": "round 4 (#217): the reference and setting for its first patch, after photo review round 2; round 5 (#217): the bird touched the border; the clear-of-border painter, words for a nearly square badge with the bird under 40% of its width, and white room round the reference bird (art.patch.crop past its box), tried on 111 and 256; round 7 (#217), the maintainer's \"Shape by pose\": upright bird: the edition's wide badge and its own card, so the fit trims plain twill at the sides, not the head or feet; white room round the reference bird, six seeds for one clear of the border"
   }
  },
  "Columba livia": {
@@ -2996,13 +2910,9 @@
   "art": {
    "reference": 767631103,
    "setting": "ground",
-   "_why": "round 4 (#217): the reference and setting for its first patch, after photo review round 2; the drake/grey bird shares its photo with another bird, so the patch is painted from its box (art.patch.reference and box); round 5 (#217): the bird touched the border; the clear-of-border painter, words for a nearly square badge with the bird under 40% of its width, and white room round the reference bird (art.patch.crop past its box), tried on 111 and 256",
+   "_why": "round 4 (#217): the reference and setting for its first patch, after photo review round 2; the drake/grey bird shares its photo with another bird, so the patch is painted from its box (art.patch.reference and box); round 5 (#217): the bird touched the border; the clear-of-border painter, words for a nearly square badge with the bird under 40% of its width, and white room round the reference bird (art.patch.crop past its box), tried on 111 and 256; round 7 (#217), the maintainer's \"Shape by pose\": upright bird: the edition's wide badge and its own card, so the fit trims plain twill at the sides, not the head or feet; white room round the reference bird, six seeds for one clear of the border",
    "patch": {
-    "canvas": [
-     864,
-     1152
-    ],
-    "markings": "The bird is small in the badge: from the tip of its bill to the tip of its tail it spans no more than 40% of the badge's width, with clear plain twill between the tip of its tail and the border and between the tip of its bill and the border. For this bird the badge is much taller than usual, five units wide to four units tall, almost square, with wide plain twill above and below the bird; the badge is not stretched along the bird.",
+    "markings": "The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border.",
     "reference": 766912693,
     "box": [
      0.31,
@@ -3011,12 +2921,12 @@
      0.71
     ],
     "crop": [
-     -0.4,
-     -0.3,
-     1.4,
-     1.3
+     -0.35,
+     -0.2,
+     1.35,
+     1.2
     ],
-    "defaults": false
+    "attempts": 6
    }
   }
  },
@@ -3028,20 +2938,16 @@
   "art": {
    "reference": 744149623,
    "setting": "perch",
-   "_why": "round 4 (#217): the reference and setting for its first patch, after photo review round 2; round 5 (#217): the bird touched the border; the clear-of-border painter, words for a nearly square badge with the bird under 40% of its width, and white room round the reference bird (art.patch.crop past its box), tried on 111 and 256",
+   "_why": "round 4 (#217): the reference and setting for its first patch, after photo review round 2; round 5 (#217): the bird touched the border; the clear-of-border painter, words for a nearly square badge with the bird under 40% of its width, and white room round the reference bird (art.patch.crop past its box), tried on 111 and 256; round 7 (#217), the maintainer's \"Shape by pose\": upright bird: the edition's wide badge and its own card, so the fit trims plain twill at the sides, not the head or feet; white room round the reference bird, six seeds for one clear of the border",
    "patch": {
-    "markings": "Its feet grip a short, plain branch that runs under them from side to side, stitched in brown thread, so the bird clearly sits on it. The bird is small in the badge: from the tip of its bill to the tip of its tail it spans no more than 40% of the badge's width, with clear plain twill between the tip of its tail and the border and between the tip of its bill and the border. For this bird the badge is much taller than usual, five units wide to four units tall, almost square, with wide plain twill above and below the bird; the badge is not stretched along the bird.",
-    "canvas": [
-     864,
-     1152
-    ],
+    "markings": "Its feet grip a short, plain branch that runs under them from side to side, stitched in brown thread, so the bird clearly sits on it. The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border.",
     "crop": [
-     -0.4,
-     -0.3,
-     1.4,
-     1.3
+     -0.35,
+     -0.2,
+     1.35,
+     1.2
     ],
-    "defaults": false
+    "attempts": 6
    }
   }
  },
@@ -3109,20 +3015,21 @@
   "art": {
    "reference": 706475770,
    "setting": "water",
-   "_why": "round 4 (#217): the reference and setting for its first patch, after photo review round 2; round 5 (#217): the bird touched the border; the clear-of-border painter, words for a nearly square badge with the bird under 40% of its width, and white room round the reference bird (art.patch.crop past its box), tried on 111 and 256",
+   "_why": "round 4 (#217): the reference and setting for its first patch, after photo review round 2; round 5 (#217): the bird touched the border; the clear-of-border painter, words for a nearly square badge with the bird under 40% of its width, and white room round the reference bird (art.patch.crop past its box), tried on 111 and 256; round 7 (#217), the maintainer's \"Shape by pose\": long horizontal bird: the long-bird card (960 x 864) and the near-square badge words; white room round the reference bird, six seeds for one clear of the border",
    "patch": {
-    "markings": "The bird is small in the badge: from the tip of its bill to the tip of its tail it spans no more than 40% of the badge's width, with clear plain twill between the tip of its tail and the border and between the tip of its bill and the border. For this bird the badge is much taller than usual, five units wide to four units tall, almost square, with wide plain twill above and below the bird; the badge is not stretched along the bird.",
-    "canvas": [
-     864,
-     1152
-    ],
+    "markings": "The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border. For this bird the badge is much taller than usual, five units wide to four units tall, almost square, with wide plain twill above and below the bird; the badge is not stretched along the bird.",
     "crop": [
-     -0.4,
-     -0.3,
-     1.4,
-     1.3
+     -0.35,
+     -0.2,
+     1.35,
+     1.2
     ],
-    "defaults": false
+    "defaults": false,
+    "canvas": [
+     960,
+     864
+    ],
+    "attempts": 6
    }
   }
  },
@@ -3140,20 +3047,16 @@
   "art": {
    "reference": 758371005,
    "setting": "perch",
-   "_why": "round 4 (#217): the reference and setting for its first patch, after photo review round 2; round 5 (#217): the bird touched the border; the clear-of-border painter, words for a nearly square badge with the bird under 40% of its width, and white room round the reference bird (art.patch.crop past its box), tried on 111 and 256",
+   "_why": "round 4 (#217): the reference and setting for its first patch, after photo review round 2; round 5 (#217): the bird touched the border; the clear-of-border painter, words for a nearly square badge with the bird under 40% of its width, and white room round the reference bird (art.patch.crop past its box), tried on 111 and 256; round 7 (#217), the maintainer's \"Shape by pose\": upright bird: the edition's wide badge and its own card, so the fit trims plain twill at the sides, not the head or feet; white room round the reference bird, six seeds for one clear of the border",
    "patch": {
-    "canvas": [
-     864,
-     1152
-    ],
-    "markings": "Its feet grip a short, plain branch that runs under them from side to side, stitched in brown thread, so the bird clearly sits on it. The bird is small in the badge: from the tip of its bill to the tip of its tail it spans no more than 40% of the badge's width, with clear plain twill between the tip of its tail and the border and between the tip of its bill and the border. For this bird the badge is much taller than usual, five units wide to four units tall, almost square, with wide plain twill above and below the bird; the badge is not stretched along the bird.",
+    "markings": "Its feet grip a short, plain branch that runs under them from side to side, stitched in brown thread, so the bird clearly sits on it. The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border.",
     "crop": [
-     -0.4,
-     -0.3,
-     1.4,
-     1.3
+     -0.35,
+     -0.2,
+     1.35,
+     1.2
     ],
-    "defaults": false
+    "attempts": 6
    }
   }
  },
@@ -3170,20 +3073,17 @@
   "art": {
    "reference": 680112199,
    "setting": "ground",
-   "_why": "round 4 (#217): the reference and setting for its first patch, after photo review round 2; round 5 (#217): the bird touched the border; the clear-of-border painter, words for a nearly square badge with the bird under 40% of its width, and white room round the reference bird (art.patch.crop past its box), tried on 111 and 256",
+   "_why": "round 4 (#217): the reference and setting for its first patch, after photo review round 2; round 5 (#217): the bird touched the border; the clear-of-border painter, words for a nearly square badge with the bird under 40% of its width, and white room round the reference bird (art.patch.crop past its box), tried on 111 and 256; round 7 (#217), the maintainer's \"Shape by pose\": upright bird: the edition's wide badge and its own card, so the fit trims plain twill at the sides, not the head or feet; white room round the reference bird, six seeds for one clear of the border",
    "patch": {
-    "markings": "The bird is small in the badge: from the tip of its bill to the tip of its tail it spans no more than 40% of the badge's width, with clear plain twill between the tip of its tail and the border and between the tip of its bill and the border. For this bird the badge is much taller than usual, five units wide to four units tall, almost square, with wide plain twill above and below the bird; the badge is not stretched along the bird.",
-    "canvas": [
-     864,
-     1152
-    ],
+    "markings": "The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border.",
     "crop": [
-     -0.4,
-     -0.3,
-     1.4,
-     1.3
+     -0.35,
+     -0.2,
+     1.35,
+     1.2
     ],
-    "defaults": false
+    "defaults": false,
+    "attempts": 6
    }
   }
  },
@@ -3231,20 +3131,16 @@
   "art": {
    "reference": 767736197,
    "setting": "ground",
-   "_why": "round 4 (#217): the reference and setting for its first patch, after photo review round 2; round 5 (#217): the bird touched the border; the clear-of-border painter, words for a nearly square badge with the bird under 40% of its width, and white room round the reference bird (art.patch.crop past its box), tried on 111 and 256",
+   "_why": "round 4 (#217): the reference and setting for its first patch, after photo review round 2; round 5 (#217): the bird touched the border; the clear-of-border painter, words for a nearly square badge with the bird under 40% of its width, and white room round the reference bird (art.patch.crop past its box), tried on 111 and 256; round 7 (#217), the maintainer's \"Shape by pose\": upright bird: the edition's wide badge and its own card, so the fit trims plain twill at the sides, not the head or feet; white room round the reference bird, six seeds for one clear of the border",
    "patch": {
-    "markings": "The bird is small in the badge: from the tip of its bill to the tip of its tail it spans no more than 40% of the badge's width, with clear plain twill between the tip of its tail and the border and between the tip of its bill and the border. For this bird the badge is much taller than usual, five units wide to four units tall, almost square, with wide plain twill above and below the bird; the badge is not stretched along the bird.",
-    "canvas": [
-     864,
-     1152
-    ],
+    "markings": "The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border.",
     "crop": [
-     -0.4,
-     -0.3,
-     1.4,
-     1.3
+     -0.35,
+     -0.2,
+     1.35,
+     1.2
     ],
-    "defaults": false
+    "attempts": 6
    }
   }
  },
@@ -3261,20 +3157,16 @@
   "art": {
    "reference": 588671662,
    "setting": "perch",
-   "_why": "round 4 (#217): the reference and setting for its first patch, after photo review round 2; round 5 (#217): the bird touched the border; the clear-of-border painter, words for a nearly square badge with the bird under 40% of its width, and white room round the reference bird (art.patch.crop past its box), tried on 111 and 256",
+   "_why": "round 4 (#217): the reference and setting for its first patch, after photo review round 2; round 5 (#217): the bird touched the border; the clear-of-border painter, words for a nearly square badge with the bird under 40% of its width, and white room round the reference bird (art.patch.crop past its box), tried on 111 and 256; round 7 (#217), the maintainer's \"Shape by pose\": upright bird: the edition's wide badge and its own card, so the fit trims plain twill at the sides, not the head or feet; white room round the reference bird, six seeds for one clear of the border",
    "patch": {
-    "markings": "The bird is small in the badge: from the tip of its bill to the tip of its tail it spans no more than 40% of the badge's width, with clear plain twill between the tip of its tail and the border and between the tip of its bill and the border. For this bird the badge is much taller than usual, five units wide to four units tall, almost square, with wide plain twill above and below the bird; the badge is not stretched along the bird.",
-    "canvas": [
-     864,
-     1152
-    ],
+    "markings": "The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border.",
     "crop": [
-     -0.4,
-     -0.3,
-     1.4,
-     1.3
+     -0.35,
+     -0.2,
+     1.35,
+     1.2
     ],
-    "defaults": false
+    "attempts": 6
    }
   }
  },
@@ -3351,20 +3243,16 @@
    "setting": "perch",
    "reference": 704621705,
    "patch": {
-    "markings": "Its feet grip a short, plain branch that runs under them from side to side, stitched in brown thread, so the bird clearly sits on it. The bird is small in the badge: from the tip of its bill to the tip of its tail it spans no more than 40% of the badge's width, with clear plain twill between the tip of its tail and the border and between the tip of its bill and the border. For this bird the badge is much taller than usual, five units wide to four units tall, almost square, with wide plain twill above and below the bird; the badge is not stretched along the bird.",
-    "canvas": [
-     864,
-     1152
-    ],
+    "markings": "Its feet grip a short, plain branch that runs under them from side to side, stitched in brown thread, so the bird clearly sits on it. The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border.",
     "crop": [
-     -0.4,
-     -0.3,
-     1.4,
-     1.3
+     -0.35,
+     -0.2,
+     1.35,
+     1.2
     ],
-    "defaults": false
+    "attempts": 6
    },
-   "_why": "round 3 (#217): the maintainer asked for a branch to perch on; round 4 fix (#217): the bird still touched the border in round 3; words for a bird no more than 40% of the badge's width (60% wingtip to wingtip for the eagle) with clear twill at both ends, on the upright card; round 5 (#217): the bird touched the border; the clear-of-border painter, words for a nearly square badge with the bird under 40% of its width, and white room round the reference bird (art.patch.crop past its box), tried on 111 and 256"
+   "_why": "round 3 (#217): the maintainer asked for a branch to perch on; round 4 fix (#217): the bird still touched the border in round 3; words for a bird no more than 40% of the badge's width (60% wingtip to wingtip for the eagle) with clear twill at both ends, on the upright card; round 5 (#217): the bird touched the border; the clear-of-border painter, words for a nearly square badge with the bird under 40% of its width, and white room round the reference bird (art.patch.crop past its box), tried on 111 and 256; round 7 (#217), the maintainer's \"Shape by pose\": upright bird: the edition's wide badge and its own card, so the fit trims plain twill at the sides, not the head or feet; white room round the reference bird, six seeds for one clear of the border"
   }
  },
  "Spatula clypeata": {
@@ -3433,20 +3321,16 @@
    "setting": "perch",
    "reference": 732782894,
    "patch": {
-    "canvas": [
-     864,
-     1152
-    ],
-    "markings": "Its feet grip a short, plain branch that runs under them from side to side, stitched in brown thread, so the bird clearly sits on it. The bird is small in the badge: from the tip of its bill to the tip of its tail it spans no more than 40% of the badge's width, with clear plain twill between the tip of its tail and the border and between the tip of its bill and the border. For this bird the badge is much taller than usual, five units wide to four units tall, almost square, with wide plain twill above and below the bird; the badge is not stretched along the bird.",
+    "markings": "Its feet grip a short, plain branch that runs under them from side to side, stitched in brown thread, so the bird clearly sits on it. The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border.",
     "crop": [
-     -0.4,
-     -0.3,
-     1.4,
-     1.3
+     -0.35,
+     -0.2,
+     1.35,
+     1.2
     ],
-    "defaults": false
+    "attempts": 6
    },
-   "_why": "round 3 (#217): the bird was cut by the border; an upright 864 x 1152 card and words for a small bird spanning half the badge, with the long birds' taller-badge words (tried first on 111, 107 and 287: the card on its own and the words on their own didn't do it); round 3 (#217): the maintainer asked for a branch to perch on; round 4 fix (#217): the bird still touched the border in round 3; words for a bird no more than 40% of the badge's width (60% wingtip to wingtip for the eagle) with clear twill at both ends, on the upright card; round 5 (#217): the bird touched the border; the clear-of-border painter, words for a nearly square badge with the bird under 40% of its width, and white room round the reference bird (art.patch.crop past its box), tried on 111 and 256"
+   "_why": "round 3 (#217): the bird was cut by the border; an upright 864 x 1152 card and words for a small bird spanning half the badge, with the long birds' taller-badge words (tried first on 111, 107 and 287: the card on its own and the words on their own didn't do it); round 3 (#217): the maintainer asked for a branch to perch on; round 4 fix (#217): the bird still touched the border in round 3; words for a bird no more than 40% of the badge's width (60% wingtip to wingtip for the eagle) with clear twill at both ends, on the upright card; round 5 (#217): the bird touched the border; the clear-of-border painter, words for a nearly square badge with the bird under 40% of its width, and white room round the reference bird (art.patch.crop past its box), tried on 111 and 256; round 7 (#217), the maintainer's \"Shape by pose\": upright bird: the edition's wide badge and its own card, so the fit trims plain twill at the sides, not the head or feet; white room round the reference bird, six seeds for one clear of the border"
   }
  },
  "Tringa melanoleuca": {
@@ -3522,20 +3406,16 @@
    "setting": "perch",
    "reference": 652918882,
    "patch": {
-    "canvas": [
-     864,
-     1152
-    ],
-    "markings": "The bird is small in the badge: from the tip of its bill to the tip of its tail it spans no more than 40% of the badge's width, with clear plain twill between the tip of its tail and the border and between the tip of its bill and the border. For this bird the badge is much taller than usual, five units wide to four units tall, almost square, with wide plain twill above and below the bird; the badge is not stretched along the bird.",
+    "markings": "The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border.",
     "crop": [
-     -0.4,
-     -0.3,
-     1.4,
-     1.3
+     -0.35,
+     -0.2,
+     1.35,
+     1.2
     ],
-    "defaults": false
+    "attempts": 6
    },
-   "_why": "round 3 (#217): the bird was cut by the border; an upright 864 x 1152 card and words for a small bird spanning half the badge, with the long birds' taller-badge words (tried first on 111, 107 and 287: the card on its own and the words on their own didn't do it); round 4 fix (#217): the bird still touched the border in round 3; words for a bird no more than 40% of the badge's width (60% wingtip to wingtip for the eagle) with clear twill at both ends, on the upright card; round 5 (#217): the bird touched the border; the clear-of-border painter, words for a nearly square badge with the bird under 40% of its width, and white room round the reference bird (art.patch.crop past its box), tried on 111 and 256"
+   "_why": "round 3 (#217): the bird was cut by the border; an upright 864 x 1152 card and words for a small bird spanning half the badge, with the long birds' taller-badge words (tried first on 111, 107 and 287: the card on its own and the words on their own didn't do it); round 4 fix (#217): the bird still touched the border in round 3; words for a bird no more than 40% of the badge's width (60% wingtip to wingtip for the eagle) with clear twill at both ends, on the upright card; round 5 (#217): the bird touched the border; the clear-of-border painter, words for a nearly square badge with the bird under 40% of its width, and white room round the reference bird (art.patch.crop past its box), tried on 111 and 256; round 7 (#217), the maintainer's \"Shape by pose\": upright bird: the edition's wide badge and its own card, so the fit trims plain twill at the sides, not the head or feet; white room round the reference bird, six seeds for one clear of the border"
   }
  },
  "Buteo lineatus": {
@@ -3700,20 +3580,16 @@
    "setting": "perch",
    "reference": 767934138,
    "patch": {
-    "markings": "The whole bird is striped black and white from crown to tail, with a white stripe over the eye and two white wing bars; there is no brown, chestnut or yellow anywhere. The bird is small in the badge: from the tip of its bill to the tip of its tail it spans no more than 40% of the badge's width, with clear plain twill between the tip of its tail and the border and between the tip of its bill and the border. For this bird the badge is much taller than usual, five units wide to four units tall, almost square, with wide plain twill above and below the bird; the badge is not stretched along the bird.",
-    "canvas": [
-     864,
-     1152
-    ],
+    "markings": "The whole bird is striped black and white from crown to tail, with a white stripe over the eye and two white wing bars; there is no brown, chestnut or yellow anywhere. The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border.",
     "crop": [
-     -0.4,
-     -0.3,
-     1.4,
-     1.3
+     -0.35,
+     -0.2,
+     1.35,
+     1.2
     ],
-    "defaults": false
+    "attempts": 6
    },
-   "_why": "round 3 (#217): the bird was cut by the border; an upright 864 x 1152 card and words for a small bird spanning half the badge, with the long birds' taller-badge words (tried first on 111, 107 and 287: the card on its own and the words on their own didn't do it); round 4 fix (#217): the bird still touched the border in round 3; words for a bird no more than 40% of the badge's width (60% wingtip to wingtip for the eagle) with clear twill at both ends, on the upright card; round 5 (#217): the bird touched the border; the clear-of-border painter, words for a nearly square badge with the bird under 40% of its width, and white room round the reference bird (art.patch.crop past its box), tried on 111 and 256"
+   "_why": "round 3 (#217): the bird was cut by the border; an upright 864 x 1152 card and words for a small bird spanning half the badge, with the long birds' taller-badge words (tried first on 111, 107 and 287: the card on its own and the words on their own didn't do it); round 4 fix (#217): the bird still touched the border in round 3; words for a bird no more than 40% of the badge's width (60% wingtip to wingtip for the eagle) with clear twill at both ends, on the upright card; round 5 (#217): the bird touched the border; the clear-of-border painter, words for a nearly square badge with the bird under 40% of its width, and white room round the reference bird (art.patch.crop past its box), tried on 111 and 256; round 7 (#217), the maintainer's \"Shape by pose\": upright bird: the edition's wide badge and its own card, so the fit trims plain twill at the sides, not the head or feet; white room round the reference bird, six seeds for one clear of the border"
   }
  },
  "Tringa solitaria": {
@@ -3727,20 +3603,16 @@
    "setting": "perch",
    "reference": 760259194,
    "patch": {
-    "markings": "The head, back, breast, wings and tail are black, in black thread, not navy or blue; bright orange patches mark the sides of the breast, the wing and the base of the tail; the belly is white. The bird sits on a branch that passes directly under its body; both feet are closed around that branch. Its feet grip a short, plain branch that runs under them from side to side, stitched in brown thread, so the bird clearly sits on it. The bird is small in the badge: from the tip of its bill to the tip of its tail it spans no more than 40% of the badge's width, with clear plain twill between the tip of its tail and the border and between the tip of its bill and the border. For this bird the badge is much taller than usual, five units wide to four units tall, almost square, with wide plain twill above and below the bird; the badge is not stretched along the bird.",
-    "canvas": [
-     864,
-     1152
-    ],
+    "markings": "The head, back, breast, wings and tail are black, in black thread, not navy or blue; bright orange patches mark the sides of the breast, the wing and the base of the tail; the belly is white. The bird sits on a branch that passes directly under its body; both feet are closed around that branch. Its feet grip a short, plain branch that runs under them from side to side, stitched in brown thread, so the bird clearly sits on it. The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border.",
     "crop": [
-     -0.4,
-     -0.3,
-     1.4,
-     1.3
+     -0.35,
+     -0.2,
+     1.35,
+     1.2
     ],
-    "defaults": false
+    "attempts": 6
    },
-   "_why": "round 3 (#217): the bird was cut by the border; an upright 864 x 1152 card and words for a small bird spanning half the badge, with the long birds' taller-badge words (tried first on 111, 107 and 287: the card on its own and the words on their own didn't do it); round 3 (#217): the maintainer asked for a branch to perch on; round 4 fix (#217): the bird still touched the border in round 3; words for a bird no more than 40% of the badge's width (60% wingtip to wingtip for the eagle) with clear twill at both ends, on the upright card; round 5 (#217): the bird touched the border; the clear-of-border painter, words for a nearly square badge with the bird under 40% of its width, and white room round the reference bird (art.patch.crop past its box), tried on 111 and 256"
+   "_why": "round 3 (#217): the bird was cut by the border; an upright 864 x 1152 card and words for a small bird spanning half the badge, with the long birds' taller-badge words (tried first on 111, 107 and 287: the card on its own and the words on their own didn't do it); round 3 (#217): the maintainer asked for a branch to perch on; round 4 fix (#217): the bird still touched the border in round 3; words for a bird no more than 40% of the badge's width (60% wingtip to wingtip for the eagle) with clear twill at both ends, on the upright card; round 5 (#217): the bird touched the border; the clear-of-border painter, words for a nearly square badge with the bird under 40% of its width, and white room round the reference bird (art.patch.crop past its box), tried on 111 and 256; round 7 (#217), the maintainer's \"Shape by pose\": upright bird: the edition's wide badge and its own card, so the fit trims plain twill at the sides, not the head or feet; white room round the reference bird, six seeds for one clear of the border"
   }
  },
  "Anser albifrons": {
@@ -4134,20 +4006,21 @@
   "art": {
    "setting": "shore",
    "patch": {
-    "markings": "The head, neck and underparts are pure white; the back and folded wings are slate black, not brown; the heavy bill is yellow with a red spot near the tip and the legs are pale pink. The back and wings are one solid blackish slate, with no white blotches; only the wingtips have small white spots; the head, neck, underparts and tail are white; the bill is yellow with a red spot; the legs are pale pink. The bird is small in the badge: from the tip of its bill to the tip of its tail it spans no more than 40% of the badge's width, with clear plain twill between the tip of its tail and the border and between the tip of its bill and the border. For this bird the badge is much taller than usual, five units wide to four units tall, almost square, with wide plain twill above and below the bird; the badge is not stretched along the bird.",
-    "canvas": [
-     864,
-     1152
-    ],
+    "markings": "The head, neck and underparts are pure white; the back and folded wings are slate black, not brown; the heavy bill is yellow with a red spot near the tip and the legs are pale pink. The back and wings are one solid blackish slate, with no white blotches; only the wingtips have small white spots; the head, neck, underparts and tail are white; the bill is yellow with a red spot; the legs are pale pink. The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border. For this bird the badge is much taller than usual, five units wide to four units tall, almost square, with wide plain twill above and below the bird; the badge is not stretched along the bird.",
     "crop": [
-     -0.4,
-     -0.3,
-     1.4,
-     1.3
+     -0.35,
+     -0.2,
+     1.35,
+     1.2
     ],
-    "defaults": false
+    "defaults": false,
+    "canvas": [
+     960,
+     864
+    ],
+    "attempts": 6
    },
-   "_why": "round 3 (#217): blotchy black and white wings; round 4 fix (#217): came out wrong in round 3 too: painted twice with blotchy wings from a bird on rocks; the adult standing side-on on sand, its solid dark back clear, from the pack's photos; round 5 (#217): the bird touched the border; the clear-of-border painter, words for a nearly square badge with the bird under 40% of its width, and white room round the reference bird (art.patch.crop past its box), tried on 111 and 256",
+   "_why": "round 3 (#217): blotchy black and white wings; round 4 fix (#217): came out wrong in round 3 too: painted twice with blotchy wings from a bird on rocks; the adult standing side-on on sand, its solid dark back clear, from the pack's photos; round 5 (#217): the bird touched the border; the clear-of-border painter, words for a nearly square badge with the bird under 40% of its width, and white room round the reference bird (art.patch.crop past its box), tried on 111 and 256; round 7 (#217), the maintainer's \"Shape by pose\": long horizontal bird: the long-bird card (960 x 864) and the near-square badge words; white room round the reference bird, six seeds for one clear of the border",
    "reference": 700736377
   }
  },
