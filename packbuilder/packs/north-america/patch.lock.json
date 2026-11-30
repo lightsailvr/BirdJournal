@@ -101,29 +101,29 @@
     },
     "aechmophorus-occidentalis": {
       "common_name": "Western Grebe",
-      "seed": 847549835,
+      "seed": 1166255390,
       "dark": false,
       "measure": {
-        "iou": 0.921,
-        "dE_mean": 9.0,
-        "dE_p95": 19.3,
-        "dL": -8.2,
-        "dC": -0.8,
+        "iou": 0.94,
+        "dE_mean": 7.5,
+        "dE_p95": 14.4,
+        "dL": -6.5,
+        "dC": -0.1,
         "faithful": true
       },
-      "card_at_edge": 0.0153,
-      "attempts": 2,
-      "shape_fit": 0.983,
-      "aspect": 1.555,
+      "card_at_edge": 0.0,
+      "attempts": 3,
+      "shape_fit": 0.98,
+      "aspect": 1.746,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.193,
+        "scale": 1.34,
         "lost": [
-          0.142,
+          0.222,
           0.0
         ]
       },
-      "sha256": "59c44ecc21379dbddf4601b7dc1dced0a9dd9a8d3e4646023c763d4ed08dd1b1",
+      "sha256": "f38491d820e0c3189c6d191d38a0dd25b3e26d4d1e5fbae93f19a6c5bb29570a",
       "photos": [
         708047076
       ],
@@ -149,7 +149,7 @@
       "defaults": [
         "long birds on water"
       ],
-      "review": "rejected",
+      "review": "pending",
       "rejected_seeds": [
         847549835
       ],
@@ -157,29 +157,29 @@
     },
     "aegolius-acadicus": {
       "common_name": "Northern Saw-whet Owl",
-      "seed": 2250059774,
+      "seed": 4045021032,
       "dark": false,
       "measure": {
-        "iou": 0.957,
-        "dE_mean": 8.2,
-        "dE_p95": 14.0,
-        "dL": 0.2,
-        "dC": 3.3,
+        "iou": 0.949,
+        "dE_mean": 7.6,
+        "dE_p95": 11.0,
+        "dL": -0.7,
+        "dC": 5.1,
         "faithful": true
       },
       "card_at_edge": 0.0,
       "attempts": 1,
-      "shape_fit": 0.986,
-      "aspect": 1.522,
+      "shape_fit": 0.979,
+      "aspect": 1.375,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.134,
+        "scale": 1.033,
         "lost": [
-          0.106,
-          0.0
+          0.015,
+          0.025
         ]
       },
-      "sha256": "dd14d1e4658b73aea89049fcad15fff3002dfe985ce6532191e042db736bb141",
+      "sha256": "ddaabf46a30cfaf94340e46a9ba1bea64974e6832f47bce36465dcf7c143d1a7",
       "photos": [
         453664267
       ],
@@ -197,7 +197,7 @@
       },
       "prompts": 3,
       "setting": "perch",
-      "review": "rejected",
+      "review": "pending",
       "rejected_seeds": [
         2250059774
       ],
@@ -301,29 +301,29 @@
     },
     "anas-crecca": {
       "common_name": "Eurasian Teal",
-      "seed": 1614018434,
+      "seed": 389334806,
       "dark": false,
       "measure": {
-        "iou": 0.927,
-        "dE_mean": 9.1,
-        "dE_p95": 20.0,
-        "dL": 6.0,
-        "dC": 0.8,
+        "iou": 0.954,
+        "dE_mean": 7.0,
+        "dE_p95": 12.5,
+        "dL": 4.4,
+        "dC": 1.2,
         "faithful": true
       },
       "card_at_edge": 0.0,
-      "attempts": 3,
-      "shape_fit": 0.979,
-      "aspect": 1.505,
+      "attempts": 1,
+      "shape_fit": 0.961,
+      "aspect": 1.489,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
         "scale": 1.171,
         "lost": [
-          0.11,
+          0.125,
           0.0
         ]
       },
-      "sha256": "10856daa3b40032aa8ff749ea5fd5b871014a4382766211ce159ec46c7d6f9b8",
+      "sha256": "a32bf7aef87b2f31a51598e76cd1d8e1c8e74c29e1cc850924cd421e007bb6a3",
       "photos": [
         679413625
       ],
@@ -349,7 +349,7 @@
       "defaults": [
         "long birds on water"
       ],
-      "review": "rejected",
+      "review": "pending",
       "rejected_seeds": [
         1614018434
       ],
@@ -412,29 +412,29 @@
     },
     "anas-rubripes": {
       "common_name": "American Black Duck",
-      "seed": 1632094768,
+      "seed": 373357243,
       "dark": false,
       "measure": {
-        "iou": 0.964,
-        "dE_mean": 9.5,
-        "dE_p95": 18.4,
-        "dL": -7.1,
-        "dC": 2.8,
+        "iou": 0.971,
+        "dE_mean": 6.5,
+        "dE_p95": 16.2,
+        "dL": -4.1,
+        "dC": 1.4,
         "faithful": true
       },
       "card_at_edge": 0.0,
-      "attempts": 2,
-      "shape_fit": 0.979,
-      "aspect": 1.521,
+      "attempts": 3,
+      "shape_fit": 0.977,
+      "aspect": 1.404,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.19,
+        "scale": 1.066,
         "lost": [
-          0.125,
-          0.0
+          0.039,
+          0.015
         ]
       },
-      "sha256": "f9bee40b174518f62b148d1be08bf7be8972ff1b5c11e5baaadcd812359d96ac",
+      "sha256": "b388603dba75b4513639624e2b304038c8b0b2729dc48baa85cc411555603ba5",
       "photos": [
         703175850
       ],
@@ -460,7 +460,7 @@
       "defaults": [
         "long birds on water"
       ],
-      "review": "rejected",
+      "review": "pending",
       "rejected_seeds": [
         1632094768
       ],
@@ -1098,29 +1098,29 @@
     },
     "aythya-affinis": {
       "common_name": "Lesser Scaup",
-      "seed": 1483029363,
+      "seed": 794954726,
       "dark": false,
       "measure": {
-        "iou": 0.907,
-        "dE_mean": 11.2,
-        "dE_p95": 22.3,
-        "dL": -7.4,
-        "dC": -2.4,
+        "iou": 0.881,
+        "dE_mean": 17.3,
+        "dE_p95": 35.4,
+        "dL": -12.3,
+        "dC": -2.6,
         "faithful": false
       },
       "card_at_edge": 0.0,
-      "attempts": 1,
-      "shape_fit": 0.974,
-      "aspect": 1.585,
+      "attempts": 2,
+      "shape_fit": 0.975,
+      "aspect": 1.723,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.201,
+        "scale": 1.338,
         "lost": [
-          0.138,
+          0.219,
           0.0
         ]
       },
-      "sha256": "30722a365010941fb08805bebc75f139be538162276b5b10a48b8b34a65d1c1d",
+      "sha256": "c94e0f3781150297a20b815c0199b9f1a8e9c750021e71d7b572b8dfa7e9206a",
       "photos": [
         764702426
       ],
@@ -1146,7 +1146,7 @@
       "defaults": [
         "long birds on water"
       ],
-      "review": "rejected",
+      "review": "pending",
       "rejected_seeds": [
         1483029363
       ],
@@ -1154,29 +1154,29 @@
     },
     "aythya-americana": {
       "common_name": "Redhead",
-      "seed": 2594078984,
+      "seed": 3986272657,
       "dark": false,
       "measure": {
-        "iou": 0.944,
-        "dE_mean": 5.7,
-        "dE_p95": 12.2,
-        "dL": -3.9,
-        "dC": 2.0,
+        "iou": 0.918,
+        "dE_mean": 7.7,
+        "dE_p95": 15.2,
+        "dL": -6.2,
+        "dC": 2.1,
         "faithful": true
       },
       "card_at_edge": 0.0,
-      "attempts": 2,
-      "shape_fit": 0.974,
-      "aspect": 1.565,
+      "attempts": 1,
+      "shape_fit": 0.982,
+      "aspect": 1.572,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.225,
+        "scale": 1.171,
         "lost": [
-          0.147,
+          0.127,
           0.0
         ]
       },
-      "sha256": "d735ce48c43a1ae173702fc27e54bd4469c2b36c2acafb2507717eefd2a2af31",
+      "sha256": "e5460dd76e1edc72af887cd4ed77ce8e542bf1a31f967363915eb39b36b5f9b4",
       "photos": [
         682407295
       ],
@@ -1202,7 +1202,7 @@
       "defaults": [
         "long birds on water"
       ],
-      "review": "rejected",
+      "review": "pending",
       "rejected_seeds": [
         2594078984
       ],
@@ -1210,29 +1210,29 @@
     },
     "aythya-collaris": {
       "common_name": "Ring-necked Duck",
-      "seed": 1208624260,
+      "seed": 1057821716,
       "dark": false,
       "measure": {
-        "iou": 0.964,
-        "dE_mean": 14.1,
-        "dE_p95": 20.5,
+        "iou": 0.953,
+        "dE_mean": 16.8,
+        "dE_p95": 24.3,
         "dL": -8.6,
-        "dC": -9.2,
+        "dC": -11.2,
         "faithful": false
       },
       "card_at_edge": 0.0,
-      "attempts": 1,
-      "shape_fit": 0.982,
-      "aspect": 1.551,
+      "attempts": 3,
+      "shape_fit": 0.984,
+      "aspect": 1.474,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.168,
+        "scale": 1.136,
         "lost": [
-          0.11,
+          0.088,
           0.0
         ]
       },
-      "sha256": "cc5a0480f8727dc23cfa6d797e3402a5e0935a01a08de516a68b0576b4511457",
+      "sha256": "a4b207cc7dd9cd29fa863cce2bac513480be8a6575def1b3198e78a3002a56c4",
       "photos": [
         698579747
       ],
@@ -1258,7 +1258,7 @@
       "defaults": [
         "long birds on water"
       ],
-      "review": "rejected",
+      "review": "pending",
       "rejected_seeds": [
         1208624260
       ],
@@ -1458,29 +1458,29 @@
     },
     "botaurus-exilis": {
       "common_name": "Least Bittern",
-      "seed": 2827319838,
+      "seed": 3749857929,
       "dark": false,
       "measure": {
-        "iou": 0.888,
-        "dE_mean": 8.9,
-        "dE_p95": 17.8,
-        "dL": -3.4,
-        "dC": 2.0,
+        "iou": 0.945,
+        "dE_mean": 8.6,
+        "dE_p95": 14.8,
+        "dL": 0.5,
+        "dC": 5.8,
         "faithful": true
       },
       "card_at_edge": 0.0,
-      "attempts": 1,
-      "shape_fit": 0.988,
-      "aspect": 1.584,
+      "attempts": 2,
+      "shape_fit": 0.985,
+      "aspect": 1.466,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.181,
+        "scale": 1.101,
         "lost": [
-          0.142,
+          0.055,
           0.0
         ]
       },
-      "sha256": "bdee87196969879b17125a3509dac9612a68f3d8fa544d238bb6af4980799ae2",
+      "sha256": "a9abd92694b4bf577ab36109b46d6cff5c12e1af84df3d20874182c566082102",
       "photos": [
         750469830
       ],
@@ -1498,7 +1498,7 @@
       },
       "prompts": 3,
       "setting": "wade",
-      "review": "rejected",
+      "review": "pending",
       "rejected_seeds": [
         2827319838
       ],
@@ -1550,29 +1550,29 @@
     },
     "branta-canadensis": {
       "common_name": "Canada Goose",
-      "seed": 832689422,
+      "seed": 1185342873,
       "dark": false,
       "measure": {
-        "iou": 0.802,
+        "iou": 0.916,
         "dE_mean": 10.3,
-        "dE_p95": 21.2,
-        "dL": -7.2,
-        "dC": 1.3,
+        "dE_p95": 23.9,
+        "dL": -6.2,
+        "dC": -3.3,
         "faithful": false
       },
       "card_at_edge": 0.0,
-      "attempts": 1,
-      "shape_fit": 0.981,
-      "aspect": 1.338,
+      "attempts": 2,
+      "shape_fit": 0.972,
+      "aspect": 1.315,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.037,
+        "scale": 1.079,
         "lost": [
-          0.0,
-          0.032
+          0.015,
+          0.078
         ]
       },
-      "sha256": "06c3130d6212d76a387e4fd5097652f5667da569bd2b6c8df05cd8a93f16758d",
+      "sha256": "d87649447a0c362ff11812f39fb306bc1a5d4826ebb7a2da0e27f24d55aaf36a",
       "photos": [
         764054436
       ],
@@ -1590,7 +1590,7 @@
       },
       "prompts": 3,
       "setting": "ground",
-      "markings": "The bird is small in the badge and sits in its middle, with plain twill to the left of its bill and to the right of its tail, each as wide as its head. For this bird the badge is taller than usual, four units wide to three units tall, and is not stretched along the bird.",
+      "markings": "The head and the long neck are solid black, with a broad white chinstrap from cheek to cheek under the chin; the black neck ends sharply against a pale grey-brown breast; the back and wings are brown with pale feather edges; the rear is white; the bill and legs are black. The bird is small in the badge and sits in its middle, with plain twill to the left of its bill and to the right of its tail, each as wide as its head. For this bird the badge is taller than usual, four units wide to three units tall, and is not stretched along the bird.",
       "canvas": [
         960,
         864
@@ -1598,7 +1598,7 @@
       "defaults": [
         "long birds on water"
       ],
-      "review": "rejected",
+      "review": "pending",
       "rejected_seeds": [
         832689422
       ],
@@ -1767,30 +1767,30 @@
       "seed": 1821648148,
       "dark": false,
       "measure": {
-        "iou": 0.912,
-        "dE_mean": 16.5,
-        "dE_p95": 31.3,
-        "dL": 14.1,
-        "dC": 3.3,
-        "faithful": false
+        "iou": 0.959,
+        "dE_mean": 7.8,
+        "dE_p95": 17.3,
+        "dL": -4.3,
+        "dC": 2.1,
+        "faithful": true
       },
       "card_at_edge": 0.0,
       "attempts": 1,
-      "shape_fit": 0.971,
-      "aspect": 1.45,
+      "shape_fit": 0.967,
+      "aspect": 1.465,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.117,
+        "scale": 1.159,
         "lost": [
-          0.063,
-          0.0
+          0.113,
+          0.015
         ]
       },
-      "sha256": "838351a3701d3b8975e173677c1afd1ed4c249b5481c921f8ca5c0e77ba5ff68",
+      "sha256": "a67e192391ee52ed56cc427929ba06c44b32d42d6ec267f2a3137361cf305ed1",
       "photos": [
-        711878636
+        615650112
       ],
-      "isolate_seed": 49,
+      "isolate_seed": 50,
       "workflow": "patch-art@1",
       "edition": {
         "shape": "a wide rectangle lying on its long side, half again as wide as it is tall, with softly rounded corners",
@@ -2102,29 +2102,29 @@
     },
     "cairina-moschata": {
       "common_name": "Muscovy Duck",
-      "seed": 2022907684,
+      "seed": 261369781,
       "dark": false,
       "measure": {
-        "iou": 0.874,
-        "dE_mean": 15.3,
-        "dE_p95": 31.1,
-        "dL": -11.0,
-        "dC": -1.9,
+        "iou": 0.595,
+        "dE_mean": 25.7,
+        "dE_p95": 60.2,
+        "dL": 3.1,
+        "dC": -1.2,
         "faithful": false
       },
       "card_at_edge": 0.0,
-      "attempts": 2,
-      "shape_fit": 0.969,
-      "aspect": 1.663,
+      "attempts": 1,
+      "shape_fit": 0.978,
+      "aspect": 1.465,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.243,
+        "scale": 1.114,
         "lost": [
-          0.179,
+          0.085,
           0.0
         ]
       },
-      "sha256": "b1eecf8e1d1b031ea51166f1f3b41a15d1f96e40b6ec0971562645f16d40baed",
+      "sha256": "ca44acbd120bf50d3d3b86c6198ff9797ab725558c32bbbd684cad2636127f6b",
       "photos": [
         767373384
       ],
@@ -2150,7 +2150,7 @@
       "defaults": [
         "long birds on water"
       ],
-      "review": "rejected",
+      "review": "pending",
       "rejected_seeds": [
         2022907684
       ],
@@ -2246,29 +2246,29 @@
     },
     "calidris-alpina": {
       "common_name": "Dunlin",
-      "seed": 985478307,
+      "seed": 1304036406,
       "dark": false,
       "measure": {
-        "iou": 0.848,
-        "dE_mean": 7.2,
-        "dE_p95": 14.1,
-        "dL": 1.9,
-        "dC": 3.3,
+        "iou": 0.859,
+        "dE_mean": 7.3,
+        "dE_p95": 17.1,
+        "dL": -0.9,
+        "dC": 2.2,
         "faithful": true
       },
       "card_at_edge": 0.0,
-      "attempts": 2,
-      "shape_fit": 0.987,
-      "aspect": 1.591,
+      "attempts": 3,
+      "shape_fit": 0.985,
+      "aspect": 1.516,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.193,
+        "scale": 1.14,
         "lost": [
-          0.142,
+          0.103,
           0.0
         ]
       },
-      "sha256": "fcbae1959d93cea4974c8499da255d9f6b3c9fb0893f224fcf3a966c54a05e47",
+      "sha256": "ebf422a46b04d0c32b9e88b81f992f02ca89052d7faf559b5afcf5b700eeb82a",
       "photos": [
         664154620
       ],
@@ -2286,7 +2286,7 @@
       },
       "prompts": 3,
       "setting": "shore",
-      "review": "rejected",
+      "review": "pending",
       "rejected_seeds": [
         985478307
       ],
@@ -2294,29 +2294,29 @@
     },
     "calidris-bairdii": {
       "common_name": "Baird's Sandpiper",
-      "seed": 2869659388,
+      "seed": 3691820652,
       "dark": false,
       "measure": {
-        "iou": 0.945,
-        "dE_mean": 5.6,
-        "dE_p95": 10.5,
-        "dL": 0.8,
-        "dC": 3.3,
+        "iou": 0.936,
+        "dE_mean": 7.6,
+        "dE_p95": 11.9,
+        "dL": 0.9,
+        "dC": 5.3,
         "faithful": true
       },
-      "card_at_edge": 0.0,
-      "attempts": 3,
-      "shape_fit": 0.969,
-      "aspect": 1.516,
+      "card_at_edge": 0.0077,
+      "attempts": 1,
+      "shape_fit": 0.982,
+      "aspect": 1.37,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.169,
+        "scale": 1.052,
         "lost": [
-          0.113,
-          0.0
+          0.018,
+          0.015
         ]
       },
-      "sha256": "4555e278cda0fa536824bf96ed3a3ae92163a832f3bf5d7e13f93c0b6d01f652",
+      "sha256": "d26dd65064e8d44b14dcf454103a02a222c3df922dd06542cc26d27be2129225",
       "photos": [
         546710868
       ],
@@ -2334,7 +2334,7 @@
       },
       "prompts": 3,
       "setting": "shore",
-      "review": "rejected",
+      "review": "pending",
       "rejected_seeds": [
         2869659388
       ],
@@ -2342,29 +2342,29 @@
     },
     "calidris-himantopus": {
       "common_name": "Stilt Sandpiper",
-      "seed": 2095257247,
+      "seed": 199501321,
       "dark": false,
       "measure": {
-        "iou": 0.916,
-        "dE_mean": 6.2,
-        "dE_p95": 12.0,
-        "dL": -3.9,
-        "dC": 0.4,
+        "iou": 0.846,
+        "dE_mean": 7.6,
+        "dE_p95": 16.7,
+        "dL": -0.7,
+        "dC": 1.0,
         "faithful": true
       },
       "card_at_edge": 0.0,
       "attempts": 1,
-      "shape_fit": 0.981,
-      "aspect": 1.587,
+      "shape_fit": 0.985,
+      "aspect": 1.528,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.203,
+        "scale": 1.162,
         "lost": [
-          0.149,
+          0.118,
           0.0
         ]
       },
-      "sha256": "3eb555c9e7fedff4fc9be521fa3962c6bc68256f46807e9f89115e535fb6ad64",
+      "sha256": "d7bce2307805ead80674ac31c2957e73d9b620204f7db7ef3484da21d8aaebad",
       "photos": [
         654507231
       ],
@@ -2382,7 +2382,7 @@
       },
       "prompts": 3,
       "setting": "wade",
-      "review": "rejected",
+      "review": "pending",
       "rejected_seeds": [
         2095257247
       ],
@@ -2524,29 +2524,29 @@
     },
     "calidris-pusilla": {
       "common_name": "Semipalmated Sandpiper",
-      "seed": 1633555103,
+      "seed": 374940171,
       "dark": false,
       "measure": {
-        "iou": 0.877,
-        "dE_mean": 11.1,
-        "dE_p95": 18.9,
-        "dL": 6.6,
-        "dC": -0.1,
+        "iou": 0.903,
+        "dE_mean": 10.4,
+        "dE_p95": 15.7,
+        "dL": 3.0,
+        "dC": 0.4,
         "faithful": false
       },
       "card_at_edge": 0.0,
-      "attempts": 1,
-      "shape_fit": 0.971,
-      "aspect": 1.631,
+      "attempts": 3,
+      "shape_fit": 0.979,
+      "aspect": 1.623,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.239,
+        "scale": 1.302,
         "lost": [
-          0.168,
+          0.204,
           0.0
         ]
       },
-      "sha256": "8bd43173b66dd58164492d4a2b510b474a96cac65c7e9edac1a8009114befe4e",
+      "sha256": "bbb6bbd2ed4feec674bc2ba2f00a76314a4f142421ff30c918d725ced0f7dd71",
       "photos": [
         676462813
       ],
@@ -2564,7 +2564,7 @@
       },
       "prompts": 3,
       "setting": "wade",
-      "review": "rejected",
+      "review": "pending",
       "rejected_seeds": [
         1633555103
       ],
@@ -2661,29 +2661,29 @@
     },
     "cardellina-pusilla": {
       "common_name": "Wilson's Warbler",
-      "seed": 987686038,
+      "seed": 1306121221,
       "dark": false,
       "measure": {
-        "iou": 0.96,
-        "dE_mean": 11.2,
-        "dE_p95": 18.2,
-        "dL": -1.5,
-        "dC": -0.5,
-        "faithful": false
+        "iou": 0.962,
+        "dE_mean": 6.5,
+        "dE_p95": 12.1,
+        "dL": -0.5,
+        "dC": -0.6,
+        "faithful": true
       },
       "card_at_edge": 0.0,
-      "attempts": 2,
-      "shape_fit": 0.967,
-      "aspect": 1.705,
+      "attempts": 3,
+      "shape_fit": 0.984,
+      "aspect": 1.484,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.302,
+        "scale": 1.117,
         "lost": [
-          0.216,
+          0.068,
           0.0
         ]
       },
-      "sha256": "635ae6dd1b66bc835a9f3a3d9a42cfe24777b2dfaeddbc50a3f9d4b0f6c14e5a",
+      "sha256": "0f75b4642fd744ee902634520cb378841ca5a5680f7b2fc9f1376d4e6fe6b0f0",
       "photos": [
         695552559
       ],
@@ -2702,7 +2702,7 @@
       "prompts": 3,
       "setting": "perch",
       "markings": "The face and underparts are bright lemon yellow, the back and wings olive green, and the crown a small round glossy black cap.",
-      "review": "rejected",
+      "review": "pending",
       "rejected_seeds": [
         987686038
       ],
@@ -2978,33 +2978,33 @@
     },
     "chaetura-pelagica": {
       "common_name": "Chimney Swift",
-      "seed": 3847840425,
+      "seed": 3847840424,
       "dark": true,
       "measure": {
-        "iou": 0.38,
-        "dE_mean": 41.7,
-        "dE_p95": 70.1,
-        "dL": 39.7,
-        "dC": 6.1,
+        "iou": 0.538,
+        "dE_mean": 24.6,
+        "dE_p95": 33.9,
+        "dL": 22.2,
+        "dC": 4.6,
         "faithful": false
       },
       "card_at_edge": 0.0,
-      "attempts": 2,
-      "shape_fit": 0.976,
-      "aspect": 1.778,
+      "attempts": 1,
+      "shape_fit": 0.972,
+      "aspect": 1.391,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.34,
+        "scale": 1.073,
         "lost": [
-          0.24,
-          0.0
+          0.029,
+          0.034
         ]
       },
-      "sha256": "a7cb4e11839482c031f2c34c01cbddcce3da3e14c40a3bf5b4c5776801561f24",
+      "sha256": "b1fd9161ce9508f4b2148b88e925db5fb4f70f616b4f00b6ddfdbacd1a59e2be",
       "photos": [
-        709638400
+        709638448
       ],
-      "isolate_seed": 51,
+      "isolate_seed": 49,
       "workflow": "patch-art@1",
       "edition": {
         "shape": "a wide rectangle lying on its long side, half again as wide as it is tall, with softly rounded corners",
@@ -3023,29 +3023,29 @@
     },
     "charadrius-semipalmatus": {
       "common_name": "Semipalmated Plover",
-      "seed": 2653157518,
+      "seed": 3911501851,
       "dark": false,
       "measure": {
-        "iou": 0.923,
-        "dE_mean": 9.1,
-        "dE_p95": 17.5,
-        "dL": 0.9,
-        "dC": 2.9,
+        "iou": 0.911,
+        "dE_mean": 7.9,
+        "dE_p95": 17.9,
+        "dL": -2.1,
+        "dC": 1.0,
         "faithful": true
       },
       "card_at_edge": 0.0,
-      "attempts": 2,
-      "shape_fit": 0.986,
-      "aspect": 1.576,
+      "attempts": 1,
+      "shape_fit": 0.981,
+      "aspect": 1.552,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.193,
+        "scale": 1.178,
         "lost": [
-          0.133,
+          0.113,
           0.0
         ]
       },
-      "sha256": "4686d3a926302c3140b362fe0409a0beadb8412ac2277c27a0d61accacef9fc7",
+      "sha256": "eefdebb472c6514fdd0d38f1f3dcca6174b265469d860fe4cb961c465b4a0917",
       "photos": [
         705672181
       ],
@@ -3063,7 +3063,7 @@
       },
       "prompts": 3,
       "setting": "shore",
-      "review": "rejected",
+      "review": "pending",
       "rejected_seeds": [
         2653157518
       ],
@@ -3248,29 +3248,29 @@
     },
     "circus-hudsonius": {
       "common_name": "Northern Harrier",
-      "seed": 3589616505,
+      "seed": 2733769711,
       "dark": false,
       "measure": {
-        "iou": 0.754,
-        "dE_mean": 13.5,
-        "dE_p95": 22.5,
-        "dL": 0.6,
-        "dC": 8.6,
+        "iou": 0.811,
+        "dE_mean": 17.2,
+        "dE_p95": 29.2,
+        "dL": -0.7,
+        "dC": 11.1,
         "faithful": false
       },
       "card_at_edge": 0.0,
       "attempts": 1,
-      "shape_fit": 0.978,
-      "aspect": 1.516,
+      "shape_fit": 0.972,
+      "aspect": 1.546,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.157,
+        "scale": 1.19,
         "lost": [
-          0.106,
+          0.12,
           0.0
         ]
       },
-      "sha256": "a8d7c9eefaf491f89a5e364d370da89b1df31a06da5ddb735e5fae27891823e5",
+      "sha256": "8bd61863dc1af4d51ad124aadeb964b6a908516470a5ce1b85b3ef51e47ba177",
       "photos": [
         692539995
       ],
@@ -3289,7 +3289,7 @@
       "prompts": 3,
       "setting": "flight",
       "markings": "The bird is warm brown above and buff below, streaked brown on the breast, with a white band across the rump and a long barred tail; it has no black-and-white plumage.",
-      "review": "rejected",
+      "review": "pending",
       "rejected_seeds": [
         3589616505
       ],
@@ -3342,29 +3342,29 @@
     },
     "clangula-hyemalis": {
       "common_name": "Long-tailed Duck",
-      "seed": 1090275479,
+      "seed": 939227137,
       "dark": false,
       "measure": {
-        "iou": 0.744,
-        "dE_mean": 14.2,
-        "dE_p95": 33.1,
-        "dL": 8.5,
-        "dC": 4.5,
-        "faithful": false
+        "iou": 0.944,
+        "dE_mean": 7.5,
+        "dE_p95": 14.7,
+        "dL": 5.7,
+        "dC": 3.0,
+        "faithful": true
       },
       "card_at_edge": 0.0,
       "attempts": 2,
-      "shape_fit": 0.977,
-      "aspect": 1.518,
+      "shape_fit": 0.983,
+      "aspect": 1.562,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.181,
+        "scale": 1.187,
         "lost": [
-          0.122,
+          0.143,
           0.0
         ]
       },
-      "sha256": "a072cc4b7e34b5f31885ac6fcf4aaec5bd810a0cf896d5249896059037cdf7bb",
+      "sha256": "e1817a483a326ec1e23e7619a5a777568cf86f87280b4ae6aa18b46e4539b57c",
       "photos": [
         655095124
       ],
@@ -3390,7 +3390,7 @@
       "defaults": [
         "long birds on water"
       ],
-      "review": "rejected",
+      "review": "pending",
       "rejected_seeds": [
         1090275479
       ],
@@ -3620,29 +3620,29 @@
     },
     "contopus-virens": {
       "common_name": "Eastern Wood Pewee",
-      "seed": 2359808854,
+      "seed": 4221625283,
       "dark": false,
       "measure": {
-        "iou": 0.96,
-        "dE_mean": 8.4,
-        "dE_p95": 12.6,
-        "dL": 3.0,
-        "dC": -0.4,
-        "faithful": true
+        "iou": 0.962,
+        "dE_mean": 11.1,
+        "dE_p95": 16.8,
+        "dL": 4.4,
+        "dC": 0.7,
+        "faithful": false
       },
       "card_at_edge": 0.0,
-      "attempts": 2,
-      "shape_fit": 0.972,
-      "aspect": 1.549,
+      "attempts": 1,
+      "shape_fit": 0.986,
+      "aspect": 1.491,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.193,
+        "scale": 1.104,
         "lost": [
-          0.137,
+          0.073,
           0.0
         ]
       },
-      "sha256": "d62ea4dcd0bd6ecac450aa835c9ba6d9932bf810a5372ff7a5a41eac299a09a8",
+      "sha256": "18addd34a2b679d3ef171c21561dd5b2b17e943e69fbecae32e9ab7d76207f94",
       "photos": [
         711462280
       ],
@@ -3660,7 +3660,7 @@
       },
       "prompts": 3,
       "setting": "perch",
-      "review": "rejected",
+      "review": "pending",
       "rejected_seeds": [
         2359808854
       ],
@@ -3722,29 +3722,29 @@
     },
     "corthylio-calendula": {
       "common_name": "Ruby-crowned Kinglet",
-      "seed": 2854160883,
+      "seed": 3709352294,
       "dark": false,
       "measure": {
-        "iou": 0.941,
-        "dE_mean": 4.9,
-        "dE_p95": 9.2,
-        "dL": 0.5,
-        "dC": -0.3,
+        "iou": 0.86,
+        "dE_mean": 10.0,
+        "dE_p95": 21.2,
+        "dL": 2.5,
+        "dC": -2.7,
         "faithful": true
       },
       "card_at_edge": 0.0,
-      "attempts": 1,
-      "shape_fit": 0.986,
-      "aspect": 1.591,
+      "attempts": 2,
+      "shape_fit": 0.977,
+      "aspect": 1.631,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.206,
+        "scale": 1.249,
         "lost": [
-          0.154,
+          0.182,
           0.0
         ]
       },
-      "sha256": "30718cb15ee4587938529639637cdc3dfb08a74978bce031e544a493907c3f29",
+      "sha256": "dd528f826c929f04f3636ac89896d14f97d88f4f635509196b6b7edcad0925ba",
       "photos": [
         732782894
       ],
@@ -3762,7 +3762,7 @@
       },
       "prompts": 3,
       "setting": "perch",
-      "review": "rejected",
+      "review": "pending",
       "rejected_seeds": [
         2854160883
       ],
@@ -3917,29 +3917,29 @@
     },
     "cyanocitta-stelleri": {
       "common_name": "Steller's Jay",
-      "seed": 492681529,
+      "seed": 1784318383,
       "dark": false,
       "measure": {
-        "iou": 0.919,
-        "dE_mean": 35.0,
-        "dE_p95": 56.7,
-        "dL": -32.2,
-        "dC": -9.7,
+        "iou": 0.948,
+        "dE_mean": 22.5,
+        "dE_p95": 36.2,
+        "dL": -18.7,
+        "dC": -10.6,
         "faithful": false
       },
       "card_at_edge": 0.0,
       "attempts": 2,
-      "shape_fit": 0.985,
-      "aspect": 1.705,
+      "shape_fit": 0.978,
+      "aspect": 1.481,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.306,
+        "scale": 1.117,
         "lost": [
-          0.214,
+          0.077,
           0.0
         ]
       },
-      "sha256": "6a0e717faceb00eb7037962d698d4d86a5c2b87b058cbe4688028db3d88607f6",
+      "sha256": "cb7bc68d46199660e48f9fe8f4aed0f20b96fc9067eac4bec90a2133b94062e6",
       "photos": [
         705631322
       ],
@@ -3958,7 +3958,7 @@
       "prompts": 3,
       "setting": "perch",
       "markings": "The head, crest, throat and upper breast are sooty black; the body, wings and tail are deep blue, darker on the back, with fine black bars on the wings and tail; there is no teal, green or grey.",
-      "review": "rejected",
+      "review": "pending",
       "rejected_seeds": [
         492681529
       ],
@@ -4122,29 +4122,29 @@
     },
     "dendrocygna-autumnalis": {
       "common_name": "Black-bellied Whistling Duck",
-      "seed": 1605907837,
+      "seed": 683607533,
       "dark": true,
       "measure": {
-        "iou": 0.93,
-        "dE_mean": 12.2,
-        "dE_p95": 25.0,
-        "dL": 6.6,
-        "dC": 7.0,
-        "faithful": false
+        "iou": 0.947,
+        "dE_mean": 9.3,
+        "dE_p95": 21.6,
+        "dL": 1.7,
+        "dC": 4.9,
+        "faithful": true
       },
       "card_at_edge": 0.0,
-      "attempts": 3,
-      "shape_fit": 0.966,
-      "aspect": 1.237,
+      "attempts": 1,
+      "shape_fit": 0.977,
+      "aspect": 1.338,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.079,
+        "scale": 1.033,
         "lost": [
           0.0,
-          0.127
+          0.047
         ]
       },
-      "sha256": "aa5a284f1db9aeb5ec33940ed50e46f2bc05408270f0bbbbbaecdc757ebfa35d",
+      "sha256": "0edf223975515dc38b0977a50b3a9940cb8c06ba7ba18bb164d6796dacaa87cc",
       "photos": [
         701710585
       ],
@@ -4170,7 +4170,7 @@
       "defaults": [
         "long birds on water"
       ],
-      "review": "rejected",
+      "review": "pending",
       "rejected_seeds": [
         1605907837
       ],
@@ -4178,29 +4178,29 @@
     },
     "dolichonyx-oryzivorus": {
       "common_name": "Bobolink",
-      "seed": 35040473,
+      "seed": 1964088385,
       "dark": true,
       "measure": {
-        "iou": 0.963,
-        "dE_mean": 7.8,
-        "dE_p95": 14.3,
-        "dL": -1.3,
-        "dC": -0.0,
+        "iou": 0.931,
+        "dE_mean": 7.9,
+        "dE_p95": 16.3,
+        "dL": -2.0,
+        "dC": -0.3,
         "faithful": true
       },
       "card_at_edge": 0.0,
-      "attempts": 3,
-      "shape_fit": 0.982,
-      "aspect": 1.513,
+      "attempts": 1,
+      "shape_fit": 0.977,
+      "aspect": 1.532,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.163,
+        "scale": 1.151,
         "lost": [
-          0.11,
+          0.105,
           0.0
         ]
       },
-      "sha256": "1dcfe1536118d380797aff4e7967b3ccc7fc5aaf488b70b72c54e7ee5c887069",
+      "sha256": "a4ba13a6efd585d8bdc2a295a51c2abd07c59687d18e2ab05a5db947501e1735",
       "photos": [
         695995246
       ],
@@ -4218,7 +4218,7 @@
       },
       "prompts": 3,
       "setting": "perch",
-      "review": "rejected",
+      "review": "pending",
       "rejected_seeds": [
         35040473
       ],
@@ -4696,29 +4696,29 @@
     },
     "euphagus-carolinus": {
       "common_name": "Rusty Blackbird",
-      "seed": 3988439934,
+      "seed": 2596140011,
       "dark": false,
       "measure": {
-        "iou": 0.919,
-        "dE_mean": 9.8,
-        "dE_p95": 20.8,
-        "dL": -4.0,
-        "dC": -4.8,
-        "faithful": true
+        "iou": 0.939,
+        "dE_mean": 10.2,
+        "dE_p95": 21.4,
+        "dL": -3.3,
+        "dC": -5.1,
+        "faithful": false
       },
       "card_at_edge": 0.0,
-      "attempts": 3,
-      "shape_fit": 0.984,
-      "aspect": 1.623,
+      "attempts": 2,
+      "shape_fit": 0.979,
+      "aspect": 1.472,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.242,
+        "scale": 1.123,
         "lost": [
-          0.181,
+          0.073,
           0.0
         ]
       },
-      "sha256": "e1608c9027fef259adbd7578159ec8f0967b1d602c447e855b9a82fcf75c6319",
+      "sha256": "520201f4306cbcf7c4da604121df1c073b4f0294f5c7119b80f8fad6c0a308c2",
       "photos": [
         379332471
       ],
@@ -4737,7 +4737,7 @@
       "prompts": 3,
       "setting": "ground",
       "markings": "The whole bird is black with only a faint dark sheen, in matte black thread with no white, grey or pale thread on its breast, belly, wings or back. The eye is pale yellow, stitched in yellow thread with a small black centre.",
-      "review": "rejected",
+      "review": "pending",
       "rejected_seeds": [
         3988439934
       ],
@@ -4745,29 +4745,29 @@
     },
     "euphagus-cyanocephalus": {
       "common_name": "Brewer's Blackbird",
-      "seed": 4001718668,
+      "seed": 2575454494,
       "dark": false,
       "measure": {
-        "iou": 0.89,
-        "dE_mean": 7.9,
-        "dE_p95": 19.4,
-        "dL": -2.9,
-        "dC": -2.3,
+        "iou": 0.716,
+        "dE_mean": 7.6,
+        "dE_p95": 17.2,
+        "dL": 2.2,
+        "dC": -1.3,
         "faithful": true
       },
       "card_at_edge": 0.0,
       "attempts": 3,
-      "shape_fit": 0.982,
-      "aspect": 1.536,
+      "shape_fit": 0.976,
+      "aspect": 1.513,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.16,
+        "scale": 1.151,
         "lost": [
-          0.111,
+          0.108,
           0.0
         ]
       },
-      "sha256": "3d02ff2b032c868f38d452a018ccf38581a218424c1248f0d5aa0497f7b5f09f",
+      "sha256": "5286d795df69c6d5726f2a6a9a2303f20f59928946c21e647ba57cc3bb7c1b52",
       "photos": [
         731429310
       ],
@@ -4786,7 +4786,7 @@
       "prompts": 3,
       "setting": "ground",
       "markings": "The whole bird is matte black thread with no white, grey, blue or pale thread anywhere; the only pale mark is the eye, which is pale yellow. The bill and legs are black.",
-      "review": "rejected",
+      "review": "pending",
       "rejected_seeds": [
         4001718668
       ],
@@ -5124,29 +5124,29 @@
     },
     "gavia-immer": {
       "common_name": "Common Loon",
-      "seed": 124131148,
+      "seed": 1885415388,
       "dark": true,
       "measure": {
-        "iou": 0.951,
-        "dE_mean": 7.2,
-        "dE_p95": 15.4,
+        "iou": 0.957,
+        "dE_mean": 7.3,
+        "dE_p95": 14.1,
         "dL": -5.1,
-        "dC": -0.2,
+        "dC": 0.4,
         "faithful": true
       },
       "card_at_edge": 0.0,
-      "attempts": 1,
-      "shape_fit": 0.974,
-      "aspect": 1.653,
+      "attempts": 3,
+      "shape_fit": 0.981,
+      "aspect": 1.48,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.276,
+        "scale": 1.125,
         "lost": [
-          0.189,
+          0.072,
           0.0
         ]
       },
-      "sha256": "ace5d0b3f317fc6b790ecbd7ba94e20def70061746d5ac957a4fb7aa6ac4eaf0",
+      "sha256": "60d2d1eadb9d575303069bb385835f5e8e367ca5b28bd89a0d8f85f45b2bf718",
       "photos": [
         706240572
       ],
@@ -5172,7 +5172,7 @@
       "defaults": [
         "long birds on water"
       ],
-      "review": "rejected",
+      "review": "pending",
       "rejected_seeds": [
         124131148
       ],
@@ -5313,31 +5313,31 @@
     },
     "haliaeetus-leucocephalus": {
       "common_name": "Bald Eagle",
-      "seed": 4101160847,
-      "dark": false,
+      "seed": 4101160848,
+      "dark": true,
       "measure": {
-        "iou": 0.817,
-        "dE_mean": 22.5,
-        "dE_p95": 38.8,
-        "dL": -8.9,
-        "dC": -1.0,
+        "iou": 0.578,
+        "dE_mean": 24.4,
+        "dE_p95": 62.8,
+        "dL": 17.1,
+        "dC": 5.0,
         "faithful": false
       },
       "card_at_edge": 0.0,
-      "attempts": 1,
-      "shape_fit": 0.988,
-      "aspect": 1.46,
+      "attempts": 2,
+      "shape_fit": 0.972,
+      "aspect": 1.439,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.08,
+        "scale": 1.096,
         "lost": [
-          0.057,
+          0.056,
           0.0
         ]
       },
-      "sha256": "a3b6107eb566d9d051832a8578201ed2ca217ef71f1e635dd647546297034ff3",
+      "sha256": "82c8a093908c9336d4f3d175e794fe617d88678fee9e3e603801f2c8359d2961",
       "photos": [
-        750331143
+        714156933
       ],
       "isolate_seed": 49,
       "workflow": "patch-art@1",
@@ -5367,29 +5367,29 @@
     },
     "himantopus-mexicanus": {
       "common_name": "Black-necked Stilt",
-      "seed": 216532646,
+      "seed": 2079274546,
       "dark": false,
       "measure": {
-        "iou": 0.832,
-        "dE_mean": 10.3,
-        "dE_p95": 24.7,
-        "dL": -2.2,
-        "dC": 0.0,
-        "faithful": false
+        "iou": 0.886,
+        "dE_mean": 10.0,
+        "dE_p95": 23.1,
+        "dL": -2.6,
+        "dC": -0.7,
+        "faithful": true
       },
       "card_at_edge": 0.0,
-      "attempts": 1,
-      "shape_fit": 0.983,
-      "aspect": 1.559,
+      "attempts": 3,
+      "shape_fit": 0.977,
+      "aspect": 1.546,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.178,
+        "scale": 1.24,
         "lost": [
-          0.116,
-          0.0
+          0.145,
+          0.015
         ]
       },
-      "sha256": "718bab7c749340cd1f7fdbee1c9feaae13df7fd0b90b98f5cdd7101ee28e572c",
+      "sha256": "ee8c5e5bd256c6e12f5183ebe195cf5be8ad966ef4930511094cd431888cd41b",
       "photos": [
         705815804
       ],
@@ -5408,7 +5408,7 @@
       "prompts": 3,
       "setting": "wade",
       "markings": "The neck, breast, belly and the spot over the eye are pure bright white, not cream or beige; the back of the head, the back of the neck and the wings are glossy black; the long legs are bright pink-red.",
-      "review": "rejected",
+      "review": "pending",
       "rejected_seeds": [
         216532646
       ],
@@ -5416,29 +5416,29 @@
     },
     "hirundo-rustica": {
       "common_name": "Barn Swallow",
-      "seed": 1127317232,
+      "seed": 875974264,
       "dark": false,
       "measure": {
-        "iou": 0.98,
-        "dE_mean": 4.0,
-        "dE_p95": 10.0,
-        "dL": -2.0,
-        "dC": 0.7,
+        "iou": 0.935,
+        "dE_mean": 6.4,
+        "dE_p95": 11.4,
+        "dL": -5.9,
+        "dC": 0.5,
         "faithful": true
       },
       "card_at_edge": 0.0,
-      "attempts": 3,
-      "shape_fit": 0.983,
-      "aspect": 1.566,
+      "attempts": 1,
+      "shape_fit": 0.984,
+      "aspect": 1.627,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
         "scale": 1.209,
         "lost": [
-          0.148,
+          0.152,
           0.0
         ]
       },
-      "sha256": "464dd50f439cfc2904a680aa459bb6264de7cb030b7f2fcf6340a74515edb167",
+      "sha256": "69fc5d994045128d3bd8d72ad655d66e75243aaf4261206ed6be0f2b00efeaf6",
       "photos": [
         764032896
       ],
@@ -5456,7 +5456,7 @@
       },
       "prompts": 3,
       "setting": "rock",
-      "review": "rejected",
+      "review": "pending",
       "rejected_seeds": [
         1127317232
       ],
@@ -5464,29 +5464,29 @@
     },
     "hydroprogne-caspia": {
       "common_name": "Caspian Tern",
-      "seed": 4205743227,
+      "seed": 2376711405,
       "dark": false,
       "measure": {
-        "iou": 0.961,
-        "dE_mean": 5.2,
-        "dE_p95": 12.9,
-        "dL": -1.6,
-        "dC": -0.5,
+        "iou": 0.902,
+        "dE_mean": 7.2,
+        "dE_p95": 18.0,
+        "dL": -1.8,
+        "dC": -0.6,
         "faithful": true
       },
       "card_at_edge": 0.0,
       "attempts": 1,
-      "shape_fit": 0.979,
-      "aspect": 1.738,
+      "shape_fit": 0.977,
+      "aspect": 1.734,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.302,
+        "scale": 1.31,
         "lost": [
-          0.227,
-          0.0
+          0.222,
+          0.015
         ]
       },
-      "sha256": "db99aee1eb16dfdb085e6b652af4a127dcce303459cecfba46f20836db52de80",
+      "sha256": "2af12f8bac88d1e25003134056d6fc8665f0746ac85c46bcc0a1d7fea838580a",
       "photos": [
         723764902
       ],
@@ -5505,7 +5505,7 @@
       "prompts": 3,
       "setting": "shore",
       "markings": "The bill is thick and deep red with a dark tip, not orange; the cap is black; the back and folded wings are pale grey; the neck, breast and belly are plain white; the legs are black.",
-      "review": "rejected",
+      "review": "pending",
       "rejected_seeds": [
         4205743227
       ],
@@ -5513,29 +5513,29 @@
     },
     "icteria-virens": {
       "common_name": "Yellow-breasted Chat",
-      "seed": 1937906046,
+      "seed": 75835880,
       "dark": false,
       "measure": {
-        "iou": 0.888,
-        "dE_mean": 16.7,
-        "dE_p95": 34.2,
-        "dL": -6.3,
-        "dC": -3.0,
+        "iou": 0.871,
+        "dE_mean": 17.9,
+        "dE_p95": 42.6,
+        "dL": -4.5,
+        "dC": -2.4,
         "faithful": false
       },
       "card_at_edge": 0.0,
       "attempts": 1,
-      "shape_fit": 0.98,
-      "aspect": 1.646,
+      "shape_fit": 0.973,
+      "aspect": 1.705,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.256,
+        "scale": 1.41,
         "lost": [
-          0.191,
+          0.25,
           0.0
         ]
       },
-      "sha256": "9a96404ef4be6831d374a5806b10d2daf069cc406c777c2c30d8dac64d7b3b80",
+      "sha256": "d7872163f610d0691cf31cc0dadd85cb2ff542eb80bbd288fcb87a48e3d3f5e6",
       "photos": [
         697851392
       ],
@@ -5553,7 +5553,7 @@
       },
       "prompts": 3,
       "setting": "perch",
-      "review": "rejected",
+      "review": "pending",
       "rejected_seeds": [
         1937906046
       ],
@@ -5964,29 +5964,29 @@
     },
     "larus-fuscus": {
       "common_name": "Lesser Black-backed Gull",
-      "seed": 2861920298,
+      "seed": 3717349569,
       "dark": false,
       "measure": {
-        "iou": 0.914,
-        "dE_mean": 6.6,
-        "dE_p95": 16.6,
-        "dL": 1.4,
-        "dC": -1.0,
+        "iou": 0.945,
+        "dE_mean": 5.7,
+        "dE_p95": 12.3,
+        "dL": -3.9,
+        "dC": -0.4,
         "faithful": true
       },
-      "card_at_edge": 0.0314,
-      "attempts": 2,
-      "shape_fit": 0.978,
-      "aspect": 1.51,
+      "card_at_edge": 0.0,
+      "attempts": 3,
+      "shape_fit": 0.979,
+      "aspect": 1.497,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.163,
+        "scale": 1.117,
         "lost": [
-          0.107,
+          0.088,
           0.0
         ]
       },
-      "sha256": "51d65e87d13a34e8fb2f89e5242618bda03616d6ba93c26fe2783d1cb7f9b98e",
+      "sha256": "969c781db80efe41174ae8e90a449f337f9de6a54fed356788c843563b6f722d",
       "photos": [
         685291517
       ],
@@ -6005,7 +6005,7 @@
       "prompts": 3,
       "setting": "shore",
       "markings": "The back and folded wings are dark slate grey, the head and body white, the wingtips black with small white spots; the bill is yellow with a red spot near the tip and the legs are yellow. There is no blue or brown on it.",
-      "review": "rejected",
+      "review": "pending",
       "rejected_seeds": [
         2861920298
       ],
@@ -6013,31 +6013,31 @@
     },
     "larus-glaucoides": {
       "common_name": "Iceland Gull",
-      "seed": 404918321,
+      "seed": 404918319,
       "dark": false,
       "measure": {
-        "iou": 0.77,
-        "dE_mean": 11.6,
-        "dE_p95": 19.7,
-        "dL": -6.9,
-        "dC": 4.7,
+        "iou": 0.935,
+        "dE_mean": 17.3,
+        "dE_p95": 24.1,
+        "dL": -16.1,
+        "dC": -1.2,
         "faithful": false
       },
       "card_at_edge": 0.0,
-      "attempts": 3,
-      "shape_fit": 0.979,
-      "aspect": 1.5,
+      "attempts": 1,
+      "shape_fit": 0.987,
+      "aspect": 1.402,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.123,
+        "scale": 1.056,
         "lost": [
-          0.088,
+          0.007,
           0.0
         ]
       },
-      "sha256": "9ce4a61bdfe4286abd4fd74e28d1b3f165242bde8da6fdd7e2ea306a7c914d05",
+      "sha256": "796dfc497c90a45446abd513022dc1757aae791419aabc23339b5095f4585502",
       "photos": [
-        524513352
+        39980635
       ],
       "isolate_seed": 49,
       "workflow": "patch-art@1",
@@ -6236,29 +6236,29 @@
     },
     "leiothlypis-ruficapilla": {
       "common_name": "Nashville Warbler",
-      "seed": 2479933151,
+      "seed": 3839358537,
       "dark": false,
       "measure": {
-        "iou": 0.925,
-        "dE_mean": 9.3,
-        "dE_p95": 17.0,
-        "dL": -2.3,
-        "dC": -3.8,
-        "faithful": true
+        "iou": 0.922,
+        "dE_mean": 11.7,
+        "dE_p95": 20.0,
+        "dL": 1.8,
+        "dC": -2.5,
+        "faithful": false
       },
       "card_at_edge": 0.0,
       "attempts": 2,
-      "shape_fit": 0.971,
-      "aspect": 1.506,
+      "shape_fit": 0.977,
+      "aspect": 1.65,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.184,
+        "scale": 1.249,
         "lost": [
-          0.123,
+          0.182,
           0.0
         ]
       },
-      "sha256": "25427d8f233f6ec5c1babf99087abfecddcfced348ca7e09b9ed9dd4c1a274f7",
+      "sha256": "4a2c58d821d3fbd6d6925528975ce4b25ef026f7691524f941d4db25bcf9e2ea",
       "photos": [
         758170127
       ],
@@ -6277,7 +6277,7 @@
       "prompts": 3,
       "setting": "perch",
       "markings": "The head is grey with a white ring around the eye; the back is olive green; the throat and underparts are yellow.",
-      "review": "rejected",
+      "review": "pending",
       "rejected_seeds": [
         2479933151
       ],
@@ -6375,29 +6375,29 @@
     },
     "limnodromus-griseus": {
       "common_name": "Short-billed Dowitcher",
-      "seed": 1615641661,
+      "seed": 390827178,
       "dark": false,
       "measure": {
-        "iou": 0.957,
-        "dE_mean": 11.3,
-        "dE_p95": 18.0,
-        "dL": -7.6,
-        "dC": -2.9,
-        "faithful": false
+        "iou": 0.943,
+        "dE_mean": 9.8,
+        "dE_p95": 15.0,
+        "dL": -8.1,
+        "dC": -3.8,
+        "faithful": true
       },
-      "card_at_edge": 0.1283,
-      "attempts": 2,
-      "shape_fit": 0.955,
-      "aspect": 1.4,
+      "card_at_edge": 0.0,
+      "attempts": 1,
+      "shape_fit": 0.972,
+      "aspect": 1.516,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.153,
+        "scale": 1.137,
         "lost": [
-          0.119,
-          0.072
+          0.081,
+          0.0
         ]
       },
-      "sha256": "d15aa601932a7541af2f55af9cf9fcce02585c73765fd62f856d1f76f34c1624",
+      "sha256": "626b4cea56b007b001a08addac7ef566334c97c2d39dd2ab766198142a1550e5",
       "photos": [
         663933744
       ],
@@ -6415,7 +6415,7 @@
       },
       "prompts": 3,
       "setting": "shore",
-      "review": "rejected",
+      "review": "pending",
       "rejected_seeds": [
         1615641661
       ],
@@ -6511,31 +6511,31 @@
     },
     "loxia-curvirostra": {
       "common_name": "Red Crossbill",
-      "seed": 1115084971,
+      "seed": 1115084970,
       "dark": false,
       "measure": {
-        "iou": 0.953,
-        "dE_mean": 17.4,
-        "dE_p95": 31.3,
-        "dL": 12.4,
-        "dC": 10.3,
+        "iou": 0.916,
+        "dE_mean": 13.2,
+        "dE_p95": 24.9,
+        "dL": -4.2,
+        "dC": -4.5,
         "faithful": false
       },
       "card_at_edge": 0.0,
-      "attempts": 2,
-      "shape_fit": 0.983,
-      "aspect": 1.529,
+      "attempts": 1,
+      "shape_fit": 0.976,
+      "aspect": 1.439,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.178,
+        "scale": 1.086,
         "lost": [
-          0.115,
+          0.041,
           0.0
         ]
       },
-      "sha256": "b2bbf649120c90e4c1c698c23c99d0430d261f46a960f5ee960c8280d05230cd",
+      "sha256": "2e5bfafa8cc22da921be2cc05156dbf81e5ff2a2cfb00a40fb6d0c31b312a3b0",
       "photos": [
-        673515966
+        448305756
       ],
       "isolate_seed": 49,
       "workflow": "patch-art@1",
@@ -6601,29 +6601,29 @@
     },
     "mareca-americana": {
       "common_name": "American Wigeon",
-      "seed": 883882811,
+      "seed": 1135201198,
       "dark": false,
       "measure": {
-        "iou": 0.915,
-        "dE_mean": 6.6,
-        "dE_p95": 15.2,
-        "dL": -2.4,
-        "dC": 3.1,
+        "iou": 0.942,
+        "dE_mean": 4.8,
+        "dE_p95": 8.3,
+        "dL": -0.7,
+        "dC": 3.2,
         "faithful": true
       },
       "card_at_edge": 0.0,
-      "attempts": 1,
-      "shape_fit": 0.971,
-      "aspect": 1.505,
+      "attempts": 2,
+      "shape_fit": 0.978,
+      "aspect": 1.68,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.193,
+        "scale": 1.291,
         "lost": [
-          0.123,
+          0.202,
           0.0
         ]
       },
-      "sha256": "1fbe879c94d7c62ced26bd4206847b8cfb23b3e157ab07c5438a6c1e9920f9c4",
+      "sha256": "e453020af2ca32394cd1652fc2c28e4417b63ebffd54dcc0bf8a7767f67b2a95",
       "photos": [
         683949430
       ],
@@ -6649,7 +6649,7 @@
       "defaults": [
         "long birds on water"
       ],
-      "review": "rejected",
+      "review": "pending",
       "rejected_seeds": [
         883882811
       ],
@@ -6658,30 +6658,30 @@
     "megaceryle-alcyon": {
       "common_name": "Belted Kingfisher",
       "seed": 660679266,
-      "dark": true,
+      "dark": false,
       "measure": {
-        "iou": 0.918,
-        "dE_mean": 13.3,
-        "dE_p95": 26.3,
-        "dL": 1.1,
-        "dC": -8.6,
+        "iou": 0.786,
+        "dE_mean": 15.2,
+        "dE_p95": 29.3,
+        "dL": 8.7,
+        "dC": -0.9,
         "faithful": false
       },
-      "card_at_edge": 0.0,
+      "card_at_edge": 0.0038,
       "attempts": 3,
-      "shape_fit": 0.967,
-      "aspect": 1.526,
+      "shape_fit": 0.98,
+      "aspect": 1.408,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.187,
+        "scale": 1.07,
         "lost": [
-          0.117,
+          0.017,
           0.0
         ]
       },
-      "sha256": "2889c555c5f9955deef254347006c8693e4d16058d3c84286e276dea66d75b5c",
+      "sha256": "cb1574d035f677dc5a06522350e33f4db7bf11ad074cc90a1f1a2d632f61a612",
       "photos": [
-        707326110
+        705671954
       ],
       "isolate_seed": 49,
       "workflow": "patch-art@1",
@@ -6697,6 +6697,7 @@
       },
       "prompts": 3,
       "setting": "perch",
+      "markings": "The crest, head, back and wings are slate blue-grey, not black; a white collar circles the neck; one slate blue-grey band crosses the white breast; a small white spot sits in front of the eye; the bill is long, heavy and black.",
       "review": "pending"
     },
     "megascops-asio": {
@@ -6880,29 +6881,29 @@
     },
     "melanitta-deglandi": {
       "common_name": "White-winged Scoter",
-      "seed": 3109592960,
+      "seed": 3462377240,
       "dark": true,
       "measure": {
-        "iou": 0.97,
-        "dE_mean": 7.1,
-        "dE_p95": 16.3,
-        "dL": 1.3,
-        "dC": 3.0,
-        "faithful": true
+        "iou": 0.967,
+        "dE_mean": 10.2,
+        "dE_p95": 20.1,
+        "dL": 0.1,
+        "dC": 5.8,
+        "faithful": false
       },
       "card_at_edge": 0.0,
-      "attempts": 1,
-      "shape_fit": 0.973,
-      "aspect": 1.483,
+      "attempts": 3,
+      "shape_fit": 0.981,
+      "aspect": 1.474,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.178,
+        "scale": 1.125,
         "lost": [
-          0.117,
+          0.083,
           0.0
         ]
       },
-      "sha256": "bf6c08f3f857983b9e244d50ff76f90bd891500514756093c4f2e2b5007e74ac",
+      "sha256": "02a970c6440026a5bbb348255a9958365140c9e55d15ebf9be2cd27f52e25f50",
       "photos": [
         657460434
       ],
@@ -6928,7 +6929,7 @@
       "defaults": [
         "long birds on water"
       ],
-      "review": "rejected",
+      "review": "pending",
       "rejected_seeds": [
         3109592960
       ],
@@ -7262,29 +7263,29 @@
     },
     "mniotilta-varia": {
       "common_name": "Black-and-white Warbler",
-      "seed": 4202858582,
+      "seed": 2374351044,
       "dark": false,
       "measure": {
-        "iou": 0.96,
-        "dE_mean": 4.8,
-        "dE_p95": 11.2,
-        "dL": 0.3,
-        "dC": -1.1,
+        "iou": 0.954,
+        "dE_mean": 7.5,
+        "dE_p95": 15.7,
+        "dL": 2.9,
+        "dC": -1.3,
         "faithful": true
       },
       "card_at_edge": 0.0,
       "attempts": 3,
-      "shape_fit": 0.978,
-      "aspect": 1.634,
+      "shape_fit": 0.975,
+      "aspect": 1.738,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.256,
+        "scale": 1.317,
         "lost": [
-          0.182,
+          0.225,
           0.0
         ]
       },
-      "sha256": "67dc9409e0ac1f700e9d5370db81a87cecbfbb59d289989b80028473f56e9ab7",
+      "sha256": "c46a8438a270f28ae772f0e8969bf18a9c5ee7717a3650f41328ef148a92ecc1",
       "photos": [
         767934138
       ],
@@ -7303,7 +7304,7 @@
       "prompts": 3,
       "setting": "perch",
       "markings": "The whole bird is striped black and white from crown to tail, with a white stripe over the eye and two white wing bars; there is no brown, chestnut or yellow anywhere.",
-      "review": "rejected",
+      "review": "pending",
       "rejected_seeds": [
         4202858582
       ],
@@ -7540,31 +7541,31 @@
     },
     "nannopterum-brasilianum": {
       "common_name": "Neotropic Cormorant",
-      "seed": 309243705,
+      "seed": 309243706,
       "dark": false,
       "measure": {
-        "iou": 0.897,
-        "dE_mean": 15.7,
-        "dE_p95": 24.7,
-        "dL": -13.0,
-        "dC": -4.7,
-        "faithful": false
+        "iou": 0.89,
+        "dE_mean": 6.5,
+        "dE_p95": 16.5,
+        "dL": -5.4,
+        "dC": -0.2,
+        "faithful": true
       },
       "card_at_edge": 0.0,
-      "attempts": 1,
+      "attempts": 2,
       "shape_fit": 0.978,
-      "aspect": 1.418,
+      "aspect": 1.483,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.114,
+        "scale": 1.122,
         "lost": [
-          0.062,
+          0.066,
           0.0
         ]
       },
-      "sha256": "eb8ebb2ef7b794aa29aa9b7023586bb3bcedee8ac6102563836bf6557b633e8b",
+      "sha256": "37f54f368ae179eaacf5033a1028f9209f0a5847bb9db99937f49b824e6ac74d",
       "photos": [
-        675098107
+        455596541
       ],
       "isolate_seed": 49,
       "workflow": "patch-art@1",
@@ -7592,29 +7593,29 @@
     },
     "numenius-americanus": {
       "common_name": "Long-billed Curlew",
-      "seed": 2223003817,
+      "seed": 4085737523,
       "dark": false,
       "measure": {
-        "iou": 0.927,
-        "dE_mean": 11.5,
-        "dE_p95": 18.0,
-        "dL": -1.0,
-        "dC": 9.6,
-        "faithful": false
+        "iou": 0.928,
+        "dE_mean": 9.1,
+        "dE_p95": 16.2,
+        "dL": -2.5,
+        "dC": 7.5,
+        "faithful": true
       },
       "card_at_edge": 0.0,
       "attempts": 3,
-      "shape_fit": 0.976,
-      "aspect": 1.605,
+      "shape_fit": 0.981,
+      "aspect": 1.634,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.27,
+        "scale": 1.252,
         "lost": [
-          0.187,
+          0.189,
           0.0
         ]
       },
-      "sha256": "4707430721df5e450a0c25ff79c402a06588463a73a8f812d174a6b60965299c",
+      "sha256": "9e2d16b5284206d9ee2518e304870f70ef951b55c18ecd775b43f69efca40f20",
       "photos": [
         697410079
       ],
@@ -7633,7 +7634,7 @@
       "prompts": 3,
       "setting": "wade",
       "markings": "Both legs are plain blue-grey with no rings or bands; the bird is cinnamon-buff, finely mottled brown above; the very long bill curves down.",
-      "review": "rejected",
+      "review": "pending",
       "rejected_seeds": [
         2223003817
       ],
@@ -7845,29 +7846,29 @@
     },
     "pandion-haliaetus": {
       "common_name": "Osprey",
-      "seed": 4273520345,
+      "seed": 2311032385,
       "dark": false,
       "measure": {
-        "iou": 0.912,
-        "dE_mean": 11.4,
-        "dE_p95": 19.4,
-        "dL": 3.2,
-        "dC": 2.3,
+        "iou": 0.902,
+        "dE_mean": 13.3,
+        "dE_p95": 24.3,
+        "dL": 10.4,
+        "dC": 0.5,
         "faithful": false
       },
-      "card_at_edge": 0.0,
-      "attempts": 3,
-      "shape_fit": 0.985,
-      "aspect": 1.619,
+      "card_at_edge": 0.0041,
+      "attempts": 1,
+      "shape_fit": 0.98,
+      "aspect": 1.73,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.259,
+        "scale": 1.332,
         "lost": [
-          0.178,
+          0.236,
           0.0
         ]
       },
-      "sha256": "37c90b58d05ff367096dc664dc5c6f81bfd6a628de3d53975acca8c063be36d1",
+      "sha256": "9986a31a1a0deddd8bd9413410d9fbdd439052045209ca1274cbee9dd9137677",
       "photos": [
         720864617
       ],
@@ -7885,7 +7886,7 @@
       },
       "prompts": 3,
       "setting": "flight",
-      "review": "rejected",
+      "review": "pending",
       "rejected_seeds": [
         4273520345
       ],
@@ -8028,28 +8029,28 @@
       "seed": 3009207290,
       "dark": false,
       "measure": {
-        "iou": 0.881,
-        "dE_mean": 8.1,
-        "dE_p95": 16.5,
-        "dL": -5.9,
-        "dC": 2.3,
+        "iou": 0.901,
+        "dE_mean": 6.7,
+        "dE_p95": 12.7,
+        "dL": -2.9,
+        "dC": -1.9,
         "faithful": true
       },
       "card_at_edge": 0.0,
       "attempts": 1,
-      "shape_fit": 0.983,
-      "aspect": 1.367,
+      "shape_fit": 0.962,
+      "aspect": 1.378,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.034,
+        "scale": 1.091,
         "lost": [
           0.015,
-          0.033
+          0.035
         ]
       },
-      "sha256": "3421f6eb27b3d024f3587fac5c4779d47b015678dbb8ff7c98e6193469c3fe1e",
+      "sha256": "557cf42ab5ef19aec44b7aec02093bb6a267142fda47135398e438023a567995",
       "photos": [
-        720962398
+        674277451
       ],
       "isolate_seed": 49,
       "workflow": "patch-art@1",
@@ -8121,29 +8122,29 @@
     },
     "pelecanus-occidentalis": {
       "common_name": "Brown Pelican",
-      "seed": 3998572798,
+      "seed": 2572308587,
       "dark": false,
       "measure": {
-        "iou": 0.941,
-        "dE_mean": 7.6,
-        "dE_p95": 15.2,
-        "dL": -5.6,
-        "dC": 2.4,
-        "faithful": true
+        "iou": 0.591,
+        "dE_mean": 11.0,
+        "dE_p95": 24.2,
+        "dL": -3.5,
+        "dC": 4.1,
+        "faithful": false
       },
       "card_at_edge": 0.0,
-      "attempts": 2,
-      "shape_fit": 0.972,
-      "aspect": 1.891,
+      "attempts": 1,
+      "shape_fit": 0.971,
+      "aspect": 1.558,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.509,
+        "scale": 1.222,
         "lost": [
-          0.314,
+          0.139,
           0.0
         ]
       },
-      "sha256": "eea4a7e746b2b901b0107c353a0adf8564849e3fe4ce847564ceca3bf6132106",
+      "sha256": "870e6bf24dbbec0f7dd957467bf42446477331af0742af1d9500fecdac04040b",
       "photos": [
         706768414
       ],
@@ -8169,7 +8170,7 @@
       "defaults": [
         "long birds on water"
       ],
-      "review": "rejected",
+      "review": "pending",
       "rejected_seeds": [
         3998572798
       ],
@@ -8221,29 +8222,29 @@
     },
     "phalaropus-tricolor": {
       "common_name": "Wilson's Phalarope",
-      "seed": 4188984491,
+      "seed": 2393498688,
       "dark": false,
       "measure": {
-        "iou": 0.935,
-        "dE_mean": 6.8,
-        "dE_p95": 13.6,
-        "dL": 0.9,
-        "dC": 3.8,
+        "iou": 0.855,
+        "dE_mean": 8.8,
+        "dE_p95": 20.8,
+        "dL": 0.7,
+        "dC": 4.0,
         "faithful": true
       },
       "card_at_edge": 0.0,
-      "attempts": 3,
-      "shape_fit": 0.981,
-      "aspect": 1.612,
+      "attempts": 2,
+      "shape_fit": 0.934,
+      "aspect": 1.584,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.229,
+        "scale": 1.401,
         "lost": [
-          0.163,
-          0.0
+          0.255,
+          0.099
         ]
       },
-      "sha256": "92ec3cfd4171e65f70e28448ddefe8a4f4c73db1b14078a15c3fc10c838ba6aa",
+      "sha256": "68f61b72c82c2e2a24565a36697c11bdbd8169c7103277694bb7bb91bab16ed4",
       "photos": [
         694772426
       ],
@@ -8261,7 +8262,7 @@
       },
       "prompts": 3,
       "setting": "wade",
-      "review": "rejected",
+      "review": "pending",
       "rejected_seeds": [
         4188984491
       ],
@@ -8314,29 +8315,29 @@
     },
     "pheucticus-melanocephalus": {
       "common_name": "Black-headed Grosbeak",
-      "seed": 2221661122,
+      "seed": 4084001623,
       "dark": false,
       "measure": {
-        "iou": 0.912,
-        "dE_mean": 13.3,
-        "dE_p95": 24.4,
-        "dL": -9.1,
-        "dC": 5.2,
+        "iou": 0.951,
+        "dE_mean": 14.9,
+        "dE_p95": 22.3,
+        "dL": -12.5,
+        "dC": 5.8,
         "faithful": false
       },
       "card_at_edge": 0.0,
-      "attempts": 2,
-      "shape_fit": 0.983,
-      "aspect": 1.58,
+      "attempts": 1,
+      "shape_fit": 0.98,
+      "aspect": 1.411,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.187,
+        "scale": 1.046,
         "lost": [
-          0.139,
+          0.015,
           0.0
         ]
       },
-      "sha256": "dae08f928fb739e472a03a948c921d3064070036e50f8d49e1e8e358f48a7375",
+      "sha256": "d8d4645dfc2eca5c6c337561b1eb72518103ff4c37bb1a80a649eb18aa564fe7",
       "photos": [
         700953978
       ],
@@ -8355,7 +8356,7 @@
       "prompts": 3,
       "setting": "perch",
       "markings": "The head is black; the breast, collar and rump are cinnamon orange; the wings are black with white patches; the thick bill is pale.",
-      "review": "rejected",
+      "review": "pending",
       "rejected_seeds": [
         2221661122
       ],
@@ -8363,29 +8364,29 @@
     },
     "pica-hudsonia": {
       "common_name": "Black-billed Magpie",
-      "seed": 4258597552,
+      "seed": 2329033274,
       "dark": true,
       "measure": {
-        "iou": 0.698,
-        "dE_mean": 16.5,
-        "dE_p95": 41.8,
-        "dL": 12.7,
-        "dC": 1.7,
+        "iou": 0.917,
+        "dE_mean": 14.7,
+        "dE_p95": 39.0,
+        "dL": 13.0,
+        "dC": 0.6,
         "faithful": false
       },
       "card_at_edge": 0.0,
       "attempts": 2,
-      "shape_fit": 0.964,
-      "aspect": 1.536,
+      "shape_fit": 0.973,
+      "aspect": 1.605,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.209,
+        "scale": 1.249,
         "lost": [
-          0.148,
+          0.176,
           0.0
         ]
       },
-      "sha256": "195bb1defca0d8bfe467c9b7c2993e382affa55ca3d190ee6d47e17e3b7d4ffb",
+      "sha256": "01dadcd1753dc95fdda41befe3093df88d9b620865ab30ad7c3eb27227ac9ec3",
       "photos": [
         706682654
       ],
@@ -8404,7 +8405,7 @@
       "prompts": 3,
       "setting": "ground",
       "markings": "The head, breast, back and long tail are black with a blue-green sheen on the wings and tail; the belly and a long patch on the shoulder are pure white; the bill is black.",
-      "review": "rejected",
+      "review": "pending",
       "rejected_seeds": [
         4258597552
       ],
@@ -8412,29 +8413,29 @@
     },
     "pipilo-erythrophthalmus": {
       "common_name": "Eastern Towhee",
-      "seed": 1876214594,
+      "seed": 416543702,
       "dark": false,
       "measure": {
-        "iou": 0.914,
-        "dE_mean": 10.1,
-        "dE_p95": 18.3,
-        "dL": -3.9,
-        "dC": -0.7,
+        "iou": 0.731,
+        "dE_mean": 12.5,
+        "dE_p95": 23.1,
+        "dL": -1.9,
+        "dC": 1.1,
         "faithful": false
       },
       "card_at_edge": 0.0,
-      "attempts": 3,
-      "shape_fit": 0.984,
-      "aspect": 1.617,
+      "attempts": 1,
+      "shape_fit": 0.98,
+      "aspect": 1.556,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.217,
+        "scale": 1.154,
         "lost": [
-          0.166,
+          0.112,
           0.0
         ]
       },
-      "sha256": "4217d4506057195b816df3f90c34da11397f20a2e110ba3d4be614835a1e8c25",
+      "sha256": "456716251fb14881c429e87c87c9da595ff4f48ba2aa2c5c7b73c03186883be5",
       "photos": [
         703445165
       ],
@@ -8453,7 +8454,7 @@
       "prompts": 3,
       "setting": "perch",
       "markings": "The head, throat, breast, back and tail are black; the sides are rufous orange and the belly white; there is a white patch on the folded wing. The eye is red, stitched in red thread with a small black centre.",
-      "review": "rejected",
+      "review": "pending",
       "rejected_seeds": [
         1876214594
       ],
@@ -8596,29 +8597,29 @@
     },
     "plectrophenax-nivalis": {
       "common_name": "Snow Bunting",
-      "seed": 883437534,
+      "seed": 1135550280,
       "dark": false,
       "measure": {
-        "iou": 0.954,
-        "dE_mean": 10.3,
-        "dE_p95": 21.8,
-        "dL": -3.2,
-        "dC": 1.2,
+        "iou": 0.85,
+        "dE_mean": 11.1,
+        "dE_p95": 25.3,
+        "dL": -6.0,
+        "dC": 0.7,
         "faithful": false
       },
-      "card_at_edge": 0.0234,
+      "card_at_edge": 0.0,
       "attempts": 1,
-      "shape_fit": 0.977,
-      "aspect": 1.726,
+      "shape_fit": 0.974,
+      "aspect": 1.828,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.431,
+        "scale": 1.402,
         "lost": [
-          0.274,
-          0.029
+          0.264,
+          0.0
         ]
       },
-      "sha256": "114192a6d91b070cf8ef0055168e31863d592c44bacef9c834ab445d1cb2898f",
+      "sha256": "3047b1ac6925292c1081439c4d866022c7f0c9407bce3ffac42ac80c36ba02c6",
       "photos": [
         661063284
       ],
@@ -8636,7 +8637,7 @@
       },
       "prompts": 3,
       "setting": "ground",
-      "review": "rejected",
+      "review": "pending",
       "rejected_seeds": [
         883437534
       ],
@@ -8933,29 +8934,29 @@
     },
     "podilymbus-podiceps": {
       "common_name": "Pied-billed Grebe",
-      "seed": 3026450895,
+      "seed": 3278162264,
       "dark": true,
       "measure": {
-        "iou": 0.719,
-        "dE_mean": 16.2,
-        "dE_p95": 37.5,
-        "dL": 0.9,
-        "dC": -3.3,
+        "iou": 0.861,
+        "dE_mean": 16.7,
+        "dE_p95": 38.7,
+        "dL": -7.6,
+        "dC": -4.2,
         "faithful": false
       },
       "card_at_edge": 0.0,
-      "attempts": 2,
-      "shape_fit": 0.977,
-      "aspect": 1.619,
+      "attempts": 1,
+      "shape_fit": 0.984,
+      "aspect": 1.465,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.28,
+        "scale": 1.095,
         "lost": [
-          0.186,
+          0.07,
           0.0
         ]
       },
-      "sha256": "76f7361f0bae11856386345c8719176babb88d79b95d8899c4502c91a2e9ddd5",
+      "sha256": "d1514bd7a000d4368e0c28dec90cf4da350af52f074c515cb56c319c4642e2dc",
       "photos": [
         702254035
       ],
@@ -8981,7 +8982,7 @@
       "defaults": [
         "long birds on water"
       ],
-      "review": "rejected",
+      "review": "pending",
       "rejected_seeds": [
         3026450895
       ],
@@ -9039,29 +9040,29 @@
     },
     "polioptila-caerulea": {
       "common_name": "Blue-grey Gnatcatcher",
-      "seed": 1049710016,
+      "seed": 1234599256,
       "dark": false,
       "measure": {
-        "iou": 0.928,
-        "dE_mean": 15.1,
-        "dE_p95": 28.2,
-        "dL": -14.1,
-        "dC": -0.3,
+        "iou": 0.686,
+        "dE_mean": 18.8,
+        "dE_p95": 38.5,
+        "dL": -14.4,
+        "dC": -1.8,
         "faithful": false
       },
       "card_at_edge": 0.0,
-      "attempts": 1,
-      "shape_fit": 0.976,
-      "aspect": 1.623,
+      "attempts": 3,
+      "shape_fit": 0.986,
+      "aspect": 1.673,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.235,
+        "scale": 1.287,
         "lost": [
-          0.164,
+          0.206,
           0.0
         ]
       },
-      "sha256": "116580ae5153721c83fb7200298d17a6b6c6db9fdaba879a44e2b34779550e48",
+      "sha256": "1ebe9a373404b4ba2146708588fdf619254e44dc057015eb78b7817644806672",
       "photos": [
         699046246
       ],
@@ -9080,7 +9081,7 @@
       "prompts": 3,
       "setting": "perch",
       "markings": "The upperparts are blue-grey and the underparts whitish, with a white ring around the eye; the long tail is black with white outer feathers. It perches on the twig, both feet gripping it.",
-      "review": "rejected",
+      "review": "pending",
       "rejected_seeds": [
         1049710016
       ],
@@ -9311,30 +9312,30 @@
     "quiscalus-mexicanus": {
       "common_name": "Great-tailed Grackle",
       "seed": 1044736609,
-      "dark": true,
+      "dark": false,
       "measure": {
-        "iou": 0.847,
-        "dE_mean": 22.9,
-        "dE_p95": 40.5,
-        "dL": 15.4,
-        "dC": 10.2,
+        "iou": 0.645,
+        "dE_mean": 17.0,
+        "dE_p95": 45.9,
+        "dL": -13.9,
+        "dC": 1.4,
         "faithful": false
       },
       "card_at_edge": 0.0,
       "attempts": 1,
-      "shape_fit": 0.985,
-      "aspect": 1.497,
+      "shape_fit": 0.98,
+      "aspect": 1.405,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.12,
+        "scale": 1.052,
         "lost": [
-          0.086,
-          0.0
+          0.028,
+          0.015
         ]
       },
-      "sha256": "519a60090cee43b5fe3bf48a0d9126b72e613643340700b0b0e1f5a9e66ce2b7",
+      "sha256": "091d2f3a41980f836ddf4821800e794327062d5a8fa6ae0f364954d732ec55fd",
       "photos": [
-        698698134
+        707992768
       ],
       "isolate_seed": 49,
       "workflow": "patch-art@1",
@@ -9350,7 +9351,7 @@
       },
       "prompts": 3,
       "setting": "ground",
-      "markings": "The bird is warm brown, paler buff on the throat and breast, with darker brown wings and a long dark tail; the eye is pale yellow.",
+      "markings": "The whole bird is glossy black with a purple-blue sheen, in black and very dark thread with no white, grey, brown or pale thread anywhere on it; the long tail is keel-shaped; the eye is pale yellow.",
       "review": "pending"
     },
     "quiscalus-quiscula": {
@@ -9490,29 +9491,29 @@
     },
     "regulus-satrapa": {
       "common_name": "Golden-crowned Kinglet",
-      "seed": 5593818,
+      "seed": 2001889870,
       "dark": false,
       "measure": {
-        "iou": 0.837,
-        "dE_mean": 12.2,
-        "dE_p95": 23.7,
-        "dL": -8.5,
-        "dC": 5.9,
-        "faithful": false
+        "iou": 0.927,
+        "dE_mean": 7.8,
+        "dE_p95": 14.0,
+        "dL": -5.6,
+        "dC": 4.5,
+        "faithful": true
       },
       "card_at_edge": 0.0,
-      "attempts": 1,
-      "shape_fit": 0.983,
-      "aspect": 1.552,
+      "attempts": 3,
+      "shape_fit": 0.98,
+      "aspect": 1.805,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.134,
+        "scale": 1.419,
         "lost": [
-          0.108,
+          0.268,
           0.0
         ]
       },
-      "sha256": "021d1376561bc4e140c15a4e7ed6f95d0a0d57f75f600a1740df03d6d6175e28",
+      "sha256": "37b5b8b7f522a0ac7441b0fade87da6cfd54577d11b77420a88b26a53c33748e",
       "photos": [
         652918882
       ],
@@ -9530,7 +9531,7 @@
       },
       "prompts": 3,
       "setting": "perch",
-      "review": "rejected",
+      "review": "pending",
       "rejected_seeds": [
         5593818
       ],
@@ -9984,29 +9985,29 @@
     },
     "setophaga-citrina": {
       "common_name": "Hooded Warbler",
-      "seed": 3535824171,
+      "seed": 2781304255,
       "dark": false,
       "measure": {
-        "iou": 0.928,
-        "dE_mean": 15.6,
-        "dE_p95": 30.9,
-        "dL": -7.7,
-        "dC": -8.9,
+        "iou": 0.926,
+        "dE_mean": 14.8,
+        "dE_p95": 27.3,
+        "dL": -8.3,
+        "dC": -8.5,
         "faithful": false
       },
-      "card_at_edge": 0.0074,
-      "attempts": 1,
-      "shape_fit": 0.977,
-      "aspect": 1.536,
+      "card_at_edge": 0.0,
+      "attempts": 3,
+      "shape_fit": 0.981,
+      "aspect": 1.405,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.172,
+        "scale": 1.074,
         "lost": [
-          0.114,
-          0.0
+          0.027,
+          0.015
         ]
       },
-      "sha256": "a2ff197442d37ac2630ae6a854eba779e36f030bcc74f77275d89abee18a3f1d",
+      "sha256": "6e17700d50aab3a3754247eb82a8fba4a745bf5e138524e76f6f28299396df49",
       "photos": [
         691228093
       ],
@@ -10025,7 +10026,7 @@
       "prompts": 3,
       "setting": "perch",
       "markings": "The face and forehead are bright lemon yellow, framed by a black hood over the crown, nape and throat; the breast and belly are bright lemon yellow, in clear yellow thread, not mustard, ochre or gold; the back, wings and tail are olive green.",
-      "review": "rejected",
+      "review": "pending",
       "rejected_seeds": [
         3535824171
       ],
@@ -10033,29 +10034,29 @@
     },
     "setophaga-coronata": {
       "common_name": "Myrtle Warbler",
-      "seed": 1981535669,
+      "seed": 18670885,
       "dark": false,
       "measure": {
-        "iou": 0.915,
-        "dE_mean": 6.0,
-        "dE_p95": 13.1,
-        "dL": -2.4,
-        "dC": -0.8,
+        "iou": 0.934,
+        "dE_mean": 6.9,
+        "dE_p95": 13.0,
+        "dL": -4.6,
+        "dC": -2.2,
         "faithful": true
       },
-      "card_at_edge": 0.0123,
-      "attempts": 3,
-      "shape_fit": 0.979,
-      "aspect": 1.661,
+      "card_at_edge": 0.0,
+      "attempts": 1,
+      "shape_fit": 0.966,
+      "aspect": 1.642,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.259,
+        "scale": 1.242,
         "lost": [
-          0.197,
+          0.185,
           0.0
         ]
       },
-      "sha256": "94902f1f96a9de5ee1d71cbac0b5191ec1de366bafdf623b5fa2f7f07d8b7ae6",
+      "sha256": "fe8cedf6065947ef1d373423b6b2ddb0bf877bd64ff18c69cbe6e060ea8390c2",
       "photos": [
         709975381
       ],
@@ -10073,7 +10074,7 @@
       },
       "prompts": 3,
       "setting": "perch",
-      "review": "rejected",
+      "review": "pending",
       "rejected_seeds": [
         1981535669
       ],
@@ -10125,29 +10126,29 @@
     },
     "setophaga-dominica": {
       "common_name": "Yellow-throated Warbler",
-      "seed": 608265844,
+      "seed": 1397118693,
       "dark": false,
       "measure": {
-        "iou": 0.926,
+        "iou": 0.925,
         "dE_mean": 9.8,
-        "dE_p95": 19.6,
-        "dL": 4.0,
-        "dC": 2.9,
+        "dE_p95": 19.5,
+        "dL": 5.1,
+        "dC": 2.6,
         "faithful": true
       },
       "card_at_edge": 0.0,
-      "attempts": 2,
-      "shape_fit": 0.983,
-      "aspect": 1.587,
+      "attempts": 1,
+      "shape_fit": 0.987,
+      "aspect": 1.805,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.225,
+        "scale": 1.368,
         "lost": [
-          0.159,
+          0.263,
           0.0
         ]
       },
-      "sha256": "39234c6a6336b07233824d5210ab69b5172dc1788761379475c0557b53c653e4",
+      "sha256": "7b17fd9ada7ddfc9748ce1de1d566dae2a53ae27e1228643764da714d268513c",
       "photos": [
         708670675
       ],
@@ -10165,7 +10166,7 @@
       },
       "prompts": 3,
       "setting": "perch",
-      "review": "rejected",
+      "review": "pending",
       "rejected_seeds": [
         608265844
       ],
@@ -10217,29 +10218,29 @@
     },
     "setophaga-nigrescens": {
       "common_name": "Black-throated Grey Warbler",
-      "seed": 4241662867,
+      "seed": 2346029830,
       "dark": false,
       "measure": {
-        "iou": 0.95,
-        "dE_mean": 14.5,
-        "dE_p95": 27.8,
-        "dL": 9.8,
-        "dC": -1.5,
+        "iou": 0.949,
+        "dE_mean": 16.0,
+        "dE_p95": 31.8,
+        "dL": 12.1,
+        "dC": -0.6,
         "faithful": false
       },
-      "card_at_edge": 0.0036,
-      "attempts": 2,
+      "card_at_edge": 0.0,
+      "attempts": 3,
       "shape_fit": 0.98,
-      "aspect": 1.685,
+      "aspect": 1.559,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.291,
+        "scale": 1.222,
         "lost": [
-          0.207,
+          0.143,
           0.0
         ]
       },
-      "sha256": "a8e8274729e4e4aef8daa554c1fef886d070b598622419621cab2da267940819",
+      "sha256": "bd414a268fb7733d11216b41c198f17bafd390cfcb6a9914d51c00b6bc74dcbd",
       "photos": [
         521374468
       ],
@@ -10258,7 +10259,7 @@
       "prompts": 3,
       "setting": "perch",
       "markings": "The eye is dark, almost black; a tiny yellow spot sits just in front of the eye; the crown and cheek are black with a white stripe above the cheek and another below it; the throat is black; the back is grey; the flanks are streaked black on white.",
-      "review": "rejected",
+      "review": "pending",
       "rejected_seeds": [
         4241662867
       ],
@@ -10355,29 +10356,29 @@
     },
     "setophaga-pinus": {
       "common_name": "Pine Warbler",
-      "seed": 3927903224,
+      "seed": 2635610979,
       "dark": false,
       "measure": {
         "iou": 0.95,
-        "dE_mean": 7.3,
-        "dE_p95": 13.0,
-        "dL": -3.3,
-        "dC": 2.4,
+        "dE_mean": 8.8,
+        "dE_p95": 19.9,
+        "dL": -5.5,
+        "dC": 2.7,
         "faithful": true
       },
       "card_at_edge": 0.0,
-      "attempts": 2,
-      "shape_fit": 0.979,
-      "aspect": 1.566,
+      "attempts": 3,
+      "shape_fit": 0.975,
+      "aspect": 1.522,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.212,
+        "scale": 1.16,
         "lost": [
-          0.14,
+          0.118,
           0.0
         ]
       },
-      "sha256": "661ff92c2ea08229b85906858551311ee10f76871a8cf11db57104d6cecca574",
+      "sha256": "3afef8cb2d53ba151647daad49ac741fbda079b5190f68c527cd60783eef13a9",
       "photos": [
         664192675
       ],
@@ -10396,7 +10397,7 @@
       "prompts": 3,
       "setting": "perch",
       "markings": "The head, back and wings are olive green and the throat and breast yellow; the grey wings have two white bars; there is no black on it.",
-      "review": "rejected",
+      "review": "pending",
       "rejected_seeds": [
         3927903224
       ],
@@ -10404,29 +10405,29 @@
     },
     "setophaga-ruticilla": {
       "common_name": "American Redstart",
-      "seed": 4172661588,
+      "seed": 2410869700,
       "dark": false,
       "measure": {
-        "iou": 0.956,
-        "dE_mean": 9.5,
-        "dE_p95": 23.6,
-        "dL": -1.1,
-        "dC": -5.8,
+        "iou": 0.962,
+        "dE_mean": 9.6,
+        "dE_p95": 23.3,
+        "dL": -2.8,
+        "dC": -5.1,
         "faithful": true
       },
       "card_at_edge": 0.0,
-      "attempts": 1,
-      "shape_fit": 0.983,
-      "aspect": 1.638,
+      "attempts": 3,
+      "shape_fit": 0.977,
+      "aspect": 1.679,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.259,
+        "scale": 1.254,
         "lost": [
-          0.183,
+          0.181,
           0.0
         ]
       },
-      "sha256": "70b6aff29e5c907c63281d1dee8e090623391da1e34930a035088a1a151ee729",
+      "sha256": "ea09c3b786526bfa6bf45c5443f5a8861efee910cde2af67c4261affe5f39099",
       "photos": [
         760259194
       ],
@@ -10445,7 +10446,7 @@
       "prompts": 3,
       "setting": "perch",
       "markings": "The head, back, breast, wings and tail are black, in black thread, not navy or blue; bright orange patches mark the sides of the breast, the wing and the base of the tail; the belly is white. The bird sits on a branch that passes directly under its body; both feet are closed around that branch.",
-      "review": "rejected",
+      "review": "pending",
       "rejected_seeds": [
         4172661588
       ],
@@ -10764,29 +10765,29 @@
     },
     "spatula-clypeata": {
       "common_name": "Northern Shoveler",
-      "seed": 2711271723,
+      "seed": 3600648640,
       "dark": true,
       "measure": {
-        "iou": 0.712,
-        "dE_mean": 15.1,
-        "dE_p95": 38.0,
-        "dL": -1.5,
-        "dC": 1.0,
+        "iou": 0.824,
+        "dE_mean": 11.6,
+        "dE_p95": 27.5,
+        "dL": 3.7,
+        "dC": 1.8,
         "faithful": false
       },
       "card_at_edge": 0.0,
-      "attempts": 3,
-      "shape_fit": 0.982,
-      "aspect": 1.528,
+      "attempts": 2,
+      "shape_fit": 0.985,
+      "aspect": 1.565,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.184,
+        "scale": 1.193,
         "lost": [
-          0.124,
+          0.139,
           0.0
         ]
       },
-      "sha256": "e1fe9b93ea6fb2a5383d5c976b92923554b3f032089e335e95ca06845d9934fb",
+      "sha256": "327b1cb984432af357c3326d742511151629a583153edcc7ee39fd1b14145cbb",
       "photos": [
         691502783
       ],
@@ -10812,7 +10813,7 @@
       "defaults": [
         "long birds on water"
       ],
-      "review": "rejected",
+      "review": "pending",
       "rejected_seeds": [
         2711271723
       ],
@@ -10820,29 +10821,29 @@
     },
     "spatula-cyanoptera": {
       "common_name": "Cinnamon Teal",
-      "seed": 3678760806,
+      "seed": 2890031092,
       "dark": false,
       "measure": {
-        "iou": 0.904,
-        "dE_mean": 22.7,
-        "dE_p95": 36.2,
-        "dL": -20.9,
-        "dC": 3.0,
+        "iou": 0.751,
+        "dE_mean": 28.3,
+        "dE_p95": 46.8,
+        "dL": -24.4,
+        "dC": 2.2,
         "faithful": false
       },
       "card_at_edge": 0.0,
       "attempts": 2,
-      "shape_fit": 0.975,
-      "aspect": 1.672,
+      "shape_fit": 0.977,
+      "aspect": 1.555,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.309,
+        "scale": 1.212,
         "lost": [
-          0.202,
+          0.146,
           0.0
         ]
       },
-      "sha256": "5e53d1bdfdf8de4509264fa5a52551fa3a0209ea26d5b3727d5748790992ce37",
+      "sha256": "188f121ce991b4f21f34f93f7512435d6a9633e00bb2d82cad8408270f19ff47",
       "photos": [
         686859447
       ],
@@ -10868,7 +10869,7 @@
       "defaults": [
         "long birds on water"
       ],
-      "review": "rejected",
+      "review": "pending",
       "rejected_seeds": [
         3678760806
       ],
@@ -11064,28 +11065,28 @@
       "seed": 1929915485,
       "dark": false,
       "measure": {
-        "iou": 0.577,
-        "dE_mean": 38.5,
-        "dE_p95": 60.3,
-        "dL": 4.3,
-        "dC": -20.5,
+        "iou": 0.685,
+        "dE_mean": 24.8,
+        "dE_p95": 52.0,
+        "dL": -9.1,
+        "dC": -3.9,
         "faithful": false
       },
       "card_at_edge": 0.0,
       "attempts": 1,
       "shape_fit": 0.967,
-      "aspect": 1.347,
+      "aspect": 1.329,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.098,
+        "scale": 1.088,
         "lost": [
           0.029,
-          0.056
+          0.06
         ]
       },
-      "sha256": "73b80d1b64bed2718ed224dbe03910bcff302d69aeb8844e3aacc63bdb165520",
+      "sha256": "f472dc3be3733d6098a7537289518f3d80308f1e299ad126725cb6cb1e559cc5",
       "photos": [
-        753850408
+        712308911
       ],
       "isolate_seed": 49,
       "workflow": "patch-art@1",
@@ -11101,6 +11102,7 @@
       },
       "prompts": 3,
       "setting": "perch",
+      "markings": "The body is bright lemon yellow, not brown; a black cap covers the forehead; the wings are black with white bars and edges; the tail is black; the bill is pale orange.",
       "review": "pending"
     },
     "spiza-americana": {
@@ -11773,29 +11775,29 @@
     },
     "thryomanes-bewickii": {
       "common_name": "Bewick's Wren",
-      "seed": 1346518648,
+      "seed": 658837230,
       "dark": false,
       "measure": {
-        "iou": 0.859,
-        "dE_mean": 11.4,
-        "dE_p95": 18.4,
-        "dL": 4.5,
-        "dC": 6.9,
-        "faithful": false
+        "iou": 0.939,
+        "dE_mean": 7.4,
+        "dE_p95": 12.7,
+        "dL": 1.6,
+        "dC": 4.3,
+        "faithful": true
       },
       "card_at_edge": 0.0,
       "attempts": 1,
-      "shape_fit": 0.981,
-      "aspect": 1.556,
+      "shape_fit": 0.984,
+      "aspect": 1.532,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.184,
+        "scale": 1.175,
         "lost": [
-          0.122,
+          0.117,
           0.0
         ]
       },
-      "sha256": "353732946b0ffa14fc1584f0dabcd8905478f84fbc180704f43f8f934cfbc2ac",
+      "sha256": "c4e1b9ad5f994247ed5cd205ef45b13f13f47c946de965860935dd4f0a209b6b",
       "photos": [
         699945014
       ],
@@ -11813,7 +11815,7 @@
       },
       "prompts": 3,
       "setting": "perch",
-      "review": "rejected",
+      "review": "pending",
       "rejected_seeds": [
         1346518648
       ],
@@ -12001,29 +12003,29 @@
     },
     "tringa-semipalmata": {
       "common_name": "Willet",
-      "seed": 3198038600,
+      "seed": 3382248158,
       "dark": false,
       "measure": {
-        "iou": 0.901,
-        "dE_mean": 5.7,
-        "dE_p95": 12.3,
-        "dL": -2.3,
-        "dC": 3.2,
+        "iou": 0.881,
+        "dE_mean": 7.9,
+        "dE_p95": 15.0,
+        "dL": -5.7,
+        "dC": 3.0,
         "faithful": true
       },
-      "card_at_edge": 0.0035,
+      "card_at_edge": 0.0,
       "attempts": 1,
-      "shape_fit": 0.967,
-      "aspect": 1.539,
+      "shape_fit": 0.982,
+      "aspect": 1.584,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.274,
+        "scale": 1.235,
         "lost": [
-          0.14,
-          0.015
+          0.146,
+          0.0
         ]
       },
-      "sha256": "90cd95beb92c5cefbc9c922a03d4cb5b96c4d25330ff0b4163abb75251d272e2",
+      "sha256": "88fb81ae29cc255023a7b9bb2de5069f130c60048c46cda113e4242013a00919",
       "photos": [
         709699866
       ],
@@ -12042,7 +12044,7 @@
       "prompts": 3,
       "setting": "shore",
       "markings": "The bird is plain grey-brown above and white below, in grey, brown and white thread only: no blue, teal or green thread anywhere on it, legs included. The bill is straight and dark; the legs are plain mid grey.",
-      "review": "rejected",
+      "review": "pending",
       "rejected_seeds": [
         3198038600
       ],
@@ -12094,29 +12096,29 @@
     },
     "troglodytes-aedon": {
       "common_name": "Northern House Wren",
-      "seed": 1891306804,
+      "seed": 129777060,
       "dark": false,
       "measure": {
-        "iou": 0.899,
-        "dE_mean": 14.1,
-        "dE_p95": 22.3,
+        "iou": 0.835,
+        "dE_mean": 13.1,
+        "dE_p95": 19.7,
         "dL": 8.3,
-        "dC": 8.8,
+        "dC": 6.9,
         "faithful": false
       },
       "card_at_edge": 0.0,
-      "attempts": 3,
-      "shape_fit": 0.975,
-      "aspect": 1.549,
+      "attempts": 1,
+      "shape_fit": 0.983,
+      "aspect": 1.431,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.178,
+        "scale": 1.053,
         "lost": [
-          0.117,
+          0.037,
           0.0
         ]
       },
-      "sha256": "407ed02f782aa98f9920154059b30f88b1e4abf887a9a00b25e818f3319a50c8",
+      "sha256": "9dbf605399858eb82a040dc51b2385cbf716476202367c6834826cc5e376b0f3",
       "photos": [
         751433800
       ],
@@ -12135,7 +12137,7 @@
       "prompts": 3,
       "setting": "perch",
       "markings": "The bird is warm brown above with fine dark bars on the wings and the cocked tail, and pale buff-grey below. There is no black or dark grey plumage.",
-      "review": "rejected",
+      "review": "pending",
       "rejected_seeds": [
         1891306804
       ],
@@ -12233,29 +12235,29 @@
     },
     "tyrannus-tyrannus": {
       "common_name": "Eastern Kingbird",
-      "seed": 718033663,
+      "seed": 1573610089,
       "dark": false,
       "measure": {
-        "iou": 0.753,
-        "dE_mean": 17.8,
-        "dE_p95": 37.3,
-        "dL": -3.6,
-        "dC": -2.4,
+        "iou": 0.922,
+        "dE_mean": 12.1,
+        "dE_p95": 30.8,
+        "dL": -4.0,
+        "dC": -1.0,
         "faithful": false
       },
       "card_at_edge": 0.0,
       "attempts": 1,
-      "shape_fit": 0.975,
-      "aspect": 1.591,
+      "shape_fit": 0.976,
+      "aspect": 1.623,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.216,
+        "scale": 1.242,
         "lost": [
-          0.155,
+          0.172,
           0.0
         ]
       },
-      "sha256": "ad69f6c1bf258d4c3074b965936983eca4795376b40a7dde8d9e60ab96415908",
+      "sha256": "12af5d4938195d900bc0a1f584fed64fbdb1cc9d0eb2159cabcc1f0602f93542",
       "photos": [
         764018827
       ],
@@ -12274,7 +12276,7 @@
       "prompts": 3,
       "setting": "perch",
       "markings": "The head and back are slate black, darkest on the head; the throat and underparts are pure white; the black tail has a clean white band across its tip. There is no brown on it.",
-      "review": "rejected",
+      "review": "pending",
       "rejected_seeds": [
         718033663
       ],
@@ -12423,29 +12425,29 @@
     },
     "vireo-gilvus": {
       "common_name": "Warbling Vireo",
-      "seed": 3562407692,
+      "seed": 2740008859,
       "dark": false,
       "measure": {
-        "iou": 0.935,
-        "dE_mean": 14.3,
-        "dE_p95": 28.2,
-        "dL": 9.2,
-        "dC": 1.6,
-        "faithful": false
+        "iou": 0.916,
+        "dE_mean": 8.5,
+        "dE_p95": 15.6,
+        "dL": 5.3,
+        "dC": 2.5,
+        "faithful": true
       },
       "card_at_edge": 0.0,
-      "attempts": 1,
-      "shape_fit": 0.98,
-      "aspect": 1.609,
+      "attempts": 2,
+      "shape_fit": 0.979,
+      "aspect": 1.536,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.203,
+        "scale": 1.235,
         "lost": [
-          0.149,
+          0.137,
           0.0
         ]
       },
-      "sha256": "51271f44e5fb84f7a6dcde4fd9289150214097ed42af461840b4a203a6f7d1a7",
+      "sha256": "993f009c2e2a5bb05720a39ab9a00e9a0f4429bafdd3e9f2f52b935599b9ebed",
       "photos": [
         677933358
       ],
@@ -12463,7 +12465,7 @@
       },
       "prompts": 3,
       "setting": "perch",
-      "review": "rejected",
+      "review": "pending",
       "rejected_seeds": [
         3562407692
       ],
@@ -12471,29 +12473,29 @@
     },
     "vireo-griseus": {
       "common_name": "White-eyed Vireo",
-      "seed": 994102063,
+      "seed": 1279785913,
       "dark": false,
       "measure": {
-        "iou": 0.962,
-        "dE_mean": 9.3,
-        "dE_p95": 14.7,
-        "dL": -2.0,
-        "dC": -5.8,
-        "faithful": true
+        "iou": 0.946,
+        "dE_mean": 12.9,
+        "dE_p95": 22.4,
+        "dL": -5.1,
+        "dC": -6.4,
+        "faithful": false
       },
       "card_at_edge": 0.0,
       "attempts": 2,
-      "shape_fit": 0.983,
-      "aspect": 1.566,
+      "shape_fit": 0.976,
+      "aspect": 1.594,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.181,
+        "scale": 1.206,
         "lost": [
-          0.139,
+          0.152,
           0.0
         ]
       },
-      "sha256": "608119f1cbf6201851fc2186149459dba6f8bff60d76dce3e57170a2e6361e04",
+      "sha256": "b88944eae2d347f65d57fd9fb77392505c1a9e3b06ee930b73238db3e698b5b8",
       "photos": [
         694008137
       ],
@@ -12512,7 +12514,7 @@
       "prompts": 3,
       "setting": "perch",
       "markings": "The back and head are olive green; the throat is white and the sides and flanks bright yellow; yellow spectacles run from the bill around the eye; the wings are dark with two white wing bars; the eye is white, stitched in white thread with a tiny black centre.",
-      "review": "rejected",
+      "review": "pending",
       "rejected_seeds": [
         994102063
       ],
@@ -12520,29 +12522,29 @@
     },
     "vireo-solitarius": {
       "common_name": "Blue-headed Vireo",
-      "seed": 808975582,
+      "seed": 1194380360,
       "dark": false,
       "measure": {
-        "iou": 0.952,
-        "dE_mean": 8.1,
-        "dE_p95": 13.7,
-        "dL": -1.7,
-        "dC": 0.9,
+        "iou": 0.897,
+        "dE_mean": 7.6,
+        "dE_p95": 15.3,
+        "dL": 0.1,
+        "dC": -0.9,
         "faithful": true
       },
       "card_at_edge": 0.0,
       "attempts": 1,
-      "shape_fit": 0.981,
-      "aspect": 1.73,
+      "shape_fit": 0.979,
+      "aspect": 1.576,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.284,
+        "scale": 1.175,
         "lost": [
-          0.215,
+          0.137,
           0.0
         ]
       },
-      "sha256": "45d2a9a5a01e5ce2828de56fc8e4fb8304bd1e146e2321b9c8430d74a1644d16",
+      "sha256": "a01263d6cc9afa8ce41f09818fba22d7f3e037b1dbd99ed7ee5ec37831bff9f6",
       "photos": [
         661857326
       ],
@@ -12560,7 +12562,7 @@
       },
       "prompts": 3,
       "setting": "perch",
-      "review": "rejected",
+      "review": "pending",
       "rejected_seeds": [
         808975582
       ],
@@ -12702,29 +12704,29 @@
     },
     "zonotrichia-leucophrys": {
       "common_name": "White-crowned Sparrow",
-      "seed": 2977343255,
+      "seed": 3329333123,
       "dark": false,
       "measure": {
-        "iou": 0.932,
-        "dE_mean": 6.8,
-        "dE_p95": 13.5,
-        "dL": 3.2,
-        "dC": 3.6,
-        "faithful": true
+        "iou": 0.951,
+        "dE_mean": 10.5,
+        "dE_p95": 16.3,
+        "dL": 7.0,
+        "dC": 5.8,
+        "faithful": false
       },
       "card_at_edge": 0.0,
-      "attempts": 3,
-      "shape_fit": 0.975,
-      "aspect": 1.743,
+      "attempts": 1,
+      "shape_fit": 0.984,
+      "aspect": 1.536,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.356,
+        "scale": 1.181,
         "lost": [
-          0.229,
+          0.11,
           0.0
         ]
       },
-      "sha256": "48ac1be17cb9e438d69f683b6124ff312b4e69f7a6ec0d1af11102b34322b77d",
+      "sha256": "220d2fb5dcd04950521298e10ce2d7becc9e10ca6538503991f31d4f201a5b6b",
       "photos": [
         729141522
       ],
@@ -12742,7 +12744,7 @@
       },
       "prompts": 3,
       "setting": "ground",
-      "review": "rejected",
+      "review": "pending",
       "rejected_seeds": [
         2977343255
       ],
