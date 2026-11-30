@@ -23,7 +23,11 @@
   "_why": "BirdNET+ carries both halves of the whimbrel split and hears American recordings as Numenius phaeopus (#41), as in the Los Angeles, San Diego and Bay Area packs",
   "art": {
    "setting": "shore",
-   "reference": 709168135
+   "reference": 709168135,
+   "patch": {
+    "markings": "The whole bird is brown and buff, mottled with darker brown, with no black or white patches; the crown has dark and pale stripes; the long bill curves down."
+   },
+   "_why": "round 3 (#217): black and white pied"
   }
  },
  "Buteo jamaicensis": {
@@ -306,22 +310,31 @@
    "setting": "ground",
    "reference": 764054436,
    "patch": {
-    "markings": "The head and the long neck are solid black, with a broad white chinstrap from cheek to cheek under the chin; the black neck ends sharply against a pale grey-brown breast; the back and wings are brown with pale feather edges; the rear is white; the bill and legs are black."
-   }
+    "markings": "The head and the long neck are solid black, with a broad white chinstrap from cheek to cheek under the chin; the black neck ends sharply against a pale grey-brown breast; the back and wings are brown with pale feather edges; the rear is white; the bill and legs are black. The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border."
+   },
+   "_why": "round 3 (#217): the bird was cut by the border; words for a small bird with twill round it, beside the long birds' card and words"
   }
  },
  "Haliaeetus leucocephalus": {
   "exclude": [
    713430616
   ],
-  "_why": "photo review (#216), excluded: a brown immature where adults are in the pool",
+  "_why": "photo review (#216), excluded: a brown immature where adults are in the pool; photo review round 3 (#217), the maintainer: \"bird body is not bald eagle like. try it in flight.\" None of the three is in flight; an adult soaring side-on against plain sky (7 May 2025) from the May to July pool takes the place of the lowest-ranked pick 713056769 (a far bird in dark forest)",
   "art": {
-   "setting": "perch",
-   "reference": 714156933,
+   "setting": "flight",
+   "reference": 715406168,
    "patch": {
-    "markings": "The body and both wings are plain dark blackish brown from base to tip, with no white, grey or pale feathers, spots or streaks. Only the head and the tail are pure white. The bill and feet are yellow and the eye is small and pale yellow."
+    "markings": "The body and both wings are plain dark blackish brown from base to tip, with no white, grey or pale feathers, spots or streaks. Only the head and the tail are pure white. The bill and feet are yellow and the eye is small and pale yellow. It soars with both wings spread wide and flat."
    }
-  }
+  },
+  "include": [
+   750331143,
+   714156933,
+   715406168
+  ],
+  "include_observations": [
+   390491373
+  ]
  },
  "Bubo virginianus": {
   "exclude": [
@@ -379,7 +392,12 @@
   ],
   "_why": "photo review (#216), excluded: a streaky fledgling; a plain brown long-tailed bird that is not clearly this species",
   "art": {
-   "setting": "perch"
+   "setting": "perch",
+   "reference": 739812861,
+   "silhouette": {
+    "reference": 739812861
+   },
+   "_why": "round 3 (#217): the maintainer: a reference without a bug in the mouth; 739812861, side-on on a rail, bill empty"
   }
  },
  "Circus hudsonius": {
@@ -401,7 +419,11 @@
   "_why": "photo review (#216), excluded: a silhouette behind branches",
   "art": {
    "setting": "perch",
-   "reference": 764029674
+   "reference": 764029674,
+   "patch": {
+    "markings": "Its feet grip a short, plain branch that runs under them from side to side, stitched in brown thread, so the bird clearly sits on it."
+   },
+   "_why": "round 3 (#217): the maintainer asked for a branch to perch on"
   }
  },
  "Nannopterum auritum": {
@@ -468,8 +490,10 @@
    "setting": "perch",
    "reference": 709167474,
    "patch": {
-    "markings": "The breast is white with dense rufous-orange bars; the back and wings are blue-grey; the eye is deep orange-red; the legs and feet are yellow."
-   }
+    "markings": "The breast is white with dense rufous-orange bars; the back and wings are blue-grey; the eye is deep orange-red; the legs and feet are yellow. The bill is short, dark and sharply hooked, with a yellow cere at its base; the eye is red; the tail is long, narrow and square-tipped, barred grey and black.",
+    "defaults": false
+   },
+   "_why": "round 3 (#217): painted as a songbird: the raptor crop took the long tail; no crop, words for the hooked bill and long tail"
   }
  },
  "Spizella passerina": {
@@ -511,10 +535,11 @@
   "_why": "photo review (#216), excluded: the crop is on a larger grey bird bathing, the junco is behind it",
   "art": {
    "setting": "perch",
-   "reference": 720505898,
+   "reference": 748134786,
    "patch": {
     "markings": "The hood, back, shoulders and wings are all one slate grey, with no brown or tan; only the belly is white; the small bill is pale pink."
-   }
+   },
+   "_why": "round 3 (#217): the maintainer: use a different reference picture; 748134786, side-on on a branch"
   }
  },
  "Setophaga coronata": {
@@ -910,9 +935,10 @@
    "setting": "perch",
    "reference": 448305756,
    "patch": {
-    "markings": "The tips of the bill cross over each other.",
+    "markings": "The tips of the bill cross over each other. The body is brick red to orange-red; the wings and tail are dark brown-black with no wing bars.",
     "reference": 448305756
-   }
+   },
+   "_why": "round 3 (#217): an orange-buff streaked bird; the Pacific Northwest's approved words for its red male"
   },
   "include": [
    704812931,
@@ -1149,8 +1175,9 @@
    "setting": "wade",
    "reference": 702339527,
    "patch": {
-    "markings": "The body, wings and tail are dark slate blue; the head and neck are maroon-purple; the bill is pale blue-grey with a black tip; the legs are dark greenish grey. There is no gold, brown or orange thread on the bird."
-   }
+    "markings": "The body, wings and tail are dark slate blue; the head and neck are maroon-purple; the bill is pale blue-grey with a black tip; the legs are dark greenish grey. There is no gold, brown or orange thread on the bird. The body, back and wings are dark slate blue all over, with no white anywhere; the head and neck are maroon-purple; the bill is pale grey-blue with a black tip; the legs are dark."
+   },
+   "_why": "round 3 (#217): white belly and throat"
   }
  },
  "Piranga ludoviciana": {
@@ -1216,8 +1243,9 @@
    "reference": 706475975,
    "patch": {
     "dark_clause": false,
-    "markings": "The crown, back, flanks and tail are bright rufous orange-brown; the throat is a fiery orange-red gorget; the breast below it is white; the long straight bill is black."
-   }
+    "markings": "The crown, back, flanks and tail are bright rufous orange-brown; the throat is a fiery orange-red gorget; the breast below it is white; the long straight bill is black. The bird is tiny, with a long thin straight bill as long as its head, a small round body, very short legs tucked under it and pointed wings folded over the tail."
+   },
+   "_why": "round 3 (#217): a songbird's body"
   }
  },
  "Icterus spurius": {
@@ -1257,8 +1285,9 @@
    "setting": "perch",
    "reference": 709466331,
    "patch": {
-    "markings": "The head, neck, breast, back, wings and tail are all very dark sooty black thread; only the lower belly is white."
-   }
+    "markings": "The head, neck, breast, back, wings and tail are all very dark sooty black thread; only the lower belly is white. The head, breast, back, wings and tail are solid black in black thread, with no white streaks or pale flecks; only the belly and under the tail are white."
+   },
+   "_why": "round 3 (#217): white streaks on the wings and flecks on the head"
   }
  },
  "Setophaga dominica": {
@@ -1271,7 +1300,15 @@
   "_why": "photo review (#216), excluded: in deep shade, too dark to read; dark and hidden; photo review (#216), excluded: a brown streaked bird behind twigs, not this warbler; hidden",
   "art": {
    "setting": "perch",
-   "reference": 708670675
+   "reference": 708670675,
+   "patch": {
+    "canvas": [
+     864,
+     1152
+    ],
+    "markings": "The bird is small in the badge: from the tip of its bill to the tip of its tail it spans no more than half the badge's width, and it sits in the middle with wide plain twill on every side. For this bird the badge is taller than usual, four units wide to three units tall, and is not stretched along the bird."
+   },
+   "_why": "round 3 (#217): the bird was cut by the border; an upright 864 x 1152 card and words for a small bird spanning half the badge, with the long birds' taller-badge words (tried first on 111, 107 and 287: the card on its own and the words on their own didn't do it)"
   }
  },
  "Vireo flavifrons": {
@@ -1433,7 +1470,11 @@
   "_why": "photo review (#216), excluded: hidden among twigs on the ground",
   "art": {
    "setting": "perch",
-   "reference": 709190247
+   "reference": 676793348,
+   "patch": {
+    "markings": "The breast and a stripe over the eye are bright orange; a dark band crosses the breast; the back is slate grey; the wings carry orange bars."
+   },
+   "_why": "round 3 (#217): a dark reference with no orange; 676793348, side-on on a branch and well lit, from the pack's photos"
   }
  },
  "Callipepla californica": {
@@ -1468,7 +1509,11 @@
   "_why": "photo review (#216), excluded: from behind; photo review (#216), excluded: the body close up, the head against the frame",
   "art": {
    "setting": "ground",
-   "reference": 693657278
+   "reference": 693657278,
+   "patch": {
+    "markings": "A round head with no ear tufts, big yellow eyes under white brows, brown back spotted with white, a barred breast, and long bare pale legs."
+   },
+   "_why": "round 3 (#217): painted as a lark"
   }
  },
  "Gavia stellata": {
@@ -1490,8 +1535,9 @@
   "art": {
    "setting": "perch",
    "patch": {
-    "markings": "The body, neck and tail are black; the back and folded wings carry silver-white streaks and spots; the eye is red, stitched in red thread with a small black centre."
-   }
+    "markings": "The body, neck and tail are black; the back and folded wings carry silver-white streaks and spots; the eye is red, stitched in red thread with a small black centre. The neck is long, thin and snake-like and the bill a long straight dagger; the body is black with silvery-white streaks and spots on the back and wings; there is no white chest and no red band."
+   },
+   "_why": "round 3 (#217): kingfisher-like with a white chest and red band"
   }
  },
  "Dryobates scalaris": {
@@ -1665,7 +1711,15 @@
   "_why": "photo review (#216), excluded: a close-up of the breast with the head half out of the picture; photo review (#216), excluded: underexposed",
   "art": {
    "setting": "perch",
-   "reference": 697851392
+   "reference": 697851392,
+   "patch": {
+    "canvas": [
+     864,
+     1152
+    ],
+    "markings": "The bird is small in the badge: from the tip of its bill to the tip of its tail it spans no more than half the badge's width, and it sits in the middle with wide plain twill on every side. For this bird the badge is taller than usual, four units wide to three units tall, and is not stretched along the bird."
+   },
+   "_why": "round 3 (#217): the bird was cut by the border; an upright 864 x 1152 card and words for a small bird spanning half the badge, with the long birds' taller-badge words (tried first on 111, 107 and 287: the card on its own and the words on their own didn't do it)"
   }
  },
  "Tyrannus verticalis": {
@@ -1773,8 +1827,9 @@
    "reference": 694250874,
    "patch": {
     "dark_clause": false,
-    "markings": "The whole body is matte black with no white on the breast, flanks or wings; the only white is a patch on the forehead and a patch on the back of the neck; the large swollen bill is orange, white and black; the eye is white."
-   }
+    "markings": "The whole body is matte black with no white on the breast, flanks or wings; the only white is a patch on the forehead and a patch on the back of the neck; the large swollen bill is orange, white and black; the eye is white. The drake is black all over, head, neck, breast, flanks, back and wings, in matte black thread with no white on the body; only a white patch on the forehead and a white patch on the nape; the bill is orange, white and black."
+   },
+   "_why": "round 3 (#217): white pattern on the body"
   }
  },
  "Limnodromus griseus": {
@@ -1808,7 +1863,15 @@
   "_why": "photo review (#216), excluded: flying away, from behind; photo review (#216), excluded: wings up, a blur",
   "art": {
    "setting": "wade",
-   "reference": 694772426
+   "reference": 694772426,
+   "patch": {
+    "canvas": [
+     864,
+     1152
+    ],
+    "markings": "The bird is small in the badge: from the tip of its bill to the tip of its tail it spans no more than half the badge's width, and it sits in the middle with wide plain twill on every side. For this bird the badge is taller than usual, four units wide to three units tall, and is not stretched along the bird."
+   },
+   "_why": "round 3 (#217): the bird was cut by the border; an upright 864 x 1152 card and words for a small bird spanning half the badge, with the long birds' taller-badge words (tried first on 111, 107 and 287: the card on its own and the words on their own didn't do it)"
   }
  },
  "Leiothlypis peregrina": {
@@ -1860,11 +1923,19 @@
   ],
   "_why": "photo review (#216), excluded: a blur of wings",
   "art": {
-   "setting": "flight",
+   "setting": "shore",
    "reference": 701698666,
    "patch": {
-    "markings": "The head, neck and body are black; the back, wings and tail are slate grey; only the area under the tail is white; the bill is black."
-   }
+    "markings": "The head, neck and body are black; the back, wings and tail are slate grey; only the area under the tail is white; the bill is black.",
+    "reference": 702897057,
+    "box": [
+     0.46,
+     0.31,
+     0.99,
+     0.77
+    ]
+   },
+   "_why": "round 3 (#217): contorted in flight; the breeding adult standing on the shore in 702897057 (the right-hand bird of two), from the pack's photos"
   }
  },
  "Clangula hyemalis": {
@@ -1937,7 +2008,11 @@
   ],
   "_why": "photo review (#216), excluded: on the grass with its face to the ground, likely unwell; photo review (#216), excluded: a close-up of the back with no face; hidden in a tree",
   "art": {
-   "setting": "perch"
+   "setting": "perch",
+   "patch": {
+    "markings": "A white heart-shaped facial disc with small dark eyes and no ear tufts; the back and wings are golden-buff and soft grey, finely speckled; the underparts are white with a few small dark spots; long feathered legs."
+   },
+   "_why": "round 3 (#217): painted as a songbird; words for its heart-shaped face"
   }
  },
  "Corvus corax": {
@@ -2070,13 +2145,22 @@
   "exclude": [
    681261990
   ],
-  "_why": "photo review (#216), excluded: lost among the leaves",
+  "_why": "photo review (#216), excluded: lost among the leaves; photo review round 3 (#217): the three show a bird preening, half hidden or green-tinged, and the patch came out a two-headed mess; a grey bird facing out on a branch, eyes open, ear tufts up (8 Jun 2026, May to July pool) takes the place of the lowest-ranked pick 678688554 (green-tinged, half hidden)",
   "art": {
    "setting": "perch",
    "patch": {
     "markings": "The eyes are bright yellow, stitched in yellow thread with a black centre; the bill is pale greenish."
-   }
-  }
+   },
+   "reference": 678589116
+  },
+  "include": [
+   674113892,
+   678590688,
+   678589116
+  ],
+  "include_observations": [
+   371409906
+  ]
  },
  "Coragyps atratus": {
   "exclude": [
@@ -2084,12 +2168,13 @@
   ],
   "_why": "photo review (#216), excluded: a close-up of the back, no head",
   "art": {
-   "setting": "ground",
-   "reference": 705534534,
+   "setting": "perch",
+   "reference": 708151303,
    "patch": {
     "dark_clause": false,
     "markings": "The body, wings and tail are black, in matte black thread with no white, grey or pale thread on them: no pale fringe, bar or feather edge on the folded wing. The bare wrinkled head and neck are dark grey; the legs pale grey."
-   }
+   },
+   "_why": "round 3 (#217): crow-shaped from a hunched bird on the ground; 708151303, side-on on a branch, from the pack's photos"
   }
  },
  "Setophaga pinus": {
@@ -2245,10 +2330,12 @@
   ],
   "_why": "photo review (#216), excluded: mantling over prey, a blur of wings",
   "art": {
-   "setting": "flight",
+   "setting": "perch",
    "patch": {
     "markings": "The back and wings are pale sandy grey-brown; the underparts are white with brown spots; a thin dark moustache stripe runs down from the eye."
-   }
+   },
+   "reference": 542081847,
+   "_why": "round 3 (#217): contorted in flight; 542081847, perched on a beam, from the pack's photos"
   }
  },
  "Vireo solitarius": {
@@ -2515,7 +2602,11 @@
  "Sitta canadensis": {
   "art": {
    "setting": "trunk",
-   "reference": 704311519
+   "reference": 704311519,
+   "patch": {
+    "markings": "The tree trunk stands upright at the right-hand side of the badge, and the bird clings to its bark there, its feet on the trunk and its head pointing down and to the left, away from it."
+   },
+   "_why": "round 3 (#217): the maintainer: tree should be on other side"
   }
  },
  "Eremophila alpestris": {
@@ -2527,7 +2618,11 @@
  "Spinus pinus": {
   "art": {
    "setting": "perch",
-   "reference": 704621705
+   "reference": 704621705,
+   "patch": {
+    "markings": "Its feet grip a short, plain branch that runs under them from side to side, stitched in brown thread, so the bird clearly sits on it."
+   },
+   "_why": "round 3 (#217): the maintainer asked for a branch to perch on"
   }
  },
  "Spatula clypeata": {
@@ -2552,8 +2647,13 @@
   "art": {
    "setting": "perch",
    "patch": {
-    "markings": "The upperparts are plain mid grey and the underparts pale grey-white; the wings and tail are dark grey with a white patch on the wing and white outer tail feathers. There is no brown, mauve, purple or blue thread on it. The eye is pale yellow."
-   }
+    "markings": "The upperparts are plain mid grey and the underparts pale grey-white; the wings and tail are dark grey with a white patch on the wing and white outer tail feathers. There is no brown, mauve, purple or blue thread on it. The eye is pale yellow. The bird is small in the badge: from the tip of its bill to the tip of its tail it spans no more than half the badge's width, and it sits in the middle with wide plain twill on every side. For this bird the badge is taller than usual, four units wide to three units tall, and is not stretched along the bird.",
+    "canvas": [
+     864,
+     1152
+    ]
+   },
+   "_why": "round 3 (#217): the bird was cut by the border; an upright 864 x 1152 card and words for a small bird spanning half the badge, with the long birds' taller-badge words (tried first on 111, 107 and 287: the card on its own and the words on their own didn't do it)"
   }
  },
  "Falco columbarius": {
@@ -2582,7 +2682,15 @@
  "Corthylio calendula": {
   "art": {
    "setting": "perch",
-   "reference": 732782894
+   "reference": 732782894,
+   "patch": {
+    "canvas": [
+     864,
+     1152
+    ],
+    "markings": "The bird is small in the badge: from the tip of its bill to the tip of its tail it spans no more than half the badge's width, and it sits in the middle with wide plain twill on every side. For this bird the badge is taller than usual, four units wide to three units tall, and is not stretched along the bird. Its feet grip a short, plain branch that runs under them from side to side, stitched in brown thread, so the bird clearly sits on it."
+   },
+   "_why": "round 3 (#217): the bird was cut by the border; an upright 864 x 1152 card and words for a small bird spanning half the badge, with the long birds' taller-badge words (tried first on 111, 107 and 287: the card on its own and the words on their own didn't do it); round 3 (#217): the maintainer asked for a branch to perch on"
   }
  },
  "Tringa melanoleuca": {
@@ -2611,7 +2719,11 @@
  "Spatula discors": {
   "art": {
    "setting": "water",
-   "reference": 763965106
+   "reference": 763965106,
+   "patch": {
+    "markings": "The drake's head is blue-grey, not black, with a bold white crescent in front of the eye; the breast and flanks are tan, spotted with dark brown; a white patch on the flank before the tail; the bill is dark."
+   },
+   "_why": "round 3 (#217): the head came out black with a white cheek"
   }
  },
  "Falco peregrinus": {
@@ -2632,7 +2744,15 @@
  "Regulus satrapa": {
   "art": {
    "setting": "perch",
-   "reference": 652918882
+   "reference": 652918882,
+   "patch": {
+    "canvas": [
+     864,
+     1152
+    ],
+    "markings": "The bird is small in the badge: from the tip of its bill to the tip of its tail it spans no more than half the badge's width, and it sits in the middle with wide plain twill on every side. For this bird the badge is taller than usual, four units wide to three units tall, and is not stretched along the bird."
+   },
+   "_why": "round 3 (#217): the bird was cut by the border; an upright 864 x 1152 card and words for a small bird spanning half the badge, with the long birds' taller-badge words (tried first on 111, 107 and 287: the card on its own and the words on their own didn't do it)"
   }
  },
  "Buteo lineatus": {
@@ -2741,8 +2861,10 @@
    "setting": "ground",
    "reference": 764878923,
    "patch": {
-    "markings": "The forehead and crown are bare bright red skin; the cheeks and throat are white; the body and neck are grey, washed rusty-brown on the back."
-   }
+    "markings": "The forehead and crown are bare bright red skin; the cheeks and throat are white; the body and neck are grey, washed rusty-brown on the back. The bird is tall and grey, on very long dark legs, with a long straight neck, a small head with a bare red forehead and a pale cheek, a straight dark pointed bill, and a bustle of drooping grey feathers over the tail.",
+    "defaults": false
+   },
+   "_why": "round 3 (#217): not a crane: no crop, words for its long legs and neck"
   }
  },
  "Butorides virescens": {
@@ -2775,8 +2897,13 @@
    "reference": 731429310,
    "patch": {
     "dark_clause": false,
-    "markings": "The whole bird is matte black thread with no white, grey, blue or pale thread anywhere; the only pale mark is the eye, which is pale yellow. The bill and legs are black."
-   }
+    "markings": "The whole bird is matte black thread with no white, grey, blue or pale thread anywhere; the only pale mark is the eye, which is pale yellow. The bill and legs are black. The bird is small in the badge: from the tip of its bill to the tip of its tail it spans no more than half the badge's width, and it sits in the middle with wide plain twill on every side. For this bird the badge is taller than usual, four units wide to three units tall, and is not stretched along the bird.",
+    "canvas": [
+     864,
+     1152
+    ]
+   },
+   "_why": "round 3 (#217): the bird was cut by the border; an upright 864 x 1152 card and words for a small bird spanning half the badge, with the long birds' taller-badge words (tried first on 111, 107 and 287: the card on its own and the words on their own didn't do it)"
   }
  },
  "Passerella iliaca": {
@@ -2790,8 +2917,13 @@
    "setting": "perch",
    "reference": 767934138,
    "patch": {
-    "markings": "The whole bird is striped black and white from crown to tail, with a white stripe over the eye and two white wing bars; there is no brown, chestnut or yellow anywhere."
-   }
+    "markings": "The whole bird is striped black and white from crown to tail, with a white stripe over the eye and two white wing bars; there is no brown, chestnut or yellow anywhere. The bird is small in the badge: from the tip of its bill to the tip of its tail it spans no more than half the badge's width, and it sits in the middle with wide plain twill on every side. For this bird the badge is taller than usual, four units wide to three units tall, and is not stretched along the bird.",
+    "canvas": [
+     864,
+     1152
+    ]
+   },
+   "_why": "round 3 (#217): the bird was cut by the border; an upright 864 x 1152 card and words for a small bird spanning half the badge, with the long birds' taller-badge words (tried first on 111, 107 and 287: the card on its own and the words on their own didn't do it)"
   }
  },
  "Tringa solitaria": {
@@ -2805,8 +2937,13 @@
    "setting": "perch",
    "reference": 760259194,
    "patch": {
-    "markings": "The head, back, breast, wings and tail are black, in black thread, not navy or blue; bright orange patches mark the sides of the breast, the wing and the base of the tail; the belly is white. The bird sits on a branch that passes directly under its body; both feet are closed around that branch."
-   }
+    "markings": "The head, back, breast, wings and tail are black, in black thread, not navy or blue; bright orange patches mark the sides of the breast, the wing and the base of the tail; the belly is white. The bird sits on a branch that passes directly under its body; both feet are closed around that branch. The bird is small in the badge: from the tip of its bill to the tip of its tail it spans no more than half the badge's width, and it sits in the middle with wide plain twill on every side. For this bird the badge is taller than usual, four units wide to three units tall, and is not stretched along the bird. Its feet grip a short, plain branch that runs under them from side to side, stitched in brown thread, so the bird clearly sits on it.",
+    "canvas": [
+     864,
+     1152
+    ]
+   },
+   "_why": "round 3 (#217): the bird was cut by the border; an upright 864 x 1152 card and words for a small bird spanning half the badge, with the long birds' taller-badge words (tried first on 111, 107 and 287: the card on its own and the words on their own didn't do it); round 3 (#217): the maintainer asked for a branch to perch on"
   }
  },
  "Anser albifrons": {
@@ -2940,7 +3077,11 @@
  },
  "Empidonax minimus": {
   "art": {
-   "setting": "perch"
+   "setting": "perch",
+   "patch": {
+    "markings": "The underparts are white to very pale grey, with no green or yellow; the back is olive-grey; a bold white ring round the eye and two white wing bars."
+   },
+   "_why": "round 3 (#217): green belly from the reference's colour cast"
   }
  },
  "Calcarius lapponicus": {
@@ -2959,8 +3100,9 @@
   "art": {
    "setting": "water",
    "patch": {
-    "markings": "The body is plain dark sooty brown with no white on the breast, flanks or back; a pale patch sits in front of the eye and another behind it."
-   }
+    "markings": "The body is plain dark sooty brown with no white on the breast, flanks or back; a pale patch sits in front of the eye and another behind it. The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border."
+   },
+   "_why": "round 3 (#217): the bird was cut by the border; words for a small bird with twill round it, beside the long birds' card and words"
   }
  },
  "Setophaga magnolia": {
@@ -3113,7 +3255,11 @@
  "Podiceps grisegena": {
   "art": {
    "setting": "water",
-   "reference": 709197120
+   "reference": 709197120,
+   "patch": {
+    "markings": "The bill is long, straight and pointed, yellow at its base; the cap is black; the cheeks and throat are pale grey-white; the neck is rusty red; the back is dark grey-brown."
+   },
+   "_why": "round 3 (#217): a duck-like head with no white cheek"
   }
  },
  "Setophaga virens": {
@@ -3191,8 +3337,9 @@
   "art": {
    "setting": "rock",
    "patch": {
-    "markings": "The head, neck and underparts are pure white; the back and folded wings are slate black, not brown; the heavy bill is yellow with a red spot near the tip and the legs are pale pink."
-   }
+    "markings": "The head, neck and underparts are pure white; the back and folded wings are slate black, not brown; the heavy bill is yellow with a red spot near the tip and the legs are pale pink. The back and wings are one solid blackish slate, with no white blotches; only the wingtips have small white spots; the head, neck, underparts and tail are white; the bill is yellow with a red spot; the legs are pale pink."
+   },
+   "_why": "round 3 (#217): blotchy black and white wings"
   }
  },
  "Pheucticus melanocephalus": {
@@ -3222,7 +3369,15 @@
  "Plectrophenax nivalis": {
   "art": {
    "setting": "ground",
-   "reference": 661063284
+   "reference": 661063284,
+   "patch": {
+    "canvas": [
+     864,
+     1152
+    ],
+    "markings": "The bird is small in the badge: from the tip of its bill to the tip of its tail it spans no more than half the badge's width, and it sits in the middle with wide plain twill on every side."
+   },
+   "_why": "round 3 (#217): the bird was cut by the border; an upright 864 x 1152 card and words for a small bird spanning half the badge (tried first on 111, 107 and 287: the card on its own and the words on their own didn't do it)"
   }
  },
  "Dendrocygna autumnalis": {

@@ -17,7 +17,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "actitis-macularius": {
       "common_name": "Spotted Sandpiper",
@@ -35,7 +35,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "aechmophorus-occidentalis": {
       "common_name": "Western Grebe",
@@ -53,7 +53,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "aegolius-acadicus": {
       "common_name": "Northern Saw-whet Owl",
@@ -71,7 +71,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "ammodramus-savannarum": {
       "common_name": "Grasshopper Sparrow",
@@ -89,7 +89,7 @@
         "holes_filled": 2,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "anas-acuta": {
       "common_name": "Northern Pintail",
@@ -107,7 +107,7 @@
         "holes_filled": 5,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "anas-crecca": {
       "common_name": "Eurasian Teal",
@@ -125,7 +125,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "anas-platyrhynchos": {
       "common_name": "Mallard",
@@ -161,7 +161,7 @@
         "holes_filled": 3,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "anhinga-anhinga": {
       "common_name": "Anhinga",
@@ -179,7 +179,7 @@
         "holes_filled": 1,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "anser-albifrons": {
       "common_name": "Greater White-fronted Goose",
@@ -197,7 +197,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "anthus-rubescens": {
       "common_name": "American Pipit",
@@ -215,7 +215,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "antigone-canadensis": {
       "common_name": "Sandhill Crane",
@@ -233,7 +233,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "aquila-chrysaetos": {
       "common_name": "Golden Eagle",
@@ -251,7 +251,7 @@
         "holes_filled": 1,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "archilochus-alexandri": {
       "common_name": "Black-chinned Hummingbird",
@@ -269,7 +269,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "archilochus-colubris": {
       "common_name": "Ruby-throated Hummingbird",
@@ -287,7 +287,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "ardea-alba": {
       "common_name": "Great Egret",
@@ -305,7 +305,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "ardea-herodias": {
       "common_name": "Great Blue Heron",
@@ -323,7 +323,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "ardea-ibis": {
       "common_name": "Western Cattle Egret",
@@ -341,7 +341,7 @@
         "holes_filled": 1,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "arenaria-interpres": {
       "common_name": "Ruddy Turnstone",
@@ -359,7 +359,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "asio-flammeus": {
       "common_name": "Short-eared Owl",
@@ -377,7 +377,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "athene-cunicularia": {
       "common_name": "Burrowing Owl",
@@ -395,7 +395,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "aythya-affinis": {
       "common_name": "Lesser Scaup",
@@ -413,7 +413,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "aythya-americana": {
       "common_name": "Redhead",
@@ -431,7 +431,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "aythya-collaris": {
       "common_name": "Ring-necked Duck",
@@ -449,7 +449,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "aythya-marila": {
       "common_name": "Greater Scaup",
@@ -467,7 +467,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "aythya-valisineria": {
       "common_name": "Canvasback",
@@ -485,7 +485,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "bombycilla-cedrorum": {
       "common_name": "Cedar Waxwing",
@@ -503,7 +503,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "bonasa-umbellus": {
       "common_name": "Ruffed Grouse",
@@ -521,7 +521,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "botaurus-exilis": {
       "common_name": "Least Bittern",
@@ -539,7 +539,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "botaurus-lentiginosus": {
       "common_name": "American Bittern",
@@ -557,7 +557,7 @@
         "holes_filled": 3,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "branta-canadensis": {
       "common_name": "Canada Goose",
@@ -575,7 +575,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "branta-hutchinsii": {
       "common_name": "Cackling Goose",
@@ -593,7 +593,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "bubo-virginianus": {
       "common_name": "Great Horned Owl",
@@ -611,7 +611,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "bucephala-albeola": {
       "common_name": "Bufflehead",
@@ -629,7 +629,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "bucephala-clangula": {
       "common_name": "Common Goldeneye",
@@ -647,7 +647,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "buteo-jamaicensis": {
       "common_name": "Red-tailed Hawk",
@@ -683,7 +683,7 @@
         "holes_filled": 1,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "buteo-lineatus": {
       "common_name": "Red-shouldered Hawk",
@@ -701,7 +701,7 @@
         "holes_filled": 3,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "buteo-platypterus": {
       "common_name": "Broad-winged Hawk",
@@ -719,7 +719,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "buteo-swainsoni": {
       "common_name": "Swainson's Hawk",
@@ -737,7 +737,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "butorides-virescens": {
       "common_name": "Green Heron",
@@ -755,7 +755,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "cairina-moschata": {
       "common_name": "Muscovy Duck",
@@ -773,7 +773,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "calcarius-lapponicus": {
       "common_name": "Lapland Longspur",
@@ -791,7 +791,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "calidris-alba": {
       "common_name": "Sanderling",
@@ -809,7 +809,7 @@
         "holes_filled": 1,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "calidris-alpina": {
       "common_name": "Dunlin",
@@ -827,7 +827,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "calidris-bairdii": {
       "common_name": "Baird's Sandpiper",
@@ -845,7 +845,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "calidris-himantopus": {
       "common_name": "Stilt Sandpiper",
@@ -863,7 +863,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "calidris-mauri": {
       "common_name": "Western Sandpiper",
@@ -881,7 +881,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "calidris-melanotos": {
       "common_name": "Pectoral Sandpiper",
@@ -899,7 +899,7 @@
         "holes_filled": 1,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "calidris-minutilla": {
       "common_name": "Least Sandpiper",
@@ -917,7 +917,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "calidris-pusilla": {
       "common_name": "Semipalmated Sandpiper",
@@ -935,7 +935,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "callipepla-californica": {
       "common_name": "California Quail",
@@ -953,7 +953,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "calypte-anna": {
       "common_name": "Anna's Hummingbird",
@@ -971,7 +971,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "cardellina-pusilla": {
       "common_name": "Wilson's Warbler",
@@ -989,7 +989,7 @@
         "holes_filled": 1,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "cardinalis-cardinalis": {
       "common_name": "Northern Cardinal",
@@ -1025,7 +1025,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "catharus-guttatus": {
       "common_name": "Hermit Thrush",
@@ -1043,7 +1043,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "catharus-ustulatus": {
       "common_name": "Swainson's Thrush",
@@ -1061,7 +1061,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "catherpes-mexicanus": {
       "common_name": "Canyon Wren",
@@ -1079,7 +1079,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "certhia-americana": {
       "common_name": "Brown Creeper",
@@ -1097,7 +1097,7 @@
         "holes_filled": 1,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "chaetura-pelagica": {
       "common_name": "Chimney Swift",
@@ -1115,7 +1115,7 @@
         "holes_filled": 2,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "charadrius-semipalmatus": {
       "common_name": "Semipalmated Plover",
@@ -1133,7 +1133,7 @@
         "holes_filled": 1,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "charadrius-vociferus": {
       "common_name": "Killdeer",
@@ -1151,7 +1151,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "chlidonias-niger": {
       "common_name": "Black Tern",
@@ -1169,7 +1169,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "chondestes-grammacus": {
       "common_name": "Lark Sparrow",
@@ -1187,7 +1187,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "chordeiles-minor": {
       "common_name": "Common Nighthawk",
@@ -1205,7 +1205,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "circus-hudsonius": {
       "common_name": "Northern Harrier",
@@ -1223,7 +1223,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "cistothorus-palustris": {
       "common_name": "Marsh Wren",
@@ -1241,7 +1241,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "clangula-hyemalis": {
       "common_name": "Long-tailed Duck",
@@ -1259,7 +1259,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "coccyzus-americanus": {
       "common_name": "Yellow-billed Cuckoo",
@@ -1277,7 +1277,7 @@
         "holes_filled": 43,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "colaptes-auratus": {
       "common_name": "Northern Flicker",
@@ -1295,7 +1295,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "colinus-virginianus": {
       "common_name": "Northern Bobwhite",
@@ -1313,7 +1313,7 @@
         "holes_filled": 1,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "columbina-passerina": {
       "common_name": "Common Ground Dove",
@@ -1331,7 +1331,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "contopus-cooperi": {
       "common_name": "Olive-sided Flycatcher",
@@ -1349,7 +1349,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "contopus-virens": {
       "common_name": "Eastern Wood Pewee",
@@ -1367,7 +1367,7 @@
         "holes_filled": 1,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "coragyps-atratus": {
       "common_name": "Black Vulture",
@@ -1385,7 +1385,7 @@
         "holes_filled": 3,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "corthylio-calendula": {
       "common_name": "Ruby-crowned Kinglet",
@@ -1403,7 +1403,7 @@
         "holes_filled": 1,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "corvus-brachyrhynchos": {
       "common_name": "American Crow",
@@ -1439,7 +1439,7 @@
         "holes_filled": 2,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "corvus-ossifragus": {
       "common_name": "Fish Crow",
@@ -1457,7 +1457,7 @@
         "holes_filled": 1,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "cyanocitta-stelleri": {
       "common_name": "Steller's Jay",
@@ -1475,7 +1475,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "cygnus-buccinator": {
       "common_name": "Trumpeter Swan",
@@ -1493,7 +1493,7 @@
         "holes_filled": 11,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "cygnus-columbianus": {
       "common_name": "Tundra Swan",
@@ -1511,7 +1511,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "cygnus-olor": {
       "common_name": "Mute Swan",
@@ -1529,7 +1529,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "dendrocygna-autumnalis": {
       "common_name": "Black-bellied Whistling Duck",
@@ -1547,7 +1547,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "dolichonyx-oryzivorus": {
       "common_name": "Bobolink",
@@ -1565,7 +1565,7 @@
         "holes_filled": 1,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "dryobates-pubescens": {
       "common_name": "Downy Woodpecker",
@@ -1601,7 +1601,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "dryocopus-pileatus": {
       "common_name": "Pileated Woodpecker",
@@ -1619,7 +1619,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "egretta-caerulea": {
       "common_name": "Little Blue Heron",
@@ -1637,7 +1637,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "egretta-thula": {
       "common_name": "Snowy Egret",
@@ -1655,7 +1655,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "egretta-tricolor": {
       "common_name": "Tricolored Heron",
@@ -1673,7 +1673,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "empidonax-minimus": {
       "common_name": "Least Flycatcher",
@@ -1691,7 +1691,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "empidonax-traillii": {
       "common_name": "Willow Flycatcher",
@@ -1709,7 +1709,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "eremophila-alpestris": {
       "common_name": "Horned Lark",
@@ -1727,7 +1727,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "eudocimus-albus": {
       "common_name": "American White Ibis",
@@ -1763,7 +1763,7 @@
         "holes_filled": 1,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "euphagus-cyanocephalus": {
       "common_name": "Brewer's Blackbird",
@@ -1781,7 +1781,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "falco-columbarius": {
       "common_name": "Merlin",
@@ -1799,7 +1799,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "falco-mexicanus": {
       "common_name": "Prairie Falcon",
@@ -1817,7 +1817,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "falco-peregrinus": {
       "common_name": "Peregrine Falcon",
@@ -1835,7 +1835,7 @@
         "holes_filled": 1,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "falco-sparverius": {
       "common_name": "American Kestrel",
@@ -1853,7 +1853,7 @@
         "holes_filled": 1,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "fulica-americana": {
       "common_name": "American Coot",
@@ -1871,7 +1871,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "gallinago-delicata": {
       "common_name": "Wilson's Snipe",
@@ -1889,7 +1889,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "gallinula-galeata": {
       "common_name": "Common Gallinule",
@@ -1907,7 +1907,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "gavia-immer": {
       "common_name": "Common Loon",
@@ -1925,7 +1925,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "geococcyx-californianus": {
       "common_name": "Greater Roadrunner",
@@ -1943,7 +1943,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "geothlypis-trichas": {
       "common_name": "Common Yellowthroat",
@@ -1961,7 +1961,7 @@
         "holes_filled": 1,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "haemorhous-cassinii": {
       "common_name": "Cassin's Finch",
@@ -1979,7 +1979,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "haliaeetus-leucocephalus": {
       "common_name": "Bald Eagle",
@@ -1997,7 +1997,7 @@
         "holes_filled": 1,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "himantopus-mexicanus": {
       "common_name": "Black-necked Stilt",
@@ -2015,7 +2015,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "hirundo-rustica": {
       "common_name": "Barn Swallow",
@@ -2033,7 +2033,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "hydroprogne-caspia": {
       "common_name": "Caspian Tern",
@@ -2051,7 +2051,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "icteria-virens": {
       "common_name": "Yellow-breasted Chat",
@@ -2069,7 +2069,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "icterus-bullockii": {
       "common_name": "Bullock's Oriole",
@@ -2087,7 +2087,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "icterus-galbula": {
       "common_name": "Baltimore Oriole",
@@ -2105,7 +2105,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "icterus-spurius": {
       "common_name": "Orchard Oriole",
@@ -2123,7 +2123,7 @@
         "holes_filled": 4,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "ixoreus-naevius": {
       "common_name": "Varied Thrush",
@@ -2141,7 +2141,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "junco-hyemalis": {
       "common_name": "Dark-eyed Junco",
@@ -2159,7 +2159,7 @@
         "holes_filled": 1,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "lanius-borealis": {
       "common_name": "Northern Shrike",
@@ -2177,7 +2177,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "lanius-ludovicianus": {
       "common_name": "Loggerhead Shrike",
@@ -2195,7 +2195,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "larus-californicus": {
       "common_name": "California Gull",
@@ -2213,7 +2213,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "larus-delawarensis": {
       "common_name": "Ring-billed Gull",
@@ -2231,7 +2231,7 @@
         "holes_filled": 2,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "larus-fuscus": {
       "common_name": "Lesser Black-backed Gull",
@@ -2249,7 +2249,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "larus-glaucoides": {
       "common_name": "Iceland Gull",
@@ -2267,7 +2267,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "larus-marinus": {
       "common_name": "Great Black-backed Gull",
@@ -2285,7 +2285,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "larus-smithsonianus": {
       "common_name": "American Herring Gull",
@@ -2303,7 +2303,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "leiothlypis-celata": {
       "common_name": "Orange-crowned Warbler",
@@ -2321,7 +2321,7 @@
         "holes_filled": 1,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "leiothlypis-peregrina": {
       "common_name": "Tennessee Warbler",
@@ -2339,7 +2339,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "leiothlypis-ruficapilla": {
       "common_name": "Nashville Warbler",
@@ -2357,7 +2357,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "leucophaeus-atricilla": {
       "common_name": "Laughing Gull",
@@ -2375,7 +2375,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "leucophaeus-pipixcan": {
       "common_name": "Franklin's Gull",
@@ -2393,7 +2393,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "limnodromus-griseus": {
       "common_name": "Short-billed Dowitcher",
@@ -2411,7 +2411,7 @@
         "holes_filled": 1,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "limnodromus-scolopaceus": {
       "common_name": "Long-billed Dowitcher",
@@ -2429,7 +2429,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "limosa-fedoa": {
       "common_name": "Marbled Godwit",
@@ -2447,7 +2447,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "loxia-curvirostra": {
       "common_name": "Red Crossbill",
@@ -2465,7 +2465,7 @@
         "holes_filled": 2,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "loxia-leucoptera": {
       "common_name": "Two-barred Crossbill",
@@ -2483,7 +2483,7 @@
         "holes_filled": 2,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "mareca-americana": {
       "common_name": "American Wigeon",
@@ -2501,7 +2501,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "megaceryle-alcyon": {
       "common_name": "Belted Kingfisher",
@@ -2519,7 +2519,7 @@
         "holes_filled": 65,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "megascops-asio": {
       "common_name": "Eastern Screech Owl",
@@ -2537,7 +2537,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "megascops-kennicottii": {
       "common_name": "Western Screech Owl",
@@ -2555,7 +2555,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "melanerpes-carolinus": {
       "common_name": "Red-bellied Woodpecker",
@@ -2573,7 +2573,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "melanerpes-erythrocephalus": {
       "common_name": "Red-headed Woodpecker",
@@ -2591,7 +2591,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "melanitta-deglandi": {
       "common_name": "White-winged Scoter",
@@ -2609,7 +2609,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "melanitta-perspicillata": {
       "common_name": "Surf Scoter",
@@ -2627,7 +2627,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "meleagris-gallopavo": {
       "common_name": "Wild Turkey",
@@ -2645,7 +2645,7 @@
         "holes_filled": 1,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "melospiza-georgiana": {
       "common_name": "Swamp Sparrow",
@@ -2663,7 +2663,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "melospiza-lincolnii": {
       "common_name": "Lincoln's Sparrow",
@@ -2683,7 +2683,7 @@
           "left"
         ]
       },
-      "review": "pending"
+      "review": "approved"
     },
     "melospiza-melodia": {
       "common_name": "Song Sparrow",
@@ -2701,7 +2701,8 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "rejected",
+      "why": "maintainer, round 1-2 review: \"need to find a reference without a bug in the mouth\""
     },
     "mergus-serrator": {
       "common_name": "Red-breasted Merganser",
@@ -2719,7 +2720,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "mimus-polyglottos": {
       "common_name": "Northern Mockingbird",
@@ -2737,7 +2738,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "mniotilta-varia": {
       "common_name": "Black-and-white Warbler",
@@ -2755,7 +2756,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "molothrus-ater": {
       "common_name": "Brown-headed Cowbird",
@@ -2773,7 +2774,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "myadestes-townsendi": {
       "common_name": "Townsend's Solitaire",
@@ -2791,7 +2792,7 @@
         "holes_filled": 2,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "myiarchus-cinerascens": {
       "common_name": "Ash-throated Flycatcher",
@@ -2809,7 +2810,7 @@
         "holes_filled": 1,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "myiarchus-crinitus": {
       "common_name": "Great Crested Flycatcher",
@@ -2827,7 +2828,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "nannopterum-auritum": {
       "common_name": "Double-crested Cormorant",
@@ -2845,7 +2846,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "nannopterum-brasilianum": {
       "common_name": "Neotropic Cormorant",
@@ -2863,7 +2864,7 @@
         "holes_filled": 1,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "numenius-americanus": {
       "common_name": "Long-billed Curlew",
@@ -2881,7 +2882,7 @@
         "holes_filled": 1,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "numenius-hudsonicus": {
       "common_name": "Hudsonian Whimbrel",
@@ -2899,7 +2900,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "nyctanassa-violacea": {
       "common_name": "Yellow-crowned Night Heron",
@@ -2917,7 +2918,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "nycticorax-nycticorax": {
       "common_name": "Black-crowned Night Heron",
@@ -2935,7 +2936,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "oxyura-jamaicensis": {
       "common_name": "Ruddy Duck",
@@ -2953,7 +2954,7 @@
         "holes_filled": 1,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "pandion-haliaetus": {
       "common_name": "Osprey",
@@ -2971,7 +2972,7 @@
         "holes_filled": 2,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "parkesia-noveboracensis": {
       "common_name": "Northern Waterthrush",
@@ -2989,7 +2990,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "passerculus-sandwichensis": {
       "common_name": "Savannah Sparrow",
@@ -3007,7 +3008,7 @@
         "holes_filled": 4,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "passerella-iliaca": {
       "common_name": "Red Fox Sparrow",
@@ -3025,7 +3026,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "passerina-caerulea": {
       "common_name": "Blue Grosbeak",
@@ -3043,7 +3044,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "pelecanus-erythrorhynchos": {
       "common_name": "American White Pelican",
@@ -3061,7 +3062,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "pelecanus-occidentalis": {
       "common_name": "Brown Pelican",
@@ -3079,7 +3080,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "perisoreus-canadensis": {
       "common_name": "Canada Jay",
@@ -3097,7 +3098,7 @@
         "holes_filled": 1,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "phalaropus-tricolor": {
       "common_name": "Wilson's Phalarope",
@@ -3115,7 +3116,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "pheucticus-ludovicianus": {
       "common_name": "Rose-breasted Grosbeak",
@@ -3133,7 +3134,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "pheucticus-melanocephalus": {
       "common_name": "Black-headed Grosbeak",
@@ -3151,7 +3152,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "pica-hudsonia": {
       "common_name": "Black-billed Magpie",
@@ -3169,7 +3170,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "pipilo-erythrophthalmus": {
       "common_name": "Eastern Towhee",
@@ -3187,7 +3188,7 @@
         "holes_filled": 2,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "pipilo-maculatus": {
       "common_name": "Spotted Towhee",
@@ -3205,7 +3206,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "piranga-ludoviciana": {
       "common_name": "Western Tanager",
@@ -3223,7 +3224,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "piranga-rubra": {
       "common_name": "Summer Tanager",
@@ -3241,7 +3242,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "plectrophenax-nivalis": {
       "common_name": "Snow Bunting",
@@ -3259,7 +3260,7 @@
         "holes_filled": 96,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "plegadis-chihi": {
       "common_name": "White-faced Ibis",
@@ -3277,7 +3278,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "pluvialis-dominica": {
       "common_name": "American Golden Plover",
@@ -3295,7 +3296,7 @@
         "holes_filled": 2,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "pluvialis-squatarola": {
       "common_name": "Grey Plover",
@@ -3313,7 +3314,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "podiceps-auritus": {
       "common_name": "Horned Grebe",
@@ -3331,7 +3332,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "podiceps-grisegena": {
       "common_name": "Red-necked Grebe",
@@ -3349,7 +3350,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "podiceps-nigricollis": {
       "common_name": "Black-necked Grebe",
@@ -3367,7 +3368,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "podilymbus-podiceps": {
       "common_name": "Pied-billed Grebe",
@@ -3385,7 +3386,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "poecile-atricapillus": {
       "common_name": "Black-capped Chickadee",
@@ -3421,7 +3422,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "pooecetes-gramineus": {
       "common_name": "Vesper Sparrow",
@@ -3439,7 +3440,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "porzana-carolina": {
       "common_name": "Sora",
@@ -3457,7 +3458,7 @@
         "holes_filled": 3,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "progne-subis": {
       "common_name": "Purple Martin",
@@ -3475,7 +3476,7 @@
         "holes_filled": 1,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "psaltriparus-minimus": {
       "common_name": "American Bushtit",
@@ -3493,7 +3494,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "pyrocephalus-rubinus": {
       "common_name": "Scarlet Flycatcher",
@@ -3511,7 +3512,7 @@
         "holes_filled": 1,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "quiscalus-mexicanus": {
       "common_name": "Great-tailed Grackle",
@@ -3529,7 +3530,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "quiscalus-quiscula": {
       "common_name": "Common Grackle",
@@ -3547,7 +3548,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "rallus-limicola": {
       "common_name": "Virginia Rail",
@@ -3565,7 +3566,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "recurvirostra-americana": {
       "common_name": "American Avocet",
@@ -3583,7 +3584,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "regulus-satrapa": {
       "common_name": "Golden-crowned Kinglet",
@@ -3601,7 +3602,7 @@
         "holes_filled": 1,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "riparia-riparia": {
       "common_name": "Sand Martin",
@@ -3619,7 +3620,7 @@
         "holes_filled": 1,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "salpinctes-obsoletus": {
       "common_name": "Rock Wren",
@@ -3637,7 +3638,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "sayornis-nigricans": {
       "common_name": "Black Phoebe",
@@ -3655,7 +3656,7 @@
         "holes_filled": 816,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "sayornis-phoebe": {
       "common_name": "Eastern Phoebe",
@@ -3673,7 +3674,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "sayornis-saya": {
       "common_name": "Say's Phoebe",
@@ -3691,7 +3692,7 @@
         "holes_filled": 8,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "scolopax-minor": {
       "common_name": "American Woodcock",
@@ -3709,7 +3710,7 @@
         "holes_filled": 1,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "seiurus-aurocapilla": {
       "common_name": "Ovenbird",
@@ -3727,7 +3728,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "selasphorus-rufus": {
       "common_name": "Rufous Hummingbird",
@@ -3745,7 +3746,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "setophaga-aestiva": {
       "common_name": "American Yellow Warbler",
@@ -3781,7 +3782,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "setophaga-citrina": {
       "common_name": "Hooded Warbler",
@@ -3799,7 +3800,7 @@
         "holes_filled": 6,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "setophaga-coronata": {
       "common_name": "Myrtle Warbler",
@@ -3817,7 +3818,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "setophaga-discolor": {
       "common_name": "Prairie Warbler",
@@ -3835,7 +3836,7 @@
         "holes_filled": 2,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "setophaga-dominica": {
       "common_name": "Yellow-throated Warbler",
@@ -3853,7 +3854,7 @@
         "holes_filled": 1,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "setophaga-magnolia": {
       "common_name": "Magnolia Warbler",
@@ -3871,7 +3872,7 @@
         "holes_filled": 1,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "setophaga-nigrescens": {
       "common_name": "Black-throated Grey Warbler",
@@ -3889,7 +3890,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "setophaga-palmarum": {
       "common_name": "Palm Warbler",
@@ -3907,7 +3908,7 @@
         "holes_filled": 1,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "setophaga-pensylvanica": {
       "common_name": "Chestnut-sided Warbler",
@@ -3925,7 +3926,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "setophaga-pinus": {
       "common_name": "Pine Warbler",
@@ -3943,7 +3944,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "setophaga-ruticilla": {
       "common_name": "American Redstart",
@@ -3961,7 +3962,7 @@
         "holes_filled": 1,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "setophaga-townsendi": {
       "common_name": "Townsend's Warbler",
@@ -3979,7 +3980,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "setophaga-virens": {
       "common_name": "Black-throated Green Warbler",
@@ -3997,7 +3998,7 @@
         "holes_filled": 1,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "sialia-currucoides": {
       "common_name": "Mountain Bluebird",
@@ -4015,7 +4016,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "sialia-mexicana": {
       "common_name": "Western Bluebird",
@@ -4033,7 +4034,7 @@
         "holes_filled": 1,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "sialia-sialis": {
       "common_name": "Eastern Bluebird",
@@ -4051,7 +4052,7 @@
         "holes_filled": 1,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "sitta-canadensis": {
       "common_name": "Red-breasted Nuthatch",
@@ -4069,7 +4070,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "sitta-carolinensis": {
       "common_name": "White-breasted Nuthatch",
@@ -4087,7 +4088,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "spatula-clypeata": {
       "common_name": "Northern Shoveler",
@@ -4105,7 +4106,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "spatula-cyanoptera": {
       "common_name": "Cinnamon Teal",
@@ -4123,7 +4124,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "spatula-discors": {
       "common_name": "Blue-winged Teal",
@@ -4141,7 +4142,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "sphyrapicus-varius": {
       "common_name": "Yellow-bellied Sapsucker",
@@ -4159,7 +4160,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "spinus-pinus": {
       "common_name": "Pine Siskin",
@@ -4177,7 +4178,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "spinus-psaltria": {
       "common_name": "Lesser Goldfinch",
@@ -4195,7 +4196,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "spinus-tristis": {
       "common_name": "American Goldfinch",
@@ -4213,7 +4214,7 @@
         "holes_filled": 1,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "spiza-americana": {
       "common_name": "Dickcissel",
@@ -4231,7 +4232,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "spizella-pallida": {
       "common_name": "Clay-colored Sparrow",
@@ -4249,7 +4250,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "spizella-passerina": {
       "common_name": "Chipping Sparrow",
@@ -4267,7 +4268,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "spizella-pusilla": {
       "common_name": "Field Sparrow",
@@ -4285,7 +4286,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "spizelloides-arborea": {
       "common_name": "American Tree Sparrow",
@@ -4303,7 +4304,7 @@
         "holes_filled": 2,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "stelgidopteryx-serripennis": {
       "common_name": "Northern Rough-winged Swallow",
@@ -4321,7 +4322,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "sterna-forsteri": {
       "common_name": "Forster's Tern",
@@ -4339,7 +4340,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "sterna-hirundo": {
       "common_name": "Common Tern",
@@ -4357,7 +4358,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "streptopelia-decaocto": {
       "common_name": "Eurasian Collared Dove",
@@ -4375,7 +4376,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "strix-varia": {
       "common_name": "Barred Owl",
@@ -4393,7 +4394,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "sturnella-magna": {
       "common_name": "Eastern Meadowlark",
@@ -4411,7 +4412,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "sturnella-neglecta": {
       "common_name": "Western Meadowlark",
@@ -4447,7 +4448,7 @@
         "holes_filled": 2,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "tachycineta-bicolor": {
       "common_name": "Tree Swallow",
@@ -4465,7 +4466,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "tachycineta-thalassina": {
       "common_name": "Violet-green Swallow",
@@ -4483,7 +4484,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "thryomanes-bewickii": {
       "common_name": "Bewick's Wren",
@@ -4501,7 +4502,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "thryothorus-ludovicianus": {
       "common_name": "Carolina Wren",
@@ -4519,7 +4520,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "toxostoma-rufum": {
       "common_name": "Brown Thrasher",
@@ -4537,7 +4538,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "tringa-flavipes": {
       "common_name": "Lesser Yellowlegs",
@@ -4555,7 +4556,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "tringa-melanoleuca": {
       "common_name": "Greater Yellowlegs",
@@ -4573,7 +4574,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "tringa-semipalmata": {
       "common_name": "Willet",
@@ -4591,7 +4592,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "tringa-solitaria": {
       "common_name": "Solitary Sandpiper",
@@ -4609,7 +4610,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "troglodytes-aedon": {
       "common_name": "Northern House Wren",
@@ -4627,7 +4628,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "troglodytes-hiemalis": {
       "common_name": "Winter Wren",
@@ -4645,7 +4646,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "turdus-migratorius": {
       "common_name": "American Robin",
@@ -4681,7 +4682,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "tyrannus-verticalis": {
       "common_name": "Western Kingbird",
@@ -4699,7 +4700,7 @@
         "holes_filled": 3,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "tyto-furcata": {
       "common_name": "American Barn Owl",
@@ -4717,7 +4718,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "vireo-flavifrons": {
       "common_name": "Yellow-throated Vireo",
@@ -4735,7 +4736,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "vireo-gilvus": {
       "common_name": "Warbling Vireo",
@@ -4753,7 +4754,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "vireo-griseus": {
       "common_name": "White-eyed Vireo",
@@ -4771,7 +4772,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "vireo-solitarius": {
       "common_name": "Blue-headed Vireo",
@@ -4789,7 +4790,7 @@
         "holes_filled": 2,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "xanthocephalus-xanthocephalus": {
       "common_name": "Yellow-headed Blackbird",
@@ -4807,7 +4808,7 @@
         "holes_filled": 1,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "zenaida-asiatica": {
       "common_name": "White-winged Dove",
@@ -4825,7 +4826,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "zonotrichia-albicollis": {
       "common_name": "White-throated Sparrow",
@@ -4843,7 +4844,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "zonotrichia-leucophrys": {
       "common_name": "White-crowned Sparrow",
@@ -4861,7 +4862,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     }
   }
 }
