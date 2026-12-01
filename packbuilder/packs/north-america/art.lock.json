@@ -1621,7 +1621,7 @@
     "corthylio-calendula": {
       "common_name": "Ruby-crowned Kinglet",
       "photos": [
-        732782894
+        608926561
       ],
       "isolate": "bird-isolate@1",
       "first_isolate_seed": 49,
@@ -1629,11 +1629,11 @@
       "faithful": true,
       "fidelity": {
         "isolated": {
-          "iou": 0.963,
-          "dE_mean": 4.4,
-          "dE_p95": 10.5,
-          "dL": -0.2,
-          "dC": 0.1,
+          "iou": 0.929,
+          "dE_mean": 2.5,
+          "dE_p95": 7.6,
+          "dL": 0.1,
+          "dC": -0.1,
           "faithful": true
         }
       },

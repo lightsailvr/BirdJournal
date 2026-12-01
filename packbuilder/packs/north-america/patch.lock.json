@@ -11589,39 +11589,30 @@
     },
     "regulus-satrapa": {
       "common_name": "Golden-crowned Kinglet",
-      "seed": 3912695792,
+      "seed": 658044849,
       "dark": false,
       "measure": {
-        "iou": 0.937,
-        "dE_mean": 8.1,
-        "dE_p95": 13.5,
-        "dL": -7.0,
-        "dC": 3.4,
+        "iou": 0.933,
+        "dE_mean": 6.2,
+        "dE_p95": 11.0,
+        "dL": -5.3,
+        "dC": 2.5,
         "faithful": true
       },
       "card_at_edge": 0.0,
       "attempts": 1,
-      "shape_fit": 0.974,
-      "aspect": 1.522,
+      "shape_fit": 0.983,
+      "aspect": 1.402,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.178,
+        "scale": 1.052,
         "lost": [
-          0.102,
-          0.0
+          0.021,
+          0.015
         ]
       },
-      "margin": 0.22,
-      "margin_anchor": "centre",
-      "margin_try": 1,
-      "margin_checks": {
-        "clear": false,
-        "runs_on": true,
-        "cord_inside": []
-      },
-      "bird_clear": false,
-      "sha256": "0591faa047e03dfdd5c6f06402200877516ffc870638fb975dcb4acd03d004b9",
-      "reused_painting": "b277c0ed9d5b16ad1fa79d00cf1be6d27a6b39d17d48a215b589a587f83a0024",
+      "bird_clear": true,
+      "sha256": "17bf1086dab4da73f36937762b9e0ab6157311c029eaddd4101f85c50d06dde7",
       "photos": [
         652918882
       ],
@@ -11640,12 +11631,12 @@
       "prompts": 3,
       "setting": "perch",
       "markings": "Both feet are closed round one plain brown branch that runs under the bird from side to side, so it clearly perches on it; it never stands on nothing. The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border.",
-      "crop": [
-        -0.35,
-        -0.2,
-        1.35,
-        1.2
-      ],
+      "guide": {
+        "width": 0.42,
+        "denoise": 0.9,
+        "perch": true
+      },
+      "pinned_seed": 658044849,
       "review": "pending",
       "rejected_seeds": [
         5593818,
@@ -11654,6 +11645,7 @@
         2572946273,
         121151171,
         1883221589,
+        3912695792,
         3912695792
       ],
       "why": "maintainer, round 5 review: \"need branch to sit on\""
@@ -12297,39 +12289,30 @@
     },
     "setophaga-dominica": {
       "common_name": "Yellow-throated Warbler",
-      "seed": 3123049429,
+      "seed": 1950141071,
       "dark": false,
       "measure": {
-        "iou": 0.629,
-        "dE_mean": 13.9,
-        "dE_p95": 37.4,
-        "dL": 2.5,
-        "dC": 6.3,
-        "faithful": false
+        "iou": 0.895,
+        "dE_mean": 9.0,
+        "dE_p95": 18.8,
+        "dL": 4.8,
+        "dC": -1.6,
+        "faithful": true
       },
       "card_at_edge": 0.0,
       "attempts": 1,
-      "shape_fit": 0.978,
-      "aspect": 1.616,
+      "shape_fit": 0.982,
+      "aspect": 1.362,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.245,
+        "scale": 1.037,
         "lost": [
-          0.174,
-          0.0
+          0.015,
+          0.025
         ]
       },
-      "margin": 0.28,
-      "margin_anchor": "centre",
-      "margin_try": 1,
-      "margin_checks": {
-        "clear": false,
-        "runs_on": true,
-        "cord_inside": []
-      },
-      "bird_clear": false,
-      "sha256": "1deed38d25d9befea391355f774ce7effc4ec431cb6b67bbd3c368bfe0aba4a3",
-      "reused_painting": "ee9f47c54b31a6f2fe788dcf087894045e98477c2b88eb0ba2b08ad58741eb3a",
+      "bird_clear": true,
+      "sha256": "98d4882e25a1ae305ed6ad68e76335733d18cf320b5404fe87b796cc4a22ad75",
       "photos": [
         708670675
       ],
@@ -12347,13 +12330,13 @@
       },
       "prompts": 3,
       "setting": "perch",
-      "markings": "The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border.",
-      "crop": [
-        -0.35,
-        -0.2,
-        1.9,
-        1.25
-      ],
+      "markings": "Both feet are closed round one plain brown branch that runs under the bird from side to side, so it clearly perches on it; it never stands on nothing. The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border. The bill ends where the painting ends; no thin lines or spikes run out from the bill or the tail. The throat is bright lemon-yellow; the belly is white, with bold black streaks down the sides; the back is grey. There is one sun only.",
+      "guide": {
+        "width": 0.42,
+        "denoise": 0.9,
+        "perch": true
+      },
+      "pinned_seed": 1950141071,
       "review": "pending",
       "rejected_seeds": [
         608265844,
@@ -12363,6 +12346,7 @@
         590127724,
         1412141820,
         1412141820,
+        3123049429,
         3123049429,
         3123049429
       ],
