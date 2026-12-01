@@ -2580,16 +2580,16 @@
     "larus-marinus": {
       "common_name": "Great Black-backed Gull",
       "photos": [
-        700736377
+        557213203
       ],
       "isolate_seed": 49,
       "workflow": "silhouette@1",
-      "sha256": "77f3b026f4becbc3e28913e4ce47152dbc8c12b559c97246e7cf8424c95b06ba",
+      "sha256": "7ef13960bd23b5818f29810f33cf539720725ce9dbd19be64a217d84a068b2c1",
       "width": 180,
-      "height": 172,
-      "bytes": 2325,
+      "height": 118,
+      "bytes": 1477,
       "measure": {
-        "bird_pixels": 657,
+        "bird_pixels": 746,
         "holes_filled": 0,
         "cut": []
       },
@@ -4238,17 +4238,17 @@
     "selasphorus-rufus": {
       "common_name": "Rufous Hummingbird",
       "photos": [
-        702007677
+        555329642
       ],
       "isolate_seed": 49,
       "workflow": "silhouette@1",
-      "sha256": "4b95db748358dd584e4639da8af6a88df320f98253605e8a6eaaca405201a7a2",
-      "width": 160,
-      "height": 180,
-      "bytes": 1805,
+      "sha256": "411433c044a4dc8e8176bb9e2921638001161768496bd9b308103541518c8b7c",
+      "width": 180,
+      "height": 144,
+      "bytes": 1844,
       "measure": {
-        "bird_pixels": 793,
-        "holes_filled": 0,
+        "bird_pixels": 693,
+        "holes_filled": 1,
         "cut": []
       },
       "review": "pending"

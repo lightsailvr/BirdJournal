@@ -56,6 +56,8 @@ PEEL_LIMIT = 0.015
 into the cut (FLUX.3 sometimes paints a lifted corner, about one patch in fifteen on the Los Angeles run), and the patch
 is painted again with the next seed."""
 PEEL_ATTEMPTS = 3
+MARGIN_TRIES = 3
+"""Seeds the band of a bird with a margin is painted with before the try that passed the most checks is kept."""
 BIRD_CLEARANCE = 3
 """Pixels at the edges of the patch's `interior` (which stops 15 px inside the cord's groove at `SIZE`) that the bird may
 not reach: a bill, tail or wingtip there is under or against the border (#217, the maintainer's test for every patch)."""
@@ -107,6 +109,10 @@ class PatchPin:
     defaults: bool = True
     """False for a bird its edition's defaults (`PatchSpec.defaults`) should leave alone (`art.patch.defaults: false`)."""
 
+    margin_anchor: str = "bottom"
+    """Where the picture drawn smaller stays put (`art.patch.margin_anchor`): "bottom" keeps its own ground at the border
+    and paints only the top and sides (the maintainer, #217: "Keep the original bottom"); "centre" paints all round."""
+
     margin: float = 0.0
     """How much smaller the kept patch's picture is drawn inside its badge, the band round it painted on
     (`art.patch.margin`, `patch_margin`): a bird the model paints from border to border (#217)."""
@@ -121,7 +127,7 @@ class PatchPin:
         box, crop, canvas = patch.get("box"), patch.get("crop"), patch.get("canvas")
         return cls(art.get("setting") or DEFAULT_SETTING, patch.get("reference"), patch.get("markings"), tuple(box) if box else None, patch.get("dark_clause", True),
                    tuple(float(part) for part in crop) if crop else None, tuple(int(side) for side in canvas) if canvas else None, patch.get("defaults", True),
-                   float(patch.get("margin", 0.0)), int(patch.get("attempts", 0)))
+                   patch.get("margin_anchor", "bottom"), float(patch.get("margin", 0.0)), int(patch.get("attempts", 0)))
 
 
 @dataclass(frozen=True)
@@ -460,10 +466,20 @@ class PatchArtist:
             if pin.margin:
                 from packbuilder.patch_margin import outpaint, prompt_for
 
-                cut = outpaint(cut, self.spec.exact, self.spec.exact.strip(), pin.margin, self.client, Workflow.load("patch-outpaint"),
-                               prompt_for(self.spec.twill, self.spec.motif), seed)
-                result["margin"] = pin.margin
-                clear = self._bird_clear(cut)
+                strip = self.spec.exact.strip()
+                made = outpaint(cut, self.spec.exact, strip, pin.margin, self.client, Workflow.load("patch-outpaint"),
+                                prompt_for(self.spec.twill, self.spec.motif), seed, tries=MARGIN_TRIES,
+                                check=lambda image: self._margin_checks(image, pin.margin, strip, pin.margin_anchor),
+                                find_bird=lambda image: self.painter.mask(image, None), anchor=pin.margin_anchor)
+                cut = made.image
+                from packbuilder.patch_margin import band_checks
+
+                checked = band_checks(cut, self.spec.exact, pin.margin, lambda image: self.painter.mask(image, None), pin.margin_anchor)
+                checked["cord_inside"] = list(cord_inside(cut, self.spec.exact, strip))
+                result.update({"margin": pin.margin, "margin_anchor": pin.margin_anchor, "margin_try": made.kept_try, "margin_checks": checked})
+                # Anchored at the bottom, the bottom is the approved original: clear is the top and the sides, and the
+                # bottom is advisory (in margin_checks); centred, it is every side, as for any patch.
+                clear = checked["clear"] if pin.margin_anchor == "bottom" else self._bird_clear(cut)
             if clear is not None:
                 result["bird_clear"] = clear
         try:
@@ -475,6 +491,13 @@ class PatchArtist:
             log.warning("  %s: not measured: %s", name, error)
         result["sha256"] = self._store(cut, raw)
         return result
+
+    def _margin_checks(self, patch: Image.Image, margin: float, strip: Image.Image, anchor: str = "bottom") -> tuple[bool, bool, bool]:
+        """A painted margin's checks: the bird clear of the cord by `NEAR_CORD`, not run on into the band, no cord inside."""
+        from packbuilder.patch_margin import band_checks
+
+        found = band_checks(patch, self.spec.exact, margin, lambda image: self.painter.mask(image, None), anchor)
+        return found["clear"], not found["runs_on"], not cord_inside(patch, self.spec.exact, strip)
 
     def _bird_clear(self, patch: Image.Image) -> bool | None:
         """Whether the bird in an exact patch keeps clear of its border: BiRefNet's bird inside the cord (`interior`,

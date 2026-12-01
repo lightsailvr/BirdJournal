@@ -1,6 +1,6 @@
 {
- "version": 1,
- "comment": "A margin round a patch's picture (#217): image 1 is the picture drawn smaller in its badge, image 2 the band round it in white (what is painted). FLUX.3 Image Klein (the patch-art model, 16 steps, cfg 1, euler and simple) paints only the band: the picture is encoded, the band is its latent's noise mask, and the picture is also the reference, so the twill, rays and ground run on into the band.",
+ "version": 3,
+ "comment": "A margin round a patch's picture (#217): image 1 is the picture drawn smaller in its badge, image 2 the band round it in white (what is painted). FLUX.3 Image Klein (the patch-art model, 16 steps, cfg 1, euler and simple) paints only the band: the picture is encoded, the band is its latent's noise mask, and the picture is also the reference, so the twill, rays and ground run on into the band. Version 3: denoise 1.0 again (version 2's 0.85 with a band started from the picture's edges copied the streaks); the picture is sent at 2 / (1 - margin) its size so the band's weave is as fine as the picture's.",
  "graph": {
   "1": {"class_type": "UNETLoader", "inputs": {"unet_name": "flux3_image_klein_sd_int8_convrot.safetensors", "weight_dtype": "default"}, "_meta": {"title": "model"}},
   "2": {"class_type": "CLIPLoader", "inputs": {"clip_name": "qwen3vl_4b_int8_convrot.safetensors", "type": "flux3", "device": "default"}, "_meta": {"title": "text encoder"}},
