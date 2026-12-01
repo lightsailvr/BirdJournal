@@ -17,7 +17,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "accipiter-striatus": {
       "common_name": "Sharp-shinned Hawk",
@@ -107,7 +107,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "aix-sponsa": {
       "common_name": "Wood Duck",
@@ -233,7 +233,7 @@
         "holes_filled": 2,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "anser-albifrons": {
       "common_name": "Greater White-fronted Goose",
@@ -269,7 +269,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "anser-rossii": {
       "common_name": "Ross's Goose",
@@ -485,7 +485,7 @@
         "holes_filled": 2,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "astur-cooperii": {
       "common_name": "Cooper's Hawk",
@@ -503,7 +503,8 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "rejected",
+      "why": "maintainer, round 5 review: \"feet are missing\""
     },
     "athene-cunicularia": {
       "common_name": "Burrowing Owl",
@@ -881,7 +882,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "buteo-swainsoni": {
       "common_name": "Swainson's Hawk",
@@ -1331,7 +1332,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "chondestes-grammacus": {
       "common_name": "Lark Sparrow",
@@ -1385,7 +1386,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "circus-hudsonius": {
       "common_name": "Northern Harrier",
@@ -1511,7 +1512,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "columbina-passerina": {
       "common_name": "Common Ground Dove",
@@ -1583,7 +1584,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "corthylio-calendula": {
       "common_name": "Ruby-crowned Kinglet",
@@ -1673,7 +1674,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "cyanocitta-stelleri": {
       "common_name": "Steller's Jay",
@@ -1817,7 +1818,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "dryobates-villosus": {
       "common_name": "Hairy Woodpecker",
@@ -1873,7 +1874,7 @@
           "right"
         ]
       },
-      "review": "pending"
+      "review": "approved"
     },
     "egretta-caerulea": {
       "common_name": "Little Blue Heron",
@@ -1891,7 +1892,7 @@
         "holes_filled": 1,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "egretta-thula": {
       "common_name": "Snowy Egret",
@@ -2269,7 +2270,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "haemorhous-purpureus": {
       "common_name": "Purple Finch",
@@ -2287,7 +2288,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "haliaeetus-leucocephalus": {
       "common_name": "Bald Eagle",
@@ -2305,7 +2306,7 @@
         "holes_filled": 5,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "himantopus-mexicanus": {
       "common_name": "Black-necked Stilt",
@@ -2467,7 +2468,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "lanius-borealis": {
       "common_name": "Northern Shrike",
@@ -2593,7 +2594,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "larus-smithsonianus": {
       "common_name": "American Herring Gull",
@@ -2881,7 +2882,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "megascops-kennicottii": {
       "common_name": "Western Screech Owl",
@@ -2953,7 +2954,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "melanitta-deglandi": {
       "common_name": "White-winged Scoter",
@@ -3063,7 +3064,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "mergus-merganser": {
       "common_name": "Common Merganser",
@@ -3081,7 +3082,7 @@
         "holes_filled": 2,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "mergus-serrator": {
       "common_name": "Red-breasted Merganser",
@@ -3387,7 +3388,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "passerculus-sandwichensis": {
       "common_name": "Savannah Sparrow",
@@ -3459,7 +3460,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "pelecanus-erythrorhynchos": {
       "common_name": "American White Pelican",
@@ -3531,7 +3532,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "phalaropus-lobatus": {
       "common_name": "Red-necked Phalarope",
@@ -3585,7 +3586,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "pheucticus-ludovicianus": {
       "common_name": "Rose-breasted Grosbeak",
@@ -3909,7 +3910,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "polioptila-caerulea": {
       "common_name": "Blue-grey Gnatcatcher",
@@ -4161,7 +4162,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "sayornis-phoebe": {
       "common_name": "Eastern Phoebe",
@@ -4251,7 +4252,7 @@
         "holes_filled": 1,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "setophaga-aestiva": {
       "common_name": "American Yellow Warbler",
@@ -5223,7 +5224,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "vireo-flavifrons": {
       "common_name": "Yellow-throated Vireo",
@@ -5295,7 +5296,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "vireo-solitarius": {
       "common_name": "Blue-headed Vireo",
@@ -5367,7 +5368,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "zonotrichia-albicollis": {
       "common_name": "White-throated Sparrow",

@@ -63,7 +63,7 @@
         1.35,
         1.2
       ],
-      "review": "pending",
+      "review": "approved",
       "rejected_seeds": [
         572801981,
         1428386605,
@@ -327,7 +327,7 @@
         1.35,
         1.2
       ],
-      "review": "pending",
+      "review": "approved",
       "rejected_seeds": [
         3598176554,
         2708529598
@@ -699,7 +699,7 @@
         1.35,
         1.2
       ],
-      "review": "pending",
+      "review": "approved",
       "rejected_seeds": [
         1361757664,
         640546122,
@@ -809,7 +809,7 @@
         1.35,
         1.2
       ],
-      "review": "pending",
+      "review": "approved",
       "rejected_seeds": [
         1828692038,
         469274836
@@ -1399,7 +1399,7 @@
         960,
         864
       ],
-      "review": "pending",
+      "review": "approved",
       "rejected_seeds": [
         3712437676,
         2856353082,
@@ -1470,13 +1470,14 @@
         1.35,
         1.2
       ],
-      "review": "pending",
+      "review": "rejected",
       "rejected_seeds": [
         3855295784,
         2462848446,
-        197477383
+        197477383,
+        2093118614
       ],
-      "why": "Claude's round 4 check, before the maintainer saw it: repaint recommended: the tail reaches the lower-left border and the bird fills the badge"
+      "why": "maintainer, round 5 review: \"feet are missing\""
     },
     "athene-cunicularia": {
       "common_name": "Burrowing Owl",
@@ -1927,7 +1928,7 @@
         1.35,
         1.2
       ],
-      "review": "pending",
+      "review": "approved",
       "rejected_seeds": [
         2562772933,
         4022861654,
@@ -2600,7 +2601,7 @@
         1.35,
         1.2
       ],
-      "review": "pending",
+      "review": "approved",
       "rejected_seeds": [
         1234415764,
         1049919492,
@@ -3775,7 +3776,7 @@
         960,
         864
       ],
-      "review": "pending",
+      "review": "approved",
       "rejected_seeds": [
         47727931,
         1977578926,
@@ -3938,7 +3939,7 @@
         960,
         864
       ],
-      "review": "pending",
+      "review": "approved",
       "rejected_seeds": [
         4248203900,
         2318484206,
@@ -4279,7 +4280,7 @@
         1.35,
         1.2
       ],
-      "review": "pending",
+      "review": "approved",
       "rejected_seeds": [
         2982012965,
         3334133941
@@ -4485,7 +4486,7 @@
         1.35,
         1.2
       ],
-      "review": "pending",
+      "review": "approved",
       "rejected_seeds": [
         2464587881,
         3856765183,
@@ -4544,14 +4545,15 @@
         1.35,
         1.2
       ],
-      "review": "pending",
+      "review": "rejected",
       "rejected_seeds": [
         2854160883,
         3709352294,
         1141991647,
-        857102411
+        857102411,
+        2909982187
       ],
-      "why": "Claude's round 3 check, before the maintainer saw it: on a branch now; the tail touches the left border"
+      "why": "maintainer, round 5 review: \"branch is broken between feet and feet blend in. match reference\""
     },
     "corvus-brachyrhynchos": {
       "common_name": "American Crow",
@@ -4759,7 +4761,7 @@
         1.35,
         1.5499999999999998
       ],
-      "review": "pending",
+      "review": "approved",
       "rejected_seeds": [
         283416261,
         1742972499,
@@ -5185,14 +5187,15 @@
         1.35,
         1.5499999999999998
       ],
-      "review": "pending",
+      "review": "rejected",
       "rejected_seeds": [
         1325485670,
         939949811,
         2702126922,
+        3590856672,
         3590856672
       ],
-      "why": "Claude's round 4 check, before the maintainer saw it: repaint recommended: the tail reaches the bottom border"
+      "why": "maintainer, round 5 review: \"feet are on the wrong side. tree and feet should be flipped with sun.\""
     },
     "dryobates-villosus": {
       "common_name": "Hairy Woodpecker",
@@ -5346,7 +5349,7 @@
         1.35,
         1.2
       ],
-      "review": "pending",
+      "review": "approved",
       "rejected_seeds": [
         3234379147,
         3083830558,
@@ -5404,7 +5407,7 @@
         1.35,
         1.2
       ],
-      "review": "pending",
+      "review": "approved",
       "rejected_seeds": [
         645308076,
         1366404669,
@@ -6422,7 +6425,7 @@
         1.35,
         1.2
       ],
-      "review": "pending",
+      "review": "approved",
       "rejected_seeds": [
         1701866193,
         309811783,
@@ -6491,15 +6494,16 @@
         1.35,
         1.2
       ],
-      "review": "pending",
+      "review": "rejected",
       "rejected_seeds": [
         1816657967,
         458174652,
         2185650433,
         4114698648,
+        4114698648,
         4114698648
       ],
-      "why": "Claude's round 4 check, before the maintainer saw it: repaint recommended: the tail reaches the right border"
+      "why": "maintainer, round 5 review: \"weird horizon line that ends at the bird\""
     },
     "haliaeetus-leucocephalus": {
       "common_name": "Bald Eagle",
@@ -6555,7 +6559,7 @@
         960,
         864
       ],
-      "review": "pending",
+      "review": "approved",
       "rejected_seeds": [
         4101160848,
         2205519641,
@@ -7003,7 +7007,7 @@
         1.35,
         1.2
       ],
-      "review": "pending",
+      "review": "approved",
       "rejected_seeds": [
         2991076915,
         3310290600,
@@ -7349,7 +7353,7 @@
         960,
         864
       ],
-      "review": "pending",
+      "review": "approved",
       "rejected_seeds": [
         262407505,
         2023962056,
@@ -8133,7 +8137,7 @@
         1.35,
         1.5499999999999998
       ],
-      "review": "pending",
+      "review": "approved",
       "rejected_seeds": [
         2614141919,
         3973550923,
@@ -8331,7 +8335,7 @@
         960,
         864
       ],
-      "review": "pending",
+      "review": "approved",
       "rejected_seeds": [
         9032514,
         2005853141,
@@ -8648,7 +8652,7 @@
         1.35,
         1.2
       ],
-      "review": "pending",
+      "review": "approved",
       "rejected_seeds": [
         992456907,
         1277198431,
@@ -8724,7 +8728,7 @@
         960,
         864
       ],
-      "review": "pending",
+      "review": "approved",
       "rejected_seeds": [
         2592426699,
         3984751197,
@@ -8908,7 +8912,7 @@
         1.35,
         1.2
       ],
-      "review": "pending",
+      "review": "approved",
       "rejected_seeds": [
         4202858582,
         2374351044,
@@ -9612,7 +9616,7 @@
         1.35,
         1.2
       ],
-      "review": "pending",
+      "review": "approved",
       "rejected_seeds": [
         1507932794,
         786828014,
@@ -9814,7 +9818,7 @@
         1.35,
         1.2
       ],
-      "review": "pending",
+      "review": "approved",
       "rejected_seeds": [
         831690285,
         1184212668,
@@ -10036,7 +10040,7 @@
         1.35,
         1.2
       ],
-      "review": "pending",
+      "review": "approved",
       "rejected_seeds": [
         3760641003,
         2535580542,
@@ -10221,7 +10225,7 @@
         1.35,
         1.5499999999999998
       ],
-      "review": "pending",
+      "review": "approved",
       "rejected_seeds": [
         3256445660,
         3038665292,
@@ -11134,7 +11138,7 @@
         1.35,
         1.2
       ],
-      "review": "pending",
+      "review": "approved",
       "rejected_seeds": [
         363224014,
         1654745946,
@@ -11655,15 +11659,16 @@
         1.35,
         1.2
       ],
-      "review": "pending",
+      "review": "rejected",
       "rejected_seeds": [
         5593818,
         2001889870,
         3998956536,
         2572946273,
-        121151171
+        121151171,
+        1883221589
       ],
-      "why": "Claude's round 3 check, before the maintainer saw it: repaint recommended: still cut 21%, bill and tail at the border"
+      "why": "maintainer, round 5 review: \"need branch to sit on\""
     },
     "riparia-riparia": {
       "common_name": "Sand Martin",
@@ -12062,7 +12067,7 @@
         1.35,
         1.2
       ],
-      "review": "pending",
+      "review": "approved",
       "rejected_seeds": [
         3073366985,
         3223907168,
@@ -12659,7 +12664,7 @@
         1.35,
         1.2
       ],
-      "review": "pending",
+      "review": "approved",
       "rejected_seeds": [
         4172661588,
         2410869700,
@@ -13253,13 +13258,14 @@
         1.35,
         1.2
       ],
-      "review": "pending",
+      "review": "rejected",
       "rejected_seeds": [
         2203350368,
         4099098103,
-        1834619980
+        1834619980,
+        442311898
       ],
-      "why": "Claude's round 3 check, before the maintainer saw it: on a branch now; the tail is cut at the left border (cut 11%)"
+      "why": "maintainer, round 5 review: \"missing branch\""
     },
     "spinus-psaltria": {
       "common_name": "Lesser Goldfinch",
@@ -14621,7 +14627,7 @@
         1.3,
         1.25
       ],
-      "review": "pending",
+      "review": "approved",
       "rejected_seeds": [
         912261424,
         1097281976,
@@ -14823,7 +14829,7 @@
         1.35,
         1.2
       ],
-      "review": "pending",
+      "review": "approved",
       "rejected_seeds": [
         929189618,
         1080393318
@@ -15018,7 +15024,7 @@
         1.35,
         1.2
       ],
-      "review": "pending",
+      "review": "approved",
       "rejected_seeds": [
         3079510984,
         3230313312
