@@ -1588,17 +1588,17 @@
     "corthylio-calendula": {
       "common_name": "Ruby-crowned Kinglet",
       "photos": [
-        608926561
+        594222812
       ],
       "isolate_seed": 49,
       "workflow": "silhouette@1",
-      "sha256": "9e8200313cb49a5f50cbaa1e0ffbb1b7efc7c1c6b1252171c011eff07a63b6d3",
+      "sha256": "709f03f0333925e2738519db89d8f9c29af694e00853ddc0fe2063edad1dfa9a",
       "width": 180,
-      "height": 124,
-      "bytes": 1830,
+      "height": 140,
+      "bytes": 1953,
       "measure": {
-        "bird_pixels": 847,
-        "holes_filled": 2,
+        "bird_pixels": 683,
+        "holes_filled": 0,
         "cut": []
       },
       "review": "pending"
