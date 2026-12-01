@@ -1413,15 +1413,15 @@
       "seed": 3802587445,
       "dark": false,
       "measure": {
-        "iou": 0.827,
-        "dE_mean": 11.8,
-        "dE_p95": 23.0,
-        "dL": 2.2,
-        "dC": 4.6,
+        "iou": 0.763,
+        "dE_mean": 12.2,
+        "dE_p95": 23.5,
+        "dL": 4.1,
+        "dC": 4.8,
         "faithful": false
       },
       "card_at_edge": 0.0,
-      "attempts": 5,
+      "attempts": 1,
       "shape_fit": 0.97,
       "aspect": 1.475,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
@@ -1432,8 +1432,17 @@
           0.0
         ]
       },
-      "bird_clear": false,
-      "sha256": "d9bc7900054b24bf68abab85ceeb083cde66b876ebf2371272ff9f00053bbd7b",
+      "margin": 0.22,
+      "margin_anchor": "centre",
+      "margin_try": 1,
+      "margin_checks": {
+        "clear": true,
+        "runs_on": false,
+        "cord_inside": []
+      },
+      "bird_clear": true,
+      "sha256": "8c9540ff396afd7dc06384d0500a481e3a09d735620b6b18200b6263b5b7e8d5",
+      "reused_painting": "d9bc7900054b24bf68abab85ceeb083cde66b876ebf2371272ff9f00053bbd7b",
       "photos": [
         753570744
       ],
@@ -1463,7 +1472,8 @@
         3855295784,
         2462848446,
         197477383,
-        2093118614
+        2093118614,
+        3802587445
       ],
       "why": "maintainer, round 5 review: \"feet are missing\""
     },
@@ -6426,15 +6436,15 @@
       "seed": 2234230046,
       "dark": false,
       "measure": {
-        "iou": 0.694,
-        "dE_mean": 33.6,
-        "dE_p95": 47.2,
-        "dL": 24.4,
-        "dC": 4.6,
+        "iou": 0.645,
+        "dE_mean": 35.8,
+        "dE_p95": 52.0,
+        "dL": 27.1,
+        "dC": 6.0,
         "faithful": false
       },
       "card_at_edge": 0.0,
-      "attempts": 7,
+      "attempts": 1,
       "shape_fit": 0.979,
       "aspect": 1.536,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
@@ -6455,7 +6465,8 @@
         "cord_inside": []
       },
       "bird_clear": false,
-      "sha256": "0fe9d56baa67c90a8b12b7a1161634e7819e3565f7c3114e08f9b24dd7b71efc",
+      "sha256": "27be0f380b4b9a01de90ed90d41d46a0e21383a20f8bc50af2cf46bd99157ce2",
+      "reused_painting": "0fe9d56baa67c90a8b12b7a1161634e7819e3565f7c3114e08f9b24dd7b71efc",
       "photos": [
         758371005
       ],
@@ -6487,7 +6498,8 @@
         2185650433,
         4114698648,
         4114698648,
-        4114698648
+        4114698648,
+        2234230046
       ],
       "why": "maintainer, round 5 review: \"weird horizon line that ends at the bird\""
     },
@@ -11588,15 +11600,15 @@
       "seed": 3912695792,
       "dark": false,
       "measure": {
-        "iou": 0.947,
-        "dE_mean": 7.9,
-        "dE_p95": 14.2,
-        "dL": -6.7,
+        "iou": 0.937,
+        "dE_mean": 8.1,
+        "dE_p95": 13.5,
+        "dL": -7.0,
         "dC": 3.4,
         "faithful": true
       },
       "card_at_edge": 0.0,
-      "attempts": 2,
+      "attempts": 1,
       "shape_fit": 0.974,
       "aspect": 1.522,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
@@ -11607,8 +11619,17 @@
           0.0
         ]
       },
+      "margin": 0.22,
+      "margin_anchor": "centre",
+      "margin_try": 1,
+      "margin_checks": {
+        "clear": false,
+        "runs_on": true,
+        "cord_inside": []
+      },
       "bird_clear": false,
-      "sha256": "b277c0ed9d5b16ad1fa79d00cf1be6d27a6b39d17d48a215b589a587f83a0024",
+      "sha256": "0591faa047e03dfdd5c6f06402200877516ffc870638fb975dcb4acd03d004b9",
+      "reused_painting": "b277c0ed9d5b16ad1fa79d00cf1be6d27a6b39d17d48a215b589a587f83a0024",
       "photos": [
         652918882
       ],
@@ -11640,7 +11661,8 @@
         3998956536,
         2572946273,
         121151171,
-        1883221589
+        1883221589,
+        3912695792
       ],
       "why": "maintainer, round 5 review: \"need branch to sit on\""
     },
@@ -12286,11 +12308,11 @@
       "seed": 3123049429,
       "dark": false,
       "measure": {
-        "iou": 0.637,
-        "dE_mean": 14.2,
-        "dE_p95": 38.7,
+        "iou": 0.629,
+        "dE_mean": 13.9,
+        "dE_p95": 37.4,
         "dL": 2.5,
-        "dC": 6.4,
+        "dC": 6.3,
         "faithful": false
       },
       "card_at_edge": 0.0,
@@ -12314,8 +12336,8 @@
         "cord_inside": []
       },
       "bird_clear": false,
-      "sha256": "ee9f47c54b31a6f2fe788dcf087894045e98477c2b88eb0ba2b08ad58741eb3a",
-      "reused_painting": "08fe8bb304c3fadc745b580189571de2919d38800308ae00d948428fb39ff591",
+      "sha256": "1deed38d25d9befea391355f774ce7effc4ec431cb6b67bbd3c368bfe0aba4a3",
+      "reused_painting": "ee9f47c54b31a6f2fe788dcf087894045e98477c2b88eb0ba2b08ad58741eb3a",
       "photos": [
         708670675
       ],
@@ -12349,6 +12371,7 @@
         590127724,
         1412141820,
         1412141820,
+        3123049429,
         3123049429
       ],
       "why": "Claude's round 3 check, before the maintainer saw it: repaint recommended: still cut 22%, bill and tail at the border"
