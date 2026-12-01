@@ -2940,16 +2940,16 @@
     "melanitta-americana": {
       "common_name": "Black Scoter",
       "photos": [
-        674226088
+        464151629
       ],
       "isolate_seed": 49,
       "workflow": "silhouette@1",
-      "sha256": "a89675b3344d54d245ee500659b12a21d75806ec5ba66db0bff220eafdcc0451",
+      "sha256": "d7a41f62388defdfcf1842ff6f5ad294e7a896603c605fc1dbd53bad83582dc8",
       "width": 180,
-      "height": 85,
-      "bytes": 1151,
+      "height": 86,
+      "bytes": 1221,
       "measure": {
-        "bird_pixels": 428,
+        "bird_pixels": 736,
         "holes_filled": 0,
         "cut": []
       },

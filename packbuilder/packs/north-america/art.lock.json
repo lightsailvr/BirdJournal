@@ -6073,7 +6073,7 @@
     "melanitta-americana": {
       "common_name": "Black Scoter",
       "photos": [
-        674226088
+        464151629
       ],
       "isolate": "bird-isolate@1",
       "first_isolate_seed": 49,
@@ -6081,11 +6081,11 @@
       "faithful": true,
       "fidelity": {
         "isolated": {
-          "iou": 0.956,
-          "dE_mean": 2.6,
-          "dE_p95": 7.0,
-          "dL": 0.1,
-          "dC": -0.2,
+          "iou": 0.935,
+          "dE_mean": 2.7,
+          "dE_p95": 6.6,
+          "dL": -0.0,
+          "dC": 0.8,
           "faithful": true
         }
       },

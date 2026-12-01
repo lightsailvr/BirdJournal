@@ -1341,15 +1341,15 @@
       "seed": 1145969690,
       "dark": false,
       "measure": {
-        "iou": 0.896,
-        "dE_mean": 9.0,
-        "dE_p95": 19.2,
-        "dL": 7.2,
-        "dC": -0.6,
+        "iou": 0.889,
+        "dE_mean": 8.7,
+        "dE_p95": 18.5,
+        "dL": 7.1,
+        "dC": -0.5,
         "faithful": true
       },
       "card_at_edge": 0.0,
-      "attempts": 5,
+      "attempts": 1,
       "shape_fit": 0.979,
       "aspect": 1.429,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
@@ -1360,8 +1360,17 @@
           0.0
         ]
       },
-      "bird_clear": false,
-      "sha256": "4b6cac59be110bda27d06889e9f0094d31aa6762c14a0574a4fd70047cab9b25",
+      "margin": 0.22,
+      "margin_anchor": "centre",
+      "margin_try": 1,
+      "margin_checks": {
+        "clear": true,
+        "runs_on": false,
+        "cord_inside": []
+      },
+      "bird_clear": true,
+      "sha256": "b98798d3ff943c6db985eea5baa75eb60e192a4f96064640a7775a4b1e5777c9",
+      "reused_painting": "4b6cac59be110bda27d06889e9f0094d31aa6762c14a0574a4fd70047cab9b25",
       "photos": [
         252293127
       ],
@@ -1394,7 +1403,8 @@
       "rejected_seeds": [
         3712437676,
         2856353082,
-        860433537
+        860433537,
+        1145969690
       ],
       "why": "Claude's round 4 check, before the maintainer saw it: repaint recommended: in flight, the tail cut at the left border and the colours wrong for an adult (12%)"
     },
@@ -1863,11 +1873,11 @@
       "seed": 2678918106,
       "dark": false,
       "measure": {
-        "iou": 0.906,
-        "dE_mean": 7.9,
-        "dE_p95": 15.4,
-        "dL": 2.7,
-        "dC": 2.0,
+        "iou": 0.905,
+        "dE_mean": 7.8,
+        "dE_p95": 15.3,
+        "dL": 2.8,
+        "dC": 1.9,
         "faithful": true
       },
       "card_at_edge": 0.0,
@@ -1882,20 +1892,17 @@
           0.019
         ]
       },
-      "margin": 0.18,
-      "margin_anchor": "bottom",
+      "margin": 0.2,
+      "margin_anchor": "centre",
       "margin_try": 1,
       "margin_checks": {
         "clear": true,
         "runs_on": false,
-        "bottom_advisory": {
-          "near": true,
-          "distance_px": 5
-        },
         "cord_inside": []
       },
       "bird_clear": true,
-      "sha256": "9796d5c13d1ef54f39b019215bf7b4cb4c4f1f1f644e9fb4eb392f1b808e2b4c",
+      "sha256": "41e7e214bf98f6f462abb997dcdbc0702e73bc7fb6cf00bfbae8e079c9f27e3a",
+      "reused_painting": "9796d5c13d1ef54f39b019215bf7b4cb4c4f1f1f644e9fb4eb392f1b808e2b4c",
       "photos": [
         764029674
       ],
@@ -1925,7 +1932,8 @@
         2562772933,
         4022861654,
         1993256689,
-        29990521
+        29990521,
+        2678918106
       ],
       "why": "Claude's round 3 check, before the maintainer saw it: on a branch now; the tail tip touches the right border"
     },
@@ -4697,15 +4705,15 @@
       "seed": 2314061696,
       "dark": false,
       "measure": {
-        "iou": 0.877,
-        "dE_mean": 15.4,
-        "dE_p95": 26.2,
-        "dL": -11.4,
-        "dC": -6.2,
+        "iou": 0.842,
+        "dE_mean": 14.9,
+        "dE_p95": 23.4,
+        "dL": -11.5,
+        "dC": -6.3,
         "faithful": false
       },
       "card_at_edge": 0.0,
-      "attempts": 2,
+      "attempts": 1,
       "shape_fit": 0.979,
       "aspect": 1.402,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
@@ -4716,8 +4724,17 @@
           0.0
         ]
       },
-      "bird_clear": false,
-      "sha256": "6526209efc2977324d1964b4ad2b031cdf56c26775e8c66103d4d1a0621a0c4d",
+      "margin": 0.22,
+      "margin_anchor": "centre",
+      "margin_try": 1,
+      "margin_checks": {
+        "clear": true,
+        "runs_on": false,
+        "cord_inside": []
+      },
+      "bird_clear": true,
+      "sha256": "fd8fb66c12f9d3da25976f52532d890545b95c33bb5272bff50fd75222d20d76",
+      "reused_painting": "6526209efc2977324d1964b4ad2b031cdf56c26775e8c66103d4d1a0621a0c4d",
       "photos": [
         751434197
       ],
@@ -4746,7 +4763,8 @@
       "rejected_seeds": [
         283416261,
         1742972499,
-        4276811754
+        4276811754,
+        2314061696
       ],
       "why": "Claude's round 4 check, before the maintainer saw it: repaint recommended: the tail reaches the bottom border"
     },
@@ -5113,15 +5131,15 @@
       "seed": 3590856672,
       "dark": false,
       "measure": {
-        "iou": 0.928,
-        "dE_mean": 3.9,
-        "dE_p95": 9.0,
-        "dL": -1.7,
+        "iou": 0.921,
+        "dE_mean": 3.2,
+        "dE_p95": 7.3,
+        "dL": -1.8,
         "dC": 0.7,
         "faithful": true
       },
       "card_at_edge": 0.0,
-      "attempts": 2,
+      "attempts": 1,
       "shape_fit": 0.977,
       "aspect": 1.46,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
@@ -5132,8 +5150,17 @@
           0.0
         ]
       },
-      "bird_clear": false,
-      "sha256": "c80b8d635aa89cefab41f1d53480b2b8ef3f9e252d3a356df9db85e7174229a5",
+      "margin": 0.22,
+      "margin_anchor": "centre",
+      "margin_try": 1,
+      "margin_checks": {
+        "clear": true,
+        "runs_on": false,
+        "cord_inside": []
+      },
+      "bird_clear": true,
+      "sha256": "7f09eeabb3a7a4882857f53303d830059c88ac1d80a936bf5847eb0e6e5ed696",
+      "reused_painting": "c80b8d635aa89cefab41f1d53480b2b8ef3f9e252d3a356df9db85e7174229a5",
       "photos": [
         662422218
       ],
@@ -5162,7 +5189,8 @@
       "rejected_seeds": [
         1325485670,
         939949811,
-        2702126922
+        2702126922,
+        3590856672
       ],
       "why": "Claude's round 4 check, before the maintainer saw it: repaint recommended: the tail reaches the bottom border"
     },
@@ -6340,11 +6368,11 @@
       "seed": 4235803499,
       "dark": false,
       "measure": {
-        "iou": 0.974,
+        "iou": 0.965,
         "dE_mean": 12.4,
-        "dE_p95": 16.3,
-        "dL": -11.7,
-        "dC": 1.7,
+        "dE_p95": 16.2,
+        "dL": -11.8,
+        "dC": 1.6,
         "faithful": false
       },
       "card_at_edge": 0.0,
@@ -6359,20 +6387,17 @@
           0.056
         ]
       },
-      "margin": 0.18,
-      "margin_anchor": "bottom",
-      "margin_try": 1,
+      "margin": 0.2,
+      "margin_anchor": "centre",
+      "margin_try": 2,
       "margin_checks": {
         "clear": true,
         "runs_on": false,
-        "bottom_advisory": {
-          "near": true,
-          "distance_px": 5
-        },
         "cord_inside": []
       },
       "bird_clear": true,
-      "sha256": "2ea67f1d53c00d23f1737bc5ed958f36cbc632df2009e6c9f0ecf30b577a12f3",
+      "sha256": "51695a88f9ec1fbc6dca28ff437463ceea214b66713cfcd5042a53108eeb9a62",
+      "reused_painting": "2ea67f1d53c00d23f1737bc5ed958f36cbc632df2009e6c9f0ecf30b577a12f3",
       "photos": [
         744149623
       ],
@@ -6401,7 +6426,8 @@
       "rejected_seeds": [
         1701866193,
         309811783,
-        2340293629
+        2340293629,
+        4235803499
       ],
       "why": "Claude's round 4 check, before the maintainer saw it: repaint recommended: the tail runs down to the bottom border"
     },
@@ -6418,7 +6444,7 @@
         "faithful": false
       },
       "card_at_edge": 0.0054,
-      "attempts": 2,
+      "attempts": 1,
       "shape_fit": 0.98,
       "aspect": 1.391,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
@@ -6435,6 +6461,7 @@
       "margin_checks": {
         "clear": false,
         "runs_on": true,
+        "scenery_clear": false,
         "bottom_advisory": {
           "near": true,
           "distance_px": 6
@@ -6443,6 +6470,7 @@
       },
       "bird_clear": false,
       "sha256": "73443f688d227a09224babd050ae8d8f7edb35496b47ff8676ec511772682d90",
+      "reused_painting": "73443f688d227a09224babd050ae8d8f7edb35496b47ff8676ec511772682d90",
       "photos": [
         758371005
       ],
@@ -6471,7 +6499,8 @@
       "rejected_seeds": [
         1816657967,
         458174652,
-        2185650433
+        2185650433,
+        4114698648
       ],
       "why": "Claude's round 4 check, before the maintainer saw it: repaint recommended: the tail reaches the right border"
     },
@@ -8053,11 +8082,11 @@
       "seed": 2629658564,
       "dark": false,
       "measure": {
-        "iou": 0.958,
-        "dE_mean": 15.5,
-        "dE_p95": 20.5,
-        "dL": 8.5,
-        "dC": 5.8,
+        "iou": 0.948,
+        "dE_mean": 15.3,
+        "dE_p95": 19.7,
+        "dL": 8.2,
+        "dC": 5.9,
         "faithful": false
       },
       "card_at_edge": 0.0,
@@ -8072,8 +8101,17 @@
           0.017
         ]
       },
-      "bird_clear": false,
-      "sha256": "86851454b6d8a77c52d7d191a7514765371b167fa3b2a9566d384270462728f0",
+      "margin": 0.22,
+      "margin_anchor": "centre",
+      "margin_try": 1,
+      "margin_checks": {
+        "clear": true,
+        "runs_on": false,
+        "cord_inside": []
+      },
+      "bird_clear": true,
+      "sha256": "dedbda7a79d3d59d371f460d90b0723db99e1c63ebb12cdb613bbbdfb5a32ba4",
+      "reused_painting": "86851454b6d8a77c52d7d191a7514765371b167fa3b2a9566d384270462728f0",
       "photos": [
         670211110
       ],
@@ -8103,7 +8141,8 @@
         2614141919,
         3973550923,
         1977533171,
-        47837800
+        47837800,
+        2629658564
       ],
       "why": "Claude's round 3 check, before the maintainer saw it: repaint recommended: a songbird, not an owl; the new reference's isolated bird came out green"
     },
@@ -8243,32 +8282,32 @@
     },
     "melanitta-americana": {
       "common_name": "Black Scoter",
-      "seed": 2575336184,
+      "seed": 132388700,
       "dark": false,
       "measure": {
-        "iou": 0.933,
-        "dE_mean": 10.6,
-        "dE_p95": 37.3,
-        "dL": 0.5,
-        "dC": -1.2,
-        "faithful": false
+        "iou": 0.923,
+        "dE_mean": 4.5,
+        "dE_p95": 10.4,
+        "dL": 0.7,
+        "dC": -0.6,
+        "faithful": true
       },
       "card_at_edge": 0.0,
-      "attempts": 1,
-      "shape_fit": 0.98,
-      "aspect": 1.325,
+      "attempts": 2,
+      "shape_fit": 0.981,
+      "aspect": 1.311,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.045,
+        "scale": 1.041,
         "lost": [
           0.0,
-          0.06
+          0.065
         ]
       },
-      "bird_clear": true,
-      "sha256": "b5b17d82a96c3e8fa856574d8739c0edf41180c834e3506aeea23679c40b85fe",
+      "bird_clear": false,
+      "sha256": "b2922baacd31d8e56d195aefb366e15ccd7c573779b35ce2313e094d6a9d7766",
       "photos": [
-        674226088
+        464151629
       ],
       "isolate_seed": 49,
       "workflow": "patch-art@1",
@@ -8299,7 +8338,8 @@
       "rejected_seeds": [
         9032514,
         2005853141,
-        4001870447
+        4001870447,
+        2575336184
       ],
       "why": "Claude's round 4 check, before the maintainer saw it: repaint recommended: the tail reaches the left border, and pale patches on a bird that is black all over (13%)"
     },
@@ -8557,15 +8597,15 @@
       "seed": 1011512530,
       "dark": false,
       "measure": {
-        "iou": 0.931,
+        "iou": 0.923,
         "dE_mean": 8.2,
-        "dE_p95": 15.0,
-        "dL": 5.6,
+        "dE_p95": 15.2,
+        "dL": 5.5,
         "dC": 3.9,
         "faithful": true
       },
       "card_at_edge": 0.0,
-      "attempts": 3,
+      "attempts": 1,
       "shape_fit": 0.987,
       "aspect": 1.419,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
@@ -8576,20 +8616,17 @@
           0.0
         ]
       },
-      "margin": 0.18,
-      "margin_anchor": "bottom",
+      "margin": 0.2,
+      "margin_anchor": "centre",
       "margin_try": 1,
       "margin_checks": {
         "clear": true,
         "runs_on": false,
-        "bottom_advisory": {
-          "near": true,
-          "distance_px": 5
-        },
         "cord_inside": []
       },
       "bird_clear": true,
-      "sha256": "e2aba6166fe868f6877edb41d2a6b860393a98103571d8a91c52605cb0bbd7d7",
+      "sha256": "281ad326ce28ed49c854c467b77fb555388ce4debb1b7e665621cfc58f95cf0e",
+      "reused_painting": "e2aba6166fe868f6877edb41d2a6b860393a98103571d8a91c52605cb0bbd7d7",
       "photos": [
         739812861
       ],
@@ -8619,7 +8656,8 @@
         992456907,
         1277198431,
         3576287719,
-        2720981368
+        2720981368,
+        1011512530
       ],
       "why": "Claude's round 3 check, before the maintainer saw it: no bug, but the tail tip reaches the lower-left border; the new silhouette (from 739812861) is a whole sparrow side-on, though its small bill barely shows"
     },
@@ -8815,10 +8853,10 @@
       "seed": 2330492123,
       "dark": false,
       "measure": {
-        "iou": 0.919,
-        "dE_mean": 8.0,
-        "dE_p95": 13.3,
-        "dL": 6.6,
+        "iou": 0.929,
+        "dE_mean": 7.8,
+        "dE_p95": 12.6,
+        "dL": 6.4,
         "dC": -1.6,
         "faithful": true
       },
@@ -8834,20 +8872,21 @@
           0.0
         ]
       },
-      "margin": 0.18,
+      "margin": 0.24,
       "margin_anchor": "bottom",
-      "margin_try": 1,
+      "margin_try": 4,
       "margin_checks": {
-        "clear": false,
-        "runs_on": true,
+        "clear": true,
+        "runs_on": false,
         "bottom_advisory": {
           "near": false,
-          "distance_px": 16
+          "distance_px": 15
         },
         "cord_inside": []
       },
-      "bird_clear": false,
-      "sha256": "69ce10bc7dd393f395f3724e78baccbca48b21f32d0d4f3cc58c22f1c39c8a5d",
+      "bird_clear": true,
+      "sha256": "fc41bcd72cc4d8ab8cad6bb009a007842b058b450df81ff1572411d338232b43",
+      "reused_painting": "69ce10bc7dd393f395f3724e78baccbca48b21f32d0d4f3cc58c22f1c39c8a5d",
       "photos": [
         767934138
       ],
@@ -8878,7 +8917,8 @@
         2374351044,
         344779130,
         1670109678,
-        4260318287
+        4260318287,
+        2330492123
       ],
       "why": "Claude's round 3 check, before the maintainer saw it: the tail tip touches the left border; the bill is clear"
     },
@@ -10126,15 +10166,15 @@
       "seed": 1527790439,
       "dark": false,
       "measure": {
-        "iou": 0.967,
+        "iou": 0.96,
         "dE_mean": 4.5,
-        "dE_p95": 9.1,
-        "dL": -2.2,
+        "dE_p95": 9.0,
+        "dL": -2.4,
         "dC": 2.1,
         "faithful": true
       },
       "card_at_edge": 0.0,
-      "attempts": 2,
+      "attempts": 1,
       "shape_fit": 0.977,
       "aspect": 1.422,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
@@ -10145,8 +10185,17 @@
           0.0
         ]
       },
-      "bird_clear": false,
-      "sha256": "5ac2031c37cb3afdd952535cb3e344e6479f317bf3d8fe134adb9c9ffe22cf18",
+      "margin": 0.22,
+      "margin_anchor": "centre",
+      "margin_try": 1,
+      "margin_checks": {
+        "clear": true,
+        "runs_on": false,
+        "cord_inside": []
+      },
+      "bird_clear": true,
+      "sha256": "9692cd66e06be95616430e8945b095e8cdf5c6d522a37512228473a2bc3bc575",
+      "reused_painting": "5ac2031c37cb3afdd952535cb3e344e6479f317bf3d8fe134adb9c9ffe22cf18",
       "photos": [
         767736197
       ],
@@ -10175,7 +10224,8 @@
       "rejected_seeds": [
         3256445660,
         3038665292,
-        739707890
+        739707890,
+        1527790439
       ],
       "why": "Claude's round 4 check, before the maintainer saw it: repaint recommended: the long tail reaches the lower-left border"
     },
@@ -11703,42 +11753,42 @@
     },
     "sayornis-nigricans": {
       "common_name": "Black Phoebe",
-      "seed": 2971683344,
+      "seed": 3324476063,
       "dark": false,
       "measure": {
-        "iou": 0.681,
-        "dE_mean": 13.9,
-        "dE_p95": 32.8,
-        "dL": -7.9,
-        "dC": -2.0,
-        "faithful": false
+        "iou": 0.908,
+        "dE_mean": 8.2,
+        "dE_p95": 15.8,
+        "dL": -5.9,
+        "dC": -0.4,
+        "faithful": true
       },
-      "card_at_edge": 0.0032,
-      "attempts": 6,
-      "shape_fit": 0.977,
-      "aspect": 1.487,
+      "card_at_edge": 0.0107,
+      "attempts": 3,
+      "shape_fit": 0.976,
+      "aspect": 1.433,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.129,
+        "scale": 1.143,
         "lost": [
-          0.08,
+          0.083,
           0.0
         ]
       },
-      "margin": 0.18,
+      "margin": 0.24,
       "margin_anchor": "bottom",
-      "margin_try": 1,
+      "margin_try": 3,
       "margin_checks": {
-        "clear": false,
-        "runs_on": true,
+        "clear": true,
+        "runs_on": false,
         "bottom_advisory": {
           "near": true,
-          "distance_px": 11
+          "distance_px": 5
         },
         "cord_inside": []
       },
-      "bird_clear": false,
-      "sha256": "8340dc256e85f6270f932d7fbc8e49e67b1adf8a6dc8bb25c1cca53c37cd1923",
+      "bird_clear": true,
+      "sha256": "cb90d00062bce9a9e6b7ed6d78ced540034259d48be3b32e67b21a9706d014c6",
       "photos": [
         709618150
       ],
@@ -11756,7 +11806,7 @@
       },
       "prompts": 3,
       "setting": "perch",
-      "markings": "The head, neck, breast, back, wings and tail are all very dark sooty black thread; only the lower belly is white. The head, breast, back, wings and tail are solid black in black thread, with no white streaks or pale flecks; only the belly and under the tail are white. The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border.",
+      "markings": "The head, neck, breast, back, wings and tail are all very dark sooty black thread; only the lower belly is white. The head, breast, back, wings and tail are sooty black in black thread; the wing feathers have only thin pale grey edges, never white stripes, bars or panels; only the belly and under the tail are white. The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border.",
       "crop": [
         -0.35,
         -0.2,
@@ -11768,7 +11818,8 @@
         3058535955,
         3242901126,
         1480847166,
-        793042861
+        793042861,
+        2971683344
       ],
       "why": "Claude's round 3 check, before the maintainer saw it: repaint recommended: still white streaks on the wings and flecks on the crown"
     },
@@ -11954,15 +12005,15 @@
       "seed": 2957123540,
       "dark": false,
       "measure": {
-        "iou": 0.826,
-        "dE_mean": 24.6,
-        "dE_p95": 38.9,
-        "dL": 18.1,
-        "dC": 13.8,
+        "iou": 0.815,
+        "dE_mean": 24.7,
+        "dE_p95": 39.5,
+        "dL": 18.2,
+        "dC": 13.7,
         "faithful": false
       },
       "card_at_edge": 0.0,
-      "attempts": 5,
+      "attempts": 1,
       "shape_fit": 0.973,
       "aspect": 1.503,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
@@ -11973,20 +12024,17 @@
           0.0
         ]
       },
-      "margin": 0.18,
-      "margin_anchor": "bottom",
+      "margin": 0.2,
+      "margin_anchor": "centre",
       "margin_try": 1,
       "margin_checks": {
         "clear": true,
         "runs_on": false,
-        "bottom_advisory": {
-          "near": true,
-          "distance_px": 5
-        },
         "cord_inside": []
       },
       "bird_clear": true,
-      "sha256": "751a72f5dc17b8d60e1bd738ed0a76e11636d6a9e2749a7864db8889be9675c2",
+      "sha256": "b078ca69bc3cb8e7acd989aa7b362f5e9f885ec057796c9aa6f6ed51af05c37e",
+      "reused_painting": "751a72f5dc17b8d60e1bd738ed0a76e11636d6a9e2749a7864db8889be9675c2",
       "photos": [
         555329642
       ],
@@ -12016,7 +12064,8 @@
         3073366985,
         3223907168,
         1495382758,
-        774277751
+        774277751,
+        2957123540
       ],
       "why": "Claude's round 3 check, before the maintainer saw it: repaint recommended: still a songbird's body"
     },
@@ -12257,12 +12306,12 @@
       "seed": 1412141820,
       "dark": false,
       "measure": {
-        "iou": 0.882,
-        "dE_mean": 9.8,
-        "dE_p95": 19.5,
-        "dL": 1.6,
-        "dC": 6.3,
-        "faithful": true
+        "iou": 0.695,
+        "dE_mean": 10.9,
+        "dE_p95": 24.6,
+        "dL": 2.5,
+        "dC": 6.0,
+        "faithful": false
       },
       "card_at_edge": 0.0,
       "attempts": 1,
@@ -12276,7 +12325,7 @@
           0.0
         ]
       },
-      "margin": 0.18,
+      "margin": 0.24,
       "margin_anchor": "bottom",
       "margin_try": 1,
       "margin_checks": {
@@ -12284,12 +12333,13 @@
         "runs_on": true,
         "bottom_advisory": {
           "near": false,
-          "distance_px": 25
+          "distance_px": 23
         },
         "cord_inside": []
       },
       "bird_clear": false,
-      "sha256": "6e4d21ed1e978c956b716b10235ff702e1b31069e1a5f3f5c02b5ec14f0861e1",
+      "sha256": "2979aa2722a2f741a9f82b0c741e9d5ca4df4171d41afd9ce11d911dbf56e881",
+      "reused_painting": "6e4d21ed1e978c956b716b10235ff702e1b31069e1a5f3f5c02b5ec14f0861e1",
       "photos": [
         708670675
       ],
@@ -12320,7 +12370,8 @@
         1397118693,
         3394176865,
         3175626697,
-        590127724
+        590127724,
+        1412141820
       ],
       "why": "Claude's round 3 check, before the maintainer saw it: repaint recommended: still cut 22%, bill and tail at the border"
     },
@@ -14534,11 +14585,11 @@
       "seed": 822986039,
       "dark": false,
       "measure": {
-        "iou": 0.915,
-        "dE_mean": 5.6,
-        "dE_p95": 10.4,
-        "dL": -4.2,
-        "dC": 0.2,
+        "iou": 0.937,
+        "dE_mean": 5.5,
+        "dE_p95": 9.8,
+        "dL": -3.9,
+        "dC": 0.1,
         "faithful": true
       },
       "card_at_edge": 0.0,
@@ -14566,7 +14617,8 @@
         "cord_inside": []
       },
       "bird_clear": true,
-      "sha256": "c6a6fcb45b32654193b4851253249199ac56b2428662aa868464221790c84ec9",
+      "sha256": "b8fb1299d5753ae3804e903df61293da8dc29cc6471245b6870e69f3eb6a8c2f",
+      "reused_painting": "c6a6fcb45b32654193b4851253249199ac56b2428662aa868464221790c84ec9",
       "photos": [
         656145757
       ],
@@ -14596,7 +14648,8 @@
         912261424,
         1097281976,
         3631112195,
-        2942914708
+        2942914708,
+        822986039
       ],
       "why": "Claude's round 3 check, before the maintainer saw it: repaint recommended: still a songbird with a pale face, not an owl"
     },

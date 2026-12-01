@@ -117,6 +117,19 @@ class PatchPin:
     """How much smaller the kept patch's picture is drawn inside its badge, the band round it painted on
     (`art.patch.margin`, `patch_margin`): a bird the model paints from border to border (#217)."""
 
+    reuse_painting: bool = False
+    """A rejected patch's own painting fitted again, not painted anew (`art.patch.reuse_painting`), for a bird whose
+    painting is right and only needs its margin (#217, round 9)."""
+
+    margin_tries: int = 0
+    """Seeds the band may take, in place of `MARGIN_TRIES` when more (`art.patch.margin_tries`)."""
+
+    margin_words: str | None = None
+    """Words added to the band's prompt (`art.patch.margin_words`): "keep the head exactly as painted"."""
+
+    margin_scenery: bool = False
+    """Whether the band's thick scenery (a branch) reaching the cord fails a try (`art.patch.margin_scenery`)."""
+
     attempts: int = 0
     """Seeds this bird may take before the closest painting is kept (`art.patch.attempts`), in place of `PEEL_ATTEMPTS`
     when more: a bird whose paintings keep touching the border (#217)."""
@@ -127,7 +140,9 @@ class PatchPin:
         box, crop, canvas = patch.get("box"), patch.get("crop"), patch.get("canvas")
         return cls(art.get("setting") or DEFAULT_SETTING, patch.get("reference"), patch.get("markings"), tuple(box) if box else None, patch.get("dark_clause", True),
                    tuple(float(part) for part in crop) if crop else None, tuple(int(side) for side in canvas) if canvas else None, patch.get("defaults", True),
-                   patch.get("margin_anchor", "bottom"), float(patch.get("margin", 0.0)), int(patch.get("attempts", 0)))
+                   patch.get("margin_anchor", "bottom"), float(patch.get("margin", 0.0)), bool(patch.get("reuse_painting", False)),
+                   int(patch.get("margin_tries", 0)), patch.get("margin_words"), bool(patch.get("margin_scenery", False)),
+                   int(patch.get("attempts", 0)))
 
 
 @dataclass(frozen=True)
@@ -395,7 +410,16 @@ class PatchArtist:
         pin, defaults = self.spec.with_defaults(species_id, self.pins.get(species_id, PatchPin()), reference.image)
         if pin.crop:
             reference = Reference(reference.photo_id, reference.isolate_seed, cropped_in(reference.image, pin.crop))
-        fresh = self._render(reference, seed, f"{species_id}", common, pin)
+        painting = None
+        if pin.reuse_painting and entry is not None and entry["review"] == REJECTED and entry.get("sha256"):
+            raw = self._file(entry["sha256"]).with_name(f"{entry['sha256']}-raw.png")
+            if raw.exists():
+                with Image.open(raw) as opened:
+                    painting = opened.convert("RGB")
+                seed = entry["seed"]
+        fresh = self._render(reference, seed, f"{species_id}", common, pin, painting)
+        if painting is not None:
+            fresh["reused_painting"] = entry["sha256"]
         fresh.update(inputs)
         fresh.update({"prompts": self.prompts.version, "setting": pin.setting})
         if pin.markings:
@@ -420,7 +444,7 @@ class PatchArtist:
                  " (dark clause)" if fresh["dark"] else "")
         return Patch(species_id, fresh["review"], self._file(fresh["sha256"]), tuple(fresh["photos"]))
 
-    def _render(self, reference: Reference, seed: int, name: str, common_name: str, pin: PatchPin = PatchPin()) -> dict:
+    def _render(self, reference: Reference, seed: int, name: str, common_name: str, pin: PatchPin = PatchPin(), painting: Image.Image | None = None) -> dict:
         """Paints the patch with `seed`, then the next seeds while a corner of the card peels into the cut or the patch
         isn't its edition's shape (its outline, or its proportions where the edition sets them), at most `PEEL_ATTEMPTS`
         times, keeping the cleanest (a patch of the right shape before any of the wrong one, and of the wrong ones the
@@ -428,12 +452,16 @@ class PatchArtist:
         dark = pin.dark_clause and is_dark(reference.image, self.prompts.dark_lightness)
         prompt = self.prompts.render(self.spec, dark, pin.setting, pin.markings)
         best = None
-        for attempt in range(max(PEEL_ATTEMPTS, pin.attempts)):
-            bird = png(reference.image)  # named by its contents too: see `Painter.mask`
-            painting = self.client.paint(self.workflow, images=[(f"patch-bird-{reference.photo_id}-{hashlib.sha256(bird).hexdigest()[:12]}.png", bird)], prompt=prompt, seed=seed + attempt,
-                                         size=pin.canvas or self.spec.canvas)
-            raw = Image.open(io.BytesIO(painting.image)).convert("RGB")
-            self.painted += 1
+        given = painting
+        for attempt in range(1 if given is not None else max(PEEL_ATTEMPTS, pin.attempts)):
+            if given is not None:  # a kept painting fitted again (`reuse_painting`)
+                raw = given
+            else:
+                bird = png(reference.image)  # named by its contents too: see `Painter.mask`
+                painted = self.client.paint(self.workflow, images=[(f"patch-bird-{reference.photo_id}-{hashlib.sha256(bird).hexdigest()[:12]}.png", bird)], prompt=prompt, seed=seed + attempt,
+                                            size=pin.canvas or self.spec.canvas)
+                raw = Image.open(io.BytesIO(painted.image)).convert("RGB")
+                self.painted += 1
             cut = cut_from_card(raw)
             card = peeled(cut)
             shape_fitted = shape_fit(cut, self.spec.outline) if self.spec.outline else 1.0
@@ -468,13 +496,14 @@ class PatchArtist:
 
                 strip = self.spec.exact.strip()
                 made = outpaint(cut, self.spec.exact, strip, pin.margin, self.client, Workflow.load("patch-outpaint"),
-                                prompt_for(self.spec.twill, self.spec.motif), seed, tries=MARGIN_TRIES,
-                                check=lambda image: self._margin_checks(image, pin.margin, strip, pin.margin_anchor),
+                                " ".join(part for part in (prompt_for(self.spec.twill, self.spec.motif), pin.margin_words) if part), seed,
+                                tries=max(MARGIN_TRIES, pin.margin_tries),
+                                check=lambda image: self._margin_checks(image, pin.margin, strip, pin.margin_anchor, pin.margin_scenery),
                                 find_bird=lambda image: self.painter.mask(image, None), anchor=pin.margin_anchor)
                 cut = made.image
                 from packbuilder.patch_margin import band_checks
 
-                checked = band_checks(cut, self.spec.exact, pin.margin, lambda image: self.painter.mask(image, None), pin.margin_anchor)
+                checked = band_checks(cut, self.spec.exact, pin.margin, lambda image: self.painter.mask(image, None), pin.margin_anchor, pin.margin_scenery)
                 checked["cord_inside"] = list(cord_inside(cut, self.spec.exact, strip))
                 result.update({"margin": pin.margin, "margin_anchor": pin.margin_anchor, "margin_try": made.kept_try, "margin_checks": checked})
                 # Anchored at the bottom, the bottom is the approved original: clear is the top and the sides, and the
@@ -492,12 +521,12 @@ class PatchArtist:
         result["sha256"] = self._store(cut, raw)
         return result
 
-    def _margin_checks(self, patch: Image.Image, margin: float, strip: Image.Image, anchor: str = "bottom") -> tuple[bool, bool, bool]:
+    def _margin_checks(self, patch: Image.Image, margin: float, strip: Image.Image, anchor: str = "bottom", scenery: bool = False) -> tuple[bool, ...]:
         """A painted margin's checks: the bird clear of the cord by `NEAR_CORD`, not run on into the band, no cord inside."""
         from packbuilder.patch_margin import band_checks
 
-        found = band_checks(patch, self.spec.exact, margin, lambda image: self.painter.mask(image, None), anchor)
-        return found["clear"], not found["runs_on"], not cord_inside(patch, self.spec.exact, strip)
+        found = band_checks(patch, self.spec.exact, margin, lambda image: self.painter.mask(image, None), anchor, scenery)
+        return found["clear"], not found["runs_on"], not cord_inside(patch, self.spec.exact, strip), found.get("scenery_clear", True)
 
     def _bird_clear(self, patch: Image.Image) -> bool | None:
         """Whether the bird in an exact patch keeps clear of its border: BiRefNet's bird inside the cord (`interior`,

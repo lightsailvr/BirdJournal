@@ -23,6 +23,9 @@ BLEND = 10
 CORNER = 0.12
 """The kept picture's corner radius, as a share of its height: rounded, so the model draws nothing at a square corner."""
 
+SCENERY_FAR = 90
+"""Colour distance (summed over RGB) from the twill past which a thick element of the band is scenery, not twill."""
+
 NEAR_CORD = 12
 """Pixels inside the cord's inner edge the bird may not reach in a painted band."""
 
@@ -91,7 +94,8 @@ def _inside_rounded(width: int, height: int, left: int, top: int, w: int, h: int
     return -(outside + inside - radius)
 
 
-def band_checks(patch: Image.Image, shape: ExactShape, margin: float, find_bird: Callable[[Image.Image], np.ndarray], anchor: str = "centre") -> dict:
+def band_checks(patch: Image.Image, shape: ExactShape, margin: float, find_bird: Callable[[Image.Image], np.ndarray], anchor: str = "centre",
+                scenery: bool = False) -> dict:
     """A painted margin's own checks, from the bird found in the whole patch (its border filled with the twill so the
     finder sees the bird, not the badge): `clear`, the bird is at least `NEAR_CORD` px inside the cord's inner edge;
     `runs_on`, the bird reaches into the band on a side further than its cut edge on that side was long (a tail run on
@@ -131,6 +135,19 @@ def band_checks(patch: Image.Image, shape: ExactShape, margin: float, find_bird:
         if reach > cut + 4:
             runs_on = True
     found = {"clear": clear, "runs_on": runs_on}
+    if scenery:
+        # A thick element of the band that isn't the twill or the bird (a branch: the thin rays are opened away) within
+        # NEAR_CORD of the cord at the top or a side (round 8's Purple Finch, #217).
+        rgbf = rgba[..., :3].astype(float)
+        smooth = np.stack([ndimage.gaussian_filter(rgbf[..., c], 2) for c in range(3)], -1)
+        inside = depth > shape.cord + shape.feather
+        twill = np.median(smooth[inside & ~bird].reshape(-1, 3), axis=0)
+        thing = ndimage.binary_opening(np.abs(smooth - twill).sum(-1) > SCENERY_FAR, structure=np.ones((5, 5)))
+        _, mask = shrink_into_margin(patch, shape, margin, anchor)
+        band = np.asarray(mask) > 0
+        rows = np.arange(patch.size[1])[:, None]
+        bottom_side = (rows >= patch.size[1] // 2) & (patch.size[1] - rows <= depth + 1.5)
+        found["scenery_clear"] = not bool((thing & band & ~bird & (depth < shape.cord + NEAR_CORD) & (depth > shape.cord - 1) & ~bottom_side).any())
     if advisory is not None:
         found["bottom_advisory"] = advisory
     return found

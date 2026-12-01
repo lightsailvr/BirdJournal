@@ -250,3 +250,47 @@ def test_a_bottom_anchored_patch_records_its_checks_and_its_bottom_as_advisory(t
     assert entry["margin_anchor"] == "bottom" and set(entry["margin_checks"]) >= {"clear", "runs_on", "cord_inside", "bottom_advisory"}
     assert entry["bird_clear"] is entry["margin_checks"]["clear"], "clear of the top and the sides"
 
+
+def test_a_margin_can_be_laid_on_the_kept_painting_without_painting_it_again(tmp_path, comfy, gold_cord):  # noqa: F811
+    """Round 9 (#217): five birds still touching the bottom get a margin on their current painting, not another
+    repaint. `art.patch.reuse_painting` fits the rejected patch's own painting (`<sha>-raw.png`) again and lays the
+    margin on it; `margin_tries` and `margin_words` give the band more seeds and words of its own."""
+    from packbuilder.patch_art import review
+
+    comfy.patch_boxes = [(0.70, 0.66, 1.0)] * 3
+    painter = continental_artist(tmp_path, comfy)
+    painter.paint([FINCH])
+    before = PatchLock.load(tmp_path / "patch.lock.json").species[FINCH]
+    review(PatchLock.load(tmp_path / "patch.lock.json"), reject=[FINCH])
+    paintings = len([job for job in comfy.paintings if job.filename_prefix == "birdjournal/patch-art"])
+    again = continental_artist(tmp_path, comfy)
+    again.pins = {FINCH: PatchPin.from_art({"patch": {"margin": 0.22, "margin_anchor": "centre", "reuse_painting": True,
+                                                       "margin_tries": 5, "margin_words": "Keep the head exactly as painted."}})}
+    again.paint([FINCH])
+    entry = PatchLock.load(tmp_path / "patch.lock.json").species[FINCH]
+    assert len([job for job in comfy.paintings if job.filename_prefix == "birdjournal/patch-art"]) == paintings, "not painted again"
+    outpaints = [job for job in comfy.paintings if job.filename_prefix == "birdjournal/patch-outpaint"]
+    assert outpaints and "Keep the head exactly as painted." in outpaints[-1].prompt
+    assert entry["seed"] == before["seed"] and entry["reused_painting"] == before["sha256"] and entry["margin_anchor"] == "centre"
+    assert entry["review"] == "pending"
+
+
+def test_a_band_can_be_checked_for_scenery_reaching_the_border():
+    """Round 8's Purple Finch (#217): a branch painted across the band ran into the border. With `scenery`, a thick
+    element of the band other than the twill (a branch, not a thin ray) within 12 px of the cord fails the try."""
+    from packbuilder.patch_art import PatchPrompts
+    from packbuilder.patch_margin import band_checks
+
+    shape = PatchPrompts.load().editions["north-america"].exact
+    width, height = shape.size(SIZE)
+    nobird = lambda image: np.zeros((height, width), bool)  # noqa: E731
+    plain = Image.new("RGBA", (width, height), (200, 190, 210, 255))
+    rays = plain.copy()
+    for y in range(60, 200, 30):
+        rays.paste((230, 200, 120, 255), (width - 90, y, width - shape.cord, y + 2))  # thin rays to the border
+    branch = plain.copy()
+    branch.paste((110, 75, 40, 255), (width - 100, 240, width - shape.cord, 252))  # a branch into the right cord
+    assert band_checks(rays, shape, 0.18, nobird, scenery=True)["scenery_clear"] is True
+    assert band_checks(branch, shape, 0.18, nobird, scenery=True)["scenery_clear"] is False
+    assert "scenery_clear" not in band_checks(branch, shape, 0.18, nobird)
+
