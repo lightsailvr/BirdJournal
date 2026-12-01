@@ -338,3 +338,35 @@ def test_a_patch_can_be_painted_at_a_pinned_seed(tmp_path, comfy, gold_cord):  #
     entry = PatchLock.load(tmp_path / "patch.lock.json").species[FINCH]
     assert job.seed == 2700204878 and entry["seed"] == 2700204878 and entry["pinned_seed"] == 2700204878
 
+
+def test_a_guide_can_draw_a_perch_under_the_birds_feet():
+    """Round 16 (#217): at denoise 0.9 the model keeps what the guide shows, and a kinglet whose photo shows its feet
+    hanging never got the branch the words asked for. `perch` draws a plain brown branch under the pasted bird's feet,
+    about 1.6 times their width, well inside the badge."""
+    from packbuilder.patch_art import PatchPrompts
+    from packbuilder.patch_margin import GUIDE_TWILL, guide_picture
+    from tests.comfy_stub import bird_on
+
+    shape = PatchPrompts.load().editions["north-america"].exact
+    bird = bird_on(Image.new("RGB", (400, 400), "white"))
+    plain = np.asarray(guide_picture(bird, (864, 1152), 0.42, shape)).astype(int)
+    perched = np.asarray(guide_picture(bird, (864, 1152), 0.42, shape, perch=True)).astype(int)
+    branch = np.all(np.abs(perched - (92, 58, 30)) < 12, axis=-1) & ~np.all(np.abs(plain - (92, 58, 30)) < 12, axis=-1)
+    assert branch.sum() > 200, "a brown branch is drawn"
+    twill = np.all(np.abs(plain - GUIDE_TWILL) < 4, axis=-1)
+    bird_rows = np.flatnonzero((~twill & ~np.all(np.abs(plain - (244, 243, 240)) < 4, axis=-1)).any(1))
+    rows, columns = np.flatnonzero(branch.any(1)), np.flatnonzero(branch.any(0))
+    badge_rows, badge_columns = np.flatnonzero(twill.any(1)), np.flatnonzero(twill.any(0))
+    assert rows[0] > badge_rows[0] + (badge_rows[-1] - badge_rows[0]) * 0.4, "under the bird, in the lower part"
+    assert columns[0] > badge_columns[0] + 20 and columns[-1] < badge_columns[-1] - 20 and rows[-1] < badge_rows[-1] - 20, "clear of the cord"
+
+
+def test_a_perch_pin_reaches_the_guide(tmp_path, comfy, gold_cord):  # noqa: F811
+    comfy.patch_boxes = [(0.70, 0.66)]
+    painter = continental_artist(tmp_path, comfy)
+    painter.pins = {FINCH: PatchPin.from_art({"patch": {"guide": {"width": 0.42, "denoise": 0.9, "perch": True}}})}
+    painter.paint([FINCH])
+    job = next(job for job in comfy.paintings if job.filename_prefix == "birdjournal/patch-art")
+    guide = np.asarray(Image.open(io.BytesIO(job.images[1])).convert("RGB")).astype(int)
+    assert np.all(np.abs(guide - (92, 58, 30)) < 12, axis=-1).sum() > 200
+

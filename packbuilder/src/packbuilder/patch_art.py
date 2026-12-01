@@ -478,7 +478,8 @@ class PatchArtist:
                     from packbuilder.patch_margin import guide_picture
 
                     canvas_size = tuple(pin.canvas or self.spec.canvas or (864, 1152))
-                    guide = png(guide_picture(reference.image, canvas_size, float(pin.guide.get("width", 0.6)), self.spec.exact))
+                    guide = png(guide_picture(reference.image, canvas_size, float(pin.guide.get("width", 0.6)), self.spec.exact,
+                                              perch=bool(pin.guide.get("perch", False))))
                     images.append((f"patch-guide-{hashlib.sha256(guide).hexdigest()[:16]}.png", guide))
                     workflow = guided_workflow(float(pin.guide.get("denoise", 0.7)))
                 painted = self.client.paint(workflow, images=images, prompt=prompt, seed=seed + attempt,

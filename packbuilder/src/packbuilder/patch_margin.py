@@ -248,7 +248,10 @@ GUIDE_TWILL = (190, 182, 200)
 GUIDE_CORD = (196, 156, 60)
 
 
-def guide_picture(bird_on_white: Image.Image, size: tuple[int, int], width: float, shape: ExactShape) -> Image.Image:
+GUIDE_PERCH = (92, 58, 30)
+
+
+def guide_picture(bird_on_white: Image.Image, size: tuple[int, int], width: float, shape: ExactShape, perch: bool = False) -> Image.Image:
     """The picture a guided patch starts from (#217, round 13): white card, a badge of the edition's proportions in
     gold cord and lavender twill, about four fifths of the card's width, and the reference bird pasted on it so its
     width is `width` of the badge's, its middle a little below the badge's, plain twill all round it."""
@@ -279,6 +282,27 @@ def guide_picture(bird_on_white: Image.Image, size: tuple[int, int], width: floa
     x = left + (badge_w - w) // 2
     y = top + cord + max(0, round((inner_h - h) * 0.6))
     picture.paste(bird, (x, y), keep)
+    if perch:
+        # A plain brown branch under the feet (round 16 of #217): the lowest tenth of the bird's mask is its feet; the
+        # branch spans 1.6 times their width, slightly angled, with a short fork, drawn over the bird's toes.
+        mask = np.asarray(keep) > 127
+        rows = np.flatnonzero(mask.any(1))
+        feet = mask[rows[-1] - max(2, h // 10): rows[-1] + 1]
+        feet_columns = np.flatnonzero(feet.any(0))
+        feet_x0, feet_x1 = x + feet_columns[0], x + feet_columns[-1]
+        span = max(1.6 * (feet_x1 - feet_x0), 0.45 * w)  # never shorter than about half the bird, or it reads as a stub
+        middle = (feet_x0 + feet_x1) / 2
+        x0 = max(left + cord + 24, middle - span / 2)
+        x1 = min(left + badge_w - cord - 24, middle + span / 2)
+        foot_y = y + rows[-1]
+        thick = max(5, round(badge_h * 0.022))
+        y0, y1 = foot_y - thick // 2 + 3, foot_y - thick // 2 - 6
+        bottom_limit = top + badge_h - cord - 24
+        y0, y1 = min(y0, bottom_limit), min(y1, bottom_limit)
+        draw.line((x0, y0, x1, y1), fill=GUIDE_PERCH, width=thick)
+        fork_x = x0 + (x1 - x0) * 0.78
+        fork_y = y0 + (y1 - y0) * 0.78
+        draw.line((fork_x, fork_y, fork_x + span * 0.14, fork_y - thick * 3), fill=GUIDE_PERCH, width=max(3, thick * 2 // 3))
     return picture
 
 
