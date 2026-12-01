@@ -4148,16 +4148,16 @@
     "sayornis-nigricans": {
       "common_name": "Black Phoebe",
       "photos": [
-        709618150
+        636417717
       ],
       "isolate_seed": 49,
       "workflow": "silhouette@1",
-      "sha256": "8cb795092e95bcbdddcba66568a830c99fb310baa0f845bcccf17115b7854cc8",
-      "width": 180,
-      "height": 115,
-      "bytes": 1732,
+      "sha256": "a58059e6eb22ed3d4cd70b7621a74609fbd7d2ddc275541d408f307413880438",
+      "width": 123,
+      "height": 180,
+      "bytes": 1798,
       "measure": {
-        "bird_pixels": 712,
+        "bird_pixels": 899,
         "holes_filled": 0,
         "cut": []
       },
@@ -5210,17 +5210,17 @@
     "tyto-furcata": {
       "common_name": "American Barn Owl",
       "photos": [
-        656145757
+        163185333
       ],
       "isolate_seed": 49,
       "workflow": "silhouette@1",
-      "sha256": "1b406d69ce48e8aa42e13da0aee19a265c9382b975e718b44e5f02291f19c8fb",
-      "width": 85,
+      "sha256": "aac3582eb13c15db1070922aeadd23d7256bbb37fc7a7988f9c78218e9d30408",
+      "width": 160,
       "height": 180,
-      "bytes": 1501,
+      "bytes": 2189,
       "measure": {
-        "bird_pixels": 745,
-        "holes_filled": 1,
+        "bird_pixels": 738,
+        "holes_filled": 0,
         "cut": []
       },
       "review": "pending"

@@ -1534,10 +1534,10 @@
    709486207,
    710058837
   ],
-  "_why": "photo review (#216), excluded: a spread wing with no head; from behind against the sky, dark; photo review (#216), excluded: from below among branches",
+  "_why": "photo review (#216), excluded: a spread wing with no head; from behind against the sky, dark; photo review (#216), excluded: from below among branches; photo review (#217), round 10: white wing stripes painted twice from 709618150; Los Angeles' approved patch photo 636417717, the bird side-on on a twig (Woodley, Jul 2025), takes its place",
   "art": {
    "setting": "perch",
-   "reference": 709618150,
+   "reference": 636417717,
    "patch": {
     "markings": "The head, neck, breast, back, wings and tail are all very dark sooty black thread; only the lower belly is white. The head, breast, back, wings and tail are sooty black in black thread; the wing feathers have only thin pale grey edges, never white stripes, bars or panels; only the belly and under the tail are white. The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border.",
     "crop": [
@@ -1549,10 +1549,19 @@
     "attempts": 6,
     "margin": 0.24,
     "margin_anchor": "bottom",
-    "margin_tries": 6
+    "margin_tries": 6,
+    "reuse_painting": false
    },
-   "_why": "round 3 (#217): white streaks on the wings and flecks on the head; round 4 fix (#217): came out wrong in round 3 too: painted twice with white streaks from a pale reference among flowers; the bird side-on on a rail, black with a white belly, from the pack's photos; round 5 (#217): the bird touched the border; the clear-of-border painter, words for a nearly square badge with the bird under 40% of its width, and white room round the reference bird (art.patch.crop past its box), tried on 111 and 256; round 7 (#217), the maintainer's \"Shape by pose\": upright bird: the edition's wide badge and its own card, so the fit trims plain twill at the sides, not the head or feet; white room round the reference bird, six seeds for one clear of the border; round 8 (#217): the maintainer's \"Keep the original bottom\": the kept painting drawn 18% smaller with its bottom where it was, the top and sides painted (art.patch.margin, anchored at the bottom); round 9 (#217): white wing stripes like a magpie in round 8: markings for thin pale wing edges only; the bottom-anchored margin at 0.24 (painted again, for the plumage)"
-  }
+   "_why": "round 3 (#217): white streaks on the wings and flecks on the head; round 4 fix (#217): came out wrong in round 3 too: painted twice with white streaks from a pale reference among flowers; the bird side-on on a rail, black with a white belly, from the pack's photos; round 5 (#217): the bird touched the border; the clear-of-border painter, words for a nearly square badge with the bird under 40% of its width, and white room round the reference bird (art.patch.crop past its box), tried on 111 and 256; round 7 (#217), the maintainer's \"Shape by pose\": upright bird: the edition's wide badge and its own card, so the fit trims plain twill at the sides, not the head or feet; white room round the reference bird, six seeds for one clear of the border; round 8 (#217): the maintainer's \"Keep the original bottom\": the kept painting drawn 18% smaller with its bottom where it was, the top and sides painted (art.patch.margin, anchored at the bottom); round 9 (#217): white wing stripes like a magpie in round 8: markings for thin pale wing edges only; the bottom-anchored margin at 0.24 (painted again, for the plumage); round 10 (#217): painted fresh from Los Angeles' approved photo 636417717, the thin-pale-edges markings kept, the bottom-anchored 0.24 margin"
+  },
+  "include": [
+   709466331,
+   710056498,
+   636417717
+  ],
+  "include_observations": [
+   348912733
+  ]
  },
  "Setophaga dominica": {
   "exclude": [
@@ -1568,18 +1577,14 @@
    "patch": {
     "markings": "The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border.",
     "crop": [
-     -0.6,
-     -0.45,
-     1.6,
-     1.45
+     -0.35,
+     -0.2,
+     1.9,
+     1.25
     ],
-    "attempts": 6,
-    "margin": 0.24,
-    "margin_anchor": "bottom",
-    "reuse_painting": true,
-    "margin_tries": 6
+    "attempts": 8
    },
-   "_why": "round 3 (#217): the bird was cut by the border; an upright 864 x 1152 card and words for a small bird spanning half the badge, with the long birds' taller-badge words (tried first on 111, 107 and 287: the card on its own and the words on their own didn't do it); round 4 fix (#217): the bird still touched the border in round 3; words for a bird no more than 40% of the badge's width (60% wingtip to wingtip for the eagle) with clear twill at both ends, on the upright card; round 5 (#217): the bird touched the border; the clear-of-border painter, words for a nearly square badge with the bird under 40% of its width, and white room round the reference bird (art.patch.crop past its box), tried on 111 and 256; round 7 (#217), the maintainer's \"Shape by pose\": upright bird: the edition's wide badge and its own card, so the fit trims plain twill at the sides, not the head or feet; white room round the reference bird, six seeds for one clear of the border; round 8 (#217): the maintainer's \"Keep the original bottom\": the kept painting drawn 18% smaller with its bottom where it was, the top and sides painted (art.patch.margin, anchored at the bottom); round 9 (#217): the tail still ran into a side: the bottom-anchored margin raised to 0.24, on its kept painting"
+   "_why": "round 3 (#217): the bird was cut by the border; an upright 864 x 1152 card and words for a small bird spanning half the badge, with the long birds' taller-badge words (tried first on 111, 107 and 287: the card on its own and the words on their own didn't do it); round 4 fix (#217): the bird still touched the border in round 3; words for a bird no more than 40% of the badge's width (60% wingtip to wingtip for the eagle) with clear twill at both ends, on the upright card; round 5 (#217): the bird touched the border; the clear-of-border painter, words for a nearly square badge with the bird under 40% of its width, and white room round the reference bird (art.patch.crop past its box), tried on 111 and 256; round 7 (#217), the maintainer's \"Shape by pose\": upright bird: the edition's wide badge and its own card, so the fit trims plain twill at the sides, not the head or feet; white room round the reference bird, six seeds for one clear of the border; round 8 (#217): the maintainer's \"Keep the original bottom\": the kept painting drawn 18% smaller with its bottom where it was, the top and sides painted (art.patch.margin, anchored at the bottom); round 9 (#217): the tail still ran into a side: the bottom-anchored margin raised to 0.24, on its kept painting; round 10 (#217): painted fresh with wide white room on the tail side (art.patch.crop to 1.9), eight seeds, the painter's clear-of-border check choosing among them; no margin"
   }
  },
  "Vireo flavifrons": {
@@ -2425,34 +2430,29 @@
    728353831,
    716128124
   ],
-  "_why": "photo review (#216), excluded: on the grass with its face to the ground, likely unwell; photo review (#216), excluded: a close-up of the back with no face; hidden in a tree; photo review round 3 (#217): painted twice as a songbird from a dark night photo; a whole bird standing on a ledge in daylight, heart-shaped face and long legs (27 Apr 2026, the pool; none from May to July shows a whole bird in light); it takes the place of the lowest-ranked pick 718345668",
+  "_why": "photo review (#216), excluded: on the grass with its face to the ground, likely unwell; photo review (#216), excluded: a close-up of the back with no face; hidden in a tree; photo review round 3 (#217): painted twice as a songbird from a dark night photo; a whole bird standing on a ledge in daylight, heart-shaped face and long legs (27 Apr 2026, the pool; none from May to July shows a whole bird in light); it takes the place of the lowest-ranked pick 718345668; photo review (#217), round 10: the margin gave the owl a beak and an object over its head; the California Deserts' approved patch photo 163185333, an adult on a post at night, lit by flash, three-quarter with its face plain (San Diego, Oct 2021), takes the place of 656145757",
   "art": {
    "setting": "perch",
    "patch": {
     "markings": "A white heart-shaped facial disc with small dark eyes and no ear tufts; the back and wings are golden-buff and soft grey, finely speckled; the underparts are white with a few small dark spots; long feathered legs. The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border.",
     "crop": [
-     -0.35,
-     -0.2,
-     1.35,
-     1.2
+     -0.3,
+     -0.25,
+     1.3,
+     1.25
     ],
-    "attempts": 6,
-    "margin": 0.18,
-    "margin_anchor": "bottom",
-    "reuse_painting": true,
-    "margin_tries": 8,
-    "margin_words": "Keep the bird's head exactly as painted: no beak or bill extension and nothing added to its face."
+    "attempts": 8
    },
-   "_why": "round 3 (#217): painted as a songbird; words for its heart-shaped face; round 4 fix (#217): came out wrong in round 3 too: painted twice as a songbird from a dark night photo; a whole bird standing on a ledge in daylight, heart-shaped face and long legs (27 Apr 2026, the pool; none from May to July shows a whole bird in light); round 5 (#217): the bird touched the border; the clear-of-border painter, words for a nearly square badge with the bird under 40% of its width, and white room round the reference bird (art.patch.crop past its box), tried on 111 and 256; round 7 (#217), the maintainer's \"Shape by pose\": upright bird: the edition's wide badge and its own card, so the fit trims plain twill at the sides, not the head or feet; white room round the reference bird, six seeds for one clear of the border; round 8 (#217): the maintainer's \"Keep the original bottom\": the kept painting drawn 18% smaller with its bottom where it was, the top and sides painted (art.patch.margin, anchored at the bottom); round 9 (#217): the margin gave the owl a long pointed beak: its kept painting, eight seeds, words to keep its head exactly as painted",
-   "reference": 656145757
+   "_why": "round 3 (#217): painted as a songbird; words for its heart-shaped face; round 4 fix (#217): came out wrong in round 3 too: painted twice as a songbird from a dark night photo; a whole bird standing on a ledge in daylight, heart-shaped face and long legs (27 Apr 2026, the pool; none from May to July shows a whole bird in light); round 5 (#217): the bird touched the border; the clear-of-border painter, words for a nearly square badge with the bird under 40% of its width, and white room round the reference bird (art.patch.crop past its box), tried on 111 and 256; round 7 (#217), the maintainer's \"Shape by pose\": upright bird: the edition's wide badge and its own card, so the fit trims plain twill at the sides, not the head or feet; white room round the reference bird, six seeds for one clear of the border; round 8 (#217): the maintainer's \"Keep the original bottom\": the kept painting drawn 18% smaller with its bottom where it was, the top and sides painted (art.patch.margin, anchored at the bottom); round 9 (#217): the margin gave the owl a long pointed beak: its kept painting, eight seeds, words to keep its head exactly as painted; round 10 (#217): painted fresh from the California Deserts' approved photo 163185333, white room all round the reference bird, eight seeds; no margin",
+   "reference": 163185333
   },
   "include": [
    697423554,
    707047725,
-   656145757
+   163185333
   ],
   "include_observations": [
-   359620425
+   98065249
   ]
  },
  "Corvus corax": {
@@ -3129,7 +3129,7 @@
   "art": {
    "reference": 758371005,
    "setting": "perch",
-   "_why": "round 4 (#217): the reference and setting for its first patch, after photo review round 2; round 5 (#217): the bird touched the border; the clear-of-border painter, words for a nearly square badge with the bird under 40% of its width, and white room round the reference bird (art.patch.crop past its box), tried on 111 and 256; round 7 (#217), the maintainer's \"Shape by pose\": upright bird: the edition's wide badge and its own card, so the fit trims plain twill at the sides, not the head or feet; white room round the reference bird, six seeds for one clear of the border; round 8 (#217): the maintainer's \"Keep the original bottom\": the kept painting drawn 18% smaller with its bottom where it was, the top and sides painted (art.patch.margin, anchored at the bottom); round 8 (#217): orange-red in round 7: markings for the male's raspberry-pink wash; round 9 (#217): the plumage is right: its kept painting with the margin painted again, eight seeds, and a branch reaching the cord fails a try",
+   "_why": "round 4 (#217): the reference and setting for its first patch, after photo review round 2; round 5 (#217): the bird touched the border; the clear-of-border painter, words for a nearly square badge with the bird under 40% of its width, and white room round the reference bird (art.patch.crop past its box), tried on 111 and 256; round 7 (#217), the maintainer's \"Shape by pose\": upright bird: the edition's wide badge and its own card, so the fit trims plain twill at the sides, not the head or feet; white room round the reference bird, six seeds for one clear of the border; round 8 (#217): the maintainer's \"Keep the original bottom\": the kept painting drawn 18% smaller with its bottom where it was, the top and sides painted (art.patch.margin, anchored at the bottom); round 8 (#217): orange-red in round 7: markings for the male's raspberry-pink wash; round 9 (#217): the plumage is right: its kept painting with the margin painted again, eight seeds, and a branch reaching the cord fails a try; round 10 (#217): its kept painting with a centred 0.2 margin so the horizon bar ends in the band, the scenery check on",
    "patch": {
     "markings": "The male's head, breast, back and rump are washed rosy raspberry-red, a soft wine-pink, brightest on the crown and rump, never orange or scarlet; the belly and under the tail are white; the wings and tail are brown edged with pink. Its feet grip a short, plain branch that runs under them from side to side, stitched in brown thread, so the bird clearly sits on it. The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border.",
     "crop": [
@@ -3139,8 +3139,8 @@
      1.2
     ],
     "attempts": 6,
-    "margin": 0.18,
-    "margin_anchor": "bottom",
+    "margin": 0.2,
+    "margin_anchor": "centre",
     "reuse_painting": true,
     "margin_tries": 8,
     "margin_scenery": true
@@ -3218,7 +3218,7 @@
   "art": {
    "reference": 767736197,
    "setting": "ground",
-   "_why": "round 4 (#217): the reference and setting for its first patch, after photo review round 2; round 5 (#217): the bird touched the border; the clear-of-border painter, words for a nearly square badge with the bird under 40% of its width, and white room round the reference bird (art.patch.crop past its box), tried on 111 and 256; round 7 (#217), the maintainer's \"Shape by pose\": upright bird: the edition's wide badge and its own card, so the fit trims plain twill at the sides, not the head or feet; white room round the reference bird, six seeds for one clear of the border; round 8 (#217): touched the bottom border: more white room below the reference bird (art.patch.crop), eight seeds; no margin; round 9 (#217): still touching the bottom after a padded repaint: a centred margin (0.22) on its kept painting",
+   "_why": "round 4 (#217): the reference and setting for its first patch, after photo review round 2; round 5 (#217): the bird touched the border; the clear-of-border painter, words for a nearly square badge with the bird under 40% of its width, and white room round the reference bird (art.patch.crop past its box), tried on 111 and 256; round 7 (#217), the maintainer's \"Shape by pose\": upright bird: the edition's wide badge and its own card, so the fit trims plain twill at the sides, not the head or feet; white room round the reference bird, six seeds for one clear of the border; round 8 (#217): touched the bottom border: more white room below the reference bird (art.patch.crop), eight seeds; no margin; round 9 (#217): still touching the bottom after a padded repaint: a centred margin (0.22) on its kept painting; round 10 (#217): its kept painting with a bottom-anchored 0.22 margin, the original grass and ground kept at the bottom",
    "patch": {
     "markings": "The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border.",
     "crop": [
@@ -3229,7 +3229,7 @@
     ],
     "attempts": 8,
     "margin": 0.22,
-    "margin_anchor": "centre",
+    "margin_anchor": "bottom",
     "reuse_painting": true,
     "margin_tries": 6
    }

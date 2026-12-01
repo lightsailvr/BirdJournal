@@ -6436,11 +6436,11 @@
       "seed": 4114698648,
       "dark": false,
       "measure": {
-        "iou": 0.681,
-        "dE_mean": 37.0,
-        "dE_p95": 50.4,
-        "dL": 29.3,
-        "dC": 4.8,
+        "iou": 0.726,
+        "dE_mean": 34.3,
+        "dE_p95": 49.1,
+        "dL": 26.1,
+        "dC": 3.3,
         "faithful": false
       },
       "card_at_edge": 0.0054,
@@ -6455,21 +6455,17 @@
           0.0
         ]
       },
-      "margin": 0.18,
-      "margin_anchor": "bottom",
+      "margin": 0.2,
+      "margin_anchor": "centre",
       "margin_try": 1,
       "margin_checks": {
         "clear": false,
         "runs_on": true,
         "scenery_clear": false,
-        "bottom_advisory": {
-          "near": true,
-          "distance_px": 6
-        },
         "cord_inside": []
       },
       "bird_clear": false,
-      "sha256": "73443f688d227a09224babd050ae8d8f7edb35496b47ff8676ec511772682d90",
+      "sha256": "1b5b8d677cac7fc0ae94787a225583aaf055fdb8f7e5f72a4347997add57f694",
       "reused_painting": "73443f688d227a09224babd050ae8d8f7edb35496b47ff8676ec511772682d90",
       "photos": [
         758371005
@@ -6500,6 +6496,7 @@
         1816657967,
         458174652,
         2185650433,
+        4114698648,
         4114698648
       ],
       "why": "Claude's round 4 check, before the maintainer saw it: repaint recommended: the tail reaches the right border"
@@ -10166,9 +10163,9 @@
       "seed": 1527790439,
       "dark": false,
       "measure": {
-        "iou": 0.96,
+        "iou": 0.963,
         "dE_mean": 4.5,
-        "dE_p95": 9.0,
+        "dE_p95": 9.3,
         "dL": -2.4,
         "dC": 2.1,
         "faithful": true
@@ -10186,16 +10183,20 @@
         ]
       },
       "margin": 0.22,
-      "margin_anchor": "centre",
+      "margin_anchor": "bottom",
       "margin_try": 1,
       "margin_checks": {
         "clear": true,
         "runs_on": false,
+        "bottom_advisory": {
+          "near": true,
+          "distance_px": 5
+        },
         "cord_inside": []
       },
       "bird_clear": true,
-      "sha256": "9692cd66e06be95616430e8945b095e8cdf5c6d522a37512228473a2bc3bc575",
-      "reused_painting": "5ac2031c37cb3afdd952535cb3e344e6479f317bf3d8fe134adb9c9ffe22cf18",
+      "sha256": "a6899d0d4878cf1caeeb37fc0e5ec8c35f87f5103e389ed4df1aa4215e6e2ba0",
+      "reused_painting": "9692cd66e06be95616430e8945b095e8cdf5c6d522a37512228473a2bc3bc575",
       "photos": [
         767736197
       ],
@@ -10225,6 +10226,7 @@
         3256445660,
         3038665292,
         739707890,
+        1527790439,
         1527790439
       ],
       "why": "Claude's round 4 check, before the maintainer saw it: repaint recommended: the long tail reaches the lower-left border"
@@ -11753,31 +11755,31 @@
     },
     "sayornis-nigricans": {
       "common_name": "Black Phoebe",
-      "seed": 3324476063,
-      "dark": false,
+      "seed": 1596861223,
+      "dark": true,
       "measure": {
-        "iou": 0.908,
-        "dE_mean": 8.2,
-        "dE_p95": 15.8,
-        "dL": -5.9,
-        "dC": -0.4,
-        "faithful": true
+        "iou": 0.684,
+        "dE_mean": 13.5,
+        "dE_p95": 40.1,
+        "dL": 4.8,
+        "dC": 0.8,
+        "faithful": false
       },
-      "card_at_edge": 0.0107,
-      "attempts": 3,
-      "shape_fit": 0.976,
-      "aspect": 1.433,
+      "card_at_edge": 0.0,
+      "attempts": 1,
+      "shape_fit": 0.971,
+      "aspect": 1.408,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.143,
+        "scale": 1.071,
         "lost": [
-          0.083,
-          0.0
+          0.033,
+          0.015
         ]
       },
       "margin": 0.24,
       "margin_anchor": "bottom",
-      "margin_try": 3,
+      "margin_try": 1,
       "margin_checks": {
         "clear": true,
         "runs_on": false,
@@ -11788,9 +11790,9 @@
         "cord_inside": []
       },
       "bird_clear": true,
-      "sha256": "cb90d00062bce9a9e6b7ed6d78ced540034259d48be3b32e67b21a9706d014c6",
+      "sha256": "74a5792caf3f88b27849cc2491bce33c4d69fde112534bdf350373bf5af404ea",
       "photos": [
-        709618150
+        636417717
       ],
       "isolate_seed": 49,
       "workflow": "patch-art@1",
@@ -11819,7 +11821,8 @@
         3242901126,
         1480847166,
         793042861,
-        2971683344
+        2971683344,
+        3324476063
       ],
       "why": "Claude's round 3 check, before the maintainer saw it: repaint recommended: still white streaks on the wings and flecks on the crown"
     },
@@ -12303,43 +12306,30 @@
     },
     "setophaga-dominica": {
       "common_name": "Yellow-throated Warbler",
-      "seed": 1412141820,
+      "seed": 3123049429,
       "dark": false,
       "measure": {
-        "iou": 0.695,
-        "dE_mean": 10.9,
-        "dE_p95": 24.6,
-        "dL": 2.5,
-        "dC": 6.0,
+        "iou": 0.726,
+        "dE_mean": 14.1,
+        "dE_p95": 34.6,
+        "dL": 2.0,
+        "dC": 5.6,
         "faithful": false
       },
       "card_at_edge": 0.0,
-      "attempts": 1,
-      "shape_fit": 0.98,
-      "aspect": 1.563,
+      "attempts": 6,
+      "shape_fit": 0.978,
+      "aspect": 1.616,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.235,
+        "scale": 1.245,
         "lost": [
-          0.149,
+          0.174,
           0.0
         ]
       },
-      "margin": 0.24,
-      "margin_anchor": "bottom",
-      "margin_try": 1,
-      "margin_checks": {
-        "clear": false,
-        "runs_on": true,
-        "bottom_advisory": {
-          "near": false,
-          "distance_px": 23
-        },
-        "cord_inside": []
-      },
       "bird_clear": false,
-      "sha256": "2979aa2722a2f741a9f82b0c741e9d5ca4df4171d41afd9ce11d911dbf56e881",
-      "reused_painting": "6e4d21ed1e978c956b716b10235ff702e1b31069e1a5f3f5c02b5ec14f0861e1",
+      "sha256": "08fe8bb304c3fadc745b580189571de2919d38800308ae00d948428fb39ff591",
       "photos": [
         708670675
       ],
@@ -12359,10 +12349,10 @@
       "setting": "perch",
       "markings": "The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border.",
       "crop": [
-        -0.6,
-        -0.45,
-        1.6,
-        1.45
+        -0.35,
+        -0.2,
+        1.9,
+        1.25
       ],
       "review": "pending",
       "rejected_seeds": [
@@ -12371,6 +12361,7 @@
         3394176865,
         3175626697,
         590127724,
+        1412141820,
         1412141820
       ],
       "why": "Claude's round 3 check, before the maintainer saw it: repaint recommended: still cut 22%, bill and tail at the border"
@@ -14582,45 +14573,32 @@
     },
     "tyto-furcata": {
       "common_name": "American Barn Owl",
-      "seed": 822986039,
+      "seed": 3741557787,
       "dark": false,
       "measure": {
-        "iou": 0.937,
-        "dE_mean": 5.5,
-        "dE_p95": 9.8,
-        "dL": -3.9,
-        "dC": 0.1,
-        "faithful": true
+        "iou": 0.92,
+        "dE_mean": 10.6,
+        "dE_p95": 18.7,
+        "dL": -1.2,
+        "dC": 5.0,
+        "faithful": false
       },
       "card_at_edge": 0.0,
       "attempts": 1,
-      "shape_fit": 0.981,
-      "aspect": 1.352,
+      "shape_fit": 0.983,
+      "aspect": 1.433,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.053,
+        "scale": 1.06,
         "lost": [
-          0.0,
-          0.018
+          0.035,
+          0.0
         ]
       },
-      "margin": 0.18,
-      "margin_anchor": "bottom",
-      "margin_try": 1,
-      "margin_checks": {
-        "clear": true,
-        "runs_on": false,
-        "bottom_advisory": {
-          "near": true,
-          "distance_px": 5
-        },
-        "cord_inside": []
-      },
-      "bird_clear": true,
-      "sha256": "b8fb1299d5753ae3804e903df61293da8dc29cc6471245b6870e69f3eb6a8c2f",
-      "reused_painting": "c6a6fcb45b32654193b4851253249199ac56b2428662aa868464221790c84ec9",
+      "bird_clear": false,
+      "sha256": "3ee4000980f2487c9da0772e6943c1e27cd86576213a8ce7cc4c73512e6448a5",
       "photos": [
-        656145757
+        163185333
       ],
       "isolate_seed": 49,
       "workflow": "patch-art@1",
@@ -14638,10 +14616,10 @@
       "setting": "perch",
       "markings": "A white heart-shaped facial disc with small dark eyes and no ear tufts; the back and wings are golden-buff and soft grey, finely speckled; the underparts are white with a few small dark spots; long feathered legs. The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border.",
       "crop": [
-        -0.35,
-        -0.2,
-        1.35,
-        1.2
+        -0.3,
+        -0.25,
+        1.3,
+        1.25
       ],
       "review": "pending",
       "rejected_seeds": [
@@ -14649,6 +14627,7 @@
         1097281976,
         3631112195,
         2942914708,
+        822986039,
         822986039
       ],
       "why": "Claude's round 3 check, before the maintainer saw it: repaint recommended: still a songbird with a pale face, not an owl"

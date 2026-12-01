@@ -4246,7 +4246,7 @@
     "sayornis-nigricans": {
       "common_name": "Black Phoebe",
       "photos": [
-        709618150
+        636417717
       ],
       "isolate": "bird-isolate@1",
       "first_isolate_seed": 49,
@@ -4254,11 +4254,11 @@
       "faithful": true,
       "fidelity": {
         "isolated": {
-          "iou": 0.917,
-          "dE_mean": 4.5,
-          "dE_p95": 10.9,
-          "dL": -0.6,
-          "dC": 0.1,
+          "iou": 0.978,
+          "dE_mean": 3.4,
+          "dE_p95": 8.0,
+          "dL": 0.0,
+          "dC": 0.6,
           "faithful": true
         }
       },
@@ -5485,7 +5485,7 @@
     "tyto-furcata": {
       "common_name": "American Barn Owl",
       "photos": [
-        656145757
+        163185333
       ],
       "isolate": "bird-isolate@1",
       "first_isolate_seed": 49,
@@ -5493,11 +5493,11 @@
       "faithful": true,
       "fidelity": {
         "isolated": {
-          "iou": 0.955,
-          "dE_mean": 2.5,
-          "dE_p95": 5.6,
+          "iou": 0.987,
+          "dE_mean": 2.7,
+          "dE_p95": 7.2,
           "dL": -0.1,
-          "dC": 0.0,
+          "dC": -0.1,
           "faithful": true
         }
       },
