@@ -249,9 +249,11 @@ GUIDE_CORD = (196, 156, 60)
 
 
 GUIDE_PERCH = (92, 58, 30)
+GUIDE_PERCH_STRONG = (62, 38, 18)
+GUIDE_BARK = (128, 92, 56)
 
 
-def guide_picture(bird_on_white: Image.Image, size: tuple[int, int], width: float, shape: ExactShape, perch: bool = False) -> Image.Image:
+def guide_picture(bird_on_white: Image.Image, size: tuple[int, int], width: float, shape: ExactShape, perch: bool | str = False) -> Image.Image:
     """The picture a guided patch starts from (#217, round 13): white card, a badge of the edition's proportions in
     gold cord and lavender twill, about four fifths of the card's width, and the reference bird pasted on it so its
     width is `width` of the badge's, its middle a little below the badge's, plain twill all round it."""
@@ -290,19 +292,24 @@ def guide_picture(bird_on_white: Image.Image, size: tuple[int, int], width: floa
         feet = mask[rows[-1] - max(2, h // 10): rows[-1] + 1]
         feet_columns = np.flatnonzero(feet.any(0))
         feet_x0, feet_x1 = x + feet_columns[0], x + feet_columns[-1]
-        span = max(1.6 * (feet_x1 - feet_x0), 0.45 * w)  # never shorter than about half the bird, or it reads as a stub
+        strong = perch == "strong"  # round 19: twice as thick, 0.7 of the bird or more, darker, with stitched bark
+        span = max(1.6 * (feet_x1 - feet_x0), (0.7 if strong else 0.45) * w)  # never a stub
         middle = (feet_x0 + feet_x1) / 2
         x0 = max(left + cord + 24, middle - span / 2)
         x1 = min(left + badge_w - cord - 24, middle + span / 2)
         foot_y = y + rows[-1]
-        thick = max(5, round(badge_h * 0.022))
+        thick = max(5, round(badge_h * 0.022)) * (2 if strong else 1)
+        colour = GUIDE_PERCH_STRONG if strong else GUIDE_PERCH
         y0, y1 = foot_y - thick // 2 + 3, foot_y - thick // 2 - 6
-        bottom_limit = top + badge_h - cord - 24
+        bottom_limit = top + badge_h - cord - 24 - (thick // 2 if strong else 0)
         y0, y1 = min(y0, bottom_limit), min(y1, bottom_limit)
-        draw.line((x0, y0, x1, y1), fill=GUIDE_PERCH, width=thick)
+        draw.line((x0, y0, x1, y1), fill=colour, width=thick)
         fork_x = x0 + (x1 - x0) * 0.78
         fork_y = y0 + (y1 - y0) * 0.78
-        draw.line((fork_x, fork_y, fork_x + span * 0.14, fork_y - thick * 3), fill=GUIDE_PERCH, width=max(3, thick * 2 // 3))
+        draw.line((fork_x, fork_y, fork_x + span * 0.14, fork_y - thick * 3), fill=colour, width=max(3, thick * 2 // 3))
+        if strong:  # a couple of paler stitched lines along the bark
+            for offset in (-thick // 4, thick // 5):
+                draw.line((x0 + 6, y0 + offset, x1 - 6, y1 + offset), fill=GUIDE_BARK, width=2)
     return picture
 
 

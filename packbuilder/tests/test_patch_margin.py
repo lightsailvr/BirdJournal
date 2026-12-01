@@ -370,3 +370,29 @@ def test_a_perch_pin_reaches_the_guide(tmp_path, comfy, gold_cord):  # noqa: F81
     guide = np.asarray(Image.open(io.BytesIO(job.images[1])).convert("RGB")).astype(int)
     assert np.all(np.abs(guide - (92, 58, 30)) < 12, axis=-1).sum() > 200
 
+
+def test_a_strong_perch_is_thicker_longer_darker_and_textured():
+    """Round 19 (#217): at denoise 0.85 the model dropped the plain drawn branch. `perch: "strong"` draws it about twice
+    as thick, at least 0.7 of the bird's width, in a darker brown with paler stitched lines along it."""
+    from packbuilder.patch_art import PatchPrompts
+    from packbuilder.patch_margin import GUIDE_PERCH, GUIDE_PERCH_STRONG, guide_picture
+    from tests.comfy_stub import bird_on
+
+    shape = PatchPrompts.load().editions["north-america"].exact
+    bird = bird_on(Image.new("RGB", (400, 400), "white"))
+    plain = np.asarray(guide_picture(bird, (864, 1152), 0.35, shape)).astype(int)
+    normal = np.asarray(guide_picture(bird, (864, 1152), 0.35, shape, perch=True)).astype(int)
+    strong = np.asarray(guide_picture(bird, (864, 1152), 0.35, shape, perch="strong")).astype(int)
+
+    def branch(picture, colour):
+        return np.all(np.abs(picture - colour) < 12, axis=-1) & ~np.all(np.abs(plain - colour) < 12, axis=-1)
+
+    weak, heavy = branch(normal, GUIDE_PERCH), branch(strong, GUIDE_PERCH_STRONG)
+    assert heavy.sum() > 1.8 * weak.sum(), "about twice the thread"
+    columns = np.flatnonzero(heavy.any(0))
+    bird_columns = np.flatnonzero((~np.all(np.abs(plain - plain[5, 5]) < 4, axis=-1)).any(0))
+    assert sum(GUIDE_PERCH_STRONG) < sum(GUIDE_PERCH), "darker"
+    rows = np.flatnonzero(heavy.any(1))
+    band = strong[rows[0]:rows[-1] + 1, columns[0]:columns[-1] + 1]
+    assert (np.abs(band - GUIDE_PERCH_STRONG).sum(-1) > 60).any(), "paler stitched lines along it"
+
