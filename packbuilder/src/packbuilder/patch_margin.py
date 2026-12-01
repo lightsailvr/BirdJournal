@@ -243,6 +243,45 @@ def outpaint(patch: Image.Image, shape: ExactShape, strip: Image.Image, margin: 
     return best[1]
 
 
+GUIDE_CARD = (244, 243, 240)
+GUIDE_TWILL = (190, 182, 200)
+GUIDE_CORD = (196, 156, 60)
+
+
+def guide_picture(bird_on_white: Image.Image, size: tuple[int, int], width: float, shape: ExactShape) -> Image.Image:
+    """The picture a guided patch starts from (#217, round 13): white card, a badge of the edition's proportions in
+    gold cord and lavender twill, about four fifths of the card's width, and the reference bird pasted on it so its
+    width is `width` of the badge's, its middle a little below the badge's, plain twill all round it."""
+    canvas_w, canvas_h = size
+    picture = Image.new("RGB", size, GUIDE_CARD)
+    badge_w = round(canvas_w * 0.86)
+    badge_h = min(round(badge_w / shape.aspect), round(canvas_h * 0.9))
+    badge_w = round(badge_h * shape.aspect) if badge_h * shape.aspect < badge_w else badge_w
+    left, top = (canvas_w - badge_w) // 2, (canvas_h - badge_h) // 2
+    from PIL import ImageDraw
+
+    draw = ImageDraw.Draw(picture)
+    corner = round(shape.corner * badge_h)
+    cord = max(6, round(badge_h * 0.045))
+    draw.rounded_rectangle((left, top, left + badge_w, top + badge_h), corner, fill=GUIDE_CORD)
+    draw.rounded_rectangle((left + cord, top + cord, left + badge_w - cord, top + badge_h - cord), max(corner - cord, 1), fill=GUIDE_TWILL)
+    pixels = np.asarray(bird_on_white.convert("RGB")).astype(int)
+    ink = ~np.all(pixels > 235, axis=-1)
+    rows, columns = np.flatnonzero(ink.any(1)), np.flatnonzero(ink.any(0))
+    bird = bird_on_white.convert("RGB").crop((columns[0], rows[0], columns[-1] + 1, rows[-1] + 1))
+    keep = Image.fromarray((ink[rows[0]:rows[-1] + 1, columns[0]:columns[-1] + 1] * 255).astype(np.uint8))
+    scale = width * badge_w / bird.width
+    inner_h = badge_h - 2 * cord
+    if bird.height * scale > 0.8 * inner_h:  # a tall bird is limited by the badge's height instead
+        scale = 0.8 * inner_h / bird.height
+    w, h = max(1, round(bird.width * scale)), max(1, round(bird.height * scale))
+    bird, keep = bird.resize((w, h), Image.Resampling.LANCZOS), keep.resize((w, h), Image.Resampling.LANCZOS)
+    x = left + (badge_w - w) // 2
+    y = top + cord + max(0, round((inner_h - h) * 0.6))
+    picture.paste(bird, (x, y), keep)
+    return picture
+
+
 def _png(image: Image.Image) -> bytes:
     buffer = io.BytesIO()
     image.save(buffer, "PNG")

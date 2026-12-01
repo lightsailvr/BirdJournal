@@ -294,3 +294,35 @@ def test_a_band_can_be_checked_for_scenery_reaching_the_border():
     assert band_checks(branch, shape, 0.18, nobird, scenery=True)["scenery_clear"] is False
     assert "scenery_clear" not in band_checks(branch, shape, 0.18, nobird)
 
+
+def test_a_guided_patch_is_painted_over_a_picture_of_the_badge_with_the_bird_at_its_size(tmp_path, comfy, gold_cord):  # noqa: F811
+    """Round 13 (#217): the model paints the bird at about two thirds of the badge's width whatever the reference
+    shows (the padded crop gave it a bird 0.40 of its picture's width and the paintings measured 0.64 to 0.71). With
+    `art.patch.guide` the painting starts from a picture of the badge (card, cord and twill) with the reference bird
+    pasted at `width` of the badge's width, partly denoised (`denoise`), so the layout, and the bird's size, carry."""
+    comfy.patch_boxes = [(0.70, 0.66)]
+    painter = continental_artist(tmp_path, comfy)
+    painter.pins = {FINCH: PatchPin.from_art({"patch": {"guide": {"width": 0.4, "denoise": 0.7}}})}
+    painter.paint([FINCH])
+    job = next(job for job in comfy.paintings if job.filename_prefix == "birdjournal/patch-art")
+    assert len(job.images) == 2 and job.node("sampler")["inputs"]["denoise"] == 0.7
+    guide = np.asarray(Image.open(io.BytesIO(job.images[1])).convert("RGB")).astype(int)
+    twill = np.all(np.abs(guide - (190, 182, 200)) < 6, axis=-1)
+    badge_columns = np.flatnonzero(twill.any(0))
+    bird = ~np.all(np.abs(guide - (190, 182, 200)) < 40, axis=-1) & ~np.all(guide > 235, axis=-1)
+    badge_rows = np.flatnonzero(twill.any(1))
+    inside = np.zeros_like(bird)
+    inside[badge_rows[0] + 20: badge_rows[-1] - 20, badge_columns[0] + 20: badge_columns[-1] - 20] = True  # not the cord
+    bird_columns = np.flatnonzero((bird & inside).any(0))
+    share = (bird_columns[-1] - bird_columns[0] + 1) / (badge_columns[-1] - badge_columns[0] + 1)
+    assert share == pytest.approx(0.4, abs=0.05), "a round bird, so its height does not cap it"
+    entry = PatchLock.load(tmp_path / "patch.lock.json").species[FINCH]
+    assert entry["guide"] == {"width": 0.4, "denoise": 0.7}
+
+
+def test_a_patch_without_a_guide_is_painted_from_an_empty_canvas_as_before(tmp_path, comfy, gold_cord):  # noqa: F811
+    comfy.patch_boxes = [(0.70, 0.66)]
+    continental_artist(tmp_path, comfy).paint([FINCH])
+    job = next(job for job in comfy.paintings if job.filename_prefix == "birdjournal/patch-art")
+    assert len(job.images) == 1 and "guide" not in PatchLock.load(tmp_path / "patch.lock.json").species[FINCH]
+

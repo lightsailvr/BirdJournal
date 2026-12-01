@@ -109,6 +109,11 @@ class PatchPin:
     defaults: bool = True
     """False for a bird its edition's defaults (`PatchSpec.defaults`) should leave alone (`art.patch.defaults: false`)."""
 
+    guide: dict | None = None
+    """Paint from a guide (`art.patch.guide`: {"width": share of the badge's width the bird takes, "denoise"}): a
+    picture of the badge with the reference bird pasted at that size, partly denoised (`patch-art-guided`), since the
+    model otherwise paints a bird about two thirds of the badge wide whatever the reference shows (#217, round 13)."""
+
     margin_anchor: str = "bottom"
     """Where the picture drawn smaller stays put (`art.patch.margin_anchor`): "bottom" keeps its own ground at the border
     and paints only the top and sides (the maintainer, #217: "Keep the original bottom"); "centre" paints all round."""
@@ -140,7 +145,7 @@ class PatchPin:
         box, crop, canvas = patch.get("box"), patch.get("crop"), patch.get("canvas")
         return cls(art.get("setting") or DEFAULT_SETTING, patch.get("reference"), patch.get("markings"), tuple(box) if box else None, patch.get("dark_clause", True),
                    tuple(float(part) for part in crop) if crop else None, tuple(int(side) for side in canvas) if canvas else None, patch.get("defaults", True),
-                   patch.get("margin_anchor", "bottom"), float(patch.get("margin", 0.0)), bool(patch.get("reuse_painting", False)),
+                   patch.get("guide"), patch.get("margin_anchor", "bottom"), float(patch.get("margin", 0.0)), bool(patch.get("reuse_painting", False)),
                    int(patch.get("margin_tries", 0)), patch.get("margin_words"), bool(patch.get("margin_scenery", False)),
                    int(patch.get("attempts", 0)))
 
@@ -426,6 +431,8 @@ class PatchArtist:
             fresh["markings"] = pin.markings
         if pin.crop:
             fresh["crop"] = list(pin.crop)
+        if pin.guide:
+            fresh["guide"] = dict(pin.guide)
         if pin.canvas:
             fresh["canvas"] = list(pin.canvas)
         if defaults:
@@ -458,7 +465,16 @@ class PatchArtist:
                 raw = given
             else:
                 bird = png(reference.image)  # named by its contents too: see `Painter.mask`
-                painted = self.client.paint(self.workflow, images=[(f"patch-bird-{reference.photo_id}-{hashlib.sha256(bird).hexdigest()[:12]}.png", bird)], prompt=prompt, seed=seed + attempt,
+                images = [(f"patch-bird-{reference.photo_id}-{hashlib.sha256(bird).hexdigest()[:12]}.png", bird)]
+                workflow = self.workflow
+                if pin.guide:
+                    from packbuilder.patch_margin import guide_picture
+
+                    canvas_size = tuple(pin.canvas or self.spec.canvas or (864, 1152))
+                    guide = png(guide_picture(reference.image, canvas_size, float(pin.guide.get("width", 0.6)), self.spec.exact))
+                    images.append((f"patch-guide-{hashlib.sha256(guide).hexdigest()[:16]}.png", guide))
+                    workflow = guided_workflow(float(pin.guide.get("denoise", 0.7)))
+                painted = self.client.paint(workflow, images=images, prompt=prompt, seed=seed + attempt,
                                             size=pin.canvas or self.spec.canvas)
                 raw = Image.open(io.BytesIO(painted.image)).convert("RGB")
                 self.painted += 1
@@ -730,6 +746,16 @@ def _tall(bird_on_white: Image.Image) -> float:
     ink = ~np.all(np.asarray(bird_on_white.convert("RGB")).astype(int) > 235, axis=-1)
     rows, columns = np.flatnonzero(ink.any(1)), np.flatnonzero(ink.any(0))
     return float(len(rows) and (rows[-1] + 1 - rows[0]) / (columns[-1] + 1 - columns[0]))
+
+
+def guided_workflow(denoise: float) -> Workflow:
+    """`patch-art-guided` with its sampler's denoise set: a copy, so the committed graph and its tag stay as they are."""
+    import copy
+
+    base = Workflow.load("patch-art-guided")
+    graph = copy.deepcopy(base.graph)
+    next(node for node in graph.values() if node.get("_meta", {}).get("title") == "sampler")["inputs"]["denoise"] = denoise
+    return Workflow(name=base.name, version=base.version, graph=graph)
 
 
 def cropped_in(bird_on_white: Image.Image, crop: tuple[float, float, float, float], margin: float = 0.06) -> Image.Image:
