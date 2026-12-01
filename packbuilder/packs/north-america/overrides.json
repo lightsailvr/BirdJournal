@@ -1904,19 +1904,17 @@
   "art": {
    "reference": 662422218,
    "setting": "trunk",
-   "_why": "round 4 (#217): the reference and setting for its first patch, after photo review round 2; round 5 (#217): the bird touched the border; the clear-of-border painter, words for a nearly square badge with the bird under 40% of its width, and white room round the reference bird (art.patch.crop past its box), tried on 111 and 256; round 7 (#217), the maintainer's \"Shape by pose\": upright bird: the edition's wide badge and its own card, so the fit trims plain twill at the sides, not the head or feet; white room round the reference bird, six seeds for one clear of the border; round 8 (#217): touched the bottom border: more white room below the reference bird (art.patch.crop), eight seeds; no margin; round 9 (#217): still touching the bottom after a padded repaint: a centred margin (0.22) on its kept painting; round 11 (#217): \"feet are on the wrong side. tree and feet should be flipped with sun.\": painted again with the trunk on the right, the bird's feet on its bark, the sun on the left; a centred 0.22 margin",
+   "_why": "round 4 (#217): the reference and setting for its first patch, after photo review round 2; round 5 (#217): the bird touched the border; the clear-of-border painter, words for a nearly square badge with the bird under 40% of its width, and white room round the reference bird (art.patch.crop past its box), tried on 111 and 256; round 7 (#217), the maintainer's \"Shape by pose\": upright bird: the edition's wide badge and its own card, so the fit trims plain twill at the sides, not the head or feet; white room round the reference bird, six seeds for one clear of the border; round 8 (#217): touched the bottom border: more white room below the reference bird (art.patch.crop), eight seeds; no margin; round 9 (#217): still touching the bottom after a padded repaint: a centred margin (0.22) on its kept painting; round 11 (#217): \"feet are on the wrong side. tree and feet should be flipped with sun.\": painted again with the trunk on the right, the bird's feet on its bark, the sun on the left; a centred 0.22 margin; round 15 (#217): the coordinator's pick from round 14, the photo guide (width 0.5, denoise 0.85) at seed 1104856663, painted through the patch step",
    "patch": {
-    "markings": "The tree trunk stands upright at the right-hand side of the badge and the bird clings to its bark, its feet on the trunk and its tail braced against it; the sun is low on the left-hand side. The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border.",
-    "crop": [
-     -0.35,
-     -0.2,
-     1.35,
-     1.5499999999999998
-    ],
-    "attempts": 8,
-    "margin": 0.22,
+    "markings": "The tree trunk stands upright at the right-hand side of the badge and the bird clings to its bark, its feet on the trunk and its tail braced against it; the sun is low on the left-hand side. The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border. Its back, feet and tail are pressed against the bark and its body overlaps the trunk's left edge; there is no twig and no gap of twill between the bird and the bark. The bird is small in the badge, well inside it, with wide plain twill between it and the border on every side.",
+    "attempts": 1,
     "margin_anchor": "centre",
-    "margin_tries": 6
+    "margin_tries": 6,
+    "guide": {
+     "width": 0.5,
+     "denoise": 0.85
+    },
+    "seed": 1104856663
    }
   }
  },
@@ -3350,16 +3348,15 @@
    "setting": "perch",
    "reference": 704621705,
    "patch": {
-    "markings": "Both feet are closed round one plain brown branch that runs under the bird from side to side, so it clearly perches on it; it never stands on nothing. The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border.",
-    "crop": [
-     -0.35,
-     -0.2,
-     1.35,
-     1.2
-    ],
-    "attempts": 8
+    "markings": "Both feet are closed round one plain brown branch that runs under the bird from side to side, so it clearly perches on it; it never stands on nothing. The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border. The bird is small in the badge, well inside it, with wide plain twill between it and the border on every side.",
+    "attempts": 1,
+    "guide": {
+     "width": 0.5,
+     "denoise": 0.95
+    },
+    "seed": 2700204878
    },
-   "_why": "round 3 (#217): the maintainer asked for a branch to perch on; round 4 fix (#217): the bird still touched the border in round 3; words for a bird no more than 40% of the badge's width (60% wingtip to wingtip for the eagle) with clear twill at both ends, on the upright card; round 5 (#217): the bird touched the border; the clear-of-border painter, words for a nearly square badge with the bird under 40% of its width, and white room round the reference bird (art.patch.crop past its box), tried on 111 and 256; round 7 (#217), the maintainer's \"Shape by pose\": upright bird: the edition's wide badge and its own card, so the fit trims plain twill at the sides, not the head or feet; white room round the reference bird, six seeds for one clear of the border; round 11 (#217): \"missing branch\": words for one branch under both feet, painted again, eight seeds"
+   "_why": "round 3 (#217): the maintainer asked for a branch to perch on; round 4 fix (#217): the bird still touched the border in round 3; words for a bird no more than 40% of the badge's width (60% wingtip to wingtip for the eagle) with clear twill at both ends, on the upright card; round 5 (#217): the bird touched the border; the clear-of-border painter, words for a nearly square badge with the bird under 40% of its width, and white room round the reference bird (art.patch.crop past its box), tried on 111 and 256; round 7 (#217), the maintainer's \"Shape by pose\": upright bird: the edition's wide badge and its own card, so the fit trims plain twill at the sides, not the head or feet; white room round the reference bird, six seeds for one clear of the border; round 11 (#217): \"missing branch\": words for one branch under both feet, painted again, eight seeds; round 15 (#217): the coordinator's pick from round 14, the photo guide (width 0.5, denoise 0.95) at seed 2700204878, painted through the patch step"
   }
  },
  "Spatula clypeata": {

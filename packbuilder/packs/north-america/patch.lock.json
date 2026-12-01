@@ -5128,38 +5128,30 @@
     },
     "dryobates-scalaris": {
       "common_name": "Ladder-backed Woodpecker",
-      "seed": 1064024811,
+      "seed": 1104856663,
       "dark": false,
       "measure": {
-        "iou": 0.965,
-        "dE_mean": 7.2,
-        "dE_p95": 12.6,
-        "dL": -6.9,
+        "iou": 0.951,
+        "dE_mean": 7.7,
+        "dE_p95": 12.9,
+        "dL": -7.5,
         "dC": 0.9,
         "faithful": true
       },
       "card_at_edge": 0.0,
-      "attempts": 2,
-      "shape_fit": 0.975,
-      "aspect": 1.414,
+      "attempts": 1,
+      "shape_fit": 0.985,
+      "aspect": 1.431,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.115,
+        "scale": 1.034,
         "lost": [
-          0.059,
-          0.015
+          0.031,
+          0.0
         ]
       },
-      "margin": 0.22,
-      "margin_anchor": "centre",
-      "margin_try": 1,
-      "margin_checks": {
-        "clear": true,
-        "runs_on": false,
-        "cord_inside": []
-      },
       "bird_clear": true,
-      "sha256": "541ec9f85026a6678d2abf81ff5f9fb51ef9bdf7515691cbda302dfb335a96ce",
+      "sha256": "d30d434feaf5617e0939472389e547f7da6941b406aec8a914769089e7498108",
       "photos": [
         662422218
       ],
@@ -5177,20 +5169,20 @@
       },
       "prompts": 3,
       "setting": "trunk",
-      "markings": "The tree trunk stands upright at the right-hand side of the badge and the bird clings to its bark, its feet on the trunk and its tail braced against it; the sun is low on the left-hand side. The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border.",
-      "crop": [
-        -0.35,
-        -0.2,
-        1.35,
-        1.5499999999999998
-      ],
+      "markings": "The tree trunk stands upright at the right-hand side of the badge and the bird clings to its bark, its feet on the trunk and its tail braced against it; the sun is low on the left-hand side. The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border. Its back, feet and tail are pressed against the bark and its body overlaps the trunk's left edge; there is no twig and no gap of twill between the bird and the bark. The bird is small in the badge, well inside it, with wide plain twill between it and the border on every side.",
+      "guide": {
+        "width": 0.5,
+        "denoise": 0.85
+      },
+      "pinned_seed": 1104856663,
       "review": "pending",
       "rejected_seeds": [
         1325485670,
         939949811,
         2702126922,
         3590856672,
-        3590856672
+        3590856672,
+        1064024811
       ],
       "why": "maintainer, round 5 review: \"feet are on the wrong side. tree and feet should be flipped with sun.\""
     },
@@ -13215,30 +13207,30 @@
     },
     "spinus-pinus": {
       "common_name": "Pine Siskin",
-      "seed": 2218373504,
+      "seed": 2700204878,
       "dark": false,
       "measure": {
-        "iou": 0.907,
-        "dE_mean": 7.5,
-        "dE_p95": 12.9,
-        "dL": 4.8,
-        "dC": 2.7,
+        "iou": 0.961,
+        "dE_mean": 9.1,
+        "dE_p95": 15.9,
+        "dL": 6.5,
+        "dC": 3.8,
         "faithful": true
       },
       "card_at_edge": 0.0,
-      "attempts": 8,
-      "shape_fit": 0.984,
-      "aspect": 1.519,
+      "attempts": 1,
+      "shape_fit": 0.981,
+      "aspect": 1.51,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.126,
+        "scale": 1.187,
         "lost": [
-          0.103,
+          0.095,
           0.0
         ]
       },
-      "bird_clear": false,
-      "sha256": "bb29747123eda4f95d6363cdcc62875a96b6d68a2f4f5fc7e224e6e77b5e2ca6",
+      "bird_clear": true,
+      "sha256": "0dee6fd308ca2da6e93ac202d2bc1a91cd1b34f3dfa5d77ce76a3a70ddca2c9b",
       "photos": [
         704621705
       ],
@@ -13256,19 +13248,19 @@
       },
       "prompts": 3,
       "setting": "perch",
-      "markings": "Both feet are closed round one plain brown branch that runs under the bird from side to side, so it clearly perches on it; it never stands on nothing. The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border.",
-      "crop": [
-        -0.35,
-        -0.2,
-        1.35,
-        1.2
-      ],
+      "markings": "Both feet are closed round one plain brown branch that runs under the bird from side to side, so it clearly perches on it; it never stands on nothing. The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border. The bird is small in the badge, well inside it, with wide plain twill between it and the border on every side.",
+      "guide": {
+        "width": 0.5,
+        "denoise": 0.95
+      },
+      "pinned_seed": 2700204878,
       "review": "pending",
       "rejected_seeds": [
         2203350368,
         4099098103,
         1834619980,
-        442311898
+        442311898,
+        2218373504
       ],
       "why": "maintainer, round 5 review: \"missing branch\""
     },

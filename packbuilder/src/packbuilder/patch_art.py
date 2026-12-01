@@ -109,6 +109,9 @@ class PatchPin:
     defaults: bool = True
     """False for a bird its edition's defaults (`PatchSpec.defaults`) should leave alone (`art.patch.defaults: false`)."""
 
+    seed: int | None = None
+    """The seed the patch is painted at (`art.patch.seed`), one chosen from a trial sweep (#217, round 15)."""
+
     guide: dict | None = None
     """Paint from a guide (`art.patch.guide`: {"width": share of the badge's width the bird takes, "denoise"}): a
     picture of the badge with the reference bird pasted at that size, partly denoised (`patch-art-guided`), since the
@@ -145,7 +148,7 @@ class PatchPin:
         box, crop, canvas = patch.get("box"), patch.get("crop"), patch.get("canvas")
         return cls(art.get("setting") or DEFAULT_SETTING, patch.get("reference"), patch.get("markings"), tuple(box) if box else None, patch.get("dark_clause", True),
                    tuple(float(part) for part in crop) if crop else None, tuple(int(side) for side in canvas) if canvas else None, patch.get("defaults", True),
-                   patch.get("guide"), patch.get("margin_anchor", "bottom"), float(patch.get("margin", 0.0)), bool(patch.get("reuse_painting", False)),
+                   int(patch["seed"]) if patch.get("seed") is not None else None, patch.get("guide"), patch.get("margin_anchor", "bottom"), float(patch.get("margin", 0.0)), bool(patch.get("reuse_painting", False)),
                    int(patch.get("margin_tries", 0)), patch.get("margin_words"), bool(patch.get("margin_scenery", False)),
                    int(patch.get("attempts", 0)))
 
@@ -415,6 +418,8 @@ class PatchArtist:
         pin, defaults = self.spec.with_defaults(species_id, self.pins.get(species_id, PatchPin()), reference.image)
         if pin.crop:
             reference = Reference(reference.photo_id, reference.isolate_seed, cropped_in(reference.image, pin.crop))
+        if pin.seed is not None:
+            seed = pin.seed
         painting = None
         if pin.reuse_painting and entry is not None and entry["review"] == REJECTED and entry.get("sha256"):
             raw = self._file(entry["sha256"]).with_name(f"{entry['sha256']}-raw.png")
@@ -433,6 +438,8 @@ class PatchArtist:
             fresh["crop"] = list(pin.crop)
         if pin.guide:
             fresh["guide"] = dict(pin.guide)
+        if pin.seed is not None:
+            fresh["pinned_seed"] = pin.seed
         if pin.canvas:
             fresh["canvas"] = list(pin.canvas)
         if defaults:

@@ -326,3 +326,15 @@ def test_a_patch_without_a_guide_is_painted_from_an_empty_canvas_as_before(tmp_p
     job = next(job for job in comfy.paintings if job.filename_prefix == "birdjournal/patch-art")
     assert len(job.images) == 1 and "guide" not in PatchLock.load(tmp_path / "patch.lock.json").species[FINCH]
 
+
+def test_a_patch_can_be_painted_at_a_pinned_seed(tmp_path, comfy, gold_cord):  # noqa: F811
+    """Round 15 (#217): the coordinator chose paintings from trial sweeps by their seed; `art.patch.seed` paints a
+    bird at that seed through the normal patch step, so its lock, fit and silhouette come from the usual path."""
+    comfy.patch_boxes = [(0.70, 0.66)]
+    painter = continental_artist(tmp_path, comfy)
+    painter.pins = {FINCH: PatchPin.from_art({"patch": {"seed": 2700204878}})}
+    painter.paint([FINCH])
+    job = next(job for job in comfy.paintings if job.filename_prefix == "birdjournal/patch-art")
+    entry = PatchLock.load(tmp_path / "patch.lock.json").species[FINCH]
+    assert job.seed == 2700204878 and entry["seed"] == 2700204878 and entry["pinned_seed"] == 2700204878
+
