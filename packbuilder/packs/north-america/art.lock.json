@@ -5800,7 +5800,7 @@
     "astur-cooperii": {
       "common_name": "Cooper's Hawk",
       "photos": [
-        709200662
+        753570744
       ],
       "isolate": "bird-isolate@1",
       "first_isolate_seed": 49,
@@ -5808,11 +5808,11 @@
       "faithful": true,
       "fidelity": {
         "isolated": {
-          "iou": 0.946,
-          "dE_mean": 3.0,
-          "dE_p95": 7.0,
-          "dL": -0.2,
-          "dC": -0.3,
+          "iou": 0.91,
+          "dE_mean": 3.5,
+          "dE_p95": 8.1,
+          "dL": 1.3,
+          "dC": -0.1,
           "faithful": true
         }
       },

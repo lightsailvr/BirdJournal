@@ -1410,44 +1410,32 @@
     },
     "astur-cooperii": {
       "common_name": "Cooper's Hawk",
-      "seed": 2093118614,
+      "seed": 3802587445,
       "dark": false,
       "measure": {
-        "iou": 0.951,
-        "dE_mean": 16.0,
-        "dE_p95": 23.7,
-        "dL": 14.6,
-        "dC": 2.8,
+        "iou": 0.827,
+        "dE_mean": 11.8,
+        "dE_p95": 23.0,
+        "dL": 2.2,
+        "dC": 4.6,
         "faithful": false
       },
       "card_at_edge": 0.0,
       "attempts": 5,
-      "shape_fit": 0.974,
-      "aspect": 1.391,
+      "shape_fit": 0.97,
+      "aspect": 1.475,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.064,
+        "scale": 1.107,
         "lost": [
-          0.017,
-          0.015
+          0.053,
+          0.0
         ]
       },
-      "margin": 0.18,
-      "margin_anchor": "bottom",
-      "margin_try": 1,
-      "margin_checks": {
-        "clear": true,
-        "runs_on": false,
-        "bottom_advisory": {
-          "near": false,
-          "distance_px": 19
-        },
-        "cord_inside": []
-      },
-      "bird_clear": true,
-      "sha256": "00258809f97d19da70cc57389b9a370964f18495c239126fa0721450169a8174",
+      "bird_clear": false,
+      "sha256": "d9bc7900054b24bf68abab85ceeb083cde66b876ebf2371272ff9f00053bbd7b",
       "photos": [
-        709200662
+        753570744
       ],
       "isolate_seed": 49,
       "workflow": "patch-art@1",
@@ -1463,14 +1451,14 @@
       },
       "prompts": 3,
       "setting": "perch",
-      "markings": "The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border.",
+      "markings": "Both yellow feet are plainly visible below the belly, their talons gripping the branch. The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border.",
       "crop": [
         -0.35,
-        -0.2,
+        -0.15,
         1.35,
-        1.2
+        1.15
       ],
-      "review": "rejected",
+      "review": "pending",
       "rejected_seeds": [
         3855295784,
         2462848446,
@@ -4497,30 +4485,30 @@
     },
     "corthylio-calendula": {
       "common_name": "Ruby-crowned Kinglet",
-      "seed": 2909982187,
+      "seed": 3665165697,
       "dark": false,
       "measure": {
-        "iou": 0.893,
-        "dE_mean": 3.8,
-        "dE_p95": 9.1,
-        "dL": -1.9,
+        "iou": 0.958,
+        "dE_mean": 4.2,
+        "dE_p95": 9.9,
+        "dL": -0.5,
         "dC": -0.3,
         "faithful": true
       },
       "card_at_edge": 0.0,
-      "attempts": 2,
-      "shape_fit": 0.975,
-      "aspect": 1.964,
+      "attempts": 6,
+      "shape_fit": 0.967,
+      "aspect": 1.503,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.544,
+        "scale": 1.175,
         "lost": [
-          0.327,
+          0.119,
           0.0
         ]
       },
-      "bird_clear": true,
-      "sha256": "e8a0b9c88cd0c94a3b79de700bc57c63f4326105c1e8042a3f3e1cdea84d9f5c",
+      "bird_clear": false,
+      "sha256": "dafa2e4f090288dd0e8b9efb82eb05f22dbf24a3696cfc0b2b5222cdd84ac86f",
       "photos": [
         732782894
       ],
@@ -4538,14 +4526,14 @@
       },
       "prompts": 3,
       "setting": "perch",
-      "markings": "Its feet grip a short, plain branch that runs under them from side to side, stitched in brown thread, so the bird clearly sits on it. The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border.",
+      "markings": "The bird perches as in the reference, side-on, on one unbroken brown branch that runs under both feet from side to side; its legs and toes are dark grey thread, distinct from the brown branch they grip. The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border.",
       "crop": [
         -0.35,
         -0.2,
         1.35,
         1.2
       ],
-      "review": "rejected",
+      "review": "pending",
       "rejected_seeds": [
         2854160883,
         3709352294,
@@ -5130,26 +5118,26 @@
     },
     "dryobates-scalaris": {
       "common_name": "Ladder-backed Woodpecker",
-      "seed": 3590856672,
+      "seed": 1064024811,
       "dark": false,
       "measure": {
-        "iou": 0.921,
-        "dE_mean": 3.2,
-        "dE_p95": 7.3,
-        "dL": -1.8,
-        "dC": 0.7,
+        "iou": 0.965,
+        "dE_mean": 7.2,
+        "dE_p95": 12.6,
+        "dL": -6.9,
+        "dC": 0.9,
         "faithful": true
       },
       "card_at_edge": 0.0,
-      "attempts": 1,
-      "shape_fit": 0.977,
-      "aspect": 1.46,
+      "attempts": 2,
+      "shape_fit": 0.975,
+      "aspect": 1.414,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.058,
+        "scale": 1.115,
         "lost": [
-          0.044,
-          0.0
+          0.059,
+          0.015
         ]
       },
       "margin": 0.22,
@@ -5161,8 +5149,7 @@
         "cord_inside": []
       },
       "bird_clear": true,
-      "sha256": "7f09eeabb3a7a4882857f53303d830059c88ac1d80a936bf5847eb0e6e5ed696",
-      "reused_painting": "c80b8d635aa89cefab41f1d53480b2b8ef3f9e252d3a356df9db85e7174229a5",
+      "sha256": "541ec9f85026a6678d2abf81ff5f9fb51ef9bdf7515691cbda302dfb335a96ce",
       "photos": [
         662422218
       ],
@@ -5180,14 +5167,14 @@
       },
       "prompts": 3,
       "setting": "trunk",
-      "markings": "The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border.",
+      "markings": "The tree trunk stands upright at the right-hand side of the badge and the bird clings to its bark, its feet on the trunk and its tail braced against it; the sun is low on the left-hand side. The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border.",
       "crop": [
         -0.35,
         -0.2,
         1.35,
         1.5499999999999998
       ],
-      "review": "rejected",
+      "review": "pending",
       "rejected_seeds": [
         1325485670,
         939949811,
@@ -6436,25 +6423,25 @@
     },
     "haemorhous-purpureus": {
       "common_name": "Purple Finch",
-      "seed": 4114698648,
+      "seed": 2234230046,
       "dark": false,
       "measure": {
-        "iou": 0.726,
-        "dE_mean": 34.3,
-        "dE_p95": 49.1,
-        "dL": 26.1,
-        "dC": 3.3,
+        "iou": 0.694,
+        "dE_mean": 33.6,
+        "dE_p95": 47.2,
+        "dL": 24.4,
+        "dC": 4.6,
         "faithful": false
       },
-      "card_at_edge": 0.0054,
-      "attempts": 1,
-      "shape_fit": 0.98,
-      "aspect": 1.391,
+      "card_at_edge": 0.0,
+      "attempts": 7,
+      "shape_fit": 0.979,
+      "aspect": 1.536,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.053,
+        "scale": 1.14,
         "lost": [
-          0.017,
+          0.106,
           0.0
         ]
       },
@@ -6468,8 +6455,7 @@
         "cord_inside": []
       },
       "bird_clear": false,
-      "sha256": "1b5b8d677cac7fc0ae94787a225583aaf055fdb8f7e5f72a4347997add57f694",
-      "reused_painting": "73443f688d227a09224babd050ae8d8f7edb35496b47ff8676ec511772682d90",
+      "sha256": "0fe9d56baa67c90a8b12b7a1161634e7819e3565f7c3114e08f9b24dd7b71efc",
       "photos": [
         758371005
       ],
@@ -6487,14 +6473,14 @@
       },
       "prompts": 3,
       "setting": "perch",
-      "markings": "The male's head, breast, back and rump are washed rosy raspberry-red, a soft wine-pink, brightest on the crown and rump, never orange or scarlet; the belly and under the tail are white; the wings and tail are brown edged with pink. Its feet grip a short, plain branch that runs under them from side to side, stitched in brown thread, so the bird clearly sits on it. The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border.",
+      "markings": "The male's head, breast, back and rump are washed rosy raspberry-red, a soft wine-pink, brightest on the crown and rump, never orange or scarlet; the belly and under the tail are white; the wings and tail are brown edged with pink. Its feet grip a short, plain branch that runs under them from side to side, stitched in brown thread, so the bird clearly sits on it. The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border. There is no horizon line and no ground line anywhere in the badge: the sun sits low on plain twill.",
       "crop": [
         -0.35,
         -0.2,
         1.35,
         1.2
       ],
-      "review": "rejected",
+      "review": "pending",
       "rejected_seeds": [
         1816657967,
         458174652,
@@ -11599,42 +11585,30 @@
     },
     "regulus-satrapa": {
       "common_name": "Golden-crowned Kinglet",
-      "seed": 1883221589,
+      "seed": 3912695792,
       "dark": false,
       "measure": {
-        "iou": 0.962,
-        "dE_mean": 10.3,
-        "dE_p95": 16.1,
-        "dL": -9.2,
-        "dC": 4.0,
-        "faithful": false
+        "iou": 0.947,
+        "dE_mean": 7.9,
+        "dE_p95": 14.2,
+        "dL": -6.7,
+        "dC": 3.4,
+        "faithful": true
       },
       "card_at_edge": 0.0,
-      "attempts": 1,
-      "shape_fit": 0.979,
-      "aspect": 1.559,
+      "attempts": 2,
+      "shape_fit": 0.974,
+      "aspect": 1.522,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.175,
+        "scale": 1.178,
         "lost": [
-          0.115,
+          0.102,
           0.0
         ]
       },
-      "margin": 0.18,
-      "margin_anchor": "bottom",
-      "margin_try": 1,
-      "margin_checks": {
-        "clear": true,
-        "runs_on": false,
-        "bottom_advisory": {
-          "near": false,
-          "distance_px": 32
-        },
-        "cord_inside": []
-      },
-      "bird_clear": true,
-      "sha256": "fbba4d04199325dd1b3832dd67142f612620e8b45d2d34f625e294eea3a8a1c8",
+      "bird_clear": false,
+      "sha256": "b277c0ed9d5b16ad1fa79d00cf1be6d27a6b39d17d48a215b589a587f83a0024",
       "photos": [
         652918882
       ],
@@ -11652,14 +11626,14 @@
       },
       "prompts": 3,
       "setting": "perch",
-      "markings": "The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border.",
+      "markings": "Both feet are closed round one plain brown branch that runs under the bird from side to side, so it clearly perches on it; it never stands on nothing. The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border.",
       "crop": [
         -0.35,
         -0.2,
         1.35,
         1.2
       ],
-      "review": "rejected",
+      "review": "pending",
       "rejected_seeds": [
         5593818,
         2001889870,
@@ -11763,11 +11737,11 @@
       "seed": 1596861223,
       "dark": true,
       "measure": {
-        "iou": 0.684,
-        "dE_mean": 13.5,
+        "iou": 0.662,
+        "dE_mean": 13.8,
         "dE_p95": 40.1,
-        "dL": 4.8,
-        "dC": 0.8,
+        "dL": 4.9,
+        "dC": 0.7,
         "faithful": false
       },
       "card_at_edge": 0.0,
@@ -11782,20 +11756,17 @@
           0.015
         ]
       },
-      "margin": 0.24,
-      "margin_anchor": "bottom",
+      "margin": 0.2,
+      "margin_anchor": "centre",
       "margin_try": 1,
       "margin_checks": {
         "clear": true,
         "runs_on": false,
-        "bottom_advisory": {
-          "near": true,
-          "distance_px": 5
-        },
         "cord_inside": []
       },
       "bird_clear": true,
-      "sha256": "74a5792caf3f88b27849cc2491bce33c4d69fde112534bdf350373bf5af404ea",
+      "sha256": "141c79f04f7977e511aef49a3c02bc1e929f631f42d153fbbd8bcb4e785a94a9",
+      "reused_painting": "74a5792caf3f88b27849cc2491bce33c4d69fde112534bdf350373bf5af404ea",
       "photos": [
         636417717
       ],
@@ -11827,7 +11798,8 @@
         1480847166,
         793042861,
         2971683344,
-        3324476063
+        3324476063,
+        1596861223
       ],
       "why": "Claude's round 3 check, before the maintainer saw it: repaint recommended: still white streaks on the wings and flecks on the crown"
     },
@@ -12314,15 +12286,15 @@
       "seed": 3123049429,
       "dark": false,
       "measure": {
-        "iou": 0.726,
-        "dE_mean": 14.1,
-        "dE_p95": 34.6,
-        "dL": 2.0,
-        "dC": 5.6,
+        "iou": 0.637,
+        "dE_mean": 14.2,
+        "dE_p95": 38.7,
+        "dL": 2.5,
+        "dC": 6.4,
         "faithful": false
       },
       "card_at_edge": 0.0,
-      "attempts": 6,
+      "attempts": 1,
       "shape_fit": 0.978,
       "aspect": 1.616,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
@@ -12333,8 +12305,17 @@
           0.0
         ]
       },
+      "margin": 0.28,
+      "margin_anchor": "centre",
+      "margin_try": 1,
+      "margin_checks": {
+        "clear": false,
+        "runs_on": true,
+        "cord_inside": []
+      },
       "bird_clear": false,
-      "sha256": "08fe8bb304c3fadc745b580189571de2919d38800308ae00d948428fb39ff591",
+      "sha256": "ee9f47c54b31a6f2fe788dcf087894045e98477c2b88eb0ba2b08ad58741eb3a",
+      "reused_painting": "08fe8bb304c3fadc745b580189571de2919d38800308ae00d948428fb39ff591",
       "photos": [
         708670675
       ],
@@ -12367,7 +12348,8 @@
         3175626697,
         590127724,
         1412141820,
-        1412141820
+        1412141820,
+        3123049429
       ],
       "why": "Claude's round 3 check, before the maintainer saw it: repaint recommended: still cut 22%, bill and tail at the border"
     },
@@ -13210,30 +13192,30 @@
     },
     "spinus-pinus": {
       "common_name": "Pine Siskin",
-      "seed": 442311898,
+      "seed": 2218373504,
       "dark": false,
       "measure": {
-        "iou": 0.913,
-        "dE_mean": 12.7,
-        "dE_p95": 24.7,
-        "dL": 8.9,
-        "dC": 4.6,
-        "faithful": false
+        "iou": 0.907,
+        "dE_mean": 7.5,
+        "dE_p95": 12.9,
+        "dL": 4.8,
+        "dC": 2.7,
+        "faithful": true
       },
       "card_at_edge": 0.0,
-      "attempts": 1,
-      "shape_fit": 0.971,
-      "aspect": 1.526,
+      "attempts": 8,
+      "shape_fit": 0.984,
+      "aspect": 1.519,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.175,
+        "scale": 1.126,
         "lost": [
-          0.105,
+          0.103,
           0.0
         ]
       },
-      "bird_clear": true,
-      "sha256": "e12d299521bf47d357471e9fd90b3da9c2905628f29c9a62cdaa8b0c6ca6a6c0",
+      "bird_clear": false,
+      "sha256": "bb29747123eda4f95d6363cdcc62875a96b6d68a2f4f5fc7e224e6e77b5e2ca6",
       "photos": [
         704621705
       ],
@@ -13251,14 +13233,14 @@
       },
       "prompts": 3,
       "setting": "perch",
-      "markings": "Its feet grip a short, plain branch that runs under them from side to side, stitched in brown thread, so the bird clearly sits on it. The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border.",
+      "markings": "Both feet are closed round one plain brown branch that runs under the bird from side to side, so it clearly perches on it; it never stands on nothing. The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border.",
       "crop": [
         -0.35,
         -0.2,
         1.35,
         1.2
       ],
-      "review": "rejected",
+      "review": "pending",
       "rejected_seeds": [
         2203350368,
         4099098103,

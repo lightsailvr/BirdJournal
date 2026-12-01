@@ -490,21 +490,20 @@
     "astur-cooperii": {
       "common_name": "Cooper's Hawk",
       "photos": [
-        709200662
+        753570744
       ],
       "isolate_seed": 49,
       "workflow": "silhouette@1",
-      "sha256": "cb4d28584716c1b710123afdd7cf395eeda7d19e24736fb7ded8e1eb4eee4cd6",
-      "width": 150,
+      "sha256": "06f96ae67c66faaa1a19e5f7d63f22038dab15908fe96e930fc6af3ffb8aa31b",
+      "width": 56,
       "height": 180,
-      "bytes": 2021,
+      "bytes": 1081,
       "measure": {
-        "bird_pixels": 762,
+        "bird_pixels": 960,
         "holes_filled": 0,
         "cut": []
       },
-      "review": "rejected",
-      "why": "maintainer, round 5 review: \"feet are missing\""
+      "review": "pending"
     },
     "athene-cunicularia": {
       "common_name": "Burrowing Owl",
