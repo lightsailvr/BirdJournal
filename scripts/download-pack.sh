@@ -1,9 +1,12 @@
 #!/usr/bin/env bash
 # Fetches the species packs the app bundles (`bundled` in packs/manifest.json) from this repo's GitHub Releases into
-# packs/<id>/, verifying each zip's SHA-256 before unpacking. The bundled Los Angeles pack (about 160 species,
-# DECISIONS.md "Species pack") is too big to commit, so a clean checkout runs this before building the app; the Xcode
-# Cloud post-clone hook does the same. Safe to re-run: a pack whose unpacked marker matches the manifest is skipped.
-# Naming a pack fetches that one whether or not it is bundled; mind that everything under packs/ ships in the app.
+# packs/<id>/, verifying each zip's SHA-256 before unpacking. The bundled North America pack (300 species, DECISIONS.md
+# "Species pack") is too big to commit, so a clean checkout runs this before building the app; the Xcode Cloud
+# post-clone hook does the same. Safe to re-run: a pack whose unpacked marker matches the manifest is skipped.
+#
+# Everything under packs/ ships in the app, so a run without a pack id also removes every folder there that is not a
+# bundled pack's (#220: the Los Angeles folder left from when the app bundled it). Naming a pack fetches that one: into
+# packs/<id>/ if the app bundles it, else into build/packs/<id>/, where the pin script and the builder look for it.
 #
 # The repository is public, so the release assets need no credentials. A logged-in `gh` CLI is used when there is
 # one, a GITHUB_TOKEN environment variable when set (both raise the API rate limit), else plain curl.
@@ -12,7 +15,7 @@
 # folder into the app's resource bundle, so anything left there would ship.
 #
 #   scripts/download-pack.sh            # every bundled pack
-#   scripts/download-pack.sh us-ca-la   # one pack, bundled or not
+#   scripts/download-pack.sh us-ca-la   # one pack: a download goes to build/packs/us-ca-la/
 set -euo pipefail
 
 repo_root="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
@@ -43,20 +46,37 @@ fetch_asset() {
         --output "$target" "https://api.github.com/repos/$repo/releases/assets/$asset_id"
 }
 
-# id<TAB>version<TAB>tag<TAB>asset<TAB>sha256 per line: the bundled packs, or the one named
+# id<TAB>version<TAB>tag<TAB>asset<TAB>sha256<TAB>bundled per line: the bundled packs, or the one named
 entries="$(python3 - "$manifest" "$only" <<'PY'
 import json, sys
 only = sys.argv[2]
 for p in json.load(open(sys.argv[1]))["packs"]:
     if only == p["id"] or (not only and p.get("bundled")):
-        print(f"{p['id']}\t{p['version']}\t{p['release']}\t{p['asset']}\t{p['sha256']}")
+        print(f"{p['id']}\t{p['version']}\t{p['release']}\t{p['asset']}\t{p['sha256']}\t{'yes' if p.get('bundled') else 'no'}")
 PY
 )"
 
+if [ -z "$only" ]; then
+    # Whatever else is a folder under packs/ would ship in the app: a pack it no longer bundles, or a half-unpacked one.
+    bundled_ids="$(printf '%s\n' "$entries" | cut -f1)"
+    for folder in "$packs_dir"/*/; do
+        [ -d "$folder" ] || continue
+        name="$(basename "$folder")"
+        if ! printf '%s\n' "$bundled_ids" | grep -qxF "$name"; then
+            rm -rf "$folder"
+            echo "removed  $name (not a bundled pack)"
+        fi
+    done
+fi
+
 failed=0
-while IFS=$'\t' read -r id version tag asset expected; do
+while IFS=$'\t' read -r id version tag asset expected bundled; do
     [ -n "$id" ] || continue
     pack_dir="$packs_dir/$id"
+    if [ "$bundled" != yes ]; then
+        pack_dir="$repo_root/build/packs/$id"
+        mkdir -p "$(dirname "$pack_dir")"
+    fi
     marker="$pack_dir/.unpacked-sha256"
     if [ -f "$marker" ] && [ "$(cat "$marker")" = "$expected" ] && [ -f "$pack_dir/pack.sqlite" ]; then
         echo "ok       $id v$version"
@@ -100,4 +120,4 @@ if [ "$failed" -ne 0 ]; then
     echo "One or more packs failed to download." >&2
     exit 1
 fi
-echo "All packs present in $packs_dir"
+echo "All packs present"
