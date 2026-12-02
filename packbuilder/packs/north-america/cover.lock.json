@@ -23,13 +23,16 @@
       "sha256": "1846558f7eb5ddee64e52eb66a4fb26f468c1207c2348bfc6c71fdb1a6458194"
     }
   ],
-  "review": "pending",
-  "chosen": null,
+  "review": "approved",
+  "chosen": 1,
   "rejected_seeds": [
     3693956297,
     3693956298,
     3693956299,
     3693956300
   ],
-  "why": "birds mainly live in trees: show several North American trees, so it feels like a forest"
+  "thumbnail": {
+    "file": "cover-thumbnail.jpg",
+    "sha256": "c30efde4db71b8224b4ddc27046b29a88310bf0dcd99cd83edf2e2f2c2b35fc3"
+  }
 }
