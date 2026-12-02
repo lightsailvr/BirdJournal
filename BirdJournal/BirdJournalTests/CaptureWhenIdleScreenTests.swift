@@ -141,11 +141,11 @@ struct CaptureWhenIdleScreenTests {
             let camera = try await Controls.settled(elements) { Controls.element("Take photo", in: $0)?.accessibilityTraits.contains(.notEnabled) == false && harness.run.placeOutsideRun.state == .settled(.denied) }
             #expect(try #require(Controls.element("Take photo", in: camera)).accessibilityActivate())
 
-            let naming = try await Controls.settled(elements) { Controls.labels($0).contains("In your field guides") && Controls.labels($0).contains { $0.hasPrefix("\(BundledPack.otherHummingbird.name), ") } }
+            let naming = try await Controls.settled(elements) { Controls.labels($0).contains("In your field guides") && Controls.labels($0).contains { $0.hasPrefix("\(BundledPack.firstByName.name), ") } }
             let labels = Controls.labels(naming)
             Screens.expectClean(labels, screen: "Name this bird, no place")
             #expect(labels.contains { $0.hasPrefix("Your photo, Today, ") && $0.hasSuffix(", Place not recorded") }, "\(labels)")
-            #expect(labels.contains("\(BundledPack.otherHummingbird.name), Uncharted, New to you here"), "\(labels)")
+            #expect(labels.contains("\(BundledPack.firstByName.name), Uncharted, New to you here"), "\(labels)")
             #expect(!labels.contains("Likely here now") && !labels.contains(NameBirdText.heardTitle), "\(labels)")
             #expect(try #require(Hosted.captures(harness).first).location == nil)
         }
@@ -166,9 +166,9 @@ struct CaptureWhenIdleScreenTests {
         try await Hosted.onScreen(CaptureSightingView().environment(run), harness: harness, photos: StandInPhotosLibrary(access: .allowed), libraryPhoto: nil, geomodel: geomodel) { elements in
             let camera = try await Controls.settled(elements) { Controls.element("Take photo", in: $0)?.accessibilityTraits.contains(.notEnabled) == false }
             #expect(try #require(Controls.element("Take photo", in: camera)).accessibilityActivate())
-            let before = try await Controls.settled(elements) { Controls.labels($0).contains { $0.hasPrefix("\(BundledPack.otherHummingbird.name), ") } }
+            let before = try await Controls.settled(elements) { Controls.labels($0).contains { $0.hasPrefix("\(BundledPack.firstByName.name), ") } }
             #expect(Controls.labels(before).contains { $0.hasSuffix(", Place not recorded") }, "nothing known yet: \(Controls.labels(before))")
-            #expect(Controls.labels(before).contains("\(BundledPack.otherHummingbird.name), Uncharted, New to you here"), "\(Controls.labels(before))")
+            #expect(Controls.labels(before).contains("\(BundledPack.firstByName.name), Uncharted, New to you here"), "\(Controls.labels(before))")
 
             location.send(Self.griffith)
 

@@ -127,8 +127,8 @@ struct PlaceTests {
         let backInLA = Self.place(library, at: Self.griffith, defaults: defaults)
         #expect(backInLA.setID == "us-ca-desert", "the last place, until the read")
         await backInLA.refresh()
-        #expect(backInLA.setID == BundledPack.id)
-        #expect(defaults.string(forKey: CurrentPlace.rememberedKey) == BundledPack.id)
+        #expect(backInLA.setID == LosAngelesSet.id, "Los Angeles's own painting, a download's set like the desert's since #220")
+        #expect(defaults.string(forKey: CurrentPlace.rememberedKey) == LosAngelesSet.id)
     }
 
     @Test("a phone that has never read the index still moves to the desert, with its painting")

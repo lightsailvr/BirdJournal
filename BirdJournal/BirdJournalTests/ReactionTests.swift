@@ -295,8 +295,8 @@ struct ReactionStoreTests {
         let (store, _, _) = try await sunday()
         let maya = try await store.compare(friendID: "maya")
         #expect(maya.friend.name == "Maya Ortiz")
-        #expect(maya.species.map(\.commonName) == [BundledPack.woodpecker.name, BundledPack.phoebe.name, BundledPack.finch.name])
-        #expect(maya.species.map(\.method) == [.heard, .seen, .seen])
+        #expect(maya.species.map(\.commonName) == [BundledPack.phoebe.name, BundledPack.woodpecker.name, BundledPack.finch.name], "by name")
+        #expect(maya.species.map(\.method) == [.seen, .heard, .seen])
         // Ari is only in Canyon Walkers, which Pat isn't in.
         await #expect(throws: CircleError.notFound) { try await store.compare(friendID: "ari") }
     }

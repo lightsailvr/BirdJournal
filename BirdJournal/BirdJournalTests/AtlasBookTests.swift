@@ -15,7 +15,7 @@ import UIKit
 @Suite("The Atlas as a book")
 @MainActor
 struct AtlasBookTests {
-    private static let goose = BundledPack.goose.scientificName
+    private static let goose = BundledPack.firstBird.scientificName
     private static let setID = BundledPack.id
 
     private func collection(with sightings: [Sighting], sets: [CardSet]) -> CardCollection {
@@ -148,11 +148,11 @@ struct AtlasBookTests {
 
     @Test("a record says how you met the bird, and changes with Heard and Seen")
     func how() {
-        let sighting = Sighting(speciesID: BundledPack.goose.label, confirmedAt: .now, soundConfidence: 0.8, source: .phone)
+        let sighting = Sighting(speciesID: BundledPack.firstBird.label, confirmedAt: .now, soundConfidence: 0.8, source: .phone)
         #expect(CardText.how(sighting) == "Heard with iPhone microphone")
         sighting.method = .seen
         #expect(CardText.how(sighting) == "Seen, and heard with iPhone microphone")
-        let glasses = Sighting(speciesID: BundledPack.goose.label, confirmedAt: .now, soundConfidence: 0.8, source: .glasses)
+        let glasses = Sighting(speciesID: BundledPack.firstBird.label, confirmedAt: .now, soundConfidence: 0.8, source: .glasses)
         #expect(CardText.how(glasses) == "Heard with Ray-Ban Display")
     }
 

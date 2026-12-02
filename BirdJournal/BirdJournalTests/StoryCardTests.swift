@@ -213,7 +213,7 @@ struct PaperCardAccessibilityTests {
         #expect(!labels.contains("Sources"), "\(labels)")
     }
 
-    @Test("card up: the edition, the names, the story, the biology, the history and the footer, nothing of the patch", .tags(.losAngelesContent))
+    @Test("card up: the edition, the names, the story, the biology, the history and the footer, nothing of the patch", .tags(.bundledPackContent))
     func cardUp() async throws {
         let labels = try await Self.labels(showsBack: true) { $0.contains("Sources") && $0.contains { $0.hasPrefix("1 sighting here") } }
         #expect(labels.contains { $0.hasPrefix("\(BundledPack.editionName), number ") }, "the edition line: \(labels)")

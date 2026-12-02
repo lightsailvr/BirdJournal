@@ -7,7 +7,7 @@ import Testing
 @Suite("Guild patch illustrations")
 @MainActor
 struct GuildPatchArtworkTests {
-    private static let goose = BundledPack.goose.scientificName
+    private static let goose = BundledPack.firstBird.scientificName
 
     @Test("the goose uses its available bundled patch for missing, unpainted and unavailable editions", arguments: [nil, "us-ca-sd", "not-on-this-phone"] as [String?])
     func gooseFallback(edition: String?) throws {

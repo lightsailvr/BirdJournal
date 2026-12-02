@@ -675,7 +675,7 @@ final class FakeCircleClient: CircleClient {
                 compared(SampleBirds.woodpecker, .heard), compared(SampleBirds.bluebird, .seen),
                 compared(SampleBirds.egret, .seen), compared(SampleBirds.finch, .seen),
             ],
-            "jo": [compared(SampleBirds.goose, .seen), compared(SampleBirds.friendsOnly[0], .seen), compared(SampleBirds.friendsOnly[1], .heard)],
+            "jo": [compared(SampleBirds.firstBird, .seen), compared(SampleBirds.friendsOnly[0], .seen), compared(SampleBirds.friendsOnly[1], .heard)],
             "sam": [compared(SampleBirds.friendsOnly[1], .seen)],
         ]
     }

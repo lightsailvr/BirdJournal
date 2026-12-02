@@ -422,7 +422,7 @@ struct WidgetSnapshotTests {
         let png = try #require(store.patchImage())
         let image = try #require(UIImage(data: png))
         let (bytes, width, height) = try ShareCardTests.rgba(image)
-        #expect(width >= 440 && height >= 440, "sharp at a widget's size")
+        #expect(width >= 440 && CGFloat(height) >= 440 / PatchEdition.of(setID: BundledPack.id).aspect, "sharp at a widget's size, in the edition's shape")
         #expect(width * height < 375_161 - 160_000, "and under what the smallest phone's widget can hold, with the felt")
         #expect(bytes[3] == 0, "the corner is clear: the patch sits on the widget's own felt")
         let middle = (height / 2 * width + width / 2) * 4

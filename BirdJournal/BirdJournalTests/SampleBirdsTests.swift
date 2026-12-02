@@ -7,7 +7,7 @@ import Testing
 @Suite("The app's sample birds")
 struct SampleBirdsTests {
     static let named = [
-        SampleBirds.finch, SampleBirds.phoebe, SampleBirds.hummingbird, SampleBirds.dove, SampleBirds.goose, SampleBirds.woodpecker,
+        SampleBirds.finch, SampleBirds.phoebe, SampleBirds.hummingbird, SampleBirds.dove, SampleBirds.firstBird, SampleBirds.woodpecker,
         SampleBirds.bluebird, SampleBirds.egret, SampleBirds.rarity,
     ]
 
@@ -26,9 +26,9 @@ struct SampleBirdsTests {
     func agreesWithTheTestsList() {
         let pairs = [
             (SampleBirds.finch, BundledPack.finch), (SampleBirds.phoebe, BundledPack.phoebe), (SampleBirds.hummingbird, BundledPack.hummingbird),
-            (SampleBirds.dove, BundledPack.dove), (SampleBirds.goose, BundledPack.goose), (SampleBirds.woodpecker, BundledPack.woodpecker),
+            (SampleBirds.dove, BundledPack.dove), (SampleBirds.firstBird, BundledPack.firstBird), (SampleBirds.woodpecker, BundledPack.woodpecker),
             (SampleBirds.bluebird, BundledPack.bluebird), (SampleBirds.egret, BundledPack.egret), (SampleBirds.rarity, BundledPack.gnatcatcher),
-            (SampleBirds.friendsOnly[0], BundledPack.otherGoose), (SampleBirds.friendsOnly[1], BundledPack.duck),
+            (SampleBirds.friendsOnly[0], BundledPack.secondBird), (SampleBirds.friendsOnly[1], BundledPack.duck),
         ]
         for (sample, known) in pairs {
             #expect(sample.label == known.label)
