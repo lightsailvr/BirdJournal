@@ -117,9 +117,9 @@ struct PackCoverTests {
         #expect(library.cover(setID: "us-ca-sd") == nil)
     }
 
-    @Test("the eight approved covers ship with the app at full size, each with its credit")
+    @Test("the nine approved covers ship with the app at full size, each with its credit")
     func shippedCovers() throws {
-        for id in [LosAngelesSet.id, "us-ca-sd", "us-ca-bay", "us-ca-desert", "us-fl-orlando", "us-pnw", "us-ny-nyc", "us-la-south"] {
+        for id in [LosAngelesSet.id, "us-ca-sd", "us-ca-bay", "us-ca-desert", "us-fl-orlando", "us-pnw", "us-ny-nyc", "us-la-south", "north-america"] {
             guard case let .bundled(cover, url) = BundledCovers.shipped.cover(setID: id) else {
                 Issue.record("\(id) has no bundled cover")
                 continue

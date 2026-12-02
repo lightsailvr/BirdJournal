@@ -1,7 +1,7 @@
 {
   "id": "north-america",
   "name": "North America",
-  "edition": {"name": "Continental edition", "theme": "open prairie running to a far flat horizon, distant mountains and a big rising sun in clear golden daybreak light"},
+  "edition": {"name": "Continental edition", "theme": "a sunlit clearing in a mixed North American forest, tall white pines, red oaks, sugar maples and paper birches standing all around it, golden daybreak light slanting between the trunks"},
   "taxonomy": "IOC World Bird List 15.1",
   "regions": [
     {"name": "United States and Canada", "source": "Natural Earth 5.1.2 1:10m countries USA, CAN, pushed 15 km offshore and simplified to 10 km (public domain)", "polygons": [
