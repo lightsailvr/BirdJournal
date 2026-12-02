@@ -102,6 +102,36 @@ class PackScriptTests(unittest.TestCase):
         entry = next(pack for pack in json.loads(self.manifest.read_text())["packs"] if pack["id"] == "a-download")
         self.assertEqual((entry["version"], entry["species"], entry["bundled"]), (3, 1, False))
 
+    def entry(self, pack_id):
+        return next(pack for pack in json.loads(self.manifest.read_text())["packs"] if pack["id"] == pack_id)
+
+    def test_pin_keeps_a_packs_bundled_flag_unless_told(self):
+        self.built_pack("the-bundled-one", {"pack": "the-bundled-one"})
+        result = self.run_script("pin-pack.sh", "the-bundled-one")
+        self.assertEqual(result.returncode, 0, result.stderr)
+        self.assertTrue(self.entry("the-bundled-one")["bundled"])
+
+    def test_pin_with_download_clears_the_bundled_flag(self):
+        """#219: a pack the app stops bundling (Los Angeles, when North America replaces it) is a download again."""
+        self.built_pack("the-bundled-one", {"pack": "the-bundled-one"})
+        result = self.run_script("pin-pack.sh", "the-bundled-one", "--download")
+        self.assertEqual(result.returncode, 0, result.stderr)
+        self.assertFalse(self.entry("the-bundled-one")["bundled"])
+
+    def test_pin_with_bundled_sets_the_flag(self):
+        self.built_pack("a-download", {"pack": "a-download"})
+        result = self.run_script("pin-pack.sh", "a-download", "--bundled")
+        self.assertEqual(result.returncode, 0, result.stderr)
+        self.assertTrue(self.entry("a-download")["bundled"])
+
+    def test_pin_refuses_a_flag_it_does_not_know_and_leaves_the_manifest_alone(self):
+        self.built_pack("a-download", {"pack": "a-download"})
+        before = self.manifest.read_text()
+        result = self.run_script("pin-pack.sh", "a-download", "--bundle")
+        self.assertNotEqual(result.returncode, 0, result.stdout)
+        self.assertIn("--bundled or --download", result.stderr)
+        self.assertEqual(self.manifest.read_text(), before)
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -120,6 +120,21 @@
       "sounds": 258,
       "region": "New Orleans, Baton Rouge, Acadiana and the Gulf coast, Louisiana, US",
       "schema_version": 5
+    },
+    {
+      "id": "north-america",
+      "name": "North America",
+      "version": 1,
+      "bundled": false,
+      "release": "pack-north-america-v1",
+      "asset": "north-america.zip",
+      "sha256": "9d1f8b16dec6cfd985f694da9be39b8ee839ae905daffde0d9974c2fb8cca92f",
+      "bytes": 236851840,
+      "species": 300,
+      "photos": 900,
+      "sounds": 491,
+      "region": "United States and Canada",
+      "schema_version": 5
     }
   ]
 }
