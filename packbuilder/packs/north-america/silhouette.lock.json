@@ -503,7 +503,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "athene-cunicularia": {
       "common_name": "Burrowing Owl",
@@ -1601,7 +1601,7 @@
         "holes_filled": 0,
         "cut": []
       },
-      "review": "pending"
+      "review": "approved"
     },
     "corvus-brachyrhynchos": {
       "common_name": "American Crow",

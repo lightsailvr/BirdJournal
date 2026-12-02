@@ -1467,7 +1467,7 @@
         1.35,
         1.15
       ],
-      "review": "pending",
+      "review": "approved",
       "rejected_seeds": [
         3855295784,
         2462848446,
@@ -4543,7 +4543,7 @@
         "perch": "strong"
       },
       "pinned_seed": 2685716780,
-      "review": "pending",
+      "review": "approved",
       "rejected_seeds": [
         2854160883,
         3709352294,
@@ -5176,7 +5176,7 @@
         "denoise": 0.85
       },
       "pinned_seed": 1104856663,
-      "review": "pending",
+      "review": "approved",
       "rejected_seeds": [
         1325485670,
         939949811,
@@ -6484,7 +6484,7 @@
         1.35,
         1.2
       ],
-      "review": "pending",
+      "review": "rejected",
       "rejected_seeds": [
         1816657967,
         458174652,
@@ -6492,9 +6492,10 @@
         4114698648,
         4114698648,
         4114698648,
+        2234230046,
         2234230046
       ],
-      "why": "maintainer, round 5 review: \"weird horizon line that ends at the bird\""
+      "why": "left foot is mangled"
     },
     "haliaeetus-leucocephalus": {
       "common_name": "Bald Eagle",
@@ -11638,7 +11639,7 @@
         "perch": true
       },
       "pinned_seed": 658044849,
-      "review": "pending",
+      "review": "approved",
       "rejected_seeds": [
         5593818,
         2001889870,
@@ -11798,7 +11799,7 @@
         1.35,
         1.2
       ],
-      "review": "pending",
+      "review": "approved",
       "rejected_seeds": [
         3058535955,
         3242901126,
@@ -12338,7 +12339,7 @@
         "perch": true
       },
       "pinned_seed": 1950141071,
-      "review": "pending",
+      "review": "approved",
       "rejected_seeds": [
         608265844,
         1397118693,
@@ -13239,7 +13240,7 @@
         "denoise": 0.95
       },
       "pinned_seed": 2700204878,
-      "review": "pending",
+      "review": "approved",
       "rejected_seeds": [
         2203350368,
         4099098103,
