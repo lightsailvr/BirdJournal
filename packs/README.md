@@ -57,7 +57,7 @@ below the bundled version are removed during the launch scan; other regional dow
 3. `scripts/pin-pack.sh <id>` writes the name, the tag (`pack-<id>-v<version>`), asset name, SHA-256 and byte count,
    plus the species, photo and sound counts, the schema and the region read from the pack's `pack.sqlite` (what the phone's Bird packs
    screen shows before a download, issue #28), into `manifest.json` (a new pack is a download; `--bundled` marks the
-   one the app ships).
+   one the app ships, and `--download` clears the flag of one it stops shipping).
 4. `gh release create pack-<id>-v<version> build/packs/<id>.zip --title "..." --notes "..."`, then
    `scripts/publish-pack-index.sh` to replace `index.json` on the `packs` release, and commit the manifest.
 5. `scripts/publish-pack-thumbnails.sh <id>` uploads the patch and pack-art thumbnails (`packbuilder thumbnails`, 320 px PNGs and JPEGs)
