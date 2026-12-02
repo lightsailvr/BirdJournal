@@ -43,7 +43,7 @@ struct PackSetTests {
         #expect(region.name == "Testland" && region.polygons.count == 1 && region.polygons[0][0].count == 5)
     }
 
-    @Test("every species in the bundled Los Angeles pack has a set position", .tags(.losAngelesContent))
+    @Test("every species in the bundled North America pack has a set position", .tags(.bundledPackContent))
     func bundledPackSet() throws {
         let pack = try SpeciesPack.bundled()
         #expect(pack.info.schemaVersion >= 4)
@@ -57,7 +57,7 @@ struct PackSetTests {
             #expect(set.species.first { $0.scientificName == species.scientificName }?.commonName == species.commonName)
         }
         #expect(set.species.count == pack.species.count)
-        #expect(set.regions.map(\.name) == ["Los Angeles County"])
+        #expect(set.regions.map(\.name) == ["United States and Canada"])
         #expect(set.regions.allSatisfy { region in region.polygons.allSatisfy { $0.allSatisfy { ring in ring.count >= 4 && ring.first == ring.last } } })
     }
 

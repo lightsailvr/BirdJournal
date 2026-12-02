@@ -3,17 +3,12 @@ import Testing
 @testable import Pack
 
 /// The fact sheet and lore (issue #56): a schema-4 pack carries each species' sourced facts and its reviewed lore with
-/// a tagline; an older pack has neither, and the bundled pack has lore for every species once its lore
-/// lock is filled and the pack rebuilt (version 7, the build that ships #57's art and this lore together). Since #113 the
-/// lore carries an approved story title; a pack built before has none.
+/// a tagline; an older pack has neither, and the bundled pack has lore for every species (North America since its first
+/// version; Los Angeles, bundled before #220, from version 7). Since #113 the lore carries an approved story title; a pack
+/// built before has none.
 @Suite("PackLore")
 @MainActor
 struct PackLoreTests {
-    /// The first Los Angeles version built with lore.
-    nonisolated static let firstLoreVersion = 7
-    /// The first Los Angeles version built with story titles (#113).
-    nonisolated static let firstTitleVersion = 10
-
     @Test("a species' fact sheet and lore read as the builder wrote them; a species without approved lore has none")
     func fixtureLore() throws {
         let root = try Fixtures.temporaryFolder()
@@ -61,9 +56,8 @@ struct PackLoreTests {
     }
 
     @Test(
-        "every Los Angeles species has a fact sheet, lore and a tagline, crediting its Wikipedia revision",
-        .tags(.losAngelesContent),
-        .enabled(if: (try? SpeciesPack.bundled().info.version) ?? 0 >= firstLoreVersion, "the bundled pack predates the lore build")
+        "every North America species has a fact sheet, lore and a tagline, crediting its Wikipedia revision",
+        .tags(.bundledPackContent)
     )
     func bundledLore() throws {
         let pack = try SpeciesPack.bundled()
@@ -81,9 +75,8 @@ struct PackLoreTests {
     }
 
     @Test(
-        "every Los Angeles species has a story title of 2 to 5 words",
-        .tags(.losAngelesContent),
-        .enabled(if: (try? SpeciesPack.bundled().info.version) ?? 0 >= firstTitleVersion, "the bundled pack predates the story titles")
+        "every North America species has a story title of 2 to 5 words",
+        .tags(.bundledPackContent)
     )
     func bundledTitles() throws {
         let pack = try SpeciesPack.bundled()

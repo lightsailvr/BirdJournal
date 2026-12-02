@@ -33,9 +33,9 @@ struct BundledPackFixtureTests {
     @Test("the birds it singles out by their place are in that place")
     func placesInThePack() throws {
         let pack = try SpeciesPack.bundled()
-        #expect(BundledPack.goose.number == 1, "the set's first bird")
-        #expect(BundledPack.otherGoose.number == BundledPack.goose.number + 1)
-        #expect(pack.species.first?.scientificName == BundledPack.hawk.scientificName, "the first in the pack's own order")
+        #expect(BundledPack.firstBird.number == 1, "the set's first bird")
+        #expect(BundledPack.secondBird.number == BundledPack.firstBird.number + 1)
+        #expect(pack.species.prefix(30).contains { $0.scientificName == BundledPack.hawk.scientificName }, "among the thirty `-seedBoard` adds")
         #expect(BundledPack.otherHummingbird.number == BundledPack.hummingbird.number + 1 && BundledPack.otherHummingbird.genus != BundledPack.hummingbird.genus)
         #expect(!pack.species.prefix(30).contains { $0.scientificName == BundledPack.gnatcatcher.scientificName }, "not among the thirty `-seedBoard` adds")
         #expect([BundledPack.dove, BundledPack.phoebe, BundledPack.finch].map(\.number) == [BundledPack.dove, BundledPack.phoebe, BundledPack.finch].map(\.number).sorted(), "the seeded birds' collector order")

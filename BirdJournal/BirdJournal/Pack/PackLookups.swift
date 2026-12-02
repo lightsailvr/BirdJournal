@@ -5,7 +5,7 @@ import OSLog
 import Pack
 import UIKit
 
-/// The app's packs: the Los Angeles pack compiled into the binary (DECISIONS.md, "Species pack": the first launch
+/// The app's packs: the North America pack compiled into the binary (DECISIONS.md, "Species pack": the first launch
 /// works offline) and every pack downloaded from the index (issue #13), read as one. The lens-facing lookups over
 /// them live here; the library itself is in the `Pack` module.
 extension PackLibrary {

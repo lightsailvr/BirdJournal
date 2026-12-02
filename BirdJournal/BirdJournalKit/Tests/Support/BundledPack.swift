@@ -3,19 +3,19 @@
 //
 // A test whose subject is the bundled pack, or the app running on it (every UI test), asks here for the pack's id, its
 // set's name and its birds, and never names them itself. So a change of bundled pack (#220) edits this file, the app's
-// own `SampleBirds`, and the tests tagged `losAngelesContent`, and nothing else. (The types are `nonisolated` because the
+// own `SampleBirds`, and the tests tagged `bundledPackContent`, and nothing else. (The types are `nonisolated` because the
 // app's test targets are main-actor by default and tests read these from anywhere.)
 
-/// The bundled pack: Los Angeles today.
+/// The bundled pack: North America since #220 (Los Angeles before it).
 public nonisolated enum BundledPack {
     /// The pack's id, which is also its set's.
-    public static let id = "us-ca-la"
+    public static let id = "north-america"
     /// Its set's name, as a birder reads it.
-    public static let setName = "Los Angeles"
+    public static let setName = "North America"
     /// Its edition's name.
-    public static let editionName = "Citrus edition"
+    public static let editionName = "Continental edition"
     /// How many birds its set lists.
-    public static let speciesCount = 160
+    public static let speciesCount = 300
 
     /// A bird the bundled pack lists, with a patch.
     public nonisolated struct Bird: Sendable, Equatable {
@@ -47,51 +47,62 @@ public nonisolated enum BundledPack {
     // being in the pack with a patch:
     // - `-seedJournal` (the app's `SampleBirds`) adds the finch twice, the phoebe and the dove in Griffith Park and the
     //   hummingbird with no location; nothing else here is in the seeded journal. Their collector order is dove,
-    //   phoebe, finch.
+    //   phoebe, finch. Griffith Park is in Los Angeles, whose pack is a download, so on a fresh phone those are the bundled
+    //   set's patches.
     // - BirdNET hears the finch and the junco in the soundscape clip (`fixtures/clips.json`), so those two are the
     //   clip's birds, whatever the pack.
     // - The fake Guild's friends (the app's `SampleBirds`) have the phoebe, the hummingbird, the woodpecker, the finch,
-    //   the gnatcatcher, the bluebird, the egret, the goose, `otherGoose` and the duck between them.
-    // - The fixture `PackTests/Fixtures/<id>-v2.zip` is a two-bird pack under this pack's id, and `test-pack.zip` lists
-    //   the phoebe too (`packbuilder/tests/make_fixture_pack.py` writes both).
-    public static let finch = Bird("Haemorhous mexicanus", "House Finch", number: 130)
-    public static let phoebe = Bird("Sayornis nigricans", "Black Phoebe", number: 85)
-    public static let hummingbird = Bird("Calypte anna", "Anna's Hummingbird", number: 21)
+    //   the gnatcatcher, the bluebird, the egret, `firstBird`, `secondBird` and the duck between them.
+    // - The fixture `PackTests/Fixtures/<id>-v2.zip` is a two-bird pack under this pack's id, the phoebe and the
+    //   hummingbird as `test-pack.zip` has them, and `us-ca-la-stand-in.zip` is Los Angeles as a download with the hawk
+    //   and the mallard, which its set lists too (`packbuilder/tests/make_fixture_pack.py` writes them).
+    public static let finch = Bird("Haemorhous mexicanus", "House Finch", number: 231)
+    public static let phoebe = Bird("Sayornis nigricans", "Black Phoebe", number: 163)
+    public static let hummingbird = Bird("Calypte anna", "Anna's Hummingbird", number: 45)
     /// The hummingbird's name as the glasses' speech recognition might hear it, for the lens's dictation.
     public static let hummingbirdAsHeard = "annas humming bird"
     /// The bird after the hummingbird in the set, and a second hummingbird.
-    public static let otherHummingbird = Bird("Selasphorus sasin", "Allen's Hummingbird", number: 22)
-    public static let dove = Bird("Zenaida macroura", "Mourning Dove", number: 27)
+    public static let otherHummingbird = Bird("Selasphorus rufus", "Rufous Hummingbird", number: 46)
+    public static let dove = Bird("Zenaida macroura", "Mourning Dove", number: 52)
     /// The set's first bird.
-    public static let goose = Bird("Branta canadensis", "Canada Goose", number: 1)
-    /// The bird after the goose in the set, which two of the fake Guild's friends have and the seeded journal doesn't.
-    public static let otherGoose = Bird("Alopochen aegyptiaca", "Egyptian Goose", number: 2)
+    public static let firstBird = Bird("Dendrocygna autumnalis", "Black-bellied Whistling Duck", number: 1)
+    /// The bird after `firstBird` in the set, which two of the fake Guild's friends have and the seeded journal doesn't.
+    public static let secondBird = Bird("Branta canadensis", "Canada Goose", number: 2)
     /// Another the fake Guild's friends have and the seeded journal doesn't.
-    public static let duck = Bird("Cairina moschata", "Muscovy Duck", number: 3)
-    public static let mallard = Bird("Anas platyrhynchos", "Mallard", number: 9)
-    public static let egret = Bird("Ardea alba", "Great Egret", number: 60)
-    /// The first bird in the pack's own order, which `-seedBoard` adds first.
-    public static let hawk = Bird("Buteo jamaicensis", "Red-tailed Hawk", number: 69)
-    public static let woodpecker = Bird("Melanerpes formicivorus", "Acorn Woodpecker", number: 74)
-    public static let jay = Bird("Aphelocoma californica", "California Scrub Jay", number: 98)
+    public static let duck = Bird("Cairina moschata", "Muscovy Duck", number: 10)
+    public static let mallard = Bird("Anas platyrhynchos", "Mallard", number: 17)
+    public static let egret = Bird("Ardea alba", "Great Egret", number: 121)
+    /// Among the thirty birds `-seedBoard` adds, the first in the pack's own order; Los Angeles lists it too.
+    public static let hawk = Bird("Buteo jamaicensis", "Red-tailed Hawk", number: 138)
+    public static let woodpecker = Bird("Dryobates villosus", "Hairy Woodpecker", number: 155)
+    public static let jay = Bird("Cyanocitta cristata", "Blue Jay", number: 182)
     /// The fake Guild's rare find (the app's `SampleBirds.rarity`). It is far down the pack's own order, so the thirty
     /// birds `-seedBoard` adds never include it: the bird for a link to a patch the birder hasn't got.
-    public static let gnatcatcher = Bird("Polioptila californica", "California Gnatcatcher", number: 117)
-    public static let bluebird = Bird("Sialia mexicana", "Western Bluebird", number: 122)
-    public static let goldfinch = Bird("Spinus psaltria", "Lesser Goldfinch", number: 132)
-    public static let junco = Bird("Junco hyemalis", "Dark-eyed Junco", number: 135)
-    public static let towhee = Bird("Melozone crissalis", "California Towhee", number: 141)
+    public static let gnatcatcher = Bird("Polioptila caerulea", "Blue-grey Gnatcatcher", number: 211)
+    public static let bluebird = Bird("Sialia mexicana", "Western Bluebird", number: 220)
+    public static let goldfinch = Bird("Spinus psaltria", "Lesser Goldfinch", number: 236)
+    public static let junco = Bird("Junco hyemalis", "Dark-eyed Junco", number: 247)
+    public static let towhee = Bird("Pipilo maculatus", "Spotted Towhee", number: 255)
+    /// The set's first bird by name, so the first of the naming sheet's field-guide rows: a screen walk sees it without
+    /// scrolling through the set's 300.
+    public static let firstByName = Bird("Recurvirostra americana", "American Avocet", number: 65)
 
     /// Every bird above, for the test that checks this list against the pack.
     public static let all = [
-        finch, phoebe, hummingbird, otherHummingbird, dove, goose, otherGoose, duck, mallard, egret, hawk, woodpecker, jay, gnatcatcher,
-        bluebird, goldfinch, junco, towhee,
+        finch, phoebe, hummingbird, otherHummingbird, dove, firstBird, secondBird, duck, mallard, egret, hawk, woodpecker, jay, gnatcatcher,
+        bluebird, goldfinch, junco, towhee, firstByName,
     ]
 }
 
-/// Los Angeles as one regional set among the others, for a test that builds its own sets and wants a real one's id.
-/// It is not the bundled pack and does not change when the bundled pack does: a test that reads the bundled pack, or
-/// runs the app, uses `BundledPack`.
+/// Los Angeles as one regional set among the others, for a test that builds its own sets and wants a real one's id, or
+/// installs it as the download it is since #220. It is not the bundled pack: a test that reads the bundled pack, or runs
+/// the app, uses `BundledPack`.
 public nonisolated enum LosAngelesSet {
     public static let id = "us-ca-la"
+    public static let name = "Los Angeles"
+    public static let editionName = "Citrus edition"
+    /// How many birds its set lists.
+    public static let speciesCount = 160
+    /// `BundledPack.hawk`'s collector number among them.
+    public static let hawkNumber = 69
 }
