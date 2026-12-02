@@ -3,30 +3,42 @@
   "species": {
     "acanthis-flammea": {
       "common_name": "Redpoll",
-      "seed": 1428386605,
+      "seed": 3140293132,
       "dark": false,
       "measure": {
-        "iou": 0.924,
-        "dE_mean": 9.8,
+        "iou": 0.952,
+        "dE_mean": 10.3,
         "dE_p95": 15.5,
-        "dL": -3.1,
-        "dC": 1.3,
-        "faithful": true
+        "dL": -7.1,
+        "dC": 0.8,
+        "faithful": false
       },
       "card_at_edge": 0.0,
-      "attempts": 3,
-      "shape_fit": 0.981,
-      "aspect": 1.001,
+      "attempts": 6,
+      "shape_fit": 0.983,
+      "aspect": 1.472,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.072,
+        "scale": 1.109,
         "lost": [
-          0.0,
-          0.3
+          0.069,
+          0.0
         ]
       },
-      "bird_clear": false,
-      "sha256": "e492f80ac634ef845447028fe76374325f49b86a0283c28d4a13940e2bfa2d0c",
+      "margin": 0.18,
+      "margin_anchor": "bottom",
+      "margin_try": 1,
+      "margin_checks": {
+        "clear": true,
+        "runs_on": false,
+        "bottom_advisory": {
+          "near": false,
+          "distance_px": 15
+        },
+        "cord_inside": []
+      },
+      "bird_clear": true,
+      "sha256": "c484d10d2ac580d2455308a657ecf98fd9782e14f9dd47fe9d1e1433cbbdcf36",
       "photos": [
         678786555
       ],
@@ -44,48 +56,47 @@
       },
       "prompts": 3,
       "setting": "perch",
-      "markings": "Its feet grip a short, plain branch that runs under them from side to side, stitched in brown thread, so the bird clearly sits on it. The bird is small in the badge: from the tip of its bill to the tip of its tail it spans no more than 40% of the badge's width, with clear plain twill between the tip of its tail and the border and between the tip of its bill and the border. For this bird the badge is much taller than usual, five units wide to four units tall, almost square, with wide plain twill above and below the bird; the badge is not stretched along the bird.",
+      "markings": "Its feet grip a short, plain branch that runs under them from side to side, stitched in brown thread, so the bird clearly sits on it. The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border.",
       "crop": [
-        -0.4,
-        -0.3,
-        1.4,
-        1.3
+        -0.35,
+        -0.2,
+        1.35,
+        1.2
       ],
-      "canvas": [
-        864,
-        1152
-      ],
-      "review": "pending",
+      "review": "approved",
       "rejected_seeds": [
-        572801981
+        572801981,
+        1428386605,
+        3425313428
       ],
       "why": "Claude's round 4 check, before the maintainer saw it: repaint recommended: the tail reaches the right border"
     },
     "accipiter-striatus": {
       "common_name": "Sharp-shinned Hawk",
-      "seed": 983144539,
-      "dark": true,
+      "seed": 3566729591,
+      "dark": false,
       "measure": {
-        "iou": 0.567,
-        "dE_mean": 28.6,
-        "dE_p95": 64.8,
-        "dL": -0.3,
-        "dC": 7.5,
+        "iou": 0.949,
+        "dE_mean": 19.0,
+        "dE_p95": 31.9,
+        "dL": 7.1,
+        "dC": 4.0,
         "faithful": false
       },
       "card_at_edge": 0.0,
       "attempts": 1,
-      "shape_fit": 0.964,
-      "aspect": 1.352,
+      "shape_fit": 0.985,
+      "aspect": 1.375,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.078,
+        "scale": 1.051,
         "lost": [
-          0.029,
-          0.049
+          0.014,
+          0.0
         ]
       },
-      "sha256": "da5af2cc0949ef2804a967335848d17ec2ce338daadbc5014268ee9c782f5cad",
+      "bird_clear": false,
+      "sha256": "3f3dec08d247ca4c493cbeafd1de6a6980bfdc6a29b7d3ee659ee3ae840d9ced",
       "photos": [
         709167474
       ],
@@ -103,12 +114,20 @@
       },
       "prompts": 3,
       "setting": "perch",
-      "markings": "The breast is white with dense rufous-orange bars; the back and wings are blue-grey; the eye is deep orange-red; the legs and feet are yellow. The bill is short, dark and sharply hooked, with a yellow cere at its base; the eye is red; the tail is long, narrow and square-tipped, barred grey and black.",
-      "review": "pending",
-      "rejected_seeds": [
-        1302243534
+      "markings": "The breast is white with dense rufous-orange bars; the back and wings are blue-grey; the eye is deep orange-red; the legs and feet are yellow. The bill is short, dark and sharply hooked, with a yellow cere at its base; the eye is red; the tail is long, narrow and square-tipped, barred grey and black. It perches bolt upright and faces straight out at the viewer, as in the reference: a small hawk with a round head, a short hooked bill and a long narrow tail hanging straight down below the branch. The breast and belly are white, finely and evenly barred across with thin rufous-orange bars, not spotted. The bird is stitched in its own thread colours only, with no dark outline or black edge drawn round it or round its feathers; its colours meet the twill directly, as on the edition's other patches. The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border.",
+      "crop": [
+        -0.3,
+        -0.15,
+        1.3,
+        1.15
       ],
-      "why": "maintainer rejected on Claude's note: painted as a songbird (straight yellow bill, no hooked raptor bill, robin-like body); the reference is from behind"
+      "review": "approved",
+      "rejected_seeds": [
+        1302243534,
+        983144539,
+        2744175073
+      ],
+      "why": "maintainer, round 3 review: \"dark outlines doesn't match teh style of other patches. make this match the reference better, even if the bird is smaller\""
     },
     "actitis-macularius": {
       "common_name": "Spotted Sandpiper",
@@ -260,30 +279,30 @@
     },
     "agelaius-phoeniceus": {
       "common_name": "Red-winged Blackbird",
-      "seed": 2708529598,
+      "seed": 947499017,
       "dark": false,
       "measure": {
-        "iou": 0.896,
-        "dE_mean": 8.2,
-        "dE_p95": 18.6,
-        "dL": -4.1,
-        "dC": -3.9,
+        "iou": 0.97,
+        "dE_mean": 6.3,
+        "dE_p95": 14.1,
+        "dL": -3.2,
+        "dC": -3.4,
         "faithful": true
       },
       "card_at_edge": 0.0,
-      "attempts": 3,
-      "shape_fit": 0.973,
-      "aspect": 1.055,
+      "attempts": 4,
+      "shape_fit": 0.97,
+      "aspect": 1.383,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.079,
+        "scale": 1.08,
         "lost": [
-          0.0,
-          0.28
+          0.03,
+          0.029
         ]
       },
-      "bird_clear": false,
-      "sha256": "a3815bae656645944aacd8425f7661273c346fb78f6821757d34e6927f0dfa59",
+      "bird_clear": true,
+      "sha256": "f24912ec2c63bf3a09de8c91f9cc2c70708b61d7669cea4e804aeeaeb7ecd82d",
       "photos": [
         761044034
       ],
@@ -301,20 +320,17 @@
       },
       "prompts": 3,
       "setting": "perch",
-      "markings": "The whole bird is glossy black in black thread, with no white, grey or pale thread on it, except a red shoulder patch edged in yellow. Its feet grip a short, plain branch that runs under them from side to side, stitched in brown thread, so the bird clearly sits on it. The bird is small in the badge: from the tip of its bill to the tip of its tail it spans no more than 40% of the badge's width, with clear plain twill between the tip of its tail and the border and between the tip of its bill and the border. For this bird the badge is much taller than usual, five units wide to four units tall, almost square, with wide plain twill above and below the bird; the badge is not stretched along the bird.",
+      "markings": "The whole bird is glossy black in black thread, with no white, grey or pale thread on it, except a red shoulder patch edged in yellow. Its feet grip a short, plain branch that runs under them from side to side, stitched in brown thread, so the bird clearly sits on it. The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border.",
       "crop": [
-        -0.4,
-        -0.3,
-        1.4,
-        1.3
+        -0.35,
+        -0.2,
+        1.35,
+        1.2
       ],
-      "canvas": [
-        864,
-        1152
-      ],
-      "review": "pending",
+      "review": "approved",
       "rejected_seeds": [
-        3598176554
+        3598176554,
+        2708529598
       ],
       "why": "Claude's round 4 check, before the maintainer saw it: repaint recommended: the tail reaches the lower-left border and the bird fills the badge"
     },
@@ -368,7 +384,7 @@
       "defaults": [
         "long birds on water"
       ],
-      "review": "pending"
+      "review": "approved"
     },
     "ammodramus-savannarum": {
       "common_name": "Grasshopper Sparrow",
@@ -635,30 +651,30 @@
     },
     "anhinga-anhinga": {
       "common_name": "Anhinga",
-      "seed": 3206849779,
+      "seed": 3357774952,
       "dark": false,
       "measure": {
-        "iou": 0.821,
-        "dE_mean": 11.1,
-        "dE_p95": 27.5,
-        "dL": -7.2,
-        "dC": -0.2,
+        "iou": 0.601,
+        "dE_mean": 16.1,
+        "dE_p95": 41.2,
+        "dL": -1.7,
+        "dC": -0.8,
         "faithful": false
       },
       "card_at_edge": 0.0,
-      "attempts": 1,
-      "shape_fit": 0.987,
-      "aspect": 1.014,
+      "attempts": 4,
+      "shape_fit": 0.975,
+      "aspect": 1.552,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.05,
+        "scale": 1.163,
         "lost": [
-          0.0,
-          0.287
+          0.123,
+          0.0
         ]
       },
-      "bird_clear": false,
-      "sha256": "c28960402d9e74290f3b9e539988c962ad824b9af458180d6fccb1aacfdd0550",
+      "bird_clear": true,
+      "sha256": "ae802aa2dede0e2c8088fe990ba77aeb5ad79d025551a1fd1df0e9b4d32360ae",
       "photos": [
         709767941
       ],
@@ -676,21 +692,18 @@
       },
       "prompts": 3,
       "setting": "shore",
-      "markings": "The neck is long, thin and snake-like and the bill a long straight dagger; the head, neck and breast are buff-brown; the body and tail are black, with silvery-white streaks and spots on the back and wings; there is no red band. The bird is small in the badge: from the tip of its bill to the tip of its tail it spans no more than 40% of the badge's width, with clear plain twill between the tip of its tail and the border and between the tip of its bill and the border. For this bird the badge is much taller than usual, five units wide to four units tall, almost square, with wide plain twill above and below the bird; the badge is not stretched along the bird.",
+      "markings": "The neck is long, thin and snake-like and the bill a long straight dagger; the head, neck and breast are buff-brown; the body and tail are black, with silvery-white streaks and spots on the back and wings; there is no red band. The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border.",
       "crop": [
-        -0.4,
-        -0.3,
-        1.4,
-        1.3
+        -0.35,
+        -0.2,
+        1.35,
+        1.2
       ],
-      "canvas": [
-        864,
-        1152
-      ],
-      "review": "pending",
+      "review": "approved",
       "rejected_seeds": [
         1361757664,
-        640546122
+        640546122,
+        3206849779
       ],
       "why": "Claude's round 3 check, before the maintainer saw it: repaint recommended: still a white chest; not snake-necked"
     },
@@ -748,30 +761,30 @@
     },
     "anser-caerulescens": {
       "common_name": "Snow Goose",
-      "seed": 469274836,
+      "seed": 2196881768,
       "dark": false,
       "measure": {
-        "iou": 0.93,
-        "dE_mean": 9.8,
-        "dE_p95": 17.9,
-        "dL": -9.1,
-        "dC": -0.4,
-        "faithful": true
+        "iou": 0.95,
+        "dE_mean": 10.4,
+        "dE_p95": 14.8,
+        "dL": -9.9,
+        "dC": -0.7,
+        "faithful": false
       },
       "card_at_edge": 0.0,
-      "attempts": 3,
-      "shape_fit": 0.985,
-      "aspect": 0.963,
+      "attempts": 1,
+      "shape_fit": 0.983,
+      "aspect": 1.425,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.102,
+        "scale": 1.058,
         "lost": [
-          0.0,
-          0.336
+          0.025,
+          0.0
         ]
       },
       "bird_clear": false,
-      "sha256": "63af0ef6b3298ed31ad652b0ee60557f75c4932b4dff8e72c0998c533405569a",
+      "sha256": "e60d3e1c2bfaa83808c3db3ddc3770fa88f07b38c9e34c2e0fbe8a3efcbaa381",
       "photos": [
         680112199
       ],
@@ -789,20 +802,17 @@
       },
       "prompts": 3,
       "setting": "ground",
-      "markings": "The bird is small in the badge: from the tip of its bill to the tip of its tail it spans no more than 40% of the badge's width, with clear plain twill between the tip of its tail and the border and between the tip of its bill and the border. For this bird the badge is much taller than usual, five units wide to four units tall, almost square, with wide plain twill above and below the bird; the badge is not stretched along the bird.",
+      "markings": "The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border.",
       "crop": [
-        -0.4,
-        -0.3,
-        1.4,
-        1.3
+        -0.35,
+        -0.2,
+        1.35,
+        1.2
       ],
-      "canvas": [
-        864,
-        1152
-      ],
-      "review": "pending",
+      "review": "approved",
       "rejected_seeds": [
-        1828692038
+        1828692038,
+        469274836
       ],
       "why": "Claude's round 4 check, before the maintainer saw it: repaint recommended: the tail reaches the right border"
     },
@@ -856,7 +866,7 @@
       "defaults": [
         "long birds on water"
       ],
-      "review": "pending"
+      "review": "approved"
     },
     "anthus-rubescens": {
       "common_name": "American Pipit",
@@ -945,7 +955,7 @@
       "prompts": 3,
       "setting": "ground",
       "markings": "The forehead and crown are bare bright red skin; the cheeks and throat are white; the body and neck are grey, washed rusty-brown on the back. The bird is tall and grey, on very long dark legs, with a long straight neck, a small head with a bare red forehead and a pale cheek, a straight dark pointed bill, and a bustle of drooping grey feathers over the tail.",
-      "review": "pending",
+      "review": "approved",
       "rejected_seeds": [
         1061981388
       ],
@@ -1328,30 +1338,39 @@
     },
     "astur-atricapillus": {
       "common_name": "American Goshawk",
-      "seed": 2856353082,
+      "seed": 1145969690,
       "dark": false,
       "measure": {
-        "iou": 0.965,
-        "dE_mean": 12.7,
-        "dE_p95": 25.2,
-        "dL": 11.0,
-        "dC": -0.4,
-        "faithful": false
+        "iou": 0.889,
+        "dE_mean": 8.7,
+        "dE_p95": 18.5,
+        "dL": 7.1,
+        "dC": -0.5,
+        "faithful": true
       },
       "card_at_edge": 0.0,
       "attempts": 1,
-      "shape_fit": 0.98,
-      "aspect": 1.049,
+      "shape_fit": 0.979,
+      "aspect": 1.429,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.058,
+        "scale": 1.072,
         "lost": [
-          0.0,
-          0.258
+          0.041,
+          0.0
         ]
       },
-      "bird_clear": false,
-      "sha256": "9e887f135eb25afe9f9d306534dba82ae85bde12513234124336aa13a4eaa0dd",
+      "margin": 0.22,
+      "margin_anchor": "centre",
+      "margin_try": 1,
+      "margin_checks": {
+        "clear": true,
+        "runs_on": false,
+        "cord_inside": []
+      },
+      "bird_clear": true,
+      "sha256": "b98798d3ff943c6db985eea5baa75eb60e192a4f96064640a7775a4b1e5777c9",
+      "reused_painting": "4b6cac59be110bda27d06889e9f0094d31aa6762c14a0574a4fd70047cab9b25",
       "photos": [
         252293127
       ],
@@ -1369,51 +1388,63 @@
       },
       "prompts": 3,
       "setting": "flight",
-      "markings": "It glides with both wings spread smoothly and evenly. The adult's back and wings are blue-grey, its underparts pale grey and finely barred, its cap black over a bold white eyebrow, its eye red. The bird is small in the badge: from wingtip to wingtip it spans no more than 60% of the badge's width, with clear plain twill between each wingtip and the border, and its tail and head are well inside the border. For this bird the badge is much taller than usual, five units wide to four units tall, almost square, with wide plain twill above and below the bird; the badge is not stretched along the bird.",
+      "markings": "It glides with both wings spread smoothly and evenly. The adult's back and wings are blue-grey, its underparts pale grey and finely barred, its cap black over a bold white eyebrow, its eye red. The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border. From wingtip to wingtip the bird stays well inside the border, with plain twill beyond each wingtip. For this bird the badge is much taller than usual, five units wide to four units tall, almost square, with wide plain twill above and below the bird; the badge is not stretched along the bird.",
       "crop": [
-        -0.4,
         -0.3,
-        1.4,
-        1.3
+        -0.3,
+        1.3,
+        1.65
       ],
       "canvas": [
-        864,
-        1152
+        960,
+        864
       ],
-      "review": "pending",
+      "review": "approved",
       "rejected_seeds": [
-        3712437676
+        3712437676,
+        2856353082,
+        860433537,
+        1145969690
       ],
       "why": "Claude's round 4 check, before the maintainer saw it: repaint recommended: in flight, the tail cut at the left border and the colours wrong for an adult (12%)"
     },
     "astur-cooperii": {
       "common_name": "Cooper's Hawk",
-      "seed": 2462848446,
+      "seed": 3802587445,
       "dark": false,
       "measure": {
-        "iou": 0.949,
-        "dE_mean": 11.6,
-        "dE_p95": 19.0,
-        "dL": 8.2,
-        "dC": 5.5,
+        "iou": 0.763,
+        "dE_mean": 12.2,
+        "dE_p95": 23.5,
+        "dL": 4.1,
+        "dC": 4.8,
         "faithful": false
       },
       "card_at_edge": 0.0,
       "attempts": 1,
-      "shape_fit": 0.971,
-      "aspect": 0.959,
+      "shape_fit": 0.97,
+      "aspect": 1.475,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.124,
+        "scale": 1.107,
         "lost": [
-          0.0,
-          0.342
+          0.053,
+          0.0
         ]
       },
-      "bird_clear": false,
-      "sha256": "fc05fa6fdc6ede7ee8631a4aef17c41a9e83605af5633a7841a4f08337dd48d6",
+      "margin": 0.22,
+      "margin_anchor": "centre",
+      "margin_try": 1,
+      "margin_checks": {
+        "clear": true,
+        "runs_on": false,
+        "cord_inside": []
+      },
+      "bird_clear": true,
+      "sha256": "8c9540ff396afd7dc06384d0500a481e3a09d735620b6b18200b6263b5b7e8d5",
+      "reused_painting": "d9bc7900054b24bf68abab85ceeb083cde66b876ebf2371272ff9f00053bbd7b",
       "photos": [
-        709200662
+        753570744
       ],
       "isolate_seed": 49,
       "workflow": "patch-art@1",
@@ -1429,22 +1460,22 @@
       },
       "prompts": 3,
       "setting": "perch",
-      "markings": "The bird is small in the badge: from the tip of its bill to the tip of its tail it spans no more than 40% of the badge's width, with clear plain twill between the tip of its tail and the border and between the tip of its bill and the border. For this bird the badge is much taller than usual, five units wide to four units tall, almost square, with wide plain twill above and below the bird; the badge is not stretched along the bird.",
+      "markings": "Both yellow feet are plainly visible below the belly, their talons gripping the branch. The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border.",
       "crop": [
-        -0.4,
-        -0.3,
-        1.4,
-        1.3
+        -0.35,
+        -0.15,
+        1.35,
+        1.15
       ],
-      "canvas": [
-        864,
-        1152
-      ],
-      "review": "pending",
+      "review": "approved",
       "rejected_seeds": [
-        3855295784
+        3855295784,
+        2462848446,
+        197477383,
+        2093118614,
+        3802587445
       ],
-      "why": "Claude's round 4 check, before the maintainer saw it: repaint recommended: the tail reaches the lower-left border and the bird fills the badge"
+      "why": "maintainer, round 5 review: \"feet are missing\""
     },
     "athene-cunicularia": {
       "common_name": "Burrowing Owl",
@@ -1498,7 +1529,7 @@
       "defaults": [
         "owls, cropped in close"
       ],
-      "review": "pending",
+      "review": "approved",
       "rejected_seeds": [
         3458950374
       ],
@@ -1830,7 +1861,7 @@
         864,
         1152
       ],
-      "review": "pending",
+      "review": "approved",
       "rejected_seeds": [
         1377304840
       ],
@@ -1838,30 +1869,39 @@
     },
     "bombycilla-cedrorum": {
       "common_name": "Cedar Waxwing",
-      "seed": 1993256689,
+      "seed": 2678918106,
       "dark": false,
       "measure": {
-        "iou": 0.761,
-        "dE_mean": 8.3,
-        "dE_p95": 15.6,
-        "dL": 2.0,
-        "dC": -2.4,
+        "iou": 0.905,
+        "dE_mean": 7.8,
+        "dE_p95": 15.3,
+        "dL": 2.8,
+        "dC": 1.9,
         "faithful": true
       },
       "card_at_edge": 0.0,
-      "attempts": 3,
+      "attempts": 1,
       "shape_fit": 0.978,
-      "aspect": 1.15,
+      "aspect": 1.367,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.077,
+        "scale": 1.057,
         "lost": [
-          0.0,
-          0.166
+          0.015,
+          0.019
         ]
       },
-      "bird_clear": false,
-      "sha256": "1b4e9130d7734c1f61076f8139a353bea37c72ed7fbc9f89380ef0f84a690fd6",
+      "margin": 0.2,
+      "margin_anchor": "centre",
+      "margin_try": 1,
+      "margin_checks": {
+        "clear": true,
+        "runs_on": false,
+        "cord_inside": []
+      },
+      "bird_clear": true,
+      "sha256": "41e7e214bf98f6f462abb997dcdbc0702e73bc7fb6cf00bfbae8e079c9f27e3a",
+      "reused_painting": "9796d5c13d1ef54f39b019215bf7b4cb4c4f1f1f644e9fb4eb392f1b808e2b4c",
       "photos": [
         764029674
       ],
@@ -1879,21 +1919,20 @@
       },
       "prompts": 3,
       "setting": "perch",
-      "markings": "Its feet grip a short, plain branch that runs under them from side to side, stitched in brown thread, so the bird clearly sits on it. The bird is small in the badge: from the tip of its bill to the tip of its tail it spans no more than 40% of the badge's width, with clear plain twill between the tip of its tail and the border and between the tip of its bill and the border. For this bird the badge is much taller than usual, five units wide to four units tall, almost square, with wide plain twill above and below the bird; the badge is not stretched along the bird.",
+      "markings": "Its feet grip a short, plain branch that runs under them from side to side, stitched in brown thread, so the bird clearly sits on it. The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border.",
       "crop": [
-        -0.4,
-        -0.3,
-        1.4,
-        1.3
+        -0.35,
+        -0.2,
+        1.35,
+        1.2
       ],
-      "canvas": [
-        864,
-        1152
-      ],
-      "review": "pending",
+      "review": "approved",
       "rejected_seeds": [
         2562772933,
-        4022861654
+        4022861654,
+        1993256689,
+        29990521,
+        2678918106
       ],
       "why": "Claude's round 3 check, before the maintainer saw it: on a branch now; the tail tip touches the right border"
     },
@@ -2083,7 +2122,7 @@
       "defaults": [
         "long birds on water"
       ],
-      "review": "pending",
+      "review": "approved",
       "rejected_seeds": [
         832689422,
         1185342873
@@ -2500,30 +2539,42 @@
     },
     "buteo-regalis": {
       "common_name": "Ferruginous Hawk",
-      "seed": 1049919492,
+      "seed": 3499811120,
       "dark": false,
       "measure": {
-        "iou": 0.92,
-        "dE_mean": 10.4,
-        "dE_p95": 25.9,
-        "dL": -7.3,
-        "dC": 0.6,
-        "faithful": false
+        "iou": 0.917,
+        "dE_mean": 6.7,
+        "dE_p95": 11.2,
+        "dL": -1.4,
+        "dC": -1.3,
+        "faithful": true
       },
-      "card_at_edge": 0.0,
+      "card_at_edge": 0.0081,
       "attempts": 3,
-      "shape_fit": 0.966,
-      "aspect": 0.993,
+      "shape_fit": 0.984,
+      "aspect": 1.397,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.07,
+        "scale": 1.056,
         "lost": [
-          0.0,
-          0.304
+          0.007,
+          0.0
         ]
       },
-      "bird_clear": false,
-      "sha256": "0f5132daf88448c9abaa98741e5be1cc1bb896dc8279debb513b2f4c6cc67f21",
+      "margin": 0.18,
+      "margin_anchor": "bottom",
+      "margin_try": 1,
+      "margin_checks": {
+        "clear": true,
+        "runs_on": false,
+        "bottom_advisory": {
+          "near": true,
+          "distance_px": 8
+        },
+        "cord_inside": []
+      },
+      "bird_clear": true,
+      "sha256": "6b1300c08dba91c1dcb528dde6fe03339f5360b3f92ed8301e430551f5f2da94",
       "photos": [
         588671662
       ],
@@ -2541,20 +2592,18 @@
       },
       "prompts": 3,
       "setting": "perch",
-      "markings": "The bird is small in the badge: from the tip of its bill to the tip of its tail it spans no more than 40% of the badge's width, with clear plain twill between the tip of its tail and the border and between the tip of its bill and the border. For this bird the badge is much taller than usual, five units wide to four units tall, almost square, with wide plain twill above and below the bird; the badge is not stretched along the bird.",
+      "markings": "The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border.",
       "crop": [
-        -0.4,
-        -0.3,
-        1.4,
-        1.3
+        -0.35,
+        -0.2,
+        1.35,
+        1.2
       ],
-      "canvas": [
-        864,
-        1152
-      ],
-      "review": "pending",
+      "review": "approved",
       "rejected_seeds": [
-        1234415764
+        1234415764,
+        1049919492,
+        2812137915
       ],
       "why": "Claude's round 4 check, before the maintainer saw it: repaint recommended: the tail reaches the lower-left border"
     },
@@ -3661,30 +3710,42 @@
     },
     "chlidonias-niger": {
       "common_name": "Black Tern",
-      "seed": 3973456920,
+      "seed": 95781158,
       "dark": false,
       "measure": {
         "iou": 0.93,
-        "dE_mean": 5.4,
-        "dE_p95": 12.0,
-        "dL": -3.4,
-        "dC": -0.9,
+        "dE_mean": 8.3,
+        "dE_p95": 16.8,
+        "dL": -7.1,
+        "dC": -0.8,
         "faithful": true
       },
       "card_at_edge": 0.0,
-      "attempts": 2,
-      "shape_fit": 0.981,
-      "aspect": 1.163,
+      "attempts": 5,
+      "shape_fit": 0.987,
+      "aspect": 1.415,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.051,
+        "scale": 1.043,
         "lost": [
-          0.0,
-          0.183
+          0.009,
+          0.0
         ]
       },
-      "bird_clear": false,
-      "sha256": "c4eda82aeb33014cd0959335885c29fa43ec4bf3765835aa283b273badbb6df8",
+      "margin": 0.18,
+      "margin_anchor": "bottom",
+      "margin_try": 1,
+      "margin_checks": {
+        "clear": true,
+        "runs_on": false,
+        "bottom_advisory": {
+          "near": false,
+          "distance_px": 31
+        },
+        "cord_inside": []
+      },
+      "bird_clear": true,
+      "sha256": "ea8bd7d8278268cca0b3442b072f1e72c117d10683a9169b827360398e357b87",
       "photos": [
         702897057
       ],
@@ -3702,21 +3763,23 @@
       },
       "prompts": 3,
       "setting": "shore",
-      "markings": "The head, neck and body are black; the back, wings and tail are slate grey; only the area under the tail is white; the bill is black. The bird is small in the badge: from the tip of its bill to the tip of its tail it spans no more than 40% of the badge's width, with clear plain twill between the tip of its tail and the border and between the tip of its bill and the border. For this bird the badge is much taller than usual, five units wide to four units tall, almost square, with wide plain twill above and below the bird; the badge is not stretched along the bird.",
+      "markings": "The head, neck and body are black; the back, wings and tail are slate grey; only the area under the tail is white; the bill is black. The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border. For this bird the badge is much taller than usual, five units wide to four units tall, almost square, with wide plain twill above and below the bird; the badge is not stretched along the bird.",
       "crop": [
-        -0.4,
-        -0.3,
-        1.4,
-        1.3
+        -0.35,
+        -0.2,
+        1.35,
+        1.2
       ],
       "canvas": [
-        864,
-        1152
+        960,
+        864
       ],
-      "review": "pending",
+      "review": "approved",
       "rejected_seeds": [
         47727931,
-        1977578926
+        1977578926,
+        3973456920,
+        2614170756
       ],
       "why": "Claude's round 3 check, before the maintainer saw it: the standing adult, right; the tail is cut at the right border (cut 10%)"
     },
@@ -3810,30 +3873,42 @@
     },
     "chroicocephalus-philadelphia": {
       "common_name": "Bonaparte's Gull",
-      "seed": 2318484206,
+      "seed": 1681859524,
       "dark": false,
       "measure": {
-        "iou": 0.951,
-        "dE_mean": 8.4,
-        "dE_p95": 17.0,
-        "dL": -6.0,
-        "dC": -0.8,
-        "faithful": true
+        "iou": 0.915,
+        "dE_mean": 11.5,
+        "dE_p95": 17.8,
+        "dL": -8.8,
+        "dC": 0.4,
+        "faithful": false
       },
       "card_at_edge": 0.0,
-      "attempts": 2,
-      "shape_fit": 0.978,
-      "aspect": 1.053,
+      "attempts": 4,
+      "shape_fit": 0.986,
+      "aspect": 1.216,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.04,
+        "scale": 1.055,
         "lost": [
           0.0,
-          0.26
+          0.122
         ]
       },
-      "bird_clear": false,
-      "sha256": "e904e634feeeeae2b2db426b9d031eda06c4b59139f202ccad19c1a0e0628238",
+      "margin": 0.18,
+      "margin_anchor": "bottom",
+      "margin_try": 1,
+      "margin_checks": {
+        "clear": true,
+        "runs_on": false,
+        "bottom_advisory": {
+          "near": true,
+          "distance_px": 5
+        },
+        "cord_inside": []
+      },
+      "bird_clear": true,
+      "sha256": "64d21ae8f7323e7617e6b9acfa4f038bea8db17b8b25eb50ac9e19a56d2b1f79",
       "photos": [
         700739027
       ],
@@ -3851,20 +3926,22 @@
       },
       "prompts": 3,
       "setting": "shore",
-      "markings": "The bird is small in the badge: from the tip of its bill to the tip of its tail it spans no more than 40% of the badge's width, with clear plain twill between the tip of its tail and the border and between the tip of its bill and the border. For this bird the badge is much taller than usual, five units wide to four units tall, almost square, with wide plain twill above and below the bird; the badge is not stretched along the bird.",
+      "markings": "The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border. For this bird the badge is much taller than usual, five units wide to four units tall, almost square, with wide plain twill above and below the bird; the badge is not stretched along the bird.",
       "crop": [
-        -0.4,
-        -0.3,
-        1.4,
-        1.3
+        -0.35,
+        -0.2,
+        1.35,
+        1.2
       ],
       "canvas": [
-        864,
-        1152
+        960,
+        864
       ],
-      "review": "pending",
+      "review": "approved",
       "rejected_seeds": [
-        4248203900
+        4248203900,
+        2318484206,
+        322442076
       ],
       "why": "Claude's round 4 check, before the maintainer saw it: repaint recommended: the tail is cut at the right border"
     },
@@ -4153,30 +4230,30 @@
     },
     "columba-livia": {
       "common_name": "Rock Dove",
-      "seed": 3334133941,
+      "seed": 1605601545,
       "dark": false,
       "measure": {
-        "iou": 0.945,
-        "dE_mean": 10.0,
-        "dE_p95": 19.9,
-        "dL": -5.2,
-        "dC": -3.3,
+        "iou": 0.948,
+        "dE_mean": 9.2,
+        "dE_p95": 16.6,
+        "dL": -7.0,
+        "dC": -2.3,
         "faithful": true
       },
-      "card_at_edge": 0.0,
-      "attempts": 3,
-      "shape_fit": 0.979,
-      "aspect": 1.058,
+      "card_at_edge": 0.0062,
+      "attempts": 1,
+      "shape_fit": 0.977,
+      "aspect": 1.576,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.05,
+        "scale": 1.229,
         "lost": [
-          0.0,
-          0.245
+          0.159,
+          0.0
         ]
       },
-      "bird_clear": false,
-      "sha256": "160a838d35e374a83e6a8c5eb2cd772c60e675ad980e033404a6b0fc4ce44746",
+      "bird_clear": true,
+      "sha256": "da9cc1a6ab709dff21ae04330e86ae824d76bc5eed800846d4ca2d3aeecda3f6",
       "photos": [
         766912693
       ],
@@ -4194,20 +4271,17 @@
       },
       "prompts": 3,
       "setting": "ground",
-      "markings": "The bird is small in the badge: from the tip of its bill to the tip of its tail it spans no more than 40% of the badge's width, with clear plain twill between the tip of its tail and the border and between the tip of its bill and the border. For this bird the badge is much taller than usual, five units wide to four units tall, almost square, with wide plain twill above and below the bird; the badge is not stretched along the bird.",
+      "markings": "The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border.",
       "crop": [
-        -0.4,
-        -0.3,
-        1.4,
-        1.3
+        -0.35,
+        -0.2,
+        1.35,
+        1.2
       ],
-      "canvas": [
-        864,
-        1152
-      ],
-      "review": "pending",
+      "review": "approved",
       "rejected_seeds": [
-        2982012965
+        2982012965,
+        3334133941
       ],
       "why": "Claude's round 4 check, before the maintainer saw it: repaint recommended: the tail is cut at the right border"
     },
@@ -4350,30 +4424,42 @@
     },
     "coragyps-atratus": {
       "common_name": "Black Vulture",
-      "seed": 2095628613,
+      "seed": 2508940404,
       "dark": false,
       "measure": {
-        "iou": 0.885,
-        "dE_mean": 5.9,
-        "dE_p95": 23.5,
-        "dL": 5.0,
-        "dC": 0.6,
+        "iou": 0.905,
+        "dE_mean": 4.9,
+        "dE_p95": 15.3,
+        "dL": 4.5,
+        "dC": 0.3,
         "faithful": true
       },
-      "card_at_edge": 0.0038,
-      "attempts": 2,
-      "shape_fit": 0.818,
-      "aspect": 1.385,
+      "card_at_edge": 0.0044,
+      "attempts": 4,
+      "shape_fit": 0.965,
+      "aspect": 1.532,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.142,
+        "scale": 1.19,
         "lost": [
-          0.164,
-          0.201
+          0.118,
+          0.0
         ]
       },
-      "bird_clear": false,
-      "sha256": "186cc2b53841a63339289946ec250e5c4741aed8da9173b72e753afff148cb61",
+      "margin": 0.18,
+      "margin_anchor": "bottom",
+      "margin_try": 1,
+      "margin_checks": {
+        "clear": true,
+        "runs_on": false,
+        "bottom_advisory": {
+          "near": false,
+          "distance_px": 17
+        },
+        "cord_inside": []
+      },
+      "bird_clear": true,
+      "sha256": "3c3e211868cd0872805db6b780ac78d174cd9b22946088fea89df4c878bbbc8a",
       "photos": [
         708151303
       ],
@@ -4391,52 +4477,50 @@
       },
       "prompts": 3,
       "setting": "perch",
-      "markings": "The body, wings and tail are black, in matte black thread with no white, grey or pale thread on them: no pale fringe, bar or feather edge on the folded wing. The bare wrinkled head and neck are dark grey; the legs pale grey. The bird is small in the badge: from the tip of its bill to the tip of its tail it spans no more than 40% of the badge's width, with clear plain twill between the tip of its tail and the border and between the tip of its bill and the border. For this bird the badge is much taller than usual, five units wide to four units tall, almost square, with wide plain twill above and below the bird; the badge is not stretched along the bird.",
+      "markings": "The body, wings and tail are black, in matte black thread with no white, grey or pale thread on them: no pale fringe, bar or feather edge on the folded wing. The bare wrinkled head and neck are dark grey; the legs pale grey. The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border.",
       "crop": [
-        -0.4,
-        -0.3,
-        1.4,
-        1.3
+        -0.35,
+        -0.2,
+        1.35,
+        1.2
       ],
-      "canvas": [
-        864,
-        1152
-      ],
-      "review": "pending",
+      "review": "approved",
       "rejected_seeds": [
         2464587881,
-        3856765183
+        3856765183,
+        2095628613,
+        200274387
       ],
       "why": "Claude's round 3 check, before the maintainer saw it: reads as a vulture now; the tail is cut at the right border (cut 12%)"
     },
     "corthylio-calendula": {
       "common_name": "Ruby-crowned Kinglet",
-      "seed": 857102411,
+      "seed": 2685716780,
       "dark": false,
       "measure": {
-        "iou": 0.952,
-        "dE_mean": 5.2,
-        "dE_p95": 11.3,
-        "dL": -1.3,
-        "dC": 1.6,
+        "iou": 0.967,
+        "dE_mean": 6.0,
+        "dE_p95": 10.5,
+        "dL": -3.7,
+        "dC": -1.7,
         "faithful": true
       },
       "card_at_edge": 0.0,
-      "attempts": 3,
-      "shape_fit": 0.982,
-      "aspect": 1.046,
+      "attempts": 1,
+      "shape_fit": 0.98,
+      "aspect": 1.408,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.06,
+        "scale": 1.066,
         "lost": [
-          0.0,
-          0.268
+          0.028,
+          0.015
         ]
       },
-      "bird_clear": false,
-      "sha256": "a0abc4dea0289583277644dac00b65fef26e156f4169e65abd356ea7b6a272c6",
+      "bird_clear": true,
+      "sha256": "a74289c9d107ad277325f44adc9abd3fe07e775f86c54a01071f44f9f307aab8",
       "photos": [
-        732782894
+        594222812
       ],
       "isolate_seed": 49,
       "workflow": "patch-art@1",
@@ -4452,24 +4536,23 @@
       },
       "prompts": 3,
       "setting": "perch",
-      "markings": "Its feet grip a short, plain branch that runs under them from side to side, stitched in brown thread, so the bird clearly sits on it. The bird is small in the badge: from the tip of its bill to the tip of its tail it spans no more than 40% of the badge's width, with clear plain twill between the tip of its tail and the border and between the tip of its bill and the border. For this bird the badge is much taller than usual, five units wide to four units tall, almost square, with wide plain twill above and below the bird; the badge is not stretched along the bird.",
-      "crop": [
-        -0.4,
-        -0.3,
-        1.4,
-        1.3
-      ],
-      "canvas": [
-        864,
-        1152
-      ],
-      "review": "pending",
+      "markings": "The bird perches as in the reference, side-on, on one unbroken brown branch that runs under both feet from side to side; its legs and toes are dark grey thread, distinct from the brown branch they grip. The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border. The bird is small in the badge, well inside it, with wide plain twill between it and the border on every side.",
+      "guide": {
+        "width": 0.38,
+        "denoise": 0.9,
+        "perch": "strong"
+      },
+      "pinned_seed": 2685716780,
+      "review": "approved",
       "rejected_seeds": [
         2854160883,
         3709352294,
-        1141991647
+        1141991647,
+        857102411,
+        2909982187,
+        3665165697
       ],
-      "why": "Claude's round 3 check, before the maintainer saw it: on a branch now; the tail touches the left border"
+      "why": "maintainer, round 5 review: \"branch is broken between feet and feet blend in. match reference\""
     },
     "corvus-brachyrhynchos": {
       "common_name": "American Crow",
@@ -4620,30 +4703,39 @@
     },
     "cyanocitta-cristata": {
       "common_name": "Blue Jay",
-      "seed": 1742972499,
+      "seed": 2314061696,
       "dark": false,
       "measure": {
-        "iou": 0.958,
-        "dE_mean": 15.1,
-        "dE_p95": 22.5,
-        "dL": -4.8,
-        "dC": -11.4,
+        "iou": 0.842,
+        "dE_mean": 14.9,
+        "dE_p95": 23.4,
+        "dL": -11.5,
+        "dC": -6.3,
         "faithful": false
       },
       "card_at_edge": 0.0,
       "attempts": 1,
-      "shape_fit": 0.974,
-      "aspect": 0.907,
+      "shape_fit": 0.979,
+      "aspect": 1.402,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.197,
+        "scale": 1.083,
         "lost": [
-          0.0,
-          0.375
+          0.031,
+          0.0
         ]
       },
-      "bird_clear": false,
-      "sha256": "bc2eaf089818315fb0cdd566b53566c231b5fdd3ded9b3bb1bf7bbd1d46d360c",
+      "margin": 0.22,
+      "margin_anchor": "centre",
+      "margin_try": 1,
+      "margin_checks": {
+        "clear": true,
+        "runs_on": false,
+        "cord_inside": []
+      },
+      "bird_clear": true,
+      "sha256": "fd8fb66c12f9d3da25976f52532d890545b95c33bb5272bff50fd75222d20d76",
+      "reused_painting": "6526209efc2977324d1964b4ad2b031cdf56c26775e8c66103d4d1a0621a0c4d",
       "photos": [
         751434197
       ],
@@ -4661,20 +4753,19 @@
       },
       "prompts": 3,
       "setting": "perch",
-      "markings": "Its feet grip a short, plain branch that runs under them from side to side, stitched in brown thread, so the bird clearly sits on it. The bird is small in the badge: from the tip of its bill to the tip of its tail it spans no more than 40% of the badge's width, with clear plain twill between the tip of its tail and the border and between the tip of its bill and the border. For this bird the badge is much taller than usual, five units wide to four units tall, almost square, with wide plain twill above and below the bird; the badge is not stretched along the bird.",
+      "markings": "Its feet grip a short, plain branch that runs under them from side to side, stitched in brown thread, so the bird clearly sits on it. The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border.",
       "crop": [
-        -0.4,
-        -0.3,
-        1.4,
-        1.3
+        -0.35,
+        -0.2,
+        1.35,
+        1.5499999999999998
       ],
-      "canvas": [
-        864,
-        1152
-      ],
-      "review": "pending",
+      "review": "approved",
       "rejected_seeds": [
-        283416261
+        283416261,
+        1742972499,
+        4276811754,
+        2314061696
       ],
       "why": "Claude's round 4 check, before the maintainer saw it: repaint recommended: the tail reaches the bottom border"
     },
@@ -5038,30 +5129,30 @@
     },
     "dryobates-scalaris": {
       "common_name": "Ladder-backed Woodpecker",
-      "seed": 939949811,
+      "seed": 1104856663,
       "dark": false,
       "measure": {
-        "iou": 0.96,
-        "dE_mean": 5.3,
-        "dE_p95": 10.9,
-        "dL": -4.5,
+        "iou": 0.951,
+        "dE_mean": 7.7,
+        "dE_p95": 12.9,
+        "dL": -7.5,
         "dC": 0.9,
         "faithful": true
       },
       "card_at_edge": 0.0,
       "attempts": 1,
-      "shape_fit": 0.979,
-      "aspect": 0.966,
+      "shape_fit": 0.985,
+      "aspect": 1.431,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.095,
+        "scale": 1.034,
         "lost": [
-          0.0,
-          0.335
+          0.031,
+          0.0
         ]
       },
-      "bird_clear": false,
-      "sha256": "a870fa01dd1740c9914a1060a4fc70868005d64fdc9891ca2fd41023f137d223",
+      "bird_clear": true,
+      "sha256": "d30d434feaf5617e0939472389e547f7da6941b406aec8a914769089e7498108",
       "photos": [
         662422218
       ],
@@ -5079,22 +5170,22 @@
       },
       "prompts": 3,
       "setting": "trunk",
-      "markings": "The bird is small in the badge: from the tip of its bill to the tip of its tail it spans no more than 40% of the badge's width, with clear plain twill between the tip of its tail and the border and between the tip of its bill and the border. For this bird the badge is much taller than usual, five units wide to four units tall, almost square, with wide plain twill above and below the bird; the badge is not stretched along the bird.",
-      "crop": [
-        -0.4,
-        -0.3,
-        1.4,
-        1.3
-      ],
-      "canvas": [
-        864,
-        1152
-      ],
-      "review": "pending",
+      "markings": "The tree trunk stands upright at the right-hand side of the badge and the bird clings to its bark, its feet on the trunk and its tail braced against it; the sun is low on the left-hand side. The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border. Its back, feet and tail are pressed against the bark and its body overlaps the trunk's left edge; there is no twig and no gap of twill between the bird and the bark. The bird is small in the badge, well inside it, with wide plain twill between it and the border on every side.",
+      "guide": {
+        "width": 0.5,
+        "denoise": 0.85
+      },
+      "pinned_seed": 1104856663,
+      "review": "approved",
       "rejected_seeds": [
-        1325485670
+        1325485670,
+        939949811,
+        2702126922,
+        3590856672,
+        3590856672,
+        1064024811
       ],
-      "why": "Claude's round 4 check, before the maintainer saw it: repaint recommended: the tail reaches the bottom border"
+      "why": "maintainer, round 5 review: \"feet are on the wrong side. tree and feet should be flipped with sun.\""
     },
     "dryobates-villosus": {
       "common_name": "Hairy Woodpecker",
@@ -5188,30 +5279,42 @@
     },
     "dumetella-carolinensis": {
       "common_name": "Grey Catbird",
-      "seed": 3083830558,
+      "seed": 1505879090,
       "dark": false,
       "measure": {
-        "iou": 0.939,
-        "dE_mean": 6.6,
-        "dE_p95": 13.3,
-        "dL": -6.1,
-        "dC": 0.3,
+        "iou": 0.913,
+        "dE_mean": 7.0,
+        "dE_p95": 12.6,
+        "dL": -5.9,
+        "dC": 3.0,
         "faithful": true
       },
       "card_at_edge": 0.0,
       "attempts": 3,
-      "shape_fit": 0.984,
-      "aspect": 1.037,
+      "shape_fit": 0.97,
+      "aspect": 1.373,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.063,
+        "scale": 1.078,
         "lost": [
-          0.0,
-          0.264
+          0.029,
+          0.032
         ]
       },
-      "bird_clear": false,
-      "sha256": "63b17b16bdb5cfab0795cad8c6706b5338ab59df3fb02c8ae338c56db7b1e016",
+      "margin": 0.18,
+      "margin_anchor": "bottom",
+      "margin_try": 1,
+      "margin_checks": {
+        "clear": true,
+        "runs_on": false,
+        "bottom_advisory": {
+          "near": true,
+          "distance_px": 5
+        },
+        "cord_inside": []
+      },
+      "bird_clear": true,
+      "sha256": "bc94fe2d503e5993b6680a2e4d3b9e3807115f92b0510fd9358997a1a2fd1ac9",
       "photos": [
         711837902
       ],
@@ -5229,49 +5332,47 @@
       },
       "prompts": 3,
       "setting": "perch",
-      "markings": "Its feet grip a short, plain branch that runs under them from side to side, stitched in brown thread, so the bird clearly sits on it. The bird is small in the badge: from the tip of its bill to the tip of its tail it spans no more than 40% of the badge's width, with clear plain twill between the tip of its tail and the border and between the tip of its bill and the border. For this bird the badge is much taller than usual, five units wide to four units tall, almost square, with wide plain twill above and below the bird; the badge is not stretched along the bird.",
+      "markings": "Its feet grip a short, plain branch that runs under them from side to side, stitched in brown thread, so the bird clearly sits on it. The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border.",
       "crop": [
-        -0.4,
-        -0.3,
-        1.4,
-        1.3
+        -0.35,
+        -0.2,
+        1.35,
+        1.2
       ],
-      "canvas": [
-        864,
-        1152
-      ],
-      "review": "pending",
+      "review": "approved",
       "rejected_seeds": [
-        3234379147
+        3234379147,
+        3083830558,
+        784782502
       ],
       "why": "Claude's round 4 check, before the maintainer saw it: repaint recommended: the tail reaches the lower-right border"
     },
     "egretta-caerulea": {
       "common_name": "Little Blue Heron",
-      "seed": 3363372937,
+      "seed": 3212824342,
       "dark": false,
       "measure": {
-        "iou": 0.941,
-        "dE_mean": 13.4,
-        "dE_p95": 25.3,
-        "dL": -12.1,
-        "dC": 4.1,
+        "iou": 0.817,
+        "dE_mean": 12.2,
+        "dE_p95": 22.3,
+        "dL": -10.1,
+        "dC": 3.5,
         "faithful": false
       },
       "card_at_edge": 0.0,
-      "attempts": 3,
-      "shape_fit": 0.989,
-      "aspect": 0.946,
+      "attempts": 6,
+      "shape_fit": 0.969,
+      "aspect": 1.4,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.113,
+        "scale": 1.092,
         "lost": [
-          0.0,
-          0.36
+          0.046,
+          0.015
         ]
       },
-      "bird_clear": false,
-      "sha256": "3891450c8db8f909279e182e9340879c4ae1168c0a79346dd5e05ea7e0442060",
+      "bird_clear": true,
+      "sha256": "0e8165a7a1de702254fc579961a03b2cbcdb1bdff483ce77b803018a601e9012",
       "photos": [
         699169541
       ],
@@ -5289,21 +5390,18 @@
       },
       "prompts": 3,
       "setting": "wade",
-      "markings": "The body, wings and tail are dark slate blue; the head and neck are maroon-purple; the bill is pale blue-grey with a black tip; the legs are dark greenish grey. There is no gold, brown or orange thread on the bird. The body, back and wings are dark slate blue all over, with no white anywhere; the head and neck are maroon-purple; the bill is pale grey-blue with a black tip; the legs are dark. The bird is small in the badge: from the tip of its bill to the tip of its tail it spans no more than 40% of the badge's width, with clear plain twill between the tip of its tail and the border and between the tip of its bill and the border. For this bird the badge is much taller than usual, five units wide to four units tall, almost square, with wide plain twill above and below the bird; the badge is not stretched along the bird.",
+      "markings": "The body, wings and tail are dark slate blue; the head and neck are maroon-purple; the bill is pale blue-grey with a black tip; the legs are dark greenish grey. There is no gold, brown or orange thread on the bird. The body, back and wings are dark slate blue all over, with no white anywhere; the head and neck are maroon-purple; the bill is pale grey-blue with a black tip; the legs are dark. The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border.",
       "crop": [
-        -0.4,
-        -0.3,
-        1.4,
-        1.3
+        -0.35,
+        -0.2,
+        1.35,
+        1.2
       ],
-      "canvas": [
-        864,
-        1152
-      ],
-      "review": "pending",
+      "review": "approved",
       "rejected_seeds": [
         645308076,
-        1366404669
+        1366404669,
+        3363372937
       ],
       "why": "Claude's round 3 check, before the maintainer saw it: repaint recommended: still a white belly and throat"
     },
@@ -5449,7 +5547,7 @@
       "prompts": 3,
       "setting": "perch",
       "markings": "The underparts are white to very pale grey, with no green or yellow; the back is olive-grey; a bold white ring round the eye and two white wing bars.",
-      "review": "pending",
+      "review": "approved",
       "rejected_seeds": [
         2340884905
       ],
@@ -5685,7 +5783,7 @@
         864,
         1152
       ],
-      "review": "pending",
+      "review": "approved",
       "rejected_seeds": [
         4001718668,
         2575454494
@@ -5779,7 +5877,7 @@
       "prompts": 3,
       "setting": "perch",
       "markings": "The back and wings are pale sandy grey-brown; the underparts are white with brown spots; a thin dark moustache stripe runs down from the eye.",
-      "review": "pending",
+      "review": "approved",
       "rejected_seeds": [
         514457285
       ],
@@ -6123,7 +6221,7 @@
       "defaults": [
         "long birds on water"
       ],
-      "review": "pending"
+      "review": "approved"
     },
     "geococcyx-californianus": {
       "common_name": "Greater Roadrunner",
@@ -6260,30 +6358,39 @@
     },
     "haemorhous-mexicanus": {
       "common_name": "House Finch",
-      "seed": 309811783,
+      "seed": 4235803499,
       "dark": false,
       "measure": {
-        "iou": 0.968,
-        "dE_mean": 14.7,
-        "dE_p95": 20.3,
-        "dL": -12.1,
-        "dC": 5.2,
+        "iou": 0.965,
+        "dE_mean": 12.4,
+        "dE_p95": 16.2,
+        "dL": -11.8,
+        "dC": 1.6,
         "faithful": false
       },
       "card_at_edge": 0.0,
       "attempts": 1,
-      "shape_fit": 0.983,
-      "aspect": 0.925,
+      "shape_fit": 0.987,
+      "aspect": 1.308,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.145,
+        "scale": 1.046,
         "lost": [
           0.0,
-          0.364
+          0.056
         ]
       },
-      "bird_clear": false,
-      "sha256": "5b505c6ece6ce7a6d3a41754e811efbe68b79d0f7d38c8ed0d6dcf2bfcdfe733",
+      "margin": 0.2,
+      "margin_anchor": "centre",
+      "margin_try": 2,
+      "margin_checks": {
+        "clear": true,
+        "runs_on": false,
+        "cord_inside": []
+      },
+      "bird_clear": true,
+      "sha256": "51695a88f9ec1fbc6dca28ff437463ceea214b66713cfcd5042a53108eeb9a62",
+      "reused_painting": "2ea67f1d53c00d23f1737bc5ed958f36cbc632df2009e6c9f0ecf30b577a12f3",
       "photos": [
         744149623
       ],
@@ -6301,49 +6408,48 @@
       },
       "prompts": 3,
       "setting": "perch",
-      "markings": "Its feet grip a short, plain branch that runs under them from side to side, stitched in brown thread, so the bird clearly sits on it. The bird is small in the badge: from the tip of its bill to the tip of its tail it spans no more than 40% of the badge's width, with clear plain twill between the tip of its tail and the border and between the tip of its bill and the border. For this bird the badge is much taller than usual, five units wide to four units tall, almost square, with wide plain twill above and below the bird; the badge is not stretched along the bird.",
+      "markings": "Its feet grip a short, plain branch that runs under them from side to side, stitched in brown thread, so the bird clearly sits on it. The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border.",
       "crop": [
-        -0.4,
-        -0.3,
-        1.4,
-        1.3
+        -0.35,
+        -0.2,
+        1.35,
+        1.2
       ],
-      "canvas": [
-        864,
-        1152
-      ],
-      "review": "pending",
+      "review": "approved",
       "rejected_seeds": [
-        1701866193
+        1701866193,
+        309811783,
+        2340293629,
+        4235803499
       ],
       "why": "Claude's round 4 check, before the maintainer saw it: repaint recommended: the tail runs down to the bottom border"
     },
     "haemorhous-purpureus": {
       "common_name": "Purple Finch",
-      "seed": 458174652,
+      "seed": 431484052,
       "dark": false,
       "measure": {
-        "iou": 0.914,
-        "dE_mean": 24.7,
-        "dE_p95": 40.8,
-        "dL": 19.2,
-        "dC": 4.1,
+        "iou": 0.722,
+        "dE_mean": 30.8,
+        "dE_p95": 46.8,
+        "dL": 22.3,
+        "dC": 0.9,
         "faithful": false
       },
       "card_at_edge": 0.0,
-      "attempts": 2,
-      "shape_fit": 0.986,
-      "aspect": 1.055,
+      "attempts": 1,
+      "shape_fit": 0.973,
+      "aspect": 1.325,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.042,
+        "scale": 1.035,
         "lost": [
           0.0,
-          0.261
+          0.052
         ]
       },
-      "bird_clear": false,
-      "sha256": "bff2379e3886a3a2eee81eb33bf886d673a65eee0df309b4d0dbcf6daa5bcc1f",
+      "bird_clear": true,
+      "sha256": "55580c8a438da6b6dd0a28018576eac09ec77707387d2255e33f62705ca4e172",
       "photos": [
         758371005
       ],
@@ -6361,49 +6467,52 @@
       },
       "prompts": 3,
       "setting": "perch",
-      "markings": "Its feet grip a short, plain branch that runs under them from side to side, stitched in brown thread, so the bird clearly sits on it. The bird is small in the badge: from the tip of its bill to the tip of its tail it spans no more than 40% of the badge's width, with clear plain twill between the tip of its tail and the border and between the tip of its bill and the border. For this bird the badge is much taller than usual, five units wide to four units tall, almost square, with wide plain twill above and below the bird; the badge is not stretched along the bird.",
-      "crop": [
-        -0.4,
-        -0.3,
-        1.4,
-        1.3
-      ],
-      "canvas": [
-        864,
-        1152
-      ],
-      "review": "pending",
+      "markings": "The male's head, breast, back and rump are washed rosy raspberry-red, a soft wine-pink, brightest on the crown and rump, never orange or scarlet; the belly and under the tail are white; the wings and tail are brown edged with pink. The cheek and nape are washed raspberry like the crown. The bird perches as in the reference, side-on, on one unbroken brown branch that runs under both feet from side to side. Both feet grip the branch, each foot wrapped round it, every toe distinct and stitched in dark grey thread, distinct from the brown branch they grip. There is no horizon line and no ground line anywhere in the badge, and no line ends at the bird: behind it is plain twill. There is one sun, and only one, beside the bird. The sun sits alone with its rays; no baseline, horizon or ground line anywhere. The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border.",
+      "guide": {
+        "width": 0.32,
+        "denoise": 0.85,
+        "perch": "strong"
+      },
+      "pinned_seed": 431484052,
+      "review": "approved",
       "rejected_seeds": [
-        1816657967
+        1816657967,
+        458174652,
+        2185650433,
+        4114698648,
+        4114698648,
+        4114698648,
+        2234230046,
+        2234230046
       ],
-      "why": "Claude's round 4 check, before the maintainer saw it: repaint recommended: the tail reaches the right border"
+      "why": "left foot is mangled"
     },
     "haliaeetus-leucocephalus": {
       "common_name": "Bald Eagle",
-      "seed": 444391075,
+      "seed": 1836838456,
       "dark": true,
       "measure": {
-        "iou": 0.787,
-        "dE_mean": 11.0,
-        "dE_p95": 24.4,
-        "dL": -3.0,
-        "dC": 3.7,
+        "iou": 0.779,
+        "dE_mean": 11.4,
+        "dE_p95": 21.5,
+        "dL": -7.8,
+        "dC": 1.8,
         "faithful": false
       },
       "card_at_edge": 0.0,
-      "attempts": 1,
-      "shape_fit": 0.983,
-      "aspect": 1.159,
+      "attempts": 4,
+      "shape_fit": 0.974,
+      "aspect": 1.335,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.037,
+        "scale": 1.054,
         "lost": [
-          0.0,
-          0.175
+          0.015,
+          0.035
         ]
       },
-      "bird_clear": false,
-      "sha256": "3d721ec3297fa4444f7134e475b520c4ed9a1287beea02a0d8d710dc47775e31",
+      "bird_clear": true,
+      "sha256": "1ff75af02bc8796b1630b1d09b1a24a22a517245d640958eb73cbd9f1c94c729",
       "photos": [
         715406168
       ],
@@ -6421,21 +6530,22 @@
       },
       "prompts": 3,
       "setting": "flight",
-      "markings": "The body and both wings are plain dark blackish brown from base to tip, with no white, grey or pale feathers, spots or streaks. Only the head and the tail are pure white. The bill and feet are yellow and the eye is small and pale yellow. It soars with both wings spread wide and flat. The bird is small in the badge: from wingtip to wingtip it spans no more than 60% of the badge's width, with clear plain twill between each wingtip and the border, and its tail and head are well inside the border. For this bird the badge is much taller than usual, five units wide to four units tall, almost square, with wide plain twill above and below the bird; the badge is not stretched along the bird.",
+      "markings": "The body and both wings are plain dark blackish brown from base to tip, with no white, grey or pale feathers, spots or streaks. Only the head and the tail are pure white. The bill and feet are yellow and the eye is small and pale yellow. It soars with both wings spread wide and flat. The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border. From wingtip to wingtip the bird stays well inside the border, with plain twill beyond each wingtip. For this bird the badge is much taller than usual, five units wide to four units tall, almost square, with wide plain twill above and below the bird; the badge is not stretched along the bird.",
       "crop": [
-        -0.4,
         -0.3,
-        1.4,
+        -0.3,
+        1.3,
         1.3
       ],
       "canvas": [
-        864,
-        1152
+        960,
+        864
       ],
-      "review": "pending",
+      "review": "approved",
       "rejected_seeds": [
         4101160848,
-        2205519641
+        2205519641,
+        444391075
       ],
       "why": "Claude's round 3 check, before the maintainer saw it: in flight and reads as an adult eagle; the left wingtip runs into the border (cut 15%)"
     },
@@ -6587,32 +6697,32 @@
     },
     "icteria-virens": {
       "common_name": "Yellow-breasted Chat",
-      "seed": 3934996676,
+      "seed": 65596915,
       "dark": false,
       "measure": {
-        "iou": 0.906,
-        "dE_mean": 13.2,
-        "dE_p95": 23.8,
-        "dL": -3.4,
-        "dC": 1.5,
-        "faithful": false
+        "iou": 0.859,
+        "dE_mean": 9.5,
+        "dE_p95": 17.8,
+        "dL": 5.4,
+        "dC": 3.1,
+        "faithful": true
       },
       "card_at_edge": 0.0,
-      "attempts": 1,
-      "shape_fit": 0.971,
-      "aspect": 1.071,
+      "attempts": 3,
+      "shape_fit": 0.977,
+      "aspect": 1.543,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.099,
+        "scale": 1.185,
         "lost": [
-          0.0,
-          0.267
+          0.126,
+          0.0
         ]
       },
-      "bird_clear": true,
-      "sha256": "0ac20fc17de9a9270baeb32cc717f2108a0b1e5aa345c46ccf515bcd40bbccdb",
+      "bird_clear": false,
+      "sha256": "0f1ded1d1197287654961492e41ffe84a15c9473022c38be9d2d7408aec1d461",
       "photos": [
-        697851392
+        761045589
       ],
       "isolate_seed": 49,
       "workflow": "patch-art@1",
@@ -6628,24 +6738,22 @@
       },
       "prompts": 3,
       "setting": "perch",
-      "markings": "The bird is small in the badge: from the tip of its bill to the tip of its tail it spans no more than 40% of the badge's width, with clear plain twill between the tip of its tail and the border and between the tip of its bill and the border. For this bird the badge is much taller than usual, five units wide to four units tall, almost square, with wide plain twill above and below the bird; the badge is not stretched along the bird.",
+      "markings": "Its feet grip the twig plainly, both feet showing. The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border.",
       "crop": [
-        -0.4,
-        -0.3,
-        1.4,
-        1.3
+        -0.25,
+        -0.15,
+        1.6,
+        1.45
       ],
-      "canvas": [
-        864,
-        1152
-      ],
-      "review": "pending",
+      "review": "approved",
       "rejected_seeds": [
         1937906046,
         75835880,
-        2643228756
+        2643228756,
+        3934996676,
+        1961876840
       ],
-      "why": "Claude's round 3 check, before the maintainer saw it: smaller, but the tail tips reach the left border"
+      "why": "maintainer, round 3 review: \"can we use a different reference. the patch is rejected because the feet are probably not accurate.\""
     },
     "icterus-bullockii": {
       "common_name": "Bullock's Oriole",
@@ -6825,7 +6933,7 @@
       "prompts": 3,
       "setting": "perch",
       "markings": "The breast and a stripe over the eye are bright orange; a dark band crosses the breast; the back is slate grey; the wings carry orange bars.",
-      "review": "pending",
+      "review": "approved",
       "rejected_seeds": [
         1690453392
       ],
@@ -6833,30 +6941,30 @@
     },
     "junco-hyemalis": {
       "common_name": "Dark-eyed Junco",
-      "seed": 1548113695,
+      "seed": 725706636,
       "dark": false,
       "measure": {
-        "iou": 0.946,
-        "dE_mean": 6.6,
-        "dE_p95": 14.1,
-        "dL": -5.9,
-        "dC": 1.1,
+        "iou": 0.899,
+        "dE_mean": 9.5,
+        "dE_p95": 20.3,
+        "dL": -6.5,
+        "dC": -0.9,
         "faithful": true
       },
       "card_at_edge": 0.0,
-      "attempts": 3,
-      "shape_fit": 0.973,
-      "aspect": 1.076,
+      "attempts": 2,
+      "shape_fit": 0.981,
+      "aspect": 1.513,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.053,
+        "scale": 1.14,
         "lost": [
-          0.0,
-          0.228
+          0.106,
+          0.0
         ]
       },
-      "bird_clear": false,
-      "sha256": "b26934cf166637d4de32bf34b9e12b8fc39e17f7dba3bd1b56af0f73b8d11b10",
+      "bird_clear": true,
+      "sha256": "350095b7e21c132bfff2c71500dd5a114980a02a527d19144c304fb9600b7dc2",
       "photos": [
         748134786
       ],
@@ -6874,21 +6982,18 @@
       },
       "prompts": 3,
       "setting": "perch",
-      "markings": "The hood, back, shoulders and wings are all one slate grey, with no brown or tan; only the belly is white; the small bill is pale pink. The bird is small in the badge: from the tip of its bill to the tip of its tail it spans no more than 40% of the badge's width, with clear plain twill between the tip of its tail and the border and between the tip of its bill and the border. For this bird the badge is much taller than usual, five units wide to four units tall, almost square, with wide plain twill above and below the bird; the badge is not stretched along the bird.",
+      "markings": "The hood, back, shoulders and wings are all one slate grey, with no brown or tan; only the belly is white; the small bill is pale pink. The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border.",
       "crop": [
-        -0.4,
-        -0.3,
-        1.4,
-        1.3
+        -0.35,
+        -0.2,
+        1.35,
+        1.2
       ],
-      "canvas": [
-        864,
-        1152
-      ],
-      "review": "pending",
+      "review": "approved",
       "rejected_seeds": [
         2991076915,
-        3310290600
+        3310290600,
+        1548113695
       ],
       "why": "Claude's round 3 check, before the maintainer saw it: slate grey and white, right; the tail tip reaches the lower-left border"
     },
@@ -7166,32 +7271,44 @@
     },
     "larus-marinus": {
       "common_name": "Great Black-backed Gull",
-      "seed": 3786040446,
-      "dark": true,
+      "seed": 147439946,
+      "dark": false,
       "measure": {
-        "iou": 0.957,
-        "dE_mean": 8.8,
-        "dE_p95": 23.7,
-        "dL": 7.4,
-        "dC": 0.8,
-        "faithful": true
+        "iou": 0.896,
+        "dE_mean": 11.1,
+        "dE_p95": 19.7,
+        "dL": 1.8,
+        "dC": -3.1,
+        "faithful": false
       },
       "card_at_edge": 0.0,
-      "attempts": 2,
-      "shape_fit": 0.982,
-      "aspect": 1.014,
+      "attempts": 3,
+      "shape_fit": 0.983,
+      "aspect": 1.301,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.037,
+        "scale": 1.05,
         "lost": [
           0.0,
-          0.296
+          0.058
         ]
       },
-      "bird_clear": false,
-      "sha256": "dc2c9edd032e20bedf4b2e8b2d02ad086eace9fe6097ab9964ae5eab4e5f00ca",
+      "margin": 0.18,
+      "margin_anchor": "bottom",
+      "margin_try": 1,
+      "margin_checks": {
+        "clear": true,
+        "runs_on": false,
+        "bottom_advisory": {
+          "near": true,
+          "distance_px": 9
+        },
+        "cord_inside": []
+      },
+      "bird_clear": true,
+      "sha256": "8ef698ef91596697bd7cd19930c222b907069b73c89393c5dce6a1e085bf6596",
       "photos": [
-        700736377
+        557213203
       ],
       "isolate_seed": 49,
       "workflow": "patch-art@1",
@@ -7207,21 +7324,23 @@
       },
       "prompts": 3,
       "setting": "shore",
-      "markings": "The head, neck and underparts are pure white; the back and folded wings are slate black, not brown; the heavy bill is yellow with a red spot near the tip and the legs are pale pink. The back and wings are one solid blackish slate, with no white blotches; only the wingtips have small white spots; the head, neck, underparts and tail are white; the bill is yellow with a red spot; the legs are pale pink. The bird is small in the badge: from the tip of its bill to the tip of its tail it spans no more than 40% of the badge's width, with clear plain twill between the tip of its tail and the border and between the tip of its bill and the border. For this bird the badge is much taller than usual, five units wide to four units tall, almost square, with wide plain twill above and below the bird; the badge is not stretched along the bird.",
+      "markings": "The head, neck and underparts are pure white; the back and folded wings are slate black, not brown; the heavy bill is yellow with a red spot near the tip and the legs are pale pink. The back and wings are one solid blackish slate, with no white blotches; only the wingtips have small white spots; the head, neck, underparts and tail are white; the bill is yellow with a red spot; the legs are pale pink. The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border. For this bird the badge is much taller than usual, five units wide to four units tall, almost square, with wide plain twill above and below the bird; the badge is not stretched along the bird.",
       "crop": [
-        -0.4,
-        -0.3,
-        1.4,
-        1.3
+        -0.35,
+        -0.2,
+        1.35,
+        1.2
       ],
       "canvas": [
-        864,
-        1152
+        960,
+        864
       ],
-      "review": "pending",
+      "review": "approved",
       "rejected_seeds": [
         262407505,
-        2023962056
+        2023962056,
+        3786040446,
+        2527941867
       ],
       "why": "Claude's round 3 check, before the maintainer saw it: repaint recommended: still blotchy black and white wings"
     },
@@ -7684,7 +7803,7 @@
       "defaults": [
         "long birds on water"
       ],
-      "review": "pending"
+      "review": "approved"
     },
     "loxia-curvirostra": {
       "common_name": "Red Crossbill",
@@ -7729,7 +7848,7 @@
       "prompts": 3,
       "setting": "perch",
       "markings": "The tips of the bill cross over each other. The body is brick red to orange-red; the wings and tail are dark brown-black with no wing bars.",
-      "review": "pending",
+      "review": "approved",
       "rejected_seeds": [
         1115084970
       ],
@@ -7890,7 +8009,7 @@
         864,
         1152
       ],
-      "review": "pending",
+      "review": "approved",
       "rejected_seeds": [
         3433871465
       ],
@@ -7943,30 +8062,39 @@
     },
     "megascops-asio": {
       "common_name": "Eastern Screech Owl",
-      "seed": 1977533171,
+      "seed": 2629658564,
       "dark": false,
       "measure": {
-        "iou": 0.989,
-        "dE_mean": 17.3,
-        "dE_p95": 23.6,
-        "dL": 12.9,
-        "dC": 9.0,
+        "iou": 0.948,
+        "dE_mean": 15.3,
+        "dE_p95": 19.7,
+        "dL": 8.2,
+        "dC": 5.9,
         "faithful": false
       },
       "card_at_edge": 0.0,
-      "attempts": 3,
-      "shape_fit": 0.982,
-      "aspect": 0.89,
+      "attempts": 1,
+      "shape_fit": 0.969,
+      "aspect": 1.394,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.18,
+        "scale": 1.067,
         "lost": [
-          0.0,
-          0.378
+          0.015,
+          0.017
         ]
       },
-      "bird_clear": false,
-      "sha256": "73373b88ce603237e5c78b03d2d667173ab90f41331f9c9223ff745b5a581263",
+      "margin": 0.22,
+      "margin_anchor": "centre",
+      "margin_try": 1,
+      "margin_checks": {
+        "clear": true,
+        "runs_on": false,
+        "cord_inside": []
+      },
+      "bird_clear": true,
+      "sha256": "dedbda7a79d3d59d371f460d90b0723db99e1c63ebb12cdb613bbbdfb5a32ba4",
+      "reused_painting": "86851454b6d8a77c52d7d191a7514765371b167fa3b2a9566d384270462728f0",
       "photos": [
         670211110
       ],
@@ -7984,21 +8112,20 @@
       },
       "prompts": 3,
       "setting": "perch",
-      "markings": "The plumage is rufous red, finely streaked and barred darker below; short ear tufts stand up from a round head; the eyes are bright yellow, stitched in yellow thread with a black centre; the bill is pale greenish. The bird is small in the badge: from the tip of its bill to the tip of its tail it spans no more than 40% of the badge's width, with clear plain twill between the tip of its tail and the border and between the tip of its bill and the border. For this bird the badge is much taller than usual, five units wide to four units tall, almost square, with wide plain twill above and below the bird; the badge is not stretched along the bird.",
+      "markings": "The plumage is rufous red, finely streaked and barred darker below; short ear tufts stand up from a round head; the eyes are bright yellow, stitched in yellow thread with a black centre; the bill is pale greenish. The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border.",
       "crop": [
-        -0.4,
-        -0.3,
-        1.4,
-        1.3
+        -0.35,
+        -0.2,
+        1.35,
+        1.5499999999999998
       ],
-      "canvas": [
-        864,
-        1152
-      ],
-      "review": "pending",
+      "review": "approved",
       "rejected_seeds": [
         2614141919,
-        3973550923
+        3973550923,
+        1977533171,
+        47837800,
+        2629658564
       ],
       "why": "Claude's round 3 check, before the maintainer saw it: repaint recommended: a songbird, not an owl; the new reference's isolated bird came out green"
     },
@@ -8138,32 +8265,32 @@
     },
     "melanitta-americana": {
       "common_name": "Black Scoter",
-      "seed": 2005853141,
+      "seed": 132388700,
       "dark": false,
       "measure": {
-        "iou": 0.943,
-        "dE_mean": 9.3,
-        "dE_p95": 26.6,
-        "dL": -1.1,
-        "dC": -1.8,
+        "iou": 0.923,
+        "dE_mean": 4.5,
+        "dE_p95": 10.4,
+        "dL": 0.7,
+        "dC": -0.6,
         "faithful": true
       },
       "card_at_edge": 0.0,
       "attempts": 2,
-      "shape_fit": 0.979,
-      "aspect": 1.001,
+      "shape_fit": 0.981,
+      "aspect": 1.311,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.077,
+        "scale": 1.041,
         "lost": [
           0.0,
-          0.304
+          0.065
         ]
       },
-      "bird_clear": true,
-      "sha256": "ed6feec59b4d7d31120ad8765fdc90b95231a06c77b138dddf53c2f0aff253f8",
+      "bird_clear": false,
+      "sha256": "b2922baacd31d8e56d195aefb366e15ccd7c573779b35ce2313e094d6a9d7766",
       "photos": [
-        674226088
+        464151629
       ],
       "isolate_seed": 49,
       "workflow": "patch-art@1",
@@ -8179,20 +8306,23 @@
       },
       "prompts": 3,
       "setting": "water",
-      "markings": "The drake is black all over, head, neck, body and wings, in matte black thread with no white or pale thread; only the knob at the base of the bill is bright orange-yellow. There are no pale, brown or white patches on the flanks, back or wings. The bird is small in the badge: from the tip of its bill to the tip of its tail it spans no more than 40% of the badge's width, with clear plain twill between the tip of its tail and the border and between the tip of its bill and the border. For this bird the badge is much taller than usual, five units wide to four units tall, almost square, with wide plain twill above and below the bird; the badge is not stretched along the bird.",
+      "markings": "The drake is black all over, head, neck, body and wings, in matte black thread with no white or pale thread; only the knob at the base of the bill is bright orange-yellow. The folded wing is the same solid black as the body: no grey, tan, cream or white panels, bars or feather edges on the wing or the flanks. The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border. For this bird the badge is much taller than usual, five units wide to four units tall, almost square, with wide plain twill above and below the bird; the badge is not stretched along the bird.",
       "crop": [
-        -0.4,
-        -0.3,
-        1.4,
-        1.3
+        -0.35,
+        -0.2,
+        1.35,
+        1.2
       ],
       "canvas": [
-        864,
-        1152
+        960,
+        864
       ],
-      "review": "pending",
+      "review": "approved",
       "rejected_seeds": [
-        9032514
+        9032514,
+        2005853141,
+        4001870447,
+        2575336184
       ],
       "why": "Claude's round 4 check, before the maintainer saw it: repaint recommended: the tail reaches the left border, and pale patches on a bird that is black all over (13%)"
     },
@@ -8246,7 +8376,7 @@
       "defaults": [
         "long birds on water"
       ],
-      "review": "pending",
+      "review": "approved",
       "rejected_seeds": [
         3109592960,
         3462377240
@@ -8255,32 +8385,32 @@
     },
     "melanitta-perspicillata": {
       "common_name": "Surf Scoter",
-      "seed": 4178755074,
+      "seed": 2383777435,
       "dark": false,
       "measure": {
-        "iou": 0.953,
-        "dE_mean": 13.6,
-        "dE_p95": 22.3,
-        "dL": -12.1,
-        "dC": -2.7,
+        "iou": 0.955,
+        "dE_mean": 11.5,
+        "dE_p95": 19.2,
+        "dL": -8.2,
+        "dC": -2.9,
         "faithful": false
       },
       "card_at_edge": 0.0,
-      "attempts": 2,
-      "shape_fit": 0.986,
-      "aspect": 1.076,
+      "attempts": 5,
+      "shape_fit": 0.979,
+      "aspect": 1.551,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.043,
+        "scale": 1.139,
         "lost": [
-          0.0,
-          0.242
+          0.114,
+          0.0
         ]
       },
-      "bird_clear": true,
-      "sha256": "e8351f21012df83e5b140f66126290d7e29b6a893d279c175a1100afd30942d9",
+      "bird_clear": false,
+      "sha256": "07bf5890c2262970d4e2186cce4ab6e2f94fff61472a4d45ba08fec84ee86dd7",
       "photos": [
-        709325905
+        687327830
       ],
       "isolate_seed": 49,
       "workflow": "patch-art@1",
@@ -8296,23 +8426,21 @@
       },
       "prompts": 3,
       "setting": "water",
-      "markings": "The drake is black all over, head, neck, breast, flanks, back and wings, in matte black thread with no white on the body; only a white patch on the forehead and a white patch on the nape; the large swollen bill is orange, white and black; the eye is white. The bird is small in the badge: from the tip of its bill to the tip of its tail it spans no more than 40% of the badge's width, with clear plain twill between the tip of its tail and the border and between the tip of its bill and the border. For this bird the badge is much taller than usual, five units wide to four units tall, almost square, with wide plain twill above and below the bird; the badge is not stretched along the bird.",
-      "crop": [
-        -0.4,
-        -0.3,
-        1.4,
-        1.3
-      ],
+      "markings": "The drake is black all over, head, neck, breast, flanks, back and wings, in matte black thread with no white on the body; only a white patch on the forehead and a white patch on the nape; the large swollen bill is orange, white and black; the eye is white. The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border. The bird is small in the badge and sits in its middle, with plain twill to the left of its bill and to the right of its tail, each as wide as its head. For this bird the badge is taller than usual, four units wide to three units tall, and is not stretched along the bird.",
       "canvas": [
-        864,
-        1152
+        960,
+        864
       ],
-      "review": "pending",
+      "defaults": [
+        "long birds on water"
+      ],
+      "review": "approved",
       "rejected_seeds": [
         387768111,
-        1612443580
+        1612443580,
+        4178755074
       ],
-      "why": "Claude's round 3 check, before the maintainer saw it: repaint recommended: still white on the breast and flanks"
+      "why": "maintainer, round 3 review: \"find a different reference photo\""
     },
     "meleagris-gallopavo": {
       "common_name": "Wild Turkey",
@@ -8449,30 +8577,39 @@
     },
     "melospiza-melodia": {
       "common_name": "Song Sparrow",
-      "seed": 3576287719,
+      "seed": 1011512530,
       "dark": false,
       "measure": {
-        "iou": 0.973,
-        "dE_mean": 11.1,
-        "dE_p95": 17.3,
-        "dL": 9.2,
-        "dC": 3.3,
-        "faithful": false
+        "iou": 0.923,
+        "dE_mean": 8.2,
+        "dE_p95": 15.2,
+        "dL": 5.5,
+        "dC": 3.9,
+        "faithful": true
       },
-      "card_at_edge": 0.0203,
-      "attempts": 3,
-      "shape_fit": 0.985,
-      "aspect": 1.037,
+      "card_at_edge": 0.0,
+      "attempts": 1,
+      "shape_fit": 0.987,
+      "aspect": 1.419,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.038,
+        "scale": 1.051,
         "lost": [
-          0.0,
-          0.257
+          0.026,
+          0.0
         ]
       },
-      "bird_clear": false,
-      "sha256": "0ca9a27b4d348085d630af38b585a2c7d1f5253d47267696fe1d233ca9eb21d9",
+      "margin": 0.2,
+      "margin_anchor": "centre",
+      "margin_try": 1,
+      "margin_checks": {
+        "clear": true,
+        "runs_on": false,
+        "cord_inside": []
+      },
+      "bird_clear": true,
+      "sha256": "281ad326ce28ed49c854c467b77fb555388ce4debb1b7e665621cfc58f95cf0e",
+      "reused_painting": "e2aba6166fe868f6877edb41d2a6b860393a98103571d8a91c52605cb0bbd7d7",
       "photos": [
         739812861
       ],
@@ -8490,50 +8627,61 @@
       },
       "prompts": 3,
       "setting": "perch",
-      "markings": "The bird is small in the badge: from the tip of its bill to the tip of its tail it spans no more than 40% of the badge's width, with clear plain twill between the tip of its tail and the border and between the tip of its bill and the border. For this bird the badge is much taller than usual, five units wide to four units tall, almost square, with wide plain twill above and below the bird; the badge is not stretched along the bird.",
+      "markings": "The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border.",
       "crop": [
-        -0.4,
-        -0.3,
-        1.4,
-        1.3
+        -0.35,
+        -0.2,
+        1.35,
+        1.2
       ],
-      "canvas": [
-        864,
-        1152
-      ],
-      "review": "pending",
+      "review": "approved",
       "rejected_seeds": [
         992456907,
-        1277198431
+        1277198431,
+        3576287719,
+        2720981368,
+        1011512530
       ],
       "why": "Claude's round 3 check, before the maintainer saw it: no bug, but the tail tip reaches the lower-left border; the new silhouette (from 739812861) is a whole sparrow side-on, though its small bill barely shows"
     },
     "mergus-merganser": {
       "common_name": "Common Merganser",
-      "seed": 3984751197,
+      "seed": 59513716,
       "dark": false,
       "measure": {
-        "iou": 0.962,
-        "dE_mean": 5.3,
-        "dE_p95": 9.4,
-        "dL": -0.7,
-        "dC": 1.7,
+        "iou": 0.823,
+        "dE_mean": 6.9,
+        "dE_p95": 15.8,
+        "dL": 0.6,
+        "dC": 1.6,
         "faithful": true
       },
       "card_at_edge": 0.0,
-      "attempts": 2,
-      "shape_fit": 0.976,
-      "aspect": 1.104,
+      "attempts": 5,
+      "shape_fit": 0.988,
+      "aspect": 1.11,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
         "scale": 1.053,
         "lost": [
           0.0,
-          0.23
+          0.221
         ]
       },
-      "bird_clear": false,
-      "sha256": "b36782225988d133a9d17e2075a71cf6fc24b350043be39bb02389d68daa4bde",
+      "margin": 0.18,
+      "margin_anchor": "bottom",
+      "margin_try": 1,
+      "margin_checks": {
+        "clear": true,
+        "runs_on": false,
+        "bottom_advisory": {
+          "near": false,
+          "distance_px": 24
+        },
+        "cord_inside": []
+      },
+      "bird_clear": true,
+      "sha256": "09002c5b254eb6c8e8c3c9ceac171f08d2ca8fb551387cd77580d432d27839a9",
       "photos": [
         706475770
       ],
@@ -8551,20 +8699,22 @@
       },
       "prompts": 3,
       "setting": "water",
-      "markings": "The bird is small in the badge: from the tip of its bill to the tip of its tail it spans no more than 40% of the badge's width, with clear plain twill between the tip of its tail and the border and between the tip of its bill and the border. For this bird the badge is much taller than usual, five units wide to four units tall, almost square, with wide plain twill above and below the bird; the badge is not stretched along the bird.",
+      "markings": "The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border. For this bird the badge is much taller than usual, five units wide to four units tall, almost square, with wide plain twill above and below the bird; the badge is not stretched along the bird.",
       "crop": [
-        -0.4,
-        -0.3,
-        1.4,
-        1.3
+        -0.35,
+        -0.2,
+        1.35,
+        1.2
       ],
       "canvas": [
-        864,
-        1152
+        960,
+        864
       ],
-      "review": "pending",
+      "review": "approved",
       "rejected_seeds": [
-        2592426699
+        2592426699,
+        3984751197,
+        1955277799
       ],
       "why": "Claude's round 4 check, before the maintainer saw it: repaint recommended: the tail is cut at the right border (12%)"
     },
@@ -8674,7 +8824,7 @@
         864,
         1152
       ],
-      "review": "pending",
+      "review": "approved",
       "rejected_seeds": [
         2654256803,
         3912470073
@@ -8683,30 +8833,43 @@
     },
     "mniotilta-varia": {
       "common_name": "Black-and-white Warbler",
-      "seed": 1670109678,
+      "seed": 2330492123,
       "dark": false,
       "measure": {
-        "iou": 0.898,
-        "dE_mean": 10.8,
-        "dE_p95": 23.9,
-        "dL": 7.1,
-        "dC": -1.4,
-        "faithful": false
+        "iou": 0.929,
+        "dE_mean": 7.8,
+        "dE_p95": 12.6,
+        "dL": 6.4,
+        "dC": -1.6,
+        "faithful": true
       },
-      "card_at_edge": 0.0,
+      "card_at_edge": 0.0036,
       "attempts": 1,
-      "shape_fit": 0.988,
-      "aspect": 1.089,
+      "shape_fit": 0.974,
+      "aspect": 1.605,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.06,
+        "scale": 1.216,
         "lost": [
-          0.0,
-          0.237
+          0.162,
+          0.0
         ]
       },
-      "bird_clear": false,
-      "sha256": "0aa8092724ebd1fe040c3a24d802d3daa9296784e60c2c63f8346baee1ef3a06",
+      "margin": 0.24,
+      "margin_anchor": "bottom",
+      "margin_try": 4,
+      "margin_checks": {
+        "clear": true,
+        "runs_on": false,
+        "bottom_advisory": {
+          "near": false,
+          "distance_px": 15
+        },
+        "cord_inside": []
+      },
+      "bird_clear": true,
+      "sha256": "fc41bcd72cc4d8ab8cad6bb009a007842b058b450df81ff1572411d338232b43",
+      "reused_painting": "69ce10bc7dd393f395f3724e78baccbca48b21f32d0d4f3cc58c22f1c39c8a5d",
       "photos": [
         767934138
       ],
@@ -8724,22 +8887,21 @@
       },
       "prompts": 3,
       "setting": "perch",
-      "markings": "The whole bird is striped black and white from crown to tail, with a white stripe over the eye and two white wing bars; there is no brown, chestnut or yellow anywhere. The bird is small in the badge: from the tip of its bill to the tip of its tail it spans no more than 40% of the badge's width, with clear plain twill between the tip of its tail and the border and between the tip of its bill and the border. For this bird the badge is much taller than usual, five units wide to four units tall, almost square, with wide plain twill above and below the bird; the badge is not stretched along the bird.",
+      "markings": "The whole bird is striped black and white from crown to tail, with a white stripe over the eye and two white wing bars; there is no brown, chestnut or yellow anywhere. The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border.",
       "crop": [
-        -0.4,
-        -0.3,
-        1.4,
-        1.3
+        -0.35,
+        -0.2,
+        1.35,
+        1.2
       ],
-      "canvas": [
-        864,
-        1152
-      ],
-      "review": "pending",
+      "review": "approved",
       "rejected_seeds": [
         4202858582,
         2374351044,
-        344779130
+        344779130,
+        1670109678,
+        4260318287,
+        2330492123
       ],
       "why": "Claude's round 3 check, before the maintainer saw it: the tail tip touches the left border; the bill is clear"
     },
@@ -9116,7 +9278,7 @@
       "prompts": 3,
       "setting": "shore",
       "markings": "The whole bird is brown and buff, mottled with darker brown, with no black or white patches; the crown has dark and pale stripes; the long bill curves down.",
-      "review": "pending",
+      "review": "approved",
       "rejected_seeds": [
         1705461815
       ],
@@ -9376,30 +9538,42 @@
     },
     "passer-domesticus": {
       "common_name": "House Sparrow",
-      "seed": 786828014,
+      "seed": 3236457412,
       "dark": false,
       "measure": {
-        "iou": 0.936,
-        "dE_mean": 7.4,
-        "dE_p95": 13.1,
-        "dL": 0.1,
+        "iou": 0.96,
+        "dE_mean": 7.8,
+        "dE_p95": 14.2,
+        "dL": -4.9,
         "dC": 4.5,
         "faithful": true
       },
-      "card_at_edge": 0.0,
-      "attempts": 3,
+      "card_at_edge": 0.006,
+      "attempts": 5,
       "shape_fit": 0.974,
-      "aspect": 1.275,
+      "aspect": 1.585,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.048,
+        "scale": 1.247,
         "lost": [
-          0.0,
-          0.094
+          0.171,
+          0.0
         ]
       },
-      "bird_clear": false,
-      "sha256": "fd73794ee9d41cd51b23c1f70dc441dabe559944f0ce9bf0e5f4cce760c1cf69",
+      "margin": 0.18,
+      "margin_anchor": "bottom",
+      "margin_try": 2,
+      "margin_checks": {
+        "clear": true,
+        "runs_on": false,
+        "bottom_advisory": {
+          "near": false,
+          "distance_px": 27
+        },
+        "cord_inside": []
+      },
+      "bird_clear": true,
+      "sha256": "d01bce5f6fb448ad10f49687cfecc1aa1eec847a180945e8617976ed55e66db7",
       "photos": [
         764071833
       ],
@@ -9417,20 +9591,18 @@
       },
       "prompts": 3,
       "setting": "ground",
-      "markings": "The bird is small in the badge: from the tip of its bill to the tip of its tail it spans no more than 40% of the badge's width, with clear plain twill between the tip of its tail and the border and between the tip of its bill and the border. For this bird the badge is much taller than usual, five units wide to four units tall, almost square, with wide plain twill above and below the bird; the badge is not stretched along the bird.",
+      "markings": "The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border.",
       "crop": [
-        -0.4,
-        -0.3,
-        1.4,
-        1.3
+        -0.35,
+        -0.2,
+        1.35,
+        1.2
       ],
-      "canvas": [
-        864,
-        1152
-      ],
-      "review": "pending",
+      "review": "approved",
       "rejected_seeds": [
-        1507932794
+        1507932794,
+        786828014,
+        3085917018
       ],
       "why": "Claude's round 4 check, before the maintainer saw it: repaint recommended: the tail is cut at the right border"
     },
@@ -9568,30 +9740,42 @@
     },
     "passerina-cyanea": {
       "common_name": "Indigo Bunting",
-      "seed": 1184212668,
+      "seed": 2828781465,
       "dark": false,
       "measure": {
-        "iou": 0.956,
-        "dE_mean": 7.1,
+        "iou": 0.952,
+        "dE_mean": 5.9,
         "dE_p95": 11.4,
-        "dL": -3.1,
-        "dC": -4.1,
+        "dL": -2.9,
+        "dC": -2.9,
         "faithful": true
       },
       "card_at_edge": 0.0,
-      "attempts": 3,
-      "shape_fit": 0.976,
-      "aspect": 1.069,
+      "attempts": 4,
+      "shape_fit": 0.982,
+      "aspect": 1.542,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.093,
+        "scale": 1.16,
         "lost": [
-          0.0,
-          0.262
+          0.107,
+          0.0
         ]
       },
-      "bird_clear": false,
-      "sha256": "7a97dea5c6d7aab785e0eac145a191cc79c7f1e00b22eff9da8665dcd3a2b2da",
+      "margin": 0.18,
+      "margin_anchor": "bottom",
+      "margin_try": 1,
+      "margin_checks": {
+        "clear": true,
+        "runs_on": false,
+        "bottom_advisory": {
+          "near": false,
+          "distance_px": 19
+        },
+        "cord_inside": []
+      },
+      "bird_clear": true,
+      "sha256": "7bbf40b72d924c6debe69bbe280252a6307b8b7332eecef9da0542ed2c53281b",
       "photos": [
         701213034
       ],
@@ -9609,20 +9793,18 @@
       },
       "prompts": 3,
       "setting": "perch",
-      "markings": "Its feet grip a short, plain branch that runs under them from side to side, stitched in brown thread, so the bird clearly sits on it. The bird is small in the badge: from the tip of its bill to the tip of its tail it spans no more than 40% of the badge's width, with clear plain twill between the tip of its tail and the border and between the tip of its bill and the border. For this bird the badge is much taller than usual, five units wide to four units tall, almost square, with wide plain twill above and below the bird; the badge is not stretched along the bird.",
+      "markings": "Its feet grip a short, plain branch that runs under them from side to side, stitched in brown thread, so the bird clearly sits on it. The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border.",
       "crop": [
-        -0.4,
-        -0.3,
-        1.4,
-        1.3
+        -0.35,
+        -0.2,
+        1.35,
+        1.2
       ],
-      "canvas": [
-        864,
-        1152
-      ],
-      "review": "pending",
+      "review": "approved",
       "rejected_seeds": [
-        831690285
+        831690285,
+        1184212668,
+        3751606020
       ],
       "why": "Claude's round 4 check, before the maintainer saw it: repaint recommended: the tail reaches the right border"
     },
@@ -9780,30 +9962,42 @@
     },
     "petrochelidon-pyrrhonota": {
       "common_name": "American Cliff Swallow",
-      "seed": 2535580542,
+      "seed": 2033156691,
       "dark": false,
       "measure": {
-        "iou": 0.89,
-        "dE_mean": 9.8,
-        "dE_p95": 22.4,
-        "dL": -0.4,
-        "dC": 5.1,
+        "iou": 0.961,
+        "dE_mean": 6.2,
+        "dE_p95": 13.7,
+        "dL": -2.0,
+        "dC": 2.9,
         "faithful": true
       },
       "card_at_edge": 0.0,
-      "attempts": 2,
-      "shape_fit": 0.969,
-      "aspect": 1.078,
+      "attempts": 3,
+      "shape_fit": 0.975,
+      "aspect": 1.481,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.115,
+        "scale": 1.131,
         "lost": [
-          0.0,
-          0.278
+          0.068,
+          0.0
         ]
       },
-      "bird_clear": false,
-      "sha256": "74e63e66dc58e8142b3c78efc3485d9ccdc32f0cdeace243f5d1eb67105edbd1",
+      "margin": 0.18,
+      "margin_anchor": "bottom",
+      "margin_try": 1,
+      "margin_checks": {
+        "clear": true,
+        "runs_on": false,
+        "bottom_advisory": {
+          "near": false,
+          "distance_px": 28
+        },
+        "cord_inside": []
+      },
+      "bird_clear": true,
+      "sha256": "e23f0afc19b998a2f01078f2c5cacc3bf958b7a84a77645cafc64a8379bd0fd4",
       "photos": [
         706232785
       ],
@@ -9821,20 +10015,18 @@
       },
       "prompts": 3,
       "setting": "perch",
-      "markings": "Its feet grip a short, plain branch that runs under them from side to side, stitched in brown thread, so the bird clearly sits on it. The bird is small in the badge: from the tip of its bill to the tip of its tail it spans no more than 40% of the badge's width, with clear plain twill between the tip of its tail and the border and between the tip of its bill and the border. For this bird the badge is much taller than usual, five units wide to four units tall, almost square, with wide plain twill above and below the bird; the badge is not stretched along the bird.",
+      "markings": "Its feet grip a short, plain branch that runs under them from side to side, stitched in brown thread, so the bird clearly sits on it. The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border.",
       "crop": [
-        -0.4,
-        -0.3,
-        1.4,
-        1.3
+        -0.35,
+        -0.2,
+        1.35,
+        1.2
       ],
-      "canvas": [
-        864,
-        1152
-      ],
-      "review": "pending",
+      "review": "approved",
       "rejected_seeds": [
-        3760641003
+        3760641003,
+        2535580542,
+        237548233
       ],
       "why": "Claude's round 4 check, before the maintainer saw it: repaint recommended: the tail reaches the lower-left border"
     },
@@ -9892,7 +10084,7 @@
         864,
         1152
       ],
-      "review": "pending",
+      "review": "approved",
       "rejected_seeds": [
         3528394541
       ],
@@ -9945,7 +10137,7 @@
         864,
         1152
       ],
-      "review": "pending",
+      "review": "approved",
       "rejected_seeds": [
         4188984491,
         2393498688
@@ -9954,30 +10146,43 @@
     },
     "phasianus-colchicus": {
       "common_name": "Common Pheasant",
-      "seed": 3038665292,
+      "seed": 1527790439,
       "dark": false,
       "measure": {
-        "iou": 0.971,
-        "dE_mean": 5.1,
-        "dE_p95": 9.7,
-        "dL": -1.8,
-        "dC": 1.7,
+        "iou": 0.963,
+        "dE_mean": 4.5,
+        "dE_p95": 9.3,
+        "dL": -2.4,
+        "dC": 2.1,
         "faithful": true
       },
       "card_at_edge": 0.0,
-      "attempts": 3,
-      "shape_fit": 0.985,
-      "aspect": 0.967,
+      "attempts": 1,
+      "shape_fit": 0.977,
+      "aspect": 1.422,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.102,
+        "scale": 1.078,
         "lost": [
-          0.0,
-          0.336
+          0.03,
+          0.0
         ]
       },
-      "bird_clear": false,
-      "sha256": "128d8323227798f054747412cdd3c4e8cb4b6b9bf4db7ad01751dcf00cc5ff22",
+      "margin": 0.22,
+      "margin_anchor": "bottom",
+      "margin_try": 1,
+      "margin_checks": {
+        "clear": true,
+        "runs_on": false,
+        "bottom_advisory": {
+          "near": true,
+          "distance_px": 5
+        },
+        "cord_inside": []
+      },
+      "bird_clear": true,
+      "sha256": "a6899d0d4878cf1caeeb37fc0e5ec8c35f87f5103e389ed4df1aa4215e6e2ba0",
+      "reused_painting": "9692cd66e06be95616430e8945b095e8cdf5c6d522a37512228473a2bc3bc575",
       "photos": [
         767736197
       ],
@@ -9995,20 +10200,20 @@
       },
       "prompts": 3,
       "setting": "ground",
-      "markings": "The bird is small in the badge: from the tip of its bill to the tip of its tail it spans no more than 40% of the badge's width, with clear plain twill between the tip of its tail and the border and between the tip of its bill and the border. For this bird the badge is much taller than usual, five units wide to four units tall, almost square, with wide plain twill above and below the bird; the badge is not stretched along the bird.",
+      "markings": "The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border.",
       "crop": [
-        -0.4,
-        -0.3,
-        1.4,
-        1.3
+        -0.35,
+        -0.2,
+        1.35,
+        1.5499999999999998
       ],
-      "canvas": [
-        864,
-        1152
-      ],
-      "review": "pending",
+      "review": "approved",
       "rejected_seeds": [
-        3256445660
+        3256445660,
+        3038665292,
+        739707890,
+        1527790439,
+        1527790439
       ],
       "why": "Claude's round 4 check, before the maintainer saw it: repaint recommended: the long tail reaches the lower-left border"
     },
@@ -10386,7 +10591,7 @@
         864,
         1152
       ],
-      "review": "pending",
+      "review": "approved",
       "rejected_seeds": [
         883437534,
         1135550280,
@@ -10629,7 +10834,7 @@
       "defaults": [
         "long birds on water"
       ],
-      "review": "pending",
+      "review": "approved",
       "rejected_seeds": [
         349005294
       ],
@@ -10847,7 +11052,7 @@
         864,
         1152
       ],
-      "review": "pending",
+      "review": "approved",
       "rejected_seeds": [
         461724608
       ],
@@ -10855,30 +11060,42 @@
     },
     "poecile-gambeli": {
       "common_name": "Mountain Chickadee",
-      "seed": 1654745946,
+      "seed": 2360281716,
       "dark": false,
       "measure": {
-        "iou": 0.963,
-        "dE_mean": 6.9,
-        "dE_p95": 13.0,
-        "dL": -2.5,
-        "dC": 2.1,
+        "iou": 0.964,
+        "dE_mean": 5.4,
+        "dE_p95": 9.1,
+        "dL": -1.2,
+        "dC": 1.6,
         "faithful": true
       },
       "card_at_edge": 0.0,
-      "attempts": 3,
-      "shape_fit": 0.988,
-      "aspect": 1.071,
+      "attempts": 1,
+      "shape_fit": 0.984,
+      "aspect": 1.546,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.055,
+        "scale": 1.184,
         "lost": [
-          0.0,
-          0.248
+          0.129,
+          0.0
         ]
       },
-      "bird_clear": false,
-      "sha256": "4b29aba21d59746793d5fc0afbc1744219a596554e33aa6fa6bc702b0555cbec",
+      "margin": 0.18,
+      "margin_anchor": "bottom",
+      "margin_try": 2,
+      "margin_checks": {
+        "clear": true,
+        "runs_on": false,
+        "bottom_advisory": {
+          "near": true,
+          "distance_px": 5
+        },
+        "cord_inside": []
+      },
+      "bird_clear": true,
+      "sha256": "c524aa042ec5f56f795caf1a7bf1a9f8adaac13c86b61b81eeea05cdb9735b75",
       "photos": [
         692484919
       ],
@@ -10896,20 +11113,18 @@
       },
       "prompts": 3,
       "setting": "perch",
-      "markings": "Its feet grip a short, plain branch that runs under them from side to side, stitched in brown thread, so the bird clearly sits on it. The bird is small in the badge: from the tip of its bill to the tip of its tail it spans no more than 40% of the badge's width, with clear plain twill between the tip of its tail and the border and between the tip of its bill and the border. For this bird the badge is much taller than usual, five units wide to four units tall, almost square, with wide plain twill above and below the bird; the badge is not stretched along the bird.",
+      "markings": "Its feet grip a short, plain branch that runs under them from side to side, stitched in brown thread, so the bird clearly sits on it. The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border.",
       "crop": [
-        -0.4,
-        -0.3,
-        1.4,
-        1.3
+        -0.35,
+        -0.2,
+        1.35,
+        1.2
       ],
-      "canvas": [
-        864,
-        1152
-      ],
-      "review": "pending",
+      "review": "approved",
       "rejected_seeds": [
-        363224014
+        363224014,
+        1654745946,
+        4222106340
       ],
       "why": "Claude's round 4 check, before the maintainer saw it: repaint recommended: the tail is cut at the right border (13%)"
     },
@@ -11366,30 +11581,30 @@
     },
     "regulus-satrapa": {
       "common_name": "Golden-crowned Kinglet",
-      "seed": 2572946273,
+      "seed": 658044849,
       "dark": false,
       "measure": {
-        "iou": 0.956,
-        "dE_mean": 6.9,
-        "dE_p95": 14.1,
-        "dL": -6.1,
-        "dC": 1.5,
+        "iou": 0.933,
+        "dE_mean": 6.2,
+        "dE_p95": 11.0,
+        "dL": -5.3,
+        "dC": 2.5,
         "faithful": true
       },
       "card_at_edge": 0.0,
-      "attempts": 2,
-      "shape_fit": 0.98,
-      "aspect": 1.038,
+      "attempts": 1,
+      "shape_fit": 0.983,
+      "aspect": 1.402,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.092,
+        "scale": 1.052,
         "lost": [
-          0.015,
-          0.266
+          0.021,
+          0.015
         ]
       },
-      "bird_clear": false,
-      "sha256": "63fbf8ee3cf36443e5e55507ec151fa2b1a46820f1af743c26a80682e85ed4da",
+      "bird_clear": true,
+      "sha256": "17bf1086dab4da73f36937762b9e0ab6157311c029eaddd4101f85c50d06dde7",
       "photos": [
         652918882
       ],
@@ -11407,24 +11622,25 @@
       },
       "prompts": 3,
       "setting": "perch",
-      "markings": "The bird is small in the badge: from the tip of its bill to the tip of its tail it spans no more than 40% of the badge's width, with clear plain twill between the tip of its tail and the border and between the tip of its bill and the border. For this bird the badge is much taller than usual, five units wide to four units tall, almost square, with wide plain twill above and below the bird; the badge is not stretched along the bird.",
-      "crop": [
-        -0.4,
-        -0.3,
-        1.4,
-        1.3
-      ],
-      "canvas": [
-        864,
-        1152
-      ],
-      "review": "pending",
+      "markings": "Both feet are closed round one plain brown branch that runs under the bird from side to side, so it clearly perches on it; it never stands on nothing. The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border.",
+      "guide": {
+        "width": 0.42,
+        "denoise": 0.9,
+        "perch": true
+      },
+      "pinned_seed": 658044849,
+      "review": "approved",
       "rejected_seeds": [
         5593818,
         2001889870,
-        3998956536
+        3998956536,
+        2572946273,
+        121151171,
+        1883221589,
+        3912695792,
+        3912695792
       ],
-      "why": "Claude's round 3 check, before the maintainer saw it: repaint recommended: still cut 21%, bill and tail at the border"
+      "why": "maintainer, round 5 review: \"need branch to sit on\""
     },
     "riparia-riparia": {
       "common_name": "Sand Martin",
@@ -11516,32 +11732,41 @@
     },
     "sayornis-nigricans": {
       "common_name": "Black Phoebe",
-      "seed": 1480847166,
-      "dark": false,
+      "seed": 1596861223,
+      "dark": true,
       "measure": {
-        "iou": 0.888,
-        "dE_mean": 9.9,
-        "dE_p95": 26.0,
-        "dL": -2.4,
-        "dC": -0.3,
-        "faithful": true
+        "iou": 0.662,
+        "dE_mean": 13.8,
+        "dE_p95": 40.1,
+        "dL": 4.9,
+        "dC": 0.7,
+        "faithful": false
       },
-      "card_at_edge": 0.0107,
+      "card_at_edge": 0.0,
       "attempts": 1,
-      "shape_fit": 0.977,
-      "aspect": 1.041,
+      "shape_fit": 0.971,
+      "aspect": 1.408,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.045,
+        "scale": 1.071,
         "lost": [
-          0.0,
-          0.264
+          0.033,
+          0.015
         ]
       },
-      "bird_clear": false,
-      "sha256": "53f6cc179a95054f8cad8de09f13336656fb1a6c29e513244b7bd3d1a72eec25",
+      "margin": 0.2,
+      "margin_anchor": "centre",
+      "margin_try": 1,
+      "margin_checks": {
+        "clear": true,
+        "runs_on": false,
+        "cord_inside": []
+      },
+      "bird_clear": true,
+      "sha256": "141c79f04f7977e511aef49a3c02bc1e929f631f42d153fbbd8bcb4e785a94a9",
+      "reused_painting": "74a5792caf3f88b27849cc2491bce33c4d69fde112534bdf350373bf5af404ea",
       "photos": [
-        709618150
+        636417717
       ],
       "isolate_seed": 49,
       "workflow": "patch-art@1",
@@ -11557,21 +11782,22 @@
       },
       "prompts": 3,
       "setting": "perch",
-      "markings": "The head, neck, breast, back, wings and tail are all very dark sooty black thread; only the lower belly is white. The head, breast, back, wings and tail are solid black in black thread, with no white streaks or pale flecks; only the belly and under the tail are white. The bird is small in the badge: from the tip of its bill to the tip of its tail it spans no more than 40% of the badge's width, with clear plain twill between the tip of its tail and the border and between the tip of its bill and the border. For this bird the badge is much taller than usual, five units wide to four units tall, almost square, with wide plain twill above and below the bird; the badge is not stretched along the bird.",
+      "markings": "The head, neck, breast, back, wings and tail are all very dark sooty black thread; only the lower belly is white. The head, breast, back, wings and tail are sooty black in black thread; the wing feathers have only thin pale grey edges, never white stripes, bars or panels; only the belly and under the tail are white. The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border.",
       "crop": [
-        -0.4,
-        -0.3,
-        1.4,
-        1.3
+        -0.35,
+        -0.2,
+        1.35,
+        1.2
       ],
-      "canvas": [
-        864,
-        1152
-      ],
-      "review": "pending",
+      "review": "approved",
       "rejected_seeds": [
         3058535955,
-        3242901126
+        3242901126,
+        1480847166,
+        793042861,
+        2971683344,
+        3324476063,
+        1596861223
       ],
       "why": "Claude's round 3 check, before the maintainer saw it: repaint recommended: still white streaks on the wings and flecks on the crown"
     },
@@ -11754,32 +11980,41 @@
     },
     "selasphorus-rufus": {
       "common_name": "Rufous Hummingbird",
-      "seed": 1495382758,
+      "seed": 2957123540,
       "dark": false,
       "measure": {
-        "iou": 0.925,
-        "dE_mean": 17.0,
-        "dE_p95": 41.9,
-        "dL": -6.4,
-        "dC": 5.7,
+        "iou": 0.815,
+        "dE_mean": 24.7,
+        "dE_p95": 39.5,
+        "dL": 18.2,
+        "dC": 13.7,
         "faithful": false
       },
       "card_at_edge": 0.0,
-      "attempts": 2,
-      "shape_fit": 0.976,
-      "aspect": 1.04,
+      "attempts": 1,
+      "shape_fit": 0.973,
+      "aspect": 1.503,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.091,
+        "scale": 1.148,
         "lost": [
-          0.0,
-          0.288
+          0.093,
+          0.0
         ]
       },
-      "bird_clear": false,
-      "sha256": "8096e120e4daa82d1ba845f3e131339cb94d0187cddf6453bf8d905a932b21a1",
+      "margin": 0.2,
+      "margin_anchor": "centre",
+      "margin_try": 1,
+      "margin_checks": {
+        "clear": true,
+        "runs_on": false,
+        "cord_inside": []
+      },
+      "bird_clear": true,
+      "sha256": "b078ca69bc3cb8e7acd989aa7b362f5e9f885ec057796c9aa6f6ed51af05c37e",
+      "reused_painting": "751a72f5dc17b8d60e1bd738ed0a76e11636d6a9e2749a7864db8889be9675c2",
       "photos": [
-        702007677
+        555329642
       ],
       "isolate_seed": 49,
       "workflow": "patch-art@1",
@@ -11795,21 +12030,20 @@
       },
       "prompts": 3,
       "setting": "perch",
-      "markings": "The bird is tiny, with a long thin straight bill as long as its head, a small round body, very short legs tucked under it and pointed wings folded over the tail. The back and crown are bronze-green; the flanks and the base of the tail are rufous; the throat and breast are white, with a few orange-red spots on the throat. The bird is small in the badge: from the tip of its bill to the tip of its tail it spans no more than 40% of the badge's width, with clear plain twill between the tip of its tail and the border and between the tip of its bill and the border. For this bird the badge is much taller than usual, five units wide to four units tall, almost square, with wide plain twill above and below the bird; the badge is not stretched along the bird.",
+      "markings": "The bird is tiny, with a long thin straight bill as long as its head, a small round body, very short legs tucked under it and pointed wings folded over the tail. The male is bright rufous orange on the back, flanks and tail, with a fiery orange-red throat and a white breast. The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border.",
       "crop": [
-        -0.4,
-        -0.3,
-        1.4,
-        1.3
+        -0.35,
+        -0.2,
+        1.35,
+        1.2
       ],
-      "canvas": [
-        864,
-        1152
-      ],
-      "review": "pending",
+      "review": "approved",
       "rejected_seeds": [
         3073366985,
-        3223907168
+        3223907168,
+        1495382758,
+        774277751,
+        2957123540
       ],
       "why": "Claude's round 3 check, before the maintainer saw it: repaint recommended: still a songbird's body"
     },
@@ -12047,30 +12281,30 @@
     },
     "setophaga-dominica": {
       "common_name": "Yellow-throated Warbler",
-      "seed": 3175626697,
+      "seed": 1950141071,
       "dark": false,
       "measure": {
-        "iou": 0.624,
-        "dE_mean": 10.3,
-        "dE_p95": 23.8,
-        "dL": 5.0,
-        "dC": 3.0,
-        "faithful": false
+        "iou": 0.895,
+        "dE_mean": 9.0,
+        "dE_p95": 18.8,
+        "dL": 4.8,
+        "dC": -1.6,
+        "faithful": true
       },
       "card_at_edge": 0.0,
       "attempts": 1,
-      "shape_fit": 0.978,
-      "aspect": 1.099,
+      "shape_fit": 0.982,
+      "aspect": 1.362,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.089,
+        "scale": 1.037,
         "lost": [
-          0.0,
-          0.226
+          0.015,
+          0.025
         ]
       },
-      "bird_clear": false,
-      "sha256": "4613732eb4460601b7266e04015c046943794487c27d0e2fec176efa5d45c05c",
+      "bird_clear": true,
+      "sha256": "98d4882e25a1ae305ed6ad68e76335733d18cf320b5404fe87b796cc4a22ad75",
       "photos": [
         708670675
       ],
@@ -12088,22 +12322,25 @@
       },
       "prompts": 3,
       "setting": "perch",
-      "markings": "The bird is small in the badge: from the tip of its bill to the tip of its tail it spans no more than 40% of the badge's width, with clear plain twill between the tip of its tail and the border and between the tip of its bill and the border. For this bird the badge is much taller than usual, five units wide to four units tall, almost square, with wide plain twill above and below the bird; the badge is not stretched along the bird.",
-      "crop": [
-        -0.6,
-        -0.45,
-        1.6,
-        1.45
-      ],
-      "canvas": [
-        864,
-        1152
-      ],
-      "review": "pending",
+      "markings": "Both feet are closed round one plain brown branch that runs under the bird from side to side, so it clearly perches on it; it never stands on nothing. The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border. The bill ends where the painting ends; no thin lines or spikes run out from the bill or the tail. The throat is bright lemon-yellow; the belly is white, with bold black streaks down the sides; the back is grey. There is one sun only.",
+      "guide": {
+        "width": 0.42,
+        "denoise": 0.9,
+        "perch": true
+      },
+      "pinned_seed": 1950141071,
+      "review": "approved",
       "rejected_seeds": [
         608265844,
         1397118693,
-        3394176865
+        3394176865,
+        3175626697,
+        590127724,
+        1412141820,
+        1412141820,
+        3123049429,
+        3123049429,
+        3123049429
       ],
       "why": "Claude's round 3 check, before the maintainer saw it: repaint recommended: still cut 22%, bill and tail at the border"
     },
@@ -12340,30 +12577,42 @@
     },
     "setophaga-ruticilla": {
       "common_name": "American Redstart",
-      "seed": 1639748334,
+      "seed": 2296330208,
       "dark": false,
       "measure": {
-        "iou": 0.926,
-        "dE_mean": 6.0,
-        "dE_p95": 13.8,
-        "dL": 2.0,
-        "dC": -1.4,
+        "iou": 0.713,
+        "dE_mean": 9.3,
+        "dE_p95": 22.1,
+        "dL": 1.7,
+        "dC": -2.3,
         "faithful": true
       },
-      "card_at_edge": 0.0,
-      "attempts": 1,
-      "shape_fit": 0.968,
-      "aspect": 1.231,
+      "card_at_edge": 0.019,
+      "attempts": 6,
+      "shape_fit": 0.985,
+      "aspect": 1.513,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.06,
+        "scale": 1.181,
         "lost": [
-          0.0,
-          0.104
+          0.122,
+          0.0
         ]
       },
-      "bird_clear": false,
-      "sha256": "dc34bfcb6ce40560c43add7df25e64cddb0dca8d80c689347f65b72d78da899e",
+      "margin": 0.18,
+      "margin_anchor": "bottom",
+      "margin_try": 1,
+      "margin_checks": {
+        "clear": true,
+        "runs_on": true,
+        "bottom_advisory": {
+          "near": false,
+          "distance_px": 15
+        },
+        "cord_inside": []
+      },
+      "bird_clear": true,
+      "sha256": "8eaf5b8ddbf64c40ea28fe6f752c11fad279b73a09b65a88e152add87fb7fbf4",
       "photos": [
         760259194
       ],
@@ -12381,22 +12630,20 @@
       },
       "prompts": 3,
       "setting": "perch",
-      "markings": "The head, back, breast, wings and tail are black, in black thread, not navy or blue; bright orange patches mark the sides of the breast, the wing and the base of the tail; the belly is white. The bird sits on a branch that passes directly under its body; both feet are closed around that branch. Its feet grip a short, plain branch that runs under them from side to side, stitched in brown thread, so the bird clearly sits on it. The bird is small in the badge: from the tip of its bill to the tip of its tail it spans no more than 40% of the badge's width, with clear plain twill between the tip of its tail and the border and between the tip of its bill and the border. For this bird the badge is much taller than usual, five units wide to four units tall, almost square, with wide plain twill above and below the bird; the badge is not stretched along the bird.",
+      "markings": "The head, back, breast, wings and tail are black, in black thread, not navy or blue; bright orange patches mark the sides of the breast, the wing and the base of the tail; the belly is white. The bird sits on a branch that passes directly under its body; both feet are closed around that branch. Its feet grip a short, plain branch that runs under them from side to side, stitched in brown thread, so the bird clearly sits on it. The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border.",
       "crop": [
-        -0.4,
-        -0.3,
-        1.4,
-        1.3
+        -0.35,
+        -0.2,
+        1.35,
+        1.2
       ],
-      "canvas": [
-        864,
-        1152
-      ],
-      "review": "pending",
+      "review": "approved",
       "rejected_seeds": [
         4172661588,
         2410869700,
-        381395578
+        381395578,
+        1639748334,
+        4292347728
       ],
       "why": "Claude's round 3 check, before the maintainer saw it: on a branch now; the tail tip reaches the right border"
     },
@@ -12666,7 +12913,7 @@
       "prompts": 3,
       "setting": "trunk",
       "markings": "The tree trunk stands upright at the right-hand side of the badge, and the bird clings to its bark there, its feet on the trunk and its head pointing down and to the left, away from it.",
-      "review": "pending",
+      "review": "approved",
       "rejected_seeds": [
         1576273385
       ],
@@ -12882,7 +13129,7 @@
         864,
         1152
       ],
-      "review": "pending",
+      "review": "approved",
       "rejected_seeds": [
         793646534,
         1481188692
@@ -12936,30 +13183,30 @@
     },
     "spinus-pinus": {
       "common_name": "Pine Siskin",
-      "seed": 1834619980,
+      "seed": 2700204878,
       "dark": false,
       "measure": {
-        "iou": 0.9,
-        "dE_mean": 9.0,
-        "dE_p95": 16.9,
-        "dL": 6.2,
-        "dC": 2.2,
+        "iou": 0.961,
+        "dE_mean": 9.1,
+        "dE_p95": 15.9,
+        "dL": 6.5,
+        "dC": 3.8,
         "faithful": true
       },
       "card_at_edge": 0.0,
       "attempts": 1,
-      "shape_fit": 0.99,
-      "aspect": 1.066,
+      "shape_fit": 0.981,
+      "aspect": 1.51,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.034,
+        "scale": 1.187,
         "lost": [
-          0.0,
-          0.252
+          0.095,
+          0.0
         ]
       },
-      "bird_clear": false,
-      "sha256": "7a42612d88d91979d73f640c6a514c7ffa38893091d5f9282bd9875c310cbadd",
+      "bird_clear": true,
+      "sha256": "0dee6fd308ca2da6e93ac202d2bc1a91cd1b34f3dfa5d77ce76a3a70ddca2c9b",
       "photos": [
         704621705
       ],
@@ -12977,23 +13224,21 @@
       },
       "prompts": 3,
       "setting": "perch",
-      "markings": "Its feet grip a short, plain branch that runs under them from side to side, stitched in brown thread, so the bird clearly sits on it. The bird is small in the badge: from the tip of its bill to the tip of its tail it spans no more than 40% of the badge's width, with clear plain twill between the tip of its tail and the border and between the tip of its bill and the border. For this bird the badge is much taller than usual, five units wide to four units tall, almost square, with wide plain twill above and below the bird; the badge is not stretched along the bird.",
-      "crop": [
-        -0.4,
-        -0.3,
-        1.4,
-        1.3
-      ],
-      "canvas": [
-        864,
-        1152
-      ],
-      "review": "pending",
+      "markings": "Both feet are closed round one plain brown branch that runs under the bird from side to side, so it clearly perches on it; it never stands on nothing. The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border. The bird is small in the badge, well inside it, with wide plain twill between it and the border on every side.",
+      "guide": {
+        "width": 0.5,
+        "denoise": 0.95
+      },
+      "pinned_seed": 2700204878,
+      "review": "approved",
       "rejected_seeds": [
         2203350368,
-        4099098103
+        4099098103,
+        1834619980,
+        442311898,
+        2218373504
       ],
-      "why": "Claude's round 3 check, before the maintainer saw it: on a branch now; the tail is cut at the left border (cut 11%)"
+      "why": "maintainer, round 5 review: \"missing branch\""
     },
     "spinus-psaltria": {
       "common_name": "Lesser Goldfinch",
@@ -14307,32 +14552,32 @@
     },
     "tyto-furcata": {
       "common_name": "American Barn Owl",
-      "seed": 3631112195,
+      "seed": 3741557787,
       "dark": false,
       "measure": {
-        "iou": 0.984,
-        "dE_mean": 6.2,
-        "dE_p95": 12.0,
-        "dL": -0.8,
-        "dC": -2.2,
-        "faithful": true
+        "iou": 0.92,
+        "dE_mean": 10.6,
+        "dE_p95": 18.7,
+        "dL": -1.2,
+        "dC": 5.0,
+        "faithful": false
       },
       "card_at_edge": 0.0,
-      "attempts": 2,
-      "shape_fit": 0.987,
-      "aspect": 0.975,
+      "attempts": 1,
+      "shape_fit": 0.983,
+      "aspect": 1.433,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.066,
+        "scale": 1.06,
         "lost": [
-          0.0,
-          0.323
+          0.035,
+          0.0
         ]
       },
       "bird_clear": false,
-      "sha256": "7426475048041c765fea872af80a851e526658a05a0659b37922bab7b136b73b",
+      "sha256": "3ee4000980f2487c9da0772e6943c1e27cd86576213a8ce7cc4c73512e6448a5",
       "photos": [
-        656145757
+        163185333
       ],
       "isolate_seed": 49,
       "workflow": "patch-art@1",
@@ -14348,21 +14593,21 @@
       },
       "prompts": 3,
       "setting": "perch",
-      "markings": "A white heart-shaped facial disc with small dark eyes and no ear tufts; the back and wings are golden-buff and soft grey, finely speckled; the underparts are white with a few small dark spots; long feathered legs. The bird is small in the badge: from the tip of its bill to the tip of its tail it spans no more than 40% of the badge's width, with clear plain twill between the tip of its tail and the border and between the tip of its bill and the border. For this bird the badge is much taller than usual, five units wide to four units tall, almost square, with wide plain twill above and below the bird; the badge is not stretched along the bird.",
+      "markings": "A white heart-shaped facial disc with small dark eyes and no ear tufts; the back and wings are golden-buff and soft grey, finely speckled; the underparts are white with a few small dark spots; long feathered legs. The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border.",
       "crop": [
-        -0.4,
         -0.3,
-        1.4,
-        1.3
+        -0.25,
+        1.3,
+        1.25
       ],
-      "canvas": [
-        864,
-        1152
-      ],
-      "review": "pending",
+      "review": "approved",
       "rejected_seeds": [
         912261424,
-        1097281976
+        1097281976,
+        3631112195,
+        2942914708,
+        822986039,
+        822986039
       ],
       "why": "Claude's round 3 check, before the maintainer saw it: repaint recommended: still a songbird with a pale face, not an owl"
     },
@@ -14509,30 +14754,30 @@
     },
     "vireo-olivaceus": {
       "common_name": "Red-eyed Vireo",
-      "seed": 1080393318,
+      "seed": 3647746015,
       "dark": false,
       "measure": {
-        "iou": 0.79,
-        "dE_mean": 17.2,
-        "dE_p95": 35.8,
-        "dL": 11.1,
-        "dC": -1.4,
+        "iou": 0.672,
+        "dE_mean": 26.4,
+        "dE_p95": 46.3,
+        "dL": 14.0,
+        "dC": -0.2,
         "faithful": false
       },
       "card_at_edge": 0.0,
-      "attempts": 3,
-      "shape_fit": 0.978,
-      "aspect": 0.986,
+      "attempts": 2,
+      "shape_fit": 0.964,
+      "aspect": 1.439,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.1,
+        "scale": 1.129,
         "lost": [
-          0.0,
-          0.325
+          0.049,
+          0.015
         ]
       },
-      "bird_clear": false,
-      "sha256": "1ad2115c4bf53fa87780d17df56454aaab3ecab11060bad06ebad7d55117e217",
+      "bird_clear": true,
+      "sha256": "bf1a3c8c758b58cd83508c96fa4521a2c37616917bc71e51b426e3201dd7872a",
       "photos": [
         664131949
       ],
@@ -14550,20 +14795,17 @@
       },
       "prompts": 3,
       "setting": "perch",
-      "markings": "Its feet grip a short, plain branch that runs under them from side to side, stitched in brown thread, so the bird clearly sits on it. The bird is small in the badge: from the tip of its bill to the tip of its tail it spans no more than 40% of the badge's width, with clear plain twill between the tip of its tail and the border and between the tip of its bill and the border. For this bird the badge is much taller than usual, five units wide to four units tall, almost square, with wide plain twill above and below the bird; the badge is not stretched along the bird.",
+      "markings": "Its feet grip a short, plain branch that runs under them from side to side, stitched in brown thread, so the bird clearly sits on it. The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border.",
       "crop": [
-        -0.4,
-        -0.3,
-        1.4,
-        1.3
+        -0.35,
+        -0.2,
+        1.35,
+        1.2
       ],
-      "canvas": [
-        864,
-        1152
-      ],
-      "review": "pending",
+      "review": "approved",
       "rejected_seeds": [
-        929189618
+        929189618,
+        1080393318
       ],
       "why": "Claude's round 4 check, before the maintainer saw it: repaint recommended: the tail reaches the right border"
     },
@@ -14707,30 +14949,30 @@
     },
     "zenaida-macroura": {
       "common_name": "Mourning Dove",
-      "seed": 3230313312,
+      "seed": 1501821668,
       "dark": false,
       "measure": {
-        "iou": 0.931,
-        "dE_mean": 8.0,
-        "dE_p95": 16.1,
-        "dL": -5.5,
-        "dC": 3.7,
+        "iou": 0.903,
+        "dE_mean": 9.7,
+        "dE_p95": 15.8,
+        "dL": -1.3,
+        "dC": 6.7,
         "faithful": true
       },
       "card_at_edge": 0.0,
-      "attempts": 3,
-      "shape_fit": 0.977,
-      "aspect": 1.063,
+      "attempts": 1,
+      "shape_fit": 0.976,
+      "aspect": 1.478,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.056,
+        "scale": 1.143,
         "lost": [
-          0.0,
-          0.292
+          0.094,
+          0.0
         ]
       },
-      "bird_clear": false,
-      "sha256": "181963d40cd3908aec8d2f06744ab0e19638b2d54fcfaa677125de866bd76513",
+      "bird_clear": true,
+      "sha256": "f397a7e1e3649d2004afad37c55d5bf022d7613962023d19e69ae147a6ee6eb6",
       "photos": [
         745737285
       ],
@@ -14748,20 +14990,17 @@
       },
       "prompts": 3,
       "setting": "perch",
-      "markings": "The bird is small in the badge: from the tip of its bill to the tip of its tail it spans no more than 40% of the badge's width, with clear plain twill between the tip of its tail and the border and between the tip of its bill and the border. For this bird the badge is much taller than usual, five units wide to four units tall, almost square, with wide plain twill above and below the bird; the badge is not stretched along the bird.",
+      "markings": "The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border.",
       "crop": [
-        -0.4,
-        -0.3,
-        1.4,
-        1.3
+        -0.35,
+        -0.2,
+        1.35,
+        1.2
       ],
-      "canvas": [
-        864,
-        1152
-      ],
-      "review": "pending",
+      "review": "approved",
       "rejected_seeds": [
-        3079510984
+        3079510984,
+        3230313312
       ],
       "why": "Claude's round 4 check, before the maintainer saw it: repaint recommended: the tail reaches the lower-left border"
     },

@@ -1621,7 +1621,7 @@
     "corthylio-calendula": {
       "common_name": "Ruby-crowned Kinglet",
       "photos": [
-        732782894
+        594222812
       ],
       "isolate": "bird-isolate@1",
       "first_isolate_seed": 49,
@@ -1629,10 +1629,10 @@
       "faithful": true,
       "fidelity": {
         "isolated": {
-          "iou": 0.963,
-          "dE_mean": 4.4,
-          "dE_p95": 10.5,
-          "dL": -0.2,
+          "iou": 0.956,
+          "dE_mean": 2.6,
+          "dE_p95": 6.4,
+          "dL": 0.0,
           "dC": 0.1,
           "faithful": true
         }
@@ -2398,20 +2398,20 @@
     "icteria-virens": {
       "common_name": "Yellow-breasted Chat",
       "photos": [
-        697851392
+        761045589
       ],
       "isolate": "bird-isolate@1",
       "first_isolate_seed": 49,
       "isolate_seed": 49,
-      "faithful": true,
+      "faithful": false,
       "fidelity": {
         "isolated": {
-          "iou": 0.959,
-          "dE_mean": 4.0,
-          "dE_p95": 9.3,
-          "dL": -0.2,
-          "dC": -0.3,
-          "faithful": true
+          "iou": 0.511,
+          "dE_mean": 15.1,
+          "dE_p95": 35.0,
+          "dL": 2.7,
+          "dC": -0.6,
+          "faithful": false
         }
       },
       "review": "reference"
@@ -2650,7 +2650,7 @@
     "larus-marinus": {
       "common_name": "Great Black-backed Gull",
       "photos": [
-        700736377
+        557213203
       ],
       "isolate": "bird-isolate@1",
       "first_isolate_seed": 49,
@@ -2658,11 +2658,11 @@
       "faithful": true,
       "fidelity": {
         "isolated": {
-          "iou": 0.947,
-          "dE_mean": 2.9,
-          "dE_p95": 7.9,
-          "dL": -0.4,
-          "dC": -0.1,
+          "iou": 0.973,
+          "dE_mean": 2.6,
+          "dE_p95": 6.8,
+          "dL": -0.1,
+          "dC": 0.0,
           "faithful": true
         }
       },
@@ -3049,7 +3049,7 @@
     "melanitta-perspicillata": {
       "common_name": "Surf Scoter",
       "photos": [
-        709325905
+        687327830
       ],
       "isolate": "bird-isolate@1",
       "first_isolate_seed": 49,
@@ -3057,11 +3057,11 @@
       "faithful": true,
       "fidelity": {
         "isolated": {
-          "iou": 0.926,
-          "dE_mean": 4.6,
-          "dE_p95": 12.4,
-          "dL": -0.3,
-          "dC": 0.2,
+          "iou": 0.959,
+          "dE_mean": 1.7,
+          "dE_p95": 5.5,
+          "dL": -0.0,
+          "dC": 0.1,
           "faithful": true
         }
       },
@@ -4246,7 +4246,7 @@
     "sayornis-nigricans": {
       "common_name": "Black Phoebe",
       "photos": [
-        709618150
+        636417717
       ],
       "isolate": "bird-isolate@1",
       "first_isolate_seed": 49,
@@ -4254,11 +4254,11 @@
       "faithful": true,
       "fidelity": {
         "isolated": {
-          "iou": 0.917,
-          "dE_mean": 4.5,
-          "dE_p95": 10.9,
-          "dL": -0.6,
-          "dC": 0.1,
+          "iou": 0.978,
+          "dE_mean": 3.4,
+          "dE_p95": 8.0,
+          "dL": 0.0,
+          "dC": 0.6,
           "faithful": true
         }
       },
@@ -4351,7 +4351,7 @@
     "selasphorus-rufus": {
       "common_name": "Rufous Hummingbird",
       "photos": [
-        702007677
+        555329642
       ],
       "isolate": "bird-isolate@1",
       "first_isolate_seed": 49,
@@ -4359,11 +4359,11 @@
       "faithful": true,
       "fidelity": {
         "isolated": {
-          "iou": 0.929,
-          "dE_mean": 4.6,
-          "dE_p95": 9.5,
-          "dL": -1.4,
-          "dC": -0.5,
+          "iou": 0.953,
+          "dE_mean": 3.1,
+          "dE_p95": 8.6,
+          "dL": 0.7,
+          "dC": 0.1,
           "faithful": true
         }
       },
@@ -5485,7 +5485,7 @@
     "tyto-furcata": {
       "common_name": "American Barn Owl",
       "photos": [
-        656145757
+        163185333
       ],
       "isolate": "bird-isolate@1",
       "first_isolate_seed": 49,
@@ -5493,11 +5493,11 @@
       "faithful": true,
       "fidelity": {
         "isolated": {
-          "iou": 0.955,
-          "dE_mean": 2.5,
-          "dE_p95": 5.6,
+          "iou": 0.987,
+          "dE_mean": 2.7,
+          "dE_p95": 7.2,
           "dL": -0.1,
-          "dC": 0.0,
+          "dC": -0.1,
           "faithful": true
         }
       },
@@ -5800,7 +5800,7 @@
     "astur-cooperii": {
       "common_name": "Cooper's Hawk",
       "photos": [
-        709200662
+        753570744
       ],
       "isolate": "bird-isolate@1",
       "first_isolate_seed": 49,
@@ -5808,11 +5808,11 @@
       "faithful": true,
       "fidelity": {
         "isolated": {
-          "iou": 0.946,
-          "dE_mean": 3.0,
-          "dE_p95": 7.0,
-          "dL": -0.2,
-          "dC": -0.3,
+          "iou": 0.91,
+          "dE_mean": 3.5,
+          "dE_p95": 8.1,
+          "dL": 1.3,
+          "dC": -0.1,
           "faithful": true
         }
       },
@@ -6073,7 +6073,7 @@
     "melanitta-americana": {
       "common_name": "Black Scoter",
       "photos": [
-        674226088
+        464151629
       ],
       "isolate": "bird-isolate@1",
       "first_isolate_seed": 49,
@@ -6081,11 +6081,11 @@
       "faithful": true,
       "fidelity": {
         "isolated": {
-          "iou": 0.956,
-          "dE_mean": 2.6,
-          "dE_p95": 7.0,
-          "dL": 0.1,
-          "dC": -0.2,
+          "iou": 0.935,
+          "dE_mean": 2.7,
+          "dE_p95": 6.6,
+          "dL": -0.0,
+          "dC": 0.8,
           "faithful": true
         }
       },

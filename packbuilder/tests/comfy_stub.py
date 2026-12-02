@@ -92,6 +92,12 @@ class StubComfy:
             cutout = Image.fromarray(image.astype(np.uint8)).convert("RGBA")
             cutout.putalpha(Image.fromarray(((~white & ~background) * 255).astype(np.uint8)))
             return png(cutout)
+        if job.filename_prefix == "birdjournal/patch-outpaint":  # the band painted as plain twill, the picture as it was
+            picture = Image.open(io.BytesIO(job.images[0])).convert("RGB")
+            band = np.asarray(Image.open(io.BytesIO(job.images[1])).convert("L")) > 127
+            pixels = np.asarray(picture).copy()
+            pixels[band] = PATCH_TWILL
+            return png(Image.fromarray(pixels))
         canvas = job.node("canvas")["inputs"]
         size = (canvas["width"], canvas["height"])
         if job.filename_prefix == "birdjournal/set-cover":

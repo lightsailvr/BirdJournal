@@ -56,6 +56,8 @@ PEEL_LIMIT = 0.015
 into the cut (FLUX.3 sometimes paints a lifted corner, about one patch in fifteen on the Los Angeles run), and the patch
 is painted again with the next seed."""
 PEEL_ATTEMPTS = 3
+MARGIN_TRIES = 3
+"""Seeds the band of a bird with a margin is painted with before the try that passed the most checks is kept."""
 BIRD_CLEARANCE = 3
 """Pixels at the edges of the patch's `interior` (which stops 15 px inside the cord's groove at `SIZE`) that the bird may
 not reach: a bill, tail or wingtip there is under or against the border (#217, the maintainer's test for every patch)."""
@@ -107,12 +109,48 @@ class PatchPin:
     defaults: bool = True
     """False for a bird its edition's defaults (`PatchSpec.defaults`) should leave alone (`art.patch.defaults: false`)."""
 
+    seed: int | None = None
+    """The seed the patch is painted at (`art.patch.seed`), one chosen from a trial sweep (#217, round 15)."""
+
+    guide: dict | None = None
+    """Paint from a guide (`art.patch.guide`: {"width": share of the badge's width the bird takes, "denoise"}): a
+    picture of the badge with the reference bird pasted at that size, partly denoised (`patch-art-guided`), since the
+    model otherwise paints a bird about two thirds of the badge wide whatever the reference shows (#217, round 13)."""
+
+    margin_anchor: str = "bottom"
+    """Where the picture drawn smaller stays put (`art.patch.margin_anchor`): "bottom" keeps its own ground at the border
+    and paints only the top and sides (the maintainer, #217: "Keep the original bottom"); "centre" paints all round."""
+
+    margin: float = 0.0
+    """How much smaller the kept patch's picture is drawn inside its badge, the band round it painted on
+    (`art.patch.margin`, `patch_margin`): a bird the model paints from border to border (#217)."""
+
+    reuse_painting: bool = False
+    """A rejected patch's own painting fitted again, not painted anew (`art.patch.reuse_painting`), for a bird whose
+    painting is right and only needs its margin (#217, round 9)."""
+
+    margin_tries: int = 0
+    """Seeds the band may take, in place of `MARGIN_TRIES` when more (`art.patch.margin_tries`)."""
+
+    margin_words: str | None = None
+    """Words added to the band's prompt (`art.patch.margin_words`): "keep the head exactly as painted"."""
+
+    margin_scenery: bool = False
+    """Whether the band's thick scenery (a branch) reaching the cord fails a try (`art.patch.margin_scenery`)."""
+
+    attempts: int = 0
+    """Seeds this bird may take before the closest painting is kept (`art.patch.attempts`), in place of `PEEL_ATTEMPTS`
+    when more: a bird whose paintings keep touching the border (#217)."""
+
     @classmethod
     def from_art(cls, art: dict) -> "PatchPin":
         patch = art.get("patch") or {}
         box, crop, canvas = patch.get("box"), patch.get("crop"), patch.get("canvas")
         return cls(art.get("setting") or DEFAULT_SETTING, patch.get("reference"), patch.get("markings"), tuple(box) if box else None, patch.get("dark_clause", True),
-                   tuple(float(part) for part in crop) if crop else None, tuple(int(side) for side in canvas) if canvas else None, patch.get("defaults", True))
+                   tuple(float(part) for part in crop) if crop else None, tuple(int(side) for side in canvas) if canvas else None, patch.get("defaults", True),
+                   int(patch["seed"]) if patch.get("seed") is not None else None, patch.get("guide"), patch.get("margin_anchor", "bottom"), float(patch.get("margin", 0.0)), bool(patch.get("reuse_painting", False)),
+                   int(patch.get("margin_tries", 0)), patch.get("margin_words"), bool(patch.get("margin_scenery", False)),
+                   int(patch.get("attempts", 0)))
 
 
 @dataclass(frozen=True)
@@ -380,13 +418,28 @@ class PatchArtist:
         pin, defaults = self.spec.with_defaults(species_id, self.pins.get(species_id, PatchPin()), reference.image)
         if pin.crop:
             reference = Reference(reference.photo_id, reference.isolate_seed, cropped_in(reference.image, pin.crop))
-        fresh = self._render(reference, seed, f"{species_id}", common, pin)
+        if pin.seed is not None:
+            seed = pin.seed
+        painting = None
+        if pin.reuse_painting and entry is not None and entry["review"] == REJECTED and entry.get("sha256"):
+            raw = self._file(entry["sha256"]).with_name(f"{entry['sha256']}-raw.png")
+            if raw.exists():
+                with Image.open(raw) as opened:
+                    painting = opened.convert("RGB")
+                seed = entry["seed"]
+        fresh = self._render(reference, seed, f"{species_id}", common, pin, painting)
+        if painting is not None:
+            fresh["reused_painting"] = entry["sha256"]
         fresh.update(inputs)
         fresh.update({"prompts": self.prompts.version, "setting": pin.setting})
         if pin.markings:
             fresh["markings"] = pin.markings
         if pin.crop:
             fresh["crop"] = list(pin.crop)
+        if pin.guide:
+            fresh["guide"] = dict(pin.guide)
+        if pin.seed is not None:
+            fresh["pinned_seed"] = pin.seed
         if pin.canvas:
             fresh["canvas"] = list(pin.canvas)
         if defaults:
@@ -405,7 +458,7 @@ class PatchArtist:
                  " (dark clause)" if fresh["dark"] else "")
         return Patch(species_id, fresh["review"], self._file(fresh["sha256"]), tuple(fresh["photos"]))
 
-    def _render(self, reference: Reference, seed: int, name: str, common_name: str, pin: PatchPin = PatchPin()) -> dict:
+    def _render(self, reference: Reference, seed: int, name: str, common_name: str, pin: PatchPin = PatchPin(), painting: Image.Image | None = None) -> dict:
         """Paints the patch with `seed`, then the next seeds while a corner of the card peels into the cut or the patch
         isn't its edition's shape (its outline, or its proportions where the edition sets them), at most `PEEL_ATTEMPTS`
         times, keeping the cleanest (a patch of the right shape before any of the wrong one, and of the wrong ones the
@@ -413,12 +466,26 @@ class PatchArtist:
         dark = pin.dark_clause and is_dark(reference.image, self.prompts.dark_lightness)
         prompt = self.prompts.render(self.spec, dark, pin.setting, pin.markings)
         best = None
-        for attempt in range(PEEL_ATTEMPTS):
-            bird = png(reference.image)  # named by its contents too: see `Painter.mask`
-            painting = self.client.paint(self.workflow, images=[(f"patch-bird-{reference.photo_id}-{hashlib.sha256(bird).hexdigest()[:12]}.png", bird)], prompt=prompt, seed=seed + attempt,
-                                         size=pin.canvas or self.spec.canvas)
-            raw = Image.open(io.BytesIO(painting.image)).convert("RGB")
-            self.painted += 1
+        given = painting
+        for attempt in range(1 if given is not None else max(PEEL_ATTEMPTS, pin.attempts)):
+            if given is not None:  # a kept painting fitted again (`reuse_painting`)
+                raw = given
+            else:
+                bird = png(reference.image)  # named by its contents too: see `Painter.mask`
+                images = [(f"patch-bird-{reference.photo_id}-{hashlib.sha256(bird).hexdigest()[:12]}.png", bird)]
+                workflow = self.workflow
+                if pin.guide:
+                    from packbuilder.patch_margin import guide_picture
+
+                    canvas_size = tuple(pin.canvas or self.spec.canvas or (864, 1152))
+                    guide = png(guide_picture(reference.image, canvas_size, float(pin.guide.get("width", 0.6)), self.spec.exact,
+                                              perch=pin.guide.get("perch", False)))
+                    images.append((f"patch-guide-{hashlib.sha256(guide).hexdigest()[:16]}.png", guide))
+                    workflow = guided_workflow(float(pin.guide.get("denoise", 0.7)))
+                painted = self.client.paint(workflow, images=images, prompt=prompt, seed=seed + attempt,
+                                            size=pin.canvas or self.spec.canvas)
+                raw = Image.open(io.BytesIO(painted.image)).convert("RGB")
+                self.painted += 1
             cut = cut_from_card(raw)
             card = peeled(cut)
             shape_fitted = shape_fit(cut, self.spec.outline) if self.spec.outline else 1.0
@@ -448,6 +515,24 @@ class PatchArtist:
             # What was measured above is the painting's own cut; what is kept is the edition's exact patch made from it.
             cut = fitted.image
             result.update({"exact": self.spec.exact.tag, "fit": _fit_record(fitted)})
+            if pin.margin:
+                from packbuilder.patch_margin import outpaint, prompt_for
+
+                strip = self.spec.exact.strip()
+                made = outpaint(cut, self.spec.exact, strip, pin.margin, self.client, Workflow.load("patch-outpaint"),
+                                " ".join(part for part in (prompt_for(self.spec.twill, self.spec.motif), pin.margin_words) if part), seed,
+                                tries=max(MARGIN_TRIES, pin.margin_tries),
+                                check=lambda image: self._margin_checks(image, pin.margin, strip, pin.margin_anchor, pin.margin_scenery),
+                                find_bird=lambda image: self.painter.mask(image, None), anchor=pin.margin_anchor)
+                cut = made.image
+                from packbuilder.patch_margin import band_checks
+
+                checked = band_checks(cut, self.spec.exact, pin.margin, lambda image: self.painter.mask(image, None), pin.margin_anchor, pin.margin_scenery)
+                checked["cord_inside"] = list(cord_inside(cut, self.spec.exact, strip))
+                result.update({"margin": pin.margin, "margin_anchor": pin.margin_anchor, "margin_try": made.kept_try, "margin_checks": checked})
+                # Anchored at the bottom, the bottom is the approved original: clear is the top and the sides, and the
+                # bottom is advisory (in margin_checks); centred, it is every side, as for any patch.
+                clear = checked["clear"] if pin.margin_anchor == "bottom" else self._bird_clear(cut)
             if clear is not None:
                 result["bird_clear"] = clear
         try:
@@ -459,6 +544,13 @@ class PatchArtist:
             log.warning("  %s: not measured: %s", name, error)
         result["sha256"] = self._store(cut, raw)
         return result
+
+    def _margin_checks(self, patch: Image.Image, margin: float, strip: Image.Image, anchor: str = "bottom", scenery: bool = False) -> tuple[bool, ...]:
+        """A painted margin's checks: the bird clear of the cord by `NEAR_CORD`, not run on into the band, no cord inside."""
+        from packbuilder.patch_margin import band_checks
+
+        found = band_checks(patch, self.spec.exact, margin, lambda image: self.painter.mask(image, None), anchor, scenery)
+        return found["clear"], not found["runs_on"], not cord_inside(patch, self.spec.exact, strip), found.get("scenery_clear", True)
 
     def _bird_clear(self, patch: Image.Image) -> bool | None:
         """Whether the bird in an exact patch keeps clear of its border: BiRefNet's bird inside the cord (`interior`,
@@ -662,6 +754,16 @@ def _tall(bird_on_white: Image.Image) -> float:
     ink = ~np.all(np.asarray(bird_on_white.convert("RGB")).astype(int) > 235, axis=-1)
     rows, columns = np.flatnonzero(ink.any(1)), np.flatnonzero(ink.any(0))
     return float(len(rows) and (rows[-1] + 1 - rows[0]) / (columns[-1] + 1 - columns[0]))
+
+
+def guided_workflow(denoise: float) -> Workflow:
+    """`patch-art-guided` with its sampler's denoise set: a copy, so the committed graph and its tag stay as they are."""
+    import copy
+
+    base = Workflow.load("patch-art-guided")
+    graph = copy.deepcopy(base.graph)
+    next(node for node in graph.values() if node.get("_meta", {}).get("title") == "sampler")["inputs"]["denoise"] = denoise
+    return Workflow(name=base.name, version=base.version, graph=graph)
 
 
 def cropped_in(bird_on_white: Image.Image, crop: tuple[float, float, float, float], margin: float = 0.06) -> Image.Image:
