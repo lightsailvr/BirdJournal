@@ -1092,49 +1092,48 @@
       ],
       "sentences": [
         {
-          "text": "Each spring the males claim the grass first, choosing and guarding ground before a female joins them.",
+          "text": "Out in open grassland, a small bird keeps its home.",
           "facts": [
-            "f3",
+            "f1",
             "f12"
           ]
         },
         {
-          "text": "From mid-April until they leave in mid-August, they sing mostly their primary song.",
-          "facts": [
-            "f4"
-          ]
-        },
-        {
-          "text": "It opens with short chips and ends in a high trill, so like the sound of grasshoppers that the bird is named for it.",
+          "text": "Its main song is a row of short chips and then a high trill, so like the sounds of grasshoppers that the bird took its name from them.",
           "facts": [
             "f7"
           ]
         },
         {
-          "text": "And through the breeding season, a bird may raise several broods, with the same mate or a different one.",
+          "text": "It is unusual among its kin, for it sings two different songs, and which one rings out most shifts as nesting goes on.",
           "facts": [
-            "f8"
+            "f2"
+          ]
+        },
+        {
+          "text": "In spring, each male claims and guards his patch of ground until a mate comes to join him.",
+          "facts": [
+            "f3"
           ]
         }
       ],
       "tagline": {
-        "text": "Its song rings out like grasshoppers in the grass.",
+        "text": "Its song rings like grasshoppers in the grass.",
         "facts": [
           "f7",
           "f12"
         ]
       },
-      "review": "rejected",
+      "review": "pending",
       "title": {
-        "text": "The Chip-and-Trill Singer",
+        "text": "Singer of Chips and Trills",
         "facts": [
           "f7"
         ],
         "model": "claude-opus-5-5",
         "prompt_version": 5,
-        "review": "approved"
-      },
-      "why": "singing 'from mid-April until they leave in mid-August' is one region's calendar; keep to what is true across its range"
+        "review": "pending"
+      }
     },
     "anas-acuta": {
       "common_name": "Northern Pintail",
@@ -2677,50 +2676,55 @@
       ],
       "sentences": [
         {
-          "text": "Across the Northern Hemisphere, all year round, the great hunter seeks out open and half-open country for its hunting.",
+          "text": "Over open and half-open country across the north of the world, a great hunter rides the air.",
           "facts": [
             "f1",
-            "f5"
+            "f5",
+            "f14"
           ]
         },
         {
-          "text": "Mostly it hunts by daylight, yet in the nesting season it has been seen at work from before sunrise until after sunset.",
+          "text": "Its wings reach just over two metres from tip to tip, and few birds of prey in the north are better known.",
           "facts": [
-            "f2"
+            "f9",
+            "f7"
           ]
         },
         {
-          "text": "Even so, most strikes fail: in one count, only one in five brought down prey.",
+          "text": "All year it searches those lands, hunting mostly by daylight for other animals with backbones.",
           "facts": [
-            "f8"
+            "f5",
+            "f2",
+            "f11"
           ]
         },
         {
-          "text": "And for all its size and fierce nature, its voice is weak, high and shrill, so slight that some call it puppy-like.",
+          "text": "Yet for all its fearsome size, its voice is weak and shrill, almost puppy-like.",
           "facts": [
             "f3"
           ]
         }
       ],
       "tagline": {
-        "text": "A fearsome hunter with a voice like a puppy's.",
+        "text": "Mighty wings over open country, and the voice of a puppy.",
         "facts": [
-          "f1",
-          "f3"
+          "f3",
+          "f5",
+          "f9"
         ]
       },
-      "review": "rejected",
+      "review": "pending",
       "title": {
-        "text": "The Puppy-Voiced Hunter",
+        "text": "The Shrill-Voiced Sky Hunter",
         "facts": [
-          "f1",
-          "f3"
+          "f3",
+          "f14",
+          "f1"
         ],
         "model": "claude-opus-5-5",
         "prompt_version": 5,
-        "review": "approved"
-      },
-      "why": "the 'one in five strikes' figure comes from a single Idaho study, and the lore sells the eagle short; give its power and range"
+        "review": "pending"
+      }
     },
     "archilochus-alexandri": {
       "common_name": "Black-chinned Hummingbird",
@@ -3805,14 +3809,15 @@
       ],
       "sentences": [
         {
-          "text": "In mature forests of leaf and needle alike, this hunter keeps its home.",
+          "text": "In forests of broad leaves and of needles, this raptor makes its home, and it seldom nests outside old, mature woods.",
           "facts": [
-            "f5",
-            "f7"
+            "f1",
+            "f7",
+            "f5"
           ]
         },
         {
-          "text": "It hunts in the air, on the ground and among the branches, taking more mammals than its cousins across the sea.",
+          "text": "It hunts in the air, on the ground and through the trees, and it takes more mammals than its kin in Europe do.",
           "facts": [
             "f12",
             "f5",
@@ -3820,45 +3825,35 @@
           ]
         },
         {
-          "text": "So varied is its table that the lean years of its prey trouble it less than other raptors.",
+          "text": "Its meals are so varied that when prey numbers fall, it suffers less than other raptors.",
           "facts": [
-            "f2",
-            "f1"
+            "f2"
           ]
         },
         {
-          "text": "Its sons, once grown, roam farther than its daughters, which is rare among birds.",
+          "text": "And when the young leave home, the sons wander farther than the daughters, a rare thing among birds.",
           "facts": [
             "f3"
-          ]
-        },
-        {
-          "text": "Where timber is cut, many of its cup nests fall.",
-          "facts": [
-            "f6",
-            "f13"
           ]
         }
       ],
       "tagline": {
-        "text": "Hunter of the old forest, in air, on ground, through branches.",
+        "text": "In air, on ground, through trees: a hunter of every path.",
         "facts": [
-          "f5",
           "f12"
         ]
       },
-      "review": "rejected",
+      "review": "pending",
       "title": {
-        "text": "Hunter of Leaf and Needle",
+        "text": "Hunter of the Old Woods",
         "facts": [
-          "f7",
-          "f12"
+          "f1",
+          "f5"
         ],
         "model": "claude-opus-5-5",
         "prompt_version": 5,
-        "review": "approved"
-      },
-      "why": "'where timber is cut, many of its cup nests fall' is awkward and region-specific"
+        "review": "pending"
+      }
     },
     "astur-cooperii": {
       "common_name": "Cooper's Hawk",
@@ -5227,55 +5222,55 @@
       ],
       "sentences": [
         {
-          "text": "From the Appalachian Mountains across Canada to Alaska, a medium-sized bird keeps to the forests.",
+          "text": "From the Appalachian Mountains across Canada to Alaska, a medium-sized grouse keeps to the forests.",
           "facts": [
             "f1"
           ]
         },
         {
-          "text": "It eats what the woods give: buds, leaves, berries, seeds and insects.",
+          "text": "When the breeding season comes, the male puts on a courtship display unlike that of any other grouse, and he may mate with several females.",
           "facts": [
-            "f2"
+            "f5",
+            "f6"
           ]
         },
         {
-          "text": "Its courtship display is its own, unlike that of any other grouse, and the hens may give one much like it.",
+          "text": "Yet a hen may perform a display much like his own.",
           "facts": [
-            "f5",
             "f4"
           ]
         },
         {
-          "text": "Its nest is a bowl-shaped hollow on the forest floor.",
+          "text": "Her nest is a simple bowl-shaped hollow on the forest floor.",
           "facts": [
             "f3"
           ]
         },
         {
-          "text": "Some call it partridge, but that name belongs to an unrelated bird of open country, not woodland.",
+          "text": "Some wrongly call it a partridge, yet true partridges are no kin.",
           "facts": [
             "f7"
           ]
         }
       ],
       "tagline": {
-        "text": "Dweller of the deep woods, courting unlike any of its kin.",
+        "text": "North America's most widespread game bird, at home in the forests.",
+        "facts": [
+          "f8",
+          "f1"
+        ]
+      },
+      "review": "pending",
+      "title": {
+        "text": "The Woodland Courtier",
         "facts": [
           "f1",
           "f5"
-        ]
-      },
-      "review": "rejected",
-      "title": {
-        "text": "Bowl on the Forest Floor",
-        "facts": [
-          "f3"
         ],
         "model": "claude-opus-5-5",
         "prompt_version": 5,
-        "review": "approved"
-      },
-      "why": "it never mentions the drumming the bird is known for, and 'its courtship display is its own' is vague"
+        "review": "pending"
+      }
     },
     "botaurus-exilis": {
       "common_name": "Least Bittern",
@@ -6795,57 +6790,56 @@
       ],
       "sentences": [
         {
-          "text": "In the leafy forests where it breeds, this medium-sized hunter makes its home, then goes out to the wetlands and meadows to forage.",
+          "text": "Deep in leafy deciduous forests, this hunter makes its nest.",
           "facts": [
-            "f5",
-            "f1"
+            "f5"
           ]
         },
         {
-          "text": "Its call is high, almost like a whistle: kee-ee.",
+          "text": "Its call is a very high kee-ee, so thin it is almost a whistle.",
           "facts": [
             "f4"
           ]
         },
         {
-          "text": "When courting time comes, the male takes to the sky in cartwheels, dives and other tumbling tricks.",
+          "text": "Yet it seeks its food mostly in wetlands and meadows, taking whatever the season brings: insects, frogs, snakes, small mammals, birds.",
           "facts": [
-            "f3"
-          ]
-        },
-        {
-          "text": "Its meals change with the year: in winter, insects, frogs, lizards, snakes, crabs, earthworms and small mammals.",
-          "facts": [
+            "f5",
             "f2",
             "f7"
           ]
         },
         {
-          "text": "If he wins a mate, the pair raise only one brood that season.",
+          "text": "To court a female, a male tumbles through the sky in dives and cartwheels.",
+          "facts": [
+            "f3"
+          ]
+        },
+        {
+          "text": "Once a pair has formed, they raise only one brood that season.",
           "facts": [
             "f8"
           ]
         }
       ],
       "tagline": {
-        "text": "A high whistle, and cartwheels across the sky.",
-        "facts": [
-          "f4",
-          "f3"
-        ]
-      },
-      "review": "rejected",
-      "title": {
-        "text": "Whistler of the Meadows",
+        "text": "A thin whistle drifts from the leafy forest.",
         "facts": [
           "f4",
           "f5"
+        ]
+      },
+      "review": "pending",
+      "title": {
+        "text": "The Cartwheeling Whistler",
+        "facts": [
+          "f3",
+          "f4"
         ],
         "model": "claude-opus-5-5",
         "prompt_version": 5,
-        "review": "approved"
-      },
-      "why": "'if he wins a mate' reads oddly; it is a forest hawk, so tell of the forest"
+        "review": "pending"
+      }
     },
     "buteo-regalis": {
       "common_name": "Ferruginous Hawk",
@@ -8071,50 +8065,57 @@
       ],
       "sentences": [
         {
-          "text": "On the muddy edge of a pool, a small shorebird hunts by sight, often beside the dowitchers and jabbing just as they do.",
+          "text": "On the muddy edges of pools, a small shorebird hunts by sight, jabbing its long bill down again and again.",
           "facts": [
             "f1",
+            "f2",
+            "f7"
+          ]
+        },
+        {
+          "text": "Often it works beside the dowitchers, jabbing just as they do.",
+          "facts": [
             "f2"
           ]
         },
         {
-          "text": "It takes insects and other creatures without backbones, seeds, and the leaves and roots of water plants.",
+          "text": "It eats insects and other small creatures, seeds, and the leaves and roots of water plants.",
           "facts": [
             "f4"
           ]
         },
         {
-          "text": "Far north, on the open arctic tundra of Alaska and Canada, the male makes his display flight, and the eggs are laid on the ground.",
+          "text": "Then it travels to the open arctic tundra of northern Alaska and Canada to breed, and there the male makes his display flight.",
           "facts": [
             "f6",
-            "f5",
-            "f3"
+            "f13",
+            "f5"
           ]
         },
         {
-          "text": "Its scientific name means \"strap foot,\" a word that also names the stilt.",
+          "text": "Its eggs rest in a scrape on the ground.",
           "facts": [
-            "f8"
+            "f3",
+            "f15"
           ]
         }
       ],
       "tagline": {
-        "text": "It jabs the mud by sight, beside the dowitchers.",
+        "text": "Jabbing at the mud's edge, it hunts the pool by sight.",
         "facts": [
           "f2"
         ]
       },
-      "review": "rejected",
+      "review": "pending",
       "title": {
-        "text": "Jabber at the Pool's Edge",
+        "text": "The Mud-Jabber of the Pools",
         "facts": [
           "f2"
         ],
         "model": "claude-opus-5-5",
         "prompt_version": 5,
-        "review": "approved"
-      },
-      "why": "make plain that it jabs and probes with its bill, not that it chatters"
+        "review": "pending"
+      }
     },
     "calidris-mauri": {
       "common_name": "Western Sandpiper",
@@ -14072,32 +14073,28 @@
       ],
       "sentences": [
         {
-          "text": "Out on the tallgrass prairies of the Great Plains, this small blackbird once made its nests.",
+          "text": "Listen across the grassland, and a voice seems to call out \"Bob o' Lincoln\"; that call gave this small blackbird its English name.",
           "facts": [
-            "f4",
+            "f12",
+            "f6",
             "f1"
           ]
         },
         {
-          "text": "The males carry two songs, singing each alone or weaving both together into one compound song.",
+          "text": "The males carry two song types, singing each alone or weaving both together into compound songs.",
           "facts": [
             "f5"
           ]
         },
         {
-          "text": "Its very name, Bob o' Lincoln, was taken from the call itself.",
+          "text": "It forages on or near the ground, mainly for seeds and insects, and nests in a cup.",
           "facts": [
-            "f6"
+            "f3",
+            "f15"
           ]
         },
         {
-          "text": "On or near the ground it searches for seeds and insects.",
-          "facts": [
-            "f3"
-          ]
-        },
-        {
-          "text": "It travels far to winter in southern South America, eating farm grain that earned it the old name rice bird.",
+          "text": "Wintering far off in southern South America, it feeds on cultivated grains, earning an old name: the \"rice bird.\"",
           "facts": [
             "f7",
             "f2"
@@ -14105,24 +14102,22 @@
         }
       ],
       "tagline": {
-        "text": "A prairie singer that weaves its songs together.",
+        "text": "A grassland voice that calls out its own name.",
         "facts": [
-          "f4",
-          "f5"
+          "f12",
+          "f6"
         ]
       },
-      "review": "rejected",
+      "review": "pending",
       "title": {
-        "text": "The Prairie Song-Weaver",
+        "text": "Singer of Woven Songs",
         "facts": [
-          "f4",
           "f5"
         ],
         "model": "claude-opus-5-5",
         "prompt_version": 5,
-        "review": "approved"
-      },
-      "why": "'once made its nests' on the prairie suggests it no longer breeds there; it still breeds, now mostly in hayfields"
+        "review": "pending"
+      }
     },
     "dryobates-pubescens": {
       "common_name": "Downy Woodpecker",
@@ -18775,27 +18770,32 @@
       ],
       "sentences": [
         {
-          "text": "Listen in the thick tangles: cackles, clucks, whistles and hoots, an odd and ever-changing song.",
+          "text": "Deep in the thickets of North and Central America, a large songbird forages in the densest growth.",
           "facts": [
-            "f4",
+            "f1",
             "f2"
           ]
         },
         {
-          "text": "Unlike most warblers, this singer has been known to borrow the calls of other birds.",
+          "text": "It eats insects and berries, blackberries and wild grapes among them.",
+          "facts": [
+            "f5"
+          ]
+        },
+        {
+          "text": "And it sings an odd, shifting mix of cackles, clucks, whistles and hoots.",
+          "facts": [
+            "f4"
+          ]
+        },
+        {
+          "text": "It can copy other birds' calls too, so one voice, the story goes, sounds like a crowd.",
           "facts": [
             "f7"
           ]
         },
         {
-          "text": "In that dense growth it forages for insects and berries, blackberries and wild grapes among them.",
-          "facts": [
-            "f2",
-            "f5"
-          ]
-        },
-        {
-          "text": "Its nest is a bulky cup of grass, leaves and bark, lined with pine needles, and its eggs are creamy-white with reddish-brown speckles.",
+          "text": "Its eggs, creamy white with reddish-brown speckles, lie in a bulky cup of grasses, leaves, bark and weed stems.",
           "facts": [
             "f3",
             "f6"
@@ -18803,25 +18803,24 @@
         }
       ],
       "tagline": {
-        "text": "A jester's song from the tangles, borrowed calls and all.",
+        "text": "One voice in the thicket: cackling, clucking, whistling, hooting.",
         "facts": [
-          "f4",
-          "f7",
-          "f2"
+          "f2",
+          "f4"
         ]
       },
-      "review": "rejected",
+      "review": "pending",
       "title": {
-        "text": "The Thicket Mimic",
+        "text": "Many Voices of the Thicket",
         "facts": [
-          "f7",
-          "f2"
+          "f2",
+          "f4",
+          "f7"
         ],
         "model": "claude-opus-5-5",
         "prompt_version": 5,
-        "review": "approved"
-      },
-      "why": "'unlike most warblers' is dated: the chat has its own family now, so don't call it a warbler"
+        "review": "pending"
+      }
     },
     "icterus-bullockii": {
       "common_name": "Bullock's Oriole",
@@ -19630,56 +19629,50 @@
       ],
       "sentences": [
         {
-          "text": "At the forest's edge, a large songbird keeps watch from the trees and shrubs.",
-          "facts": [
-            "f1",
-            "f4",
-            "f14"
-          ]
-        },
-        {
-          "text": "It takes spiders, beetles and grasshoppers, and small animals with backbones too.",
-          "facts": [
-            "f2"
-          ]
-        },
-        {
-          "text": "Some have even been seen hunting finches and house sparrows at bird feeders.",
-          "facts": [
-            "f5"
-          ]
-        },
-        {
-          "text": "It hangs its catch on thorns or spikes, and so in North America it is called the butcherbird.",
+          "text": "On thorns and spikes it hangs its catch, and so in North America it is called the butcherbird.",
           "facts": [
             "f3"
           ]
         },
         {
-          "text": "In the winters of Idaho, good ground is wanted: when one of these hunters died, another soon took its place.",
+          "text": "This large songbird of North America and Siberia takes spiders, beetles and grasshoppers, and small animals with backbones too.",
           "facts": [
-            "f7"
+            "f1",
+            "f2"
+          ]
+        },
+        {
+          "text": "It has even been seen hunting finches and house sparrows at bird feeders.",
+          "facts": [
+            "f5"
+          ]
+        },
+        {
+          "text": "For nesting it keeps to the forest edge, building a cup in spruce, willow, alder or poplar.",
+          "facts": [
+            "f4",
+            "f15"
           ]
         }
       ],
       "tagline": {
-        "text": "A songbird that hangs its catch upon the thorn.",
+        "text": "A songbird that hangs its catch on thorns.",
         "facts": [
           "f1",
           "f3"
         ]
       },
-      "review": "rejected",
+      "review": "pending",
       "title": {
-        "text": "Prey on the Thorn",
+        "text": "Thorn-Hanger of the Forest Edge",
         "facts": [
-          "f3"
+          "f3",
+          "f4"
         ],
         "model": "claude-opus-5-5",
         "prompt_version": 5,
-        "review": "approved"
-      },
-      "why": "'in the winters of Idaho, good ground is wanted' is a study detail that reads oddly as lore; keep to what is true across its range"
+        "review": "pending"
+      }
     },
     "lanius-ludovicianus": {
       "common_name": "Loggerhead Shrike",
@@ -21328,55 +21321,53 @@
       ],
       "sentences": [
         {
-          "text": "Each spring on the Bow River, great flocks of these small birds drift with the current, sipping the rising insect hatch.",
+          "text": "By the prairie lakes, the small ones gather in colonies to raise their young.",
           "facts": [
-            "f5",
-            "f1"
+            "f1",
+            "f3"
           ]
         },
         {
-          "text": "They eat a wide mix, scavenging or seeking small prey.",
-          "facts": [
-            "f2",
-            "f11"
-          ]
-        },
-        {
-          "text": "They breed in colonies by prairie lakes, nesting on the ground or sometimes afloat.",
+          "text": "Some build their nests on the ground; others set them floating on the water.",
           "facts": [
             "f3"
           ]
         },
         {
-          "text": "The eggs are kept warm for about three weeks.",
+          "text": "There the eggs are kept warm for about three weeks.",
           "facts": [
             "f6"
           ]
         },
         {
-          "text": "The young look like their parents, but their hoods are not yet full and they lack the white wing band.",
+          "text": "In spring, great flocks drift down the rivers with the current, sipping the insects as they hatch.",
           "facts": [
-            "f4"
+            "f5"
+          ]
+        },
+        {
+          "text": "Like most of their kin, they eat both plants and flesh, scavenging or seeking small prey.",
+          "facts": [
+            "f2"
           ]
         }
       ],
       "tagline": {
-        "text": "It drifts downriver in crowds, sipping the spring insect hatch.",
+        "text": "Drifting on spring rivers, sipping the insect hatch.",
         "facts": [
           "f5"
         ]
       },
-      "review": "rejected",
+      "review": "pending",
       "title": {
-        "text": "Rider of the Spring Current",
+        "text": "Drifter of Spring Rivers",
         "facts": [
           "f5"
         ],
         "model": "claude-opus-5-5",
         "prompt_version": 5,
-        "review": "approved"
-      },
-      "why": "it opens on the Bow River, which the source gives only as one example of its rivers; keep to the whole range"
+        "review": "pending"
+      }
     },
     "limnodromus-griseus": {
       "common_name": "Short-billed Dowitcher",
@@ -28154,61 +28145,55 @@
       ],
       "sentences": [
         {
-          "text": "Among these small waders, the female does the chasing.",
+          "text": "Among these small waders, it is the females who chase the males.",
           "facts": [
             "f1",
             "f4"
           ]
         },
         {
-          "text": "She pursues the males, fights for nesting ground, and fiercely guards her nest and chosen mate.",
+          "text": "They compete for nesting ground, and each will fiercely defend her nest and her chosen mate.",
           "facts": [
             "f4"
           ]
         },
         {
-          "text": "Her eggs go in a ground nest near water.",
+          "text": "Her eggs are laid in a ground nest near water.",
           "facts": [
             "f6"
           ]
         },
         {
-          "text": "Then she flies south, leaving the father to keep them warm.",
+          "text": "Then she is gone, flying south, and the male stays behind to sit on the eggs.",
           "facts": [
             "f5"
           ]
         },
         {
-          "text": "She winters on inland salt lakes near the Andes in Argentina.",
+          "text": "Her winters pass by inland salt lakes near the Andes in Argentina.",
           "facts": [
             "f7"
-          ]
-        },
-        {
-          "text": "When it feeds, its bill reaches into the edge of a vortex, plucking small insects and crustaceans caught there.",
-          "facts": [
-            "f3"
           ]
         }
       ],
       "tagline": {
-        "text": "She courts, she fights, then she leaves him the eggs.",
+        "text": "She courts, she fights, she flies; he keeps the eggs.",
         "facts": [
           "f4",
           "f5"
         ]
       },
-      "review": "rejected",
+      "review": "pending",
       "title": {
-        "text": "She Who Gives Chase",
+        "text": "The Suitor Who Flies South",
         "facts": [
-          "f4"
+          "f4",
+          "f5"
         ],
         "model": "claude-opus-5-5",
         "prompt_version": 5,
-        "review": "approved"
-      },
-      "why": "it switches from 'she' to 'it' in the last sentence, and its whirlpool feeding repeats another phalarope's lore; tell what is its own"
+        "review": "pending"
+      }
     },
     "phasianus-colchicus": {
       "common_name": "Common Pheasant",
@@ -28298,48 +28283,47 @@
       ],
       "sentences": [
         {
-          "text": "Beneath a thick hedge, the ground-nester makes a simple scrape and lines it with some grass and leaves.",
+          "text": "Under a dense hedge lies a shallow scrape in the ground, lined with some grass and leaves, and that is its whole nest.",
           "facts": [
             "f3"
           ]
         },
         {
-          "text": "Now and then it borrows a bed instead: a haystack, or an old nest another bird left behind.",
+          "text": "Now and then it borrows a haystack instead, or an old nest some other bird left behind.",
           "facts": [
             "f8"
           ]
         },
         {
-          "text": "Outside the nesting season, these sociable birds gather in loose flocks.",
+          "text": "Outside the breeding season, these birds gather in loose flocks.",
           "facts": [
             "f2"
           ]
         },
         {
-          "text": "Yet wherever they are hunted, they learn that people mean danger, and at the sound of a hunting party they quickly slip away to safety.",
+          "text": "Stone Age hunters chased them long ago, and wherever they are hunted, they learn that people mean danger, slipping quickly away at the first sound of a hunting party.",
           "facts": [
+            "f6",
             "f7"
           ]
         }
       ],
       "tagline": {
-        "text": "A bed of leaves beneath the hedge, and ears for hunters.",
+        "text": "It hears the hunters coming, and then it is gone.",
         "facts": [
-          "f3",
           "f7"
         ]
       },
-      "review": "rejected",
+      "review": "pending",
       "title": {
-        "text": "Nester Beneath the Hedge",
+        "text": "Hollow Beneath the Hedge",
         "facts": [
           "f3"
         ],
         "model": "claude-opus-5-5",
         "prompt_version": 5,
-        "review": "approved"
-      },
-      "why": "the tagline's 'and ears for hunters' is awkward"
+        "review": "pending"
+      }
     },
     "pheucticus-ludovicianus": {
       "common_name": "Rose-breasted Grosbeak",
@@ -32581,62 +32565,54 @@
       ],
       "sentences": [
         {
-          "text": "Along rivers and streams, a small brown bird makes its home in a burrow.",
+          "text": "Bank swallow, they call it in the Americas, and its home is a burrow.",
           "facts": [
-            "f12",
-            "f10",
-            "f6",
+            "f1",
             "f15"
           ]
         },
         {
-          "text": "Of all the ground it might choose, it has been seen to favour loess.",
+          "text": "It keeps mostly to rivers and streams, a small bird brown above and white below, with a narrow brown band across its breast.",
           "facts": [
-            "f2"
+            "f12",
+            "f10",
+            "f6"
           ]
         },
         {
-          "text": "Most of its life is spent in the air, and it feeds mostly on insects and other creatures without backbones.",
+          "text": "It spends most of its time in the air, feeding mostly on insects.",
           "facts": [
             "f14",
             "f11"
           ]
         },
         {
-          "text": "It breeds in Europe, western Asia and North America, then winters far away in Africa and South America.",
+          "text": "It is a traveller too: it breeds in Europe, western Asia and North America, then winters in Africa and South America.",
           "facts": [
-            "f5",
-            "f13"
-          ]
-        },
-        {
-          "text": "And across its white breast it wears a narrow brown band, like a collar.",
-          "facts": [
-            "f6",
-            "f1"
+            "f13",
+            "f5"
           ]
         }
       ],
       "tagline": {
-        "text": "A brown band at its breast, a burrow by the river.",
+        "text": "A burrow by the river, a life on the wing.",
         "facts": [
-          "f6",
           "f15",
-          "f12"
+          "f12",
+          "f14"
         ]
       },
-      "review": "rejected",
+      "review": "pending",
       "title": {
-        "text": "Burrower of the Loess",
+        "text": "The Riverside Burrower",
         "facts": [
-          "f15",
-          "f2"
+          "f12",
+          "f15"
         ],
         "model": "claude-opus-5-5",
         "prompt_version": 5,
-        "review": "approved"
-      },
-      "why": "it rests on 'loess', an obscure word and a thin fact; tell of its colonies in sand and river banks"
+        "review": "pending"
+      }
     },
     "salpinctes-obsoletus": {
       "common_name": "Rock Wren",
@@ -41399,52 +41375,62 @@
       ],
       "sentences": [
         {
-          "text": "Where it breeds, in open deciduous woods of southern Canada and the eastern United States, a small songbird hunts insects high in the trees.",
+          "text": "High in open leafy woods, where a branch splits in two, a small songbird fastens its home.",
           "facts": [
-            "f5",
             "f1",
-            "f2"
+            "f5",
+            "f3"
           ]
         },
         {
-          "text": "Olive above and white below, it wears a yellow throat and yellow spectacles around its dark eyes.",
-          "facts": [
-            "f6"
-          ]
-        },
-        {
-          "text": "In the fork of a branch it fixes a thick, cup-like nest.",
+          "text": "The nest is thick and shaped like a cup.",
           "facts": [
             "f3"
           ]
         },
         {
-          "text": "Its name, Vireo, is a Latin word for a green bird that migrated, and fittingly, the tale says, this one travels too, between breeding and wintering grounds.",
+          "text": "There it keeps to the treetops, hunting insects high above the ground.",
           "facts": [
-            "f4",
+            "f2"
+          ]
+        },
+        {
+          "text": "It goes dressed in olive and white, with a yellow throat and yellow spectacles around dark eyes.",
+          "facts": [
+            "f6"
+          ]
+        },
+        {
+          "text": "Its dark wings carry white bars.",
+          "facts": [
+            "f8"
+          ]
+        },
+        {
+          "text": "And when the breeding season ends, it journeys off to its wintering grounds.",
+          "facts": [
             "f13"
           ]
         }
       ],
       "tagline": {
-        "text": "A spectacled hunter in the high branches.",
+        "text": "Spectacled in yellow, it hunts insects high in the trees.",
         "facts": [
           "f6",
           "f2"
         ]
       },
-      "review": "rejected",
+      "review": "pending",
       "title": {
-        "text": "The Spectacled Treetop Hunter",
+        "text": "Spectacles in the Treetops",
         "facts": [
           "f6",
           "f2"
         ],
         "model": "claude-opus-5-5",
         "prompt_version": 5,
-        "review": "approved"
-      },
-      "why": "the hedge 'fittingly, the tale says, this one travels too' reads oddly"
+        "review": "pending"
+      }
     },
     "vireo-gilvus": {
       "common_name": "Warbling Vireo",
