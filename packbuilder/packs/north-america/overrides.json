@@ -3135,22 +3135,16 @@
   "art": {
    "reference": 758371005,
    "setting": "perch",
-   "_why": "round 4 (#217): the reference and setting for its first patch, after photo review round 2; round 5 (#217): the bird touched the border; the clear-of-border painter, words for a nearly square badge with the bird under 40% of its width, and white room round the reference bird (art.patch.crop past its box), tried on 111 and 256; round 7 (#217), the maintainer's \"Shape by pose\": upright bird: the edition's wide badge and its own card, so the fit trims plain twill at the sides, not the head or feet; white room round the reference bird, six seeds for one clear of the border; round 8 (#217): the maintainer's \"Keep the original bottom\": the kept painting drawn 18% smaller with its bottom where it was, the top and sides painted (art.patch.margin, anchored at the bottom); round 8 (#217): orange-red in round 7: markings for the male's raspberry-pink wash; round 9 (#217): the plumage is right: its kept painting with the margin painted again, eight seeds, and a branch reaching the cord fails a try; round 10 (#217): its kept painting with a centred 0.2 margin so the horizon bar ends in the band, the scenery check on; round 11 (#217): \"weird horizon line that ends at the bird\": painted again with words for no horizon or ground line, the raspberry markings and branch kept, a centred 0.2 margin with the scenery check; round 12 (#217): a seam in the twill and the sun's baseline running on: its kept round 11 painting, the band painted again with words for a seamless weave and a short baseline, ten tries",
+   "_why": "round 4 (#217): the reference and setting for its first patch, after photo review round 2; round 5 (#217): the bird touched the border; the clear-of-border painter, words for a nearly square badge with the bird under 40% of its width, and white room round the reference bird (art.patch.crop past its box), tried on 111 and 256; round 7 (#217), the maintainer's \"Shape by pose\": upright bird: the edition's wide badge and its own card, so the fit trims plain twill at the sides, not the head or feet; white room round the reference bird, six seeds for one clear of the border; round 8 (#217): the maintainer's \"Keep the original bottom\": the kept painting drawn 18% smaller with its bottom where it was, the top and sides painted (art.patch.margin, anchored at the bottom); round 8 (#217): orange-red in round 7: markings for the male's raspberry-pink wash; round 9 (#217): the plumage is right: its kept painting with the margin painted again, eight seeds, and a branch reaching the cord fails a try; round 10 (#217): its kept painting with a centred 0.2 margin so the horizon bar ends in the band, the scenery check on; round 11 (#217): \"weird horizon line that ends at the bird\": painted again with words for no horizon or ground line, the raspberry markings and branch kept, a centred 0.2 margin with the scenery check; round 12 (#217): a seam in the twill and the sun's baseline running on: its kept round 11 painting, the band painted again with words for a seamless weave and a short baseline, ten tries; round 24 (#217): round 6, \"left foot is mangled\": the guide with a strong drawn perch (width 0.32, denoise 0.85) at seed 431484052, words for a sun alone with its rays and a raspberry cheek and nape, the coordinator's round 23 pick, painted through the patch step",
    "patch": {
-    "markings": "The male's head, breast, back and rump are washed rosy raspberry-red, a soft wine-pink, brightest on the crown and rump, never orange or scarlet; the belly and under the tail are white; the wings and tail are brown edged with pink. Its feet grip a short, plain branch that runs under them from side to side, stitched in brown thread, so the bird clearly sits on it. The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border. There is no horizon line and no ground line anywhere in the badge: the sun sits low on plain twill.",
-    "crop": [
-     -0.35,
-     -0.2,
-     1.35,
-     1.2
-    ],
+    "markings": "The male's head, breast, back and rump are washed rosy raspberry-red, a soft wine-pink, brightest on the crown and rump, never orange or scarlet; the belly and under the tail are white; the wings and tail are brown edged with pink. The cheek and nape are washed raspberry like the crown. The bird perches as in the reference, side-on, on one unbroken brown branch that runs under both feet from side to side. Both feet grip the branch, each foot wrapped round it, every toe distinct and stitched in dark grey thread, distinct from the brown branch they grip. There is no horizon line and no ground line anywhere in the badge, and no line ends at the bird: behind it is plain twill. There is one sun, and only one, beside the bird. The sun sits alone with its rays; no baseline, horizon or ground line anywhere. The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border.",
     "attempts": 8,
-    "margin": 0.2,
-    "margin_anchor": "centre",
-    "margin_tries": 10,
-    "margin_scenery": true,
-    "reuse_painting": true,
-    "margin_words": "The twill in the band is the same weave as beside it, with no seam, edge or change of sheen where they meet. The sun's baseline stays short: it does not run on toward the bird or the border."
+    "guide": {
+     "width": 0.32,
+     "denoise": 0.85,
+     "perch": "strong"
+    },
+    "seed": 431484052
    }
   }
  },

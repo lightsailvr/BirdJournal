@@ -6426,40 +6426,30 @@
     },
     "haemorhous-purpureus": {
       "common_name": "Purple Finch",
-      "seed": 2234230046,
+      "seed": 431484052,
       "dark": false,
       "measure": {
-        "iou": 0.645,
-        "dE_mean": 35.8,
-        "dE_p95": 52.0,
-        "dL": 27.1,
-        "dC": 6.0,
+        "iou": 0.722,
+        "dE_mean": 30.8,
+        "dE_p95": 46.8,
+        "dL": 22.3,
+        "dC": 0.9,
         "faithful": false
       },
       "card_at_edge": 0.0,
       "attempts": 1,
-      "shape_fit": 0.979,
-      "aspect": 1.536,
+      "shape_fit": 0.973,
+      "aspect": 1.325,
       "exact": "fit@3-1.42x0.1-cord22+5-own84-border@3534f0ecd6",
       "fit": {
-        "scale": 1.14,
+        "scale": 1.035,
         "lost": [
-          0.106,
-          0.0
+          0.0,
+          0.052
         ]
       },
-      "margin": 0.2,
-      "margin_anchor": "centre",
-      "margin_try": 1,
-      "margin_checks": {
-        "clear": false,
-        "runs_on": true,
-        "scenery_clear": false,
-        "cord_inside": []
-      },
-      "bird_clear": false,
-      "sha256": "27be0f380b4b9a01de90ed90d41d46a0e21383a20f8bc50af2cf46bd99157ce2",
-      "reused_painting": "0fe9d56baa67c90a8b12b7a1161634e7819e3565f7c3114e08f9b24dd7b71efc",
+      "bird_clear": true,
+      "sha256": "55580c8a438da6b6dd0a28018576eac09ec77707387d2255e33f62705ca4e172",
       "photos": [
         758371005
       ],
@@ -6477,14 +6467,14 @@
       },
       "prompts": 3,
       "setting": "perch",
-      "markings": "The male's head, breast, back and rump are washed rosy raspberry-red, a soft wine-pink, brightest on the crown and rump, never orange or scarlet; the belly and under the tail are white; the wings and tail are brown edged with pink. Its feet grip a short, plain branch that runs under them from side to side, stitched in brown thread, so the bird clearly sits on it. The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border. There is no horizon line and no ground line anywhere in the badge: the sun sits low on plain twill.",
-      "crop": [
-        -0.35,
-        -0.2,
-        1.35,
-        1.2
-      ],
-      "review": "rejected",
+      "markings": "The male's head, breast, back and rump are washed rosy raspberry-red, a soft wine-pink, brightest on the crown and rump, never orange or scarlet; the belly and under the tail are white; the wings and tail are brown edged with pink. The cheek and nape are washed raspberry like the crown. The bird perches as in the reference, side-on, on one unbroken brown branch that runs under both feet from side to side. Both feet grip the branch, each foot wrapped round it, every toe distinct and stitched in dark grey thread, distinct from the brown branch they grip. There is no horizon line and no ground line anywhere in the badge, and no line ends at the bird: behind it is plain twill. There is one sun, and only one, beside the bird. The sun sits alone with its rays; no baseline, horizon or ground line anywhere. The bird is small in the badge and sits in its middle, with plain twill between it and the border on every side, at least as wide as its head: the tip of its bill, the top of its head, its feet and the tip of its tail are all well inside the border.",
+      "guide": {
+        "width": 0.32,
+        "denoise": 0.85,
+        "perch": "strong"
+      },
+      "pinned_seed": 431484052,
+      "review": "pending",
       "rejected_seeds": [
         1816657967,
         458174652,
