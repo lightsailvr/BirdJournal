@@ -1,0 +1,28 @@
+{
+  "comment": "The set's cover (issue #114), written by `packbuilder cover` or `packbuilder build` and by `packbuilder cover-review`; review on build/pack-art/<pack id>/cover.jpg. The edition theme, workflow, prompts version and model the round was painted with, each candidate's seed and SHA-256 (the cover cache's file name), and the review: pending, approved (candidate `chosen`, numbered from 1 as on the sheet, ships; `thumbnail` is the index's copy beside this file) or rejected (a new round of seeds next run).",
+  "theme": "open prairie running to a far flat horizon, distant mountains and a big rising sun in clear golden daybreak light",
+  "workflow": "set-cover@1",
+  "prompts": 1,
+  "model": "FLUX.3 Image Klein",
+  "round": 0,
+  "candidates": [
+    {
+      "seed": 3693956297,
+      "sha256": "627575e720132d0c147f6e26bf2fd4ba2b749a1bf590d853bd075c310bb819c5"
+    },
+    {
+      "seed": 3693956298,
+      "sha256": "9037664ecba5009483f150c8fe8cdf4be59e0753c1ce88701e9f09e1791541c8"
+    },
+    {
+      "seed": 3693956299,
+      "sha256": "f31376834d39ddf53544b4586077f356038781f5b69e8822ddda164a41b184ad"
+    },
+    {
+      "seed": 3693956300,
+      "sha256": "9050ce9f1907000afb694f52ca5a080d9b4d2df9c737f18f70d9a4eeceb967ae"
+    }
+  ],
+  "review": "pending",
+  "chosen": null
+}
