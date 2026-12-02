@@ -1,28 +1,35 @@
 {
   "comment": "The set's cover (issue #114), written by `packbuilder cover` or `packbuilder build` and by `packbuilder cover-review`; review on build/pack-art/<pack id>/cover.jpg. The edition theme, workflow, prompts version and model the round was painted with, each candidate's seed and SHA-256 (the cover cache's file name), and the review: pending, approved (candidate `chosen`, numbered from 1 as on the sheet, ships; `thumbnail` is the index's copy beside this file) or rejected (a new round of seeds next run).",
-  "theme": "open prairie running to a far flat horizon, distant mountains and a big rising sun in clear golden daybreak light",
+  "theme": "a sunlit clearing in a mixed North American forest, tall white pines, red oaks, sugar maples and paper birches standing all around it, golden daybreak light slanting between the trunks",
   "workflow": "set-cover@1",
   "prompts": 1,
   "model": "FLUX.3 Image Klein",
-  "round": 0,
+  "round": 1,
   "candidates": [
     {
-      "seed": 3693956297,
-      "sha256": "627575e720132d0c147f6e26bf2fd4ba2b749a1bf590d853bd075c310bb819c5"
+      "seed": 2871688287,
+      "sha256": "b1487a51ac391593730819afe0c64485c8388b5be91c92bcecd241ec55cb5a75"
     },
     {
-      "seed": 3693956298,
-      "sha256": "9037664ecba5009483f150c8fe8cdf4be59e0753c1ce88701e9f09e1791541c8"
+      "seed": 2871688288,
+      "sha256": "edbd09445d10daccd60cb9e139e7a5239d04ebbac992406daf655f80dd023623"
     },
     {
-      "seed": 3693956299,
-      "sha256": "f31376834d39ddf53544b4586077f356038781f5b69e8822ddda164a41b184ad"
+      "seed": 2871688289,
+      "sha256": "0bc0d64918ba025e285f6d02ed3d89b1056076be09a640a2e63e341a46b21f22"
     },
     {
-      "seed": 3693956300,
-      "sha256": "9050ce9f1907000afb694f52ca5a080d9b4d2df9c737f18f70d9a4eeceb967ae"
+      "seed": 2871688290,
+      "sha256": "1846558f7eb5ddee64e52eb66a4fb26f468c1207c2348bfc6c71fdb1a6458194"
     }
   ],
   "review": "pending",
-  "chosen": null
+  "chosen": null,
+  "rejected_seeds": [
+    3693956297,
+    3693956298,
+    3693956299,
+    3693956300
+  ],
+  "why": "birds mainly live in trees: show several North American trees, so it feels like a forest"
 }

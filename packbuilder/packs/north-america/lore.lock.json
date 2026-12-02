@@ -135,7 +135,7 @@
           "f1"
         ]
       },
-      "review": "pending",
+      "review": "approved",
       "title": {
         "text": "The Birch-Seed Gleaner",
         "facts": [
@@ -143,7 +143,7 @@
         ],
         "model": "claude-opus-5-5",
         "prompt_version": 5,
-        "review": "pending"
+        "review": "approved"
       }
     },
     "accipiter-striatus": {
@@ -704,7 +704,7 @@
           "f3"
         ]
       },
-      "review": "pending",
+      "review": "approved",
       "title": {
         "text": "Listener on the High Perch",
         "facts": [
@@ -713,7 +713,7 @@
         ],
         "model": "claude-opus-5-5",
         "prompt_version": 5,
-        "review": "pending"
+        "review": "approved"
       }
     },
     "agelaius-phoeniceus": {
@@ -1124,7 +1124,7 @@
           "f12"
         ]
       },
-      "review": "pending",
+      "review": "rejected",
       "title": {
         "text": "The Chip-and-Trill Singer",
         "facts": [
@@ -1132,8 +1132,9 @@
         ],
         "model": "claude-opus-5-5",
         "prompt_version": 5,
-        "review": "pending"
-      }
+        "review": "approved"
+      },
+      "why": "singing 'from mid-April until they leave in mid-August' is one region's calendar; keep to what is true across its range"
     },
     "anas-acuta": {
       "common_name": "Northern Pintail",
@@ -2708,7 +2709,7 @@
           "f3"
         ]
       },
-      "review": "pending",
+      "review": "rejected",
       "title": {
         "text": "The Puppy-Voiced Hunter",
         "facts": [
@@ -2717,8 +2718,9 @@
         ],
         "model": "claude-opus-5-5",
         "prompt_version": 5,
-        "review": "pending"
-      }
+        "review": "approved"
+      },
+      "why": "the 'one in five strikes' figure comes from a single Idaho study, and the lore sells the eagle short; give its power and range"
     },
     "archilochus-alexandri": {
       "common_name": "Black-chinned Hummingbird",
@@ -3845,7 +3847,7 @@
           "f12"
         ]
       },
-      "review": "pending",
+      "review": "rejected",
       "title": {
         "text": "Hunter of Leaf and Needle",
         "facts": [
@@ -3854,8 +3856,9 @@
         ],
         "model": "claude-opus-5-5",
         "prompt_version": 5,
-        "review": "pending"
-      }
+        "review": "approved"
+      },
+      "why": "'where timber is cut, many of its cup nests fall' is awkward and region-specific"
     },
     "astur-cooperii": {
       "common_name": "Cooper's Hawk",
@@ -5262,7 +5265,7 @@
           "f5"
         ]
       },
-      "review": "pending",
+      "review": "rejected",
       "title": {
         "text": "Bowl on the Forest Floor",
         "facts": [
@@ -5270,8 +5273,9 @@
         ],
         "model": "claude-opus-5-5",
         "prompt_version": 5,
-        "review": "pending"
-      }
+        "review": "approved"
+      },
+      "why": "it never mentions the drumming the bird is known for, and 'its courtship display is its own' is vague"
     },
     "botaurus-exilis": {
       "common_name": "Least Bittern",
@@ -6546,7 +6550,7 @@
           "f3"
         ]
       },
-      "review": "pending",
+      "review": "approved",
       "title": {
         "text": "The Autumn Nest-Seeker",
         "facts": [
@@ -6554,7 +6558,7 @@
         ],
         "model": "claude-opus-5-5",
         "prompt_version": 5,
-        "review": "pending"
+        "review": "approved"
       }
     },
     "buteo-lineatus": {
@@ -6830,7 +6834,7 @@
           "f3"
         ]
       },
-      "review": "pending",
+      "review": "rejected",
       "title": {
         "text": "Whistler of the Meadows",
         "facts": [
@@ -6839,8 +6843,9 @@
         ],
         "model": "claude-opus-5-5",
         "prompt_version": 5,
-        "review": "pending"
-      }
+        "review": "approved"
+      },
+      "why": "'if he wins a mate' reads oddly; it is a forest hawk, so tell of the forest"
     },
     "buteo-regalis": {
       "common_name": "Ferruginous Hawk",
@@ -6966,7 +6971,7 @@
           "f2"
         ]
       },
-      "review": "pending",
+      "review": "approved",
       "title": {
         "text": "The Low-Cruising Hunter",
         "facts": [
@@ -6975,7 +6980,7 @@
         ],
         "model": "claude-opus-5-5",
         "prompt_version": 5,
-        "review": "pending"
+        "review": "approved"
       }
     },
     "buteo-swainsoni": {
@@ -7531,7 +7536,7 @@
           "f3"
         ]
       },
-      "review": "pending",
+      "review": "approved",
       "title": {
         "text": "Cup in the Tussocks",
         "facts": [
@@ -7539,7 +7544,7 @@
         ],
         "model": "claude-opus-5-5",
         "prompt_version": 5,
-        "review": "pending"
+        "review": "approved"
       }
     },
     "calidris-alba": {
@@ -7961,7 +7966,7 @@
           "f5"
         ]
       },
-      "review": "pending",
+      "review": "approved",
       "title": {
         "text": "Singer of the Dry Slopes",
         "facts": [
@@ -7970,7 +7975,7 @@
         ],
         "model": "claude-opus-5-5",
         "prompt_version": 5,
-        "review": "pending"
+        "review": "approved"
       }
     },
     "calidris-himantopus": {
@@ -8099,7 +8104,7 @@
           "f2"
         ]
       },
-      "review": "pending",
+      "review": "rejected",
       "title": {
         "text": "Jabber at the Pool's Edge",
         "facts": [
@@ -8107,8 +8112,9 @@
         ],
         "model": "claude-opus-5-5",
         "prompt_version": 5,
-        "review": "pending"
-      }
+        "review": "approved"
+      },
+      "why": "make plain that it jabs and probes with its bill, not that it chatters"
     },
     "calidris-mauri": {
       "common_name": "Western Sandpiper",
@@ -8374,7 +8380,7 @@
           "f2"
         ]
       },
-      "review": "pending",
+      "review": "approved",
       "title": {
         "text": "The Hollow Against the Wind",
         "facts": [
@@ -8382,7 +8388,7 @@
         ],
         "model": "claude-opus-5-5",
         "prompt_version": 5,
-        "review": "pending"
+        "review": "approved"
       }
     },
     "calidris-minutilla": {
@@ -14105,7 +14111,7 @@
           "f5"
         ]
       },
-      "review": "pending",
+      "review": "rejected",
       "title": {
         "text": "The Prairie Song-Weaver",
         "facts": [
@@ -14114,8 +14120,9 @@
         ],
         "model": "claude-opus-5-5",
         "prompt_version": 5,
-        "review": "pending"
-      }
+        "review": "approved"
+      },
+      "why": "'once made its nests' on the prairie suggests it no longer breeds there; it still breeds, now mostly in hayfields"
     },
     "dryobates-pubescens": {
       "common_name": "Downy Woodpecker",
@@ -15362,7 +15369,7 @@
           "f7"
         ]
       },
-      "review": "pending",
+      "review": "approved",
       "title": {
         "text": "The Summer-Heat Caller",
         "facts": [
@@ -15370,7 +15377,7 @@
         ],
         "model": "claude-opus-5-5",
         "prompt_version": 5,
-        "review": "pending"
+        "review": "approved"
       }
     },
     "empidonax-traillii": {
@@ -17824,7 +17831,7 @@
           "f7"
         ]
       },
-      "review": "pending",
+      "review": "approved",
       "title": {
         "text": "Nester of the Mountain Conifers",
         "facts": [
@@ -17833,7 +17840,7 @@
         ],
         "model": "claude-opus-5-5",
         "prompt_version": 5,
-        "review": "pending"
+        "review": "approved"
       }
     },
     "haemorhous-mexicanus": {
@@ -18803,7 +18810,7 @@
           "f2"
         ]
       },
-      "review": "pending",
+      "review": "rejected",
       "title": {
         "text": "The Thicket Mimic",
         "facts": [
@@ -18812,8 +18819,9 @@
         ],
         "model": "claude-opus-5-5",
         "prompt_version": 5,
-        "review": "pending"
-      }
+        "review": "approved"
+      },
+      "why": "'unlike most warblers' is dated: the chat has its own family now, so don't call it a warbler"
     },
     "icterus-bullockii": {
       "common_name": "Bullock's Oriole",
@@ -19661,7 +19669,7 @@
           "f3"
         ]
       },
-      "review": "pending",
+      "review": "rejected",
       "title": {
         "text": "Prey on the Thorn",
         "facts": [
@@ -19669,8 +19677,9 @@
         ],
         "model": "claude-opus-5-5",
         "prompt_version": 5,
-        "review": "pending"
-      }
+        "review": "approved"
+      },
+      "why": "'in the winters of Idaho, good ground is wanted' is a study detail that reads oddly as lore; keep to what is true across its range"
     },
     "lanius-ludovicianus": {
       "common_name": "Loggerhead Shrike",
@@ -20358,7 +20367,7 @@
           "f1"
         ]
       },
-      "review": "pending",
+      "review": "approved",
       "title": {
         "text": "Winter Guest of the Island",
         "facts": [
@@ -20366,7 +20375,7 @@
         ],
         "model": "claude-opus-5-5",
         "prompt_version": 5,
-        "review": "pending"
+        "review": "approved"
       }
     },
     "larus-marinus": {
@@ -21357,7 +21366,7 @@
           "f5"
         ]
       },
-      "review": "pending",
+      "review": "rejected",
       "title": {
         "text": "Rider of the Spring Current",
         "facts": [
@@ -21365,8 +21374,9 @@
         ],
         "model": "claude-opus-5-5",
         "prompt_version": 5,
-        "review": "pending"
-      }
+        "review": "approved"
+      },
+      "why": "it opens on the Bow River, which the source gives only as one example of its rivers; keep to the whole range"
     },
     "limnodromus-griseus": {
       "common_name": "Short-billed Dowitcher",
@@ -21489,7 +21499,7 @@
           "f2"
         ]
       },
-      "review": "pending",
+      "review": "approved",
       "title": {
         "text": "The Mud Stitcher",
         "facts": [
@@ -21497,7 +21507,7 @@
         ],
         "model": "claude-opus-5-5",
         "prompt_version": 5,
-        "review": "pending"
+        "review": "approved"
       }
     },
     "limnodromus-scolopaceus": {
@@ -22205,7 +22215,7 @@
           "f8"
         ]
       },
-      "review": "pending",
+      "review": "approved",
       "title": {
         "text": "Seed-Drawer of the Larches",
         "facts": [
@@ -22214,7 +22224,7 @@
         ],
         "model": "claude-opus-5-5",
         "prompt_version": 5,
-        "review": "pending"
+        "review": "approved"
       }
     },
     "mareca-americana": {
@@ -23518,7 +23528,7 @@
           "f5"
         ]
       },
-      "review": "pending",
+      "review": "approved",
       "title": {
         "text": "The Deeper Diver",
         "facts": [
@@ -23526,7 +23536,7 @@
         ],
         "model": "claude-opus-5-5",
         "prompt_version": 5,
-        "review": "pending"
+        "review": "approved"
       }
     },
     "melanitta-perspicillata": {
@@ -25072,7 +25082,7 @@
           "f3"
         ]
       },
-      "review": "pending",
+      "review": "approved",
       "title": {
         "text": "The Still One Up High",
         "facts": [
@@ -25080,7 +25090,7 @@
         ],
         "model": "claude-opus-5-5",
         "prompt_version": 5,
-        "review": "pending"
+        "review": "approved"
       }
     },
     "myiarchus-cinerascens": {
@@ -28040,7 +28050,7 @@
           "f6"
         ]
       },
-      "review": "pending",
+      "review": "approved",
       "title": {
         "text": "The Whirlpool Spinner",
         "facts": [
@@ -28048,7 +28058,7 @@
         ],
         "model": "claude-opus-5-5",
         "prompt_version": 5,
-        "review": "pending"
+        "review": "approved"
       }
     },
     "phalaropus-tricolor": {
@@ -28188,7 +28198,7 @@
           "f5"
         ]
       },
-      "review": "pending",
+      "review": "rejected",
       "title": {
         "text": "She Who Gives Chase",
         "facts": [
@@ -28196,8 +28206,9 @@
         ],
         "model": "claude-opus-5-5",
         "prompt_version": 5,
-        "review": "pending"
-      }
+        "review": "approved"
+      },
+      "why": "it switches from 'she' to 'it' in the last sentence, and its whirlpool feeding repeats another phalarope's lore; tell what is its own"
     },
     "phasianus-colchicus": {
       "common_name": "Common Pheasant",
@@ -28318,7 +28329,7 @@
           "f7"
         ]
       },
-      "review": "pending",
+      "review": "rejected",
       "title": {
         "text": "Nester Beneath the Hedge",
         "facts": [
@@ -28326,8 +28337,9 @@
         ],
         "model": "claude-opus-5-5",
         "prompt_version": 5,
-        "review": "pending"
-      }
+        "review": "approved"
+      },
+      "why": "the tagline's 'and ears for hunters' is awkward"
     },
     "pheucticus-ludovicianus": {
       "common_name": "Rose-breasted Grosbeak",
@@ -28740,7 +28752,7 @@
           "f2"
         ]
       },
-      "review": "pending",
+      "review": "approved",
       "title": {
         "text": "Rider of the Herds",
         "facts": [
@@ -28748,7 +28760,7 @@
         ],
         "model": "claude-opus-5-5",
         "prompt_version": 5,
-        "review": "pending"
+        "review": "approved"
       }
     },
     "pipilo-erythrophthalmus": {
@@ -29459,7 +29471,7 @@
           "f4"
         ]
       },
-      "review": "pending",
+      "review": "approved",
       "title": {
         "text": "Seed-Seeker of Bare Fields",
         "facts": [
@@ -29468,7 +29480,7 @@
         ],
         "model": "claude-opus-5-5",
         "prompt_version": 5,
-        "review": "pending"
+        "review": "approved"
       }
     },
     "plegadis-chihi": {
@@ -29748,7 +29760,7 @@
           "f6"
         ]
       },
-      "review": "pending",
+      "review": "approved",
       "title": {
         "text": "Crosser of the Open Sea",
         "facts": [
@@ -29756,7 +29768,7 @@
         ],
         "model": "claude-opus-5-5",
         "prompt_version": 5,
-        "review": "pending"
+        "review": "approved"
       }
     },
     "pluvialis-squatarola": {
@@ -31157,7 +31169,7 @@
           "f12"
         ]
       },
-      "review": "pending",
+      "review": "approved",
       "title": {
         "text": "The Fencepost Singer",
         "facts": [
@@ -31165,7 +31177,7 @@
         ],
         "model": "claude-opus-5-5",
         "prompt_version": 5,
-        "review": "pending"
+        "review": "approved"
       }
     },
     "porzana-carolina": {
@@ -32613,7 +32625,7 @@
           "f12"
         ]
       },
-      "review": "pending",
+      "review": "rejected",
       "title": {
         "text": "Burrower of the Loess",
         "facts": [
@@ -32622,8 +32634,9 @@
         ],
         "model": "claude-opus-5-5",
         "prompt_version": 5,
-        "review": "pending"
-      }
+        "review": "approved"
+      },
+      "why": "it rests on 'loess', an obscure word and a thin fact; tell of its colonies in sand and river banks"
     },
     "salpinctes-obsoletus": {
       "common_name": "Rock Wren",
@@ -37483,7 +37496,7 @@
           "f4"
         ]
       },
-      "review": "pending",
+      "review": "approved",
       "title": {
         "text": "The Late Prairie Traveler",
         "facts": [
@@ -37493,7 +37506,7 @@
         ],
         "model": "claude-opus-5-5",
         "prompt_version": 5,
-        "review": "pending"
+        "review": "approved"
       }
     },
     "spizella-pallida": {
@@ -37628,7 +37641,7 @@
           "f6"
         ]
       },
-      "review": "pending",
+      "review": "approved",
       "title": {
         "text": "Singer of the Open Perch",
         "facts": [
@@ -37636,7 +37649,7 @@
         ],
         "model": "claude-opus-5-5",
         "prompt_version": 5,
-        "review": "pending"
+        "review": "approved"
       }
     },
     "spizella-passerina": {
@@ -38066,7 +38079,7 @@
           "f7"
         ]
       },
-      "review": "pending",
+      "review": "approved",
       "title": {
         "text": "From Tundra to Feeder",
         "facts": [
@@ -38075,7 +38088,7 @@
         ],
         "model": "claude-opus-5-5",
         "prompt_version": 5,
-        "review": "pending"
+        "review": "approved"
       }
     },
     "stelgidopteryx-serripennis": {
@@ -41420,7 +41433,7 @@
           "f2"
         ]
       },
-      "review": "pending",
+      "review": "rejected",
       "title": {
         "text": "The Spectacled Treetop Hunter",
         "facts": [
@@ -41429,8 +41442,9 @@
         ],
         "model": "claude-opus-5-5",
         "prompt_version": 5,
-        "review": "pending"
-      }
+        "review": "approved"
+      },
+      "why": "the hedge 'fittingly, the tale says, this one travels too' reads oddly"
     },
     "vireo-gilvus": {
       "common_name": "Warbling Vireo",
