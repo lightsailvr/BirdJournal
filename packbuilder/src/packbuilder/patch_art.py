@@ -27,7 +27,7 @@ import io
 import json
 import logging
 import zlib
-from dataclasses import dataclass, field
+from dataclasses import dataclass, field, replace
 from pathlib import Path
 from typing import Callable
 
@@ -38,12 +38,13 @@ from scipy.spatial import ConvexHull
 
 from packbuilder.art import ART_DIR, Workflow, reference_crop
 from packbuilder.comfy import ComfyClient, PaintingFailed
-from packbuilder.contact_sheets import grid
+from packbuilder.contact_sheets import grid, write_listing
 from packbuilder.crops import upright
 from packbuilder.fidelity import lab, measure as measure_bird
 from packbuilder.geometry import Box
 from packbuilder.painting import ISOLATE_SEED, Painter, png
 from packbuilder.pack_art import APPROVED, GAP, PENDING, REJECTED, UNPAINTED, ArtLock
+from packbuilder.patch_shape import CUT_TO_FIT, ExactShape, cord_inside, fit_to
 
 log = logging.getLogger("packbuilder.patch_art")
 
@@ -55,6 +56,11 @@ PEEL_LIMIT = 0.015
 into the cut (FLUX.3 sometimes paints a lifted corner, about one patch in fifteen on the Los Angeles run), and the patch
 is painted again with the next seed."""
 PEEL_ATTEMPTS = 3
+MARGIN_TRIES = 3
+"""Seeds the band of a bird with a margin is painted with before the try that passed the most checks is kept."""
+BIRD_CLEARANCE = 3
+"""Pixels at the edges of the patch's `interior` (which stops 15 px inside the cord's groove at `SIZE`) that the bird may
+not reach: a bill, tail or wingtip there is under or against the border (#217, the maintainer's test for every patch)."""
 SHAPE_LIMIT = 0.88
 """The least `shape_fit` of a patch that is its edition's shape; under it the patch is painted again, as for a peeled corner.
 On the trial patches of #58 the Bay Area's hexagons on their flat measured 0.95 and 0.99 and those on a point 0.80 to 0.85; the
@@ -90,12 +96,91 @@ class PatchPin:
     dark_clause: bool = True
     """False for a bird that is black all over (#58: a crow, a cowbird): the clause keeps "the same contrast as the
     reference", so the sheen on black feathers was stitched as white patches, whatever the markings said."""
+    crop: tuple[float, float, float, float] | None = None
+    """The part of the isolated reference bird the patch is painted from, as fractions of the bird's own width and height
+    (x0, y0, x1, y1; `art.patch.crop`), for a bird a badge's shape makes small: an upright hawk in the Continental
+    edition's wide rectangle is painted from its head down to its feet, without the tail below the branch (#215)."""
+
+    canvas: tuple[int, int] | None = None
+    """The picture this bird's patch is painted on, width by height, in place of its edition's (`art.patch.canvas`): the
+    model fits a badge to its picture and to its bird, so a long bird on water came out 1.63 to 1.74 wide on the
+    Continental edition's 1152 x 864 over six seeds, and a narrower card leaves a wide badge no room (#215)."""
+
+    defaults: bool = True
+    """False for a bird its edition's defaults (`PatchSpec.defaults`) should leave alone (`art.patch.defaults: false`)."""
+
+    seed: int | None = None
+    """The seed the patch is painted at (`art.patch.seed`), one chosen from a trial sweep (#217, round 15)."""
+
+    guide: dict | None = None
+    """Paint from a guide (`art.patch.guide`: {"width": share of the badge's width the bird takes, "denoise"}): a
+    picture of the badge with the reference bird pasted at that size, partly denoised (`patch-art-guided`), since the
+    model otherwise paints a bird about two thirds of the badge wide whatever the reference shows (#217, round 13)."""
+
+    margin_anchor: str = "bottom"
+    """Where the picture drawn smaller stays put (`art.patch.margin_anchor`): "bottom" keeps its own ground at the border
+    and paints only the top and sides (the maintainer, #217: "Keep the original bottom"); "centre" paints all round."""
+
+    margin: float = 0.0
+    """How much smaller the kept patch's picture is drawn inside its badge, the band round it painted on
+    (`art.patch.margin`, `patch_margin`): a bird the model paints from border to border (#217)."""
+
+    reuse_painting: bool = False
+    """A rejected patch's own painting fitted again, not painted anew (`art.patch.reuse_painting`), for a bird whose
+    painting is right and only needs its margin (#217, round 9)."""
+
+    margin_tries: int = 0
+    """Seeds the band may take, in place of `MARGIN_TRIES` when more (`art.patch.margin_tries`)."""
+
+    margin_words: str | None = None
+    """Words added to the band's prompt (`art.patch.margin_words`): "keep the head exactly as painted"."""
+
+    margin_scenery: bool = False
+    """Whether the band's thick scenery (a branch) reaching the cord fails a try (`art.patch.margin_scenery`)."""
+
+    attempts: int = 0
+    """Seeds this bird may take before the closest painting is kept (`art.patch.attempts`), in place of `PEEL_ATTEMPTS`
+    when more: a bird whose paintings keep touching the border (#217)."""
 
     @classmethod
     def from_art(cls, art: dict) -> "PatchPin":
         patch = art.get("patch") or {}
-        box = patch.get("box")
-        return cls(art.get("setting") or DEFAULT_SETTING, patch.get("reference"), patch.get("markings"), tuple(box) if box else None, patch.get("dark_clause", True))
+        box, crop, canvas = patch.get("box"), patch.get("crop"), patch.get("canvas")
+        return cls(art.get("setting") or DEFAULT_SETTING, patch.get("reference"), patch.get("markings"), tuple(box) if box else None, patch.get("dark_clause", True),
+                   tuple(float(part) for part in crop) if crop else None, tuple(int(side) for side in canvas) if canvas else None, patch.get("defaults", True),
+                   int(patch["seed"]) if patch.get("seed") is not None else None, patch.get("guide"), patch.get("margin_anchor", "bottom"), float(patch.get("margin", 0.0)), bool(patch.get("reuse_painting", False)),
+                   int(patch.get("margin_tries", 0)), patch.get("margin_words"), bool(patch.get("margin_scenery", False)),
+                   int(patch.get("attempts", 0)))
+
+
+@dataclass(frozen=True)
+class PatchDefault:
+    """What an edition gives every bird of a group (`defaults` in `patch-prompts.json`), so a whole run needs no pin
+    apiece (#215, the maintainer's round 2 answers for the 300 of #217): a `crop` or a `canvas` as `art.patch` would
+    pin them, and `words` after the bird's own markings. A bird's own pin of the same thing stands, and the default
+    gives it nothing."""
+
+    name: str
+    genera: tuple[str, ...]
+    """The genera it is for, as the definition spells them; a species id begins with its genus."""
+    crop: tuple[float, float, float, float] | None = None
+    canvas: tuple[int, int] | None = None
+    words: str | None = None
+    upright: float | None = None
+    """Only for a bird whose reference stands at least this many times as tall as it is wide: a crop from head to feet
+    is for an upright bird in a wide badge, not a hawk soaring or a heron hunched along a branch."""
+
+    @classmethod
+    def from_mapping(cls, data: dict) -> "PatchDefault":
+        return cls(data["name"], tuple(data["genera"]), tuple(float(part) for part in data["crop"]) if data.get("crop") else None,
+                   tuple(int(side) for side in data["canvas"]) if data.get("canvas") else None, data.get("words"), data.get("upright"))
+
+    def gives(self, pin: "PatchPin", reference: Image.Image) -> bool:
+        """Whether it has anything to give this bird: what it would set, the bird's own pin hasn't, and the bird stands
+        as it asks."""
+        if (self.crop and pin.crop) or (self.canvas and pin.canvas):
+            return False
+        return self.upright is None or _tall(reference) >= self.upright
 
 
 @dataclass(frozen=True)
@@ -112,13 +197,55 @@ class PatchSpec:
     so not in `as_dict`, which the lock compares."""
     shape_limit: float | None = None
     """The least `shape_fit` of this edition's shape, where `SHAPE_LIMIT` lets a near shape through. Not in `as_dict` either."""
+    canvas: tuple[int, int] | None = None
+    """The picture the patch is painted on, width by height, where the card's own does not hold the shape: the model fits
+    a badge to its picture, so the Continental edition's wide rectangle came out nearly square on the card's upright
+    864 x 1152 (#213). A painting input, so in `as_dict` for an edition that has one."""
+    aspect: tuple[float, float] | None = None
+    """The least and the greatest width over height of a cut patch that is this edition's shape, for a shape whose
+    outline fills its bounding box whatever its proportions (`shape_fit` measures inside that box, so a square fits a
+    wide rectangle's outline perfectly). Not a painting input."""
+    composition: str | None = None
+    """Words every bird of the edition is painted with, after its own markings: where an exact shape takes cloth from
+    two sides of a painting that isn't the shape, the bird is asked to keep clear of the border (#215). Prompt words,
+    so not in `as_dict`: like a new prompts version, they repaint nothing that was reviewed."""
+    exact: ExactShape | None = None
+    """The one outline and border every patch of the edition is finished in, exactly (`patch_shape`, #215): the cut
+    painting is fitted to it, with no model. Not a painting input, so not in `as_dict`: a lock entry records the outline
+    it was fitted to (`exact`), and one fitted to another, or to none, is fitted again from its own painting."""
+    defaults: tuple[PatchDefault, ...] = ()
+    """What the edition gives whole groups of birds (`PatchDefault`). Not a painting input either: a default's crop,
+    canvas and words are recorded in the lock as a pin's are, and like a pin's repaint nothing that was reviewed."""
+
+    def with_defaults(self, species_id: str, pin: "PatchPin", reference: Image.Image) -> tuple["PatchPin", list[str]]:
+        """The bird's pin with what its edition's defaults give it, and their names. `reference` is its isolated bird."""
+        if not pin.defaults:
+            return pin, []
+        genus = species_id.split("-")[0].capitalize()
+        names = []
+        for default in self.defaults:
+            if genus not in default.genera or not default.gives(pin, reference):
+                continue
+            markings = " ".join(part for part in (pin.markings, default.words) if part) or None
+            pin = replace(pin, crop=pin.crop or default.crop, canvas=pin.canvas or default.canvas, markings=markings)
+            names.append(default.name)
+        return pin, names
 
     @property
     def least_fit(self) -> float:
         return self.shape_limit if self.shape_limit is not None else SHAPE_LIMIT
 
+    def aspect_miss(self, width_over_height: float) -> float:
+        """How far outside the edition's proportions a patch is, as a part of the nearer limit; 0 inside them, or for
+        an edition that sets none."""
+        if self.aspect is None:
+            return 0.0
+        least, greatest = self.aspect
+        return max(least / width_over_height, width_over_height / greatest, 1.0) - 1.0
+
     def as_dict(self) -> dict:
-        return {"shape": self.shape, "cord": self.cord, "twill": self.twill, "motif": self.motif}
+        edition = {"shape": self.shape, "cord": self.cord, "twill": self.twill, "motif": self.motif}
+        return {**edition, "canvas": list(self.canvas)} if self.canvas else edition
 
 
 @dataclass(frozen=True)
@@ -134,12 +261,20 @@ class PatchPrompts:
     def load(cls, path: Path = ART_DIR / "patch-prompts.json") -> "PatchPrompts":
         data = json.loads(Path(path).read_text())
         return cls(data["version"], data["template"], data["dark"], data["dark_lightness"],
-                   {pack: PatchSpec(**{**spec, "outline": tuple(map(tuple, spec["outline"])) if spec.get("outline") else None}) for pack, spec in data["editions"].items()},
-                   data["settings"])
+                   {pack: _spec(spec) for pack, spec in data["editions"].items()}, data["settings"])
 
     def render(self, spec: PatchSpec, dark: bool, setting: str = DEFAULT_SETTING, markings: str | None = None) -> str:
+        words = " ".join(part for part in (markings, spec.composition) if part)
         return self.template.format(shape=spec.shape, cord=spec.cord, twill=spec.twill, motif=spec.motif, dark=self.dark if dark else "",
-                                    setting=self.settings[setting], markings=f" {markings}" if markings else "")
+                                    setting=self.settings[setting], markings=f" {words}" if words else "")
+
+
+def _spec(edition: dict) -> PatchSpec:
+    """An entry of `editions` in patch-prompts.json; its lists are tuples here."""
+    return PatchSpec(**{**edition, **{key: tuple(map(tuple, edition[key])) if key == "outline" else tuple(edition[key])
+                                      for key in ("outline", "canvas", "aspect") if edition.get(key)},
+                        **({"exact": ExactShape.from_mapping(edition["exact"])} if edition.get("exact") else {}),
+                        **({"defaults": tuple(PatchDefault.from_mapping(default) for default in edition["defaults"])} if edition.get("defaults") else {})})
 
 
 @dataclass(frozen=True)
@@ -271,18 +406,44 @@ class PatchArtist:
         inputs = self._inputs(reference)
         same = entry is not None and all(entry.get(key) == value for key, value in inputs.items())
         if same and entry["review"] in (PENDING, APPROVED) and self._file(entry["sha256"]).exists():
-            return Patch(species_id, entry["review"], self._file(entry["sha256"]), tuple(entry["photos"]))
+            if self.spec.exact is not None and entry.get("exact") != self.spec.exact.tag and self._file(entry["sha256"]).with_name(f"{entry['sha256']}-raw.png").exists():
+                entry = self._looked_at(species_id, entry) or self._fit_again(species_id, entry)
+            if self.spec.exact is None or entry.get("exact") == self.spec.exact.tag:
+                return Patch(species_id, entry["review"], self._file(entry["sha256"]), tuple(entry["photos"]))
         rejected = list(entry.get("rejected_seeds", [])) if entry else []
         seed = zlib.crc32(f"{self.pack_id}/{species_id}/patch-art/{len(rejected)}".encode())
         if same and entry["review"] in (PENDING, APPROVED):
             seed = entry["seed"]  # the locked patch isn't cached: paint it again from its seed
         common = self.art_lock.species[species_id].get("common_name", species_id)
-        pin = self.pins.get(species_id, PatchPin())
-        fresh = self._render(reference, seed, f"{species_id}", common, pin)
+        pin, defaults = self.spec.with_defaults(species_id, self.pins.get(species_id, PatchPin()), reference.image)
+        if pin.crop:
+            reference = Reference(reference.photo_id, reference.isolate_seed, cropped_in(reference.image, pin.crop))
+        if pin.seed is not None:
+            seed = pin.seed
+        painting = None
+        if pin.reuse_painting and entry is not None and entry["review"] == REJECTED and entry.get("sha256"):
+            raw = self._file(entry["sha256"]).with_name(f"{entry['sha256']}-raw.png")
+            if raw.exists():
+                with Image.open(raw) as opened:
+                    painting = opened.convert("RGB")
+                seed = entry["seed"]
+        fresh = self._render(reference, seed, f"{species_id}", common, pin, painting)
+        if painting is not None:
+            fresh["reused_painting"] = entry["sha256"]
         fresh.update(inputs)
         fresh.update({"prompts": self.prompts.version, "setting": pin.setting})
         if pin.markings:
             fresh["markings"] = pin.markings
+        if pin.crop:
+            fresh["crop"] = list(pin.crop)
+        if pin.guide:
+            fresh["guide"] = dict(pin.guide)
+        if pin.seed is not None:
+            fresh["pinned_seed"] = pin.seed
+        if pin.canvas:
+            fresh["canvas"] = list(pin.canvas)
+        if defaults:
+            fresh["defaults"] = defaults
         if same and entry["review"] == APPROVED and fresh["sha256"] == entry["sha256"]:
             fresh["review"] = APPROVED
         else:
@@ -297,30 +458,83 @@ class PatchArtist:
                  " (dark clause)" if fresh["dark"] else "")
         return Patch(species_id, fresh["review"], self._file(fresh["sha256"]), tuple(fresh["photos"]))
 
-    def _render(self, reference: Reference, seed: int, name: str, common_name: str, pin: PatchPin = PatchPin()) -> dict:
+    def _render(self, reference: Reference, seed: int, name: str, common_name: str, pin: PatchPin = PatchPin(), painting: Image.Image | None = None) -> dict:
         """Paints the patch with `seed`, then the next seeds while a corner of the card peels into the cut or the patch
-        isn't its edition's shape, at most `PEEL_ATTEMPTS` times, keeping the cleanest (a patch of the right shape before
-        any of the wrong one, and of the wrong ones the nearest to the shape); then measures its bird."""
+        isn't its edition's shape (its outline, or its proportions where the edition sets them), at most `PEEL_ATTEMPTS`
+        times, keeping the cleanest (a patch of the right shape before any of the wrong one, and of the wrong ones the
+        nearest to the shape); then measures its bird."""
         dark = pin.dark_clause and is_dark(reference.image, self.prompts.dark_lightness)
         prompt = self.prompts.render(self.spec, dark, pin.setting, pin.markings)
         best = None
-        for attempt in range(PEEL_ATTEMPTS):
-            bird = png(reference.image)  # named by its contents too: see `Painter.mask`
-            painting = self.client.paint(self.workflow, images=[(f"patch-bird-{reference.photo_id}-{hashlib.sha256(bird).hexdigest()[:12]}.png", bird)], prompt=prompt, seed=seed + attempt)
-            raw = Image.open(io.BytesIO(painting.image)).convert("RGB")
-            self.painted += 1
+        given = painting
+        for attempt in range(1 if given is not None else max(PEEL_ATTEMPTS, pin.attempts)):
+            if given is not None:  # a kept painting fitted again (`reuse_painting`)
+                raw = given
+            else:
+                bird = png(reference.image)  # named by its contents too: see `Painter.mask`
+                images = [(f"patch-bird-{reference.photo_id}-{hashlib.sha256(bird).hexdigest()[:12]}.png", bird)]
+                workflow = self.workflow
+                if pin.guide:
+                    from packbuilder.patch_margin import guide_picture
+
+                    canvas_size = tuple(pin.canvas or self.spec.canvas or (864, 1152))
+                    guide = png(guide_picture(reference.image, canvas_size, float(pin.guide.get("width", 0.6)), self.spec.exact,
+                                              perch=pin.guide.get("perch", False)))
+                    images.append((f"patch-guide-{hashlib.sha256(guide).hexdigest()[:16]}.png", guide))
+                    workflow = guided_workflow(float(pin.guide.get("denoise", 0.7)))
+                painted = self.client.paint(workflow, images=images, prompt=prompt, seed=seed + attempt,
+                                            size=pin.canvas or self.spec.canvas)
+                raw = Image.open(io.BytesIO(painted.image)).convert("RGB")
+                self.painted += 1
             cut = cut_from_card(raw)
             card = peeled(cut)
-            fit = shape_fit(cut, self.spec.outline) if self.spec.outline else 1.0
-            rank = (True, -fit) if fit < self.spec.least_fit else (False, card)
+            shape_fitted = shape_fit(cut, self.spec.outline) if self.spec.outline else 1.0
+            # How far it is from its edition's shape: under its outline's least fit, or outside its proportions.
+            off = max(self.spec.least_fit - shape_fitted, 0.0) + self.spec.aspect_miss(aspect(cut))
+            # An exact edition's painting is also judged by what its exact shape would take of it (a rim of card under
+            # a painting counts in its cut's proportions, so a 1.62 crow measured 1.51), and by a cord left showing.
+            fitted = fit_to(cut, self.spec.exact, SIZE) if self.spec.exact is not None else None
+            clear = None
+            if fitted is not None:
+                off += max(max(fitted.lost) - CUT_TO_FIT, 0.0) + (1.0 if fitted.cord_inside else 0.0)
+                # The maintainer's test (#217): nothing of the bird under or touching the drawn border.
+                clear = self._bird_clear(fitted.image)
+                off += 0.0 if clear in (True, None) else 1.0
+            rank = (True, off) if off > 0 else (False, card)
             if best is None or rank < best[0]:
-                best = (rank, seed + attempt, raw, cut, attempt + 1, card, fit)
-            if card <= PEEL_LIMIT and fit >= self.spec.least_fit:
+                best = (rank, seed + attempt, raw, cut, attempt + 1, card, shape_fitted, fitted, clear)
+            if card <= PEEL_LIMIT and off == 0:
                 break
-        _, seed, raw, cut, attempts, card, fit = best
+        _, seed, raw, cut, attempts, card, shape_fitted, fitted, clear = best
         result = {"common_name": common_name, "seed": seed, "dark": dark, "measure": None, "card_at_edge": round(card, 4), "attempts": attempts}
         if self.spec.outline:
-            result["shape_fit"] = round(fit, 3)
+            result["shape_fit"] = round(shape_fitted, 3)
+        if self.spec.aspect:
+            result["aspect"] = round(aspect(cut), 3)
+        if self.spec.exact is not None:
+            # What was measured above is the painting's own cut; what is kept is the edition's exact patch made from it.
+            cut = fitted.image
+            result.update({"exact": self.spec.exact.tag, "fit": _fit_record(fitted)})
+            if pin.margin:
+                from packbuilder.patch_margin import outpaint, prompt_for
+
+                strip = self.spec.exact.strip()
+                made = outpaint(cut, self.spec.exact, strip, pin.margin, self.client, Workflow.load("patch-outpaint"),
+                                " ".join(part for part in (prompt_for(self.spec.twill, self.spec.motif), pin.margin_words) if part), seed,
+                                tries=max(MARGIN_TRIES, pin.margin_tries),
+                                check=lambda image: self._margin_checks(image, pin.margin, strip, pin.margin_anchor, pin.margin_scenery),
+                                find_bird=lambda image: self.painter.mask(image, None), anchor=pin.margin_anchor)
+                cut = made.image
+                from packbuilder.patch_margin import band_checks
+
+                checked = band_checks(cut, self.spec.exact, pin.margin, lambda image: self.painter.mask(image, None), pin.margin_anchor, pin.margin_scenery)
+                checked["cord_inside"] = list(cord_inside(cut, self.spec.exact, strip))
+                result.update({"margin": pin.margin, "margin_anchor": pin.margin_anchor, "margin_try": made.kept_try, "margin_checks": checked})
+                # Anchored at the bottom, the bottom is the approved original: clear is the top and the sides, and the
+                # bottom is advisory (in margin_checks); centred, it is every side, as for any patch.
+                clear = checked["clear"] if pin.margin_anchor == "bottom" else self._bird_clear(cut)
+            if clear is not None:
+                result["bird_clear"] = clear
         try:
             interior_image = interior(cut)
             bird = self.painter.mask(interior_image, None)
@@ -330,6 +544,60 @@ class PatchArtist:
             log.warning("  %s: not measured: %s", name, error)
         result["sha256"] = self._store(cut, raw)
         return result
+
+    def _margin_checks(self, patch: Image.Image, margin: float, strip: Image.Image, anchor: str = "bottom", scenery: bool = False) -> tuple[bool, ...]:
+        """A painted margin's checks: the bird clear of the cord by `NEAR_CORD`, not run on into the band, no cord inside."""
+        from packbuilder.patch_margin import band_checks
+
+        found = band_checks(patch, self.spec.exact, margin, lambda image: self.painter.mask(image, None), anchor, scenery)
+        return found["clear"], not found["runs_on"], not cord_inside(patch, self.spec.exact, strip), found.get("scenery_clear", True)
+
+    def _bird_clear(self, patch: Image.Image) -> bool | None:
+        """Whether the bird in an exact patch keeps clear of its border: BiRefNet's bird inside the cord (`interior`,
+        which already stops a little inside the groove) reaches none of that picture's edges. None when no bird is found."""
+        try:
+            inside = interior(patch)
+            bird = self.painter.mask(inside, None)
+        except ValueError:
+            return None
+        if not bird.any():
+            return None
+        edge = BIRD_CLEARANCE
+        return not (bird[:edge].any() or bird[-edge:].any() or bird[:, :edge].any() or bird[:, -edge:].any())
+
+    def _looked_at(self, species_id: str, entry: dict) -> dict | None:
+        """An approved patch from an earlier version of the fit, kept pixel for pixel when it is still right: the same
+        outline and border as the edition's, and no painted cord showing inside it (`patch_shape.cord_inside`). The
+        maintainer approved those pixels, so a corrected fit changes them only where it must. None when the patch has to
+        be fitted again."""
+        exact = self.spec.exact
+        if entry["review"] != APPROVED or not exact.same_look(entry.get("exact")):
+            return None
+        with Image.open(self._file(entry["sha256"])) as opened:
+            patch = opened.convert("RGBA")
+        if patch.size != exact.size(SIZE) or not np.array_equal(np.asarray(patch)[..., 3], np.asarray(exact.outline(SIZE))) or cord_inside(patch, exact):
+            return None
+        kept = {**entry, "exact": exact.tag}
+        self.lock.species[species_id] = kept
+        self.lock.write()
+        log.info("  %s: approved, and right under the fit of the day: kept as it is", entry.get("common_name", species_id))
+        return kept
+
+    def _fit_again(self, species_id: str, entry: dict) -> dict:
+        """A patch cut before its edition's outline was exact, or fitted to another outline, fitted from its own
+        painting: no model, the same picture, so its review stands. The entry records the cut it was (`fitted_from`)."""
+        old = self._file(entry["sha256"])
+        raw = old.with_name(f"{entry['sha256']}-raw.png")
+        with Image.open(raw) as opened:
+            painting = opened.convert("RGB")
+        made = fit_to(cut_from_card(painting), self.spec.exact, SIZE)
+        digest = self._store(made.image, painting)
+        fitted = {**entry, "sha256": digest, "exact": self.spec.exact.tag, "fit": _fit_record(made),
+                  "fitted_from": entry.get("fitted_from") or entry["sha256"]}
+        self.lock.species[species_id] = fitted
+        self.lock.write()
+        log.info("  %s: fitted to its edition's exact outline from its own painting (%s)", entry.get("common_name", species_id), fitted["review"])
+        return fitted
 
     def _store(self, cut: Image.Image, raw: Image.Image) -> str:
         data = png(cut)
@@ -343,15 +611,18 @@ class PatchArtist:
     def _file(self, digest: str) -> Path:
         return self.cache_dir / "patches" / f"{digest}.png"
 
-    def sheets(self, species_ids: list[str], patches: dict[str, Patch], out_dir: Path, per_sheet: int = 12) -> list[Path]:
+    def sheets(self, species_ids: list[str], patches: dict[str, Patch], out_dir: Path, per_sheet: int = 12, numbers: dict[str, int] | None = None) -> list[Path]:
         """Contact sheets for the review: each species' reference bird beside its patch, with its state and measure,
-        numbered in the set's order, plus one overview of every patch."""
+        numbered in the set's order, plus one overview of every patch, and `sheets.json` listing what each number is.
+        `numbers` are the species' numbers in the whole pack, for sheets of some of its birds (#215); without them a
+        species' number is its place among `species_ids`."""
         out_dir = Path(out_dir)
         out_dir.mkdir(parents=True, exist_ok=True)
         for old in [*out_dir.glob("sheet-*.jpg"), out_dir / "overview.jpg"]:
             old.unlink(missing_ok=True)
-        cells = []
+        cells, listing = [], []
         for number, species_id in enumerate(species_ids, start=1):
+            number = (numbers or {}).get(species_id, number)
             patch = patches.get(species_id)
             entry = self.lock.species.get(species_id, {})
             common = entry.get("common_name") or self.art_lock.species.get(species_id, {}).get("common_name", species_id)
@@ -362,13 +633,12 @@ class PatchArtist:
                 bird = None
             measured = entry.get("measure")
             line = f"dE {measured['dE_mean']:.1f} iou {measured['iou']:.2f}" if measured else "not measured"
-            if entry.get("card_at_edge", 0) > PEEL_LIMIT:
-                line += " · CARD AT EDGE"
-            if entry.get("shape_fit", 1) < self.spec.least_fit:
-                line += " · WRONG SHAPE"
+            flags = self.flags(entry)
+            line += "".join(f" · {flag}" for flag in flags)
             state = (patch.review if patch else UNPAINTED).upper()
             picture = _on_card(patch.file) if patch and patch.file and patch.file.exists() else None
             cells.append(((bird, f"{number:03d} {common}\nreference"), (picture, f"{state}{' · dark clause' if entry.get('dark') else ''}\n{line}")))
+            listing.append({"number": number, "species": species_id, "common_name": common, "review": patch.review if patch else UNPAINTED, "flags": flags})
         made = []
         for start in range(0, len(cells), per_sheet):
             chunk = cells[start:start + per_sheet]
@@ -381,7 +651,20 @@ class PatchArtist:
             target = out_dir / "overview.jpg"
             grid(overview, f"{self.pack_id} patches, all {len(cells)}", [], cell=(144, 192)).save(target, quality=85)
             made.append(target)
+        write_listing(out_dir, listing, per_sheet)
         return made
+
+    def flags(self, entry: dict) -> list[str]:
+        """What the sheet marks a patch with: card left in its cut, not its edition's outline or proportions as painted,
+        or a painting the exact shape took much of (`patch_shape`)."""
+        return [flag for flag, raised in (
+            ("CARD AT EDGE", entry.get("card_at_edge", 0) > PEEL_LIMIT),
+            ("WRONG SHAPE", entry.get("shape_fit", 1) < self.spec.least_fit),
+            ("WRONG ASPECT", "aspect" in entry and self.spec.aspect_miss(entry["aspect"]) > 0),
+            ("CUT TO FIT", max((entry.get("fit") or {}).get("lost", [0])) > CUT_TO_FIT),
+            ("CORD INSIDE", bool((entry.get("fit") or {}).get("cord_inside"))),
+            ("BIRD AT BORDER", entry.get("bird_clear") is False),
+        ) if raised]
 
 
 def cached_isolations(cache_dir: Path, photo_id: int) -> dict[int, Path]:
@@ -449,6 +732,58 @@ def shape_fit(patch: Image.Image, outline: tuple[tuple[float, float], ...]) -> f
     ImageDraw.Draw(drawn).polygon([(x * (width - 1), y * (height - 1)) for x, y in outline], fill=255)
     wanted = np.asarray(drawn) > 0
     return float((alpha & wanted).sum() / max((alpha | wanted).sum(), 1))
+
+
+def aspect(patch: Image.Image) -> float:
+    """The cut patch's width over its height, measured on the patch itself, not on its picture's margin."""
+    alpha = np.asarray(patch.convert("RGBA"))[..., 3] > 128
+    return float(alpha.any(0).sum() / max(alpha.any(1).sum(), 1))
+
+
+def _fit_record(fitted) -> dict:
+    """What a lock entry keeps of a fit: how much larger the picture is drawn, what the shape took of its width and
+    height, and the sides on which a painted cord still shows, when any does."""
+    record = {"scale": fitted.scale, "lost": list(fitted.lost)}
+    if fitted.cord_inside:
+        record["cord_inside"] = list(fitted.cord_inside)
+    return record
+
+
+def _tall(bird_on_white: Image.Image) -> float:
+    """How many times as tall as it is wide an isolated bird stands, by its box on the white."""
+    ink = ~np.all(np.asarray(bird_on_white.convert("RGB")).astype(int) > 235, axis=-1)
+    rows, columns = np.flatnonzero(ink.any(1)), np.flatnonzero(ink.any(0))
+    return float(len(rows) and (rows[-1] + 1 - rows[0]) / (columns[-1] + 1 - columns[0]))
+
+
+def guided_workflow(denoise: float) -> Workflow:
+    """`patch-art-guided` with its sampler's denoise set: a copy, so the committed graph and its tag stay as they are."""
+    import copy
+
+    base = Workflow.load("patch-art-guided")
+    graph = copy.deepcopy(base.graph)
+    next(node for node in graph.values() if node.get("_meta", {}).get("title") == "sampler")["inputs"]["denoise"] = denoise
+    return Workflow(name=base.name, version=base.version, graph=graph)
+
+
+def cropped_in(bird_on_white: Image.Image, crop: tuple[float, float, float, float], margin: float = 0.06) -> Image.Image:
+    """Part of an isolated bird, as fractions of the bird's own box (x0, y0, x1, y1), on white in a picture of the same
+    size, as large as fits with a margin: what `art.patch.crop` paints a patch from. Fractions below 0 or above 1 reach
+    past the bird and give it white room round it, so it is painted smaller (#217: nothing may touch the border)."""
+    image = bird_on_white.convert("RGB")
+    ink = ~np.all(np.asarray(image).astype(int) > 235, axis=-1)
+    rows, columns = np.flatnonzero(ink.any(1)), np.flatnonzero(ink.any(0))
+    if not len(rows):
+        raise ValueError("no bird on the white")
+    left, top, width, height = columns[0], rows[0], columns[-1] + 1 - columns[0], rows[-1] + 1 - rows[0]
+    box = (round(left + crop[0] * width), round(top + crop[1] * height), round(left + crop[2] * width), round(top + crop[3] * height))
+    part = Image.new("RGB", (box[2] - box[0], box[3] - box[1]), "white")
+    part.paste(image, (-box[0], -box[1]))  # past the picture's edge is white, as the bird's own ground is
+    scale = min(image.width * (1 - 2 * margin) / part.width, image.height * (1 - 2 * margin) / part.height)
+    part = part.resize((max(1, round(part.width * scale)), max(1, round(part.height * scale))), Image.Resampling.LANCZOS)
+    canvas = Image.new("RGB", image.size, "white")
+    canvas.paste(part, ((image.width - part.width) // 2, (image.height - part.height) // 2))
+    return canvas
 
 
 def is_dark(bird_on_white: Image.Image, threshold: float) -> bool:
@@ -538,12 +873,19 @@ def trim_rim(patch: Image.Image, size: int = SIZE, minimum: float = RIM_MINIMUM)
     return cut.resize((round(cut.width * scale), round(cut.height * scale)), Image.LANCZOS)
 
 
+def depth_in(inside: np.ndarray) -> np.ndarray:
+    """How far each pixel of a patch is from the patch's edge. A patch is cropped to itself, so a straight side lies
+    along its picture's own edge (the whole outline of an exact patch does, #215): the distance is measured with a rim
+    of nothing around the picture, or the middle of such a side would count as the patch's middle and have no cord."""
+    return ndimage.distance_transform_edt(np.pad(inside, 1))[1:-1, 1:-1]
+
+
 def interior(patch: Image.Image) -> Image.Image:
     """Inside the cord, with everything else filled with the twill's colour and cropped to it: a picture in which the
     bird is the one object, so BiRefNet finds the bird and not the patch (it can take in leaves beside it)."""
     rgba = np.asarray(patch.convert("RGBA")).astype(float)
     rgb, inside = rgba[..., :3], rgba[..., 3] > 128
-    dist = ndimage.distance_transform_edt(inside)
+    dist = depth_in(inside)
     inner = dist > CORD_DEPTH + 15
     if not inner.any():
         raise ValueError("no room inside the cord")
@@ -572,7 +914,7 @@ def layers(patch: Image.Image, colours: int = 9, seed: int = 3) -> Layers:
     rgba = np.asarray(patch.convert("RGBA")).astype(float)
     rgb, alpha = rgba[..., :3], rgba[..., 3]
     inside = alpha > 128
-    dist = ndimage.distance_transform_edt(inside)
+    dist = depth_in(inside)
     cord = inside & (dist <= CORD_DEPTH)
     lightness = 0.2126 * rgb[..., 0] + 0.7152 * rgb[..., 1] + 0.0722 * rgb[..., 2]
     relief = lightness - ndimage.gaussian_filter(lightness, 5)

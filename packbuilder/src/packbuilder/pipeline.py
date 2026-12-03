@@ -3,8 +3,9 @@
 from __future__ import annotations
 
 import logging
+from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
-from dataclasses import dataclass, field
+from dataclasses import dataclass, field, replace
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import TYPE_CHECKING, Callable, Protocol
@@ -13,7 +14,7 @@ from PIL import Image
 
 from packbuilder.candidates import PhotoCandidate, filter_candidates
 from packbuilder.crops import LENS_HEIGHT, LENS_PADDING, LENS_WIDTH, upright
-from packbuilder.definition import PackDefinition, SpeciesEntry, load_overrides
+from packbuilder.definition import DEFAULT_PHOTOS_PER_SPECIES, PackDefinition, SpeciesEntry, load_overrides
 from packbuilder.descriptions import Description
 from packbuilder.detector import Detection
 from packbuilder.download import fetch_photo
@@ -23,6 +24,7 @@ from packbuilder.scoring import score_crop
 from packbuilder.selection import Overrides, ScoredPhoto, select_photos
 from packbuilder.sounds import SoundPicker
 from packbuilder.stats import JoinedSpecies
+from packbuilder.suitability import unsuitable
 from packbuilder.writer import ChosenPhoto, SpeciesResult, WrittenPack, write_pack
 
 if TYPE_CHECKING:
@@ -45,6 +47,9 @@ MIN_SHARPNESS = 0.4
 MIN_BIRD_PIXELS = round(LENS_HEIGHT / (1 + 2 * LENS_PADDING))
 
 FULL_FRAME = Box(0.0, 0.0, 1.0, 1.0)
+
+PINNED = "pinned"
+"""The photo window of a species whose photos the overrides all chose."""
 
 # Photos of one observation the shortlist may take: the best of two frames is worth a download, the rest of a burst
 # crowds out older observations.
@@ -78,7 +83,8 @@ class BuildOptions:
     """How many license-cleared candidates per species are downloaded and run through the detector."""
     min_photos: int = 3
     """Fewer chosen photos than this is a logged gap."""
-    max_photos: int = 5
+    max_photos: int | None = None
+    """Photos kept per species; None keeps as many as the definition says (`photos_per_species`: five, or three)."""
     archive_path: Path | None = None
     built_at: str | None = None
     fetch: PhotoFetcher = field(default=fetch_photo)
@@ -108,6 +114,8 @@ def build_pack(
     which the patches and the silhouettes are made from; it paints no pack art. With `export_references` it isolates nothing:
     it saves the crops of the birds still to isolate and lists them in that file, for `packbuilder isolate` on the box."""
     raw_overrides = load_overrides(overrides_path)
+    if options.max_photos is None:
+        options = replace(options, max_photos=definition.photos_per_species)
     shared = shared_photo_ids(definition.species, metadata)
     if shared:
         log.info("%d photos belong to observations of two or more species of the pack; none is chosen", len(shared))
@@ -116,7 +124,7 @@ def build_pack(
         for entry in definition.species
     ]
     if sounds is not None:
-        sounds.lock.write()
+        sounds.lock.write(keep_others=definition.partial)
     art = None
     if artist is not None:
         art = artist.paint(results)
@@ -130,19 +138,21 @@ def build_pack(
         export_references.write_text(json.dumps(reference_picker.export_references(results), indent=1) + "\n")
     elif reference_picker is not None:
         reference_picker.isolate_references(results)
+    # The sheets' numbers are places in the whole pack's list, which a build of some of its birds keeps (#215).
+    numbers = {entry.id: definition.number(entry.id) for entry in definition.species}
     patches = None
     if patch_artist is not None:
         ids = [r.entry.id for r in results]
         patches = patch_artist.paint(ids)
         if art_sheets is not None:
-            sheets = patch_artist.sheets(ids, patches, art_sheets / "patches")
+            sheets = patch_artist.sheets(ids, patches, art_sheets / "patches", numbers=numbers)
             log.info("patch contact sheets: %s", ", ".join(str(sheet) for sheet in sheets))
     silhouettes = None
     if silhouette_maker is not None:
         ids = [r.entry.id for r in results]
         silhouettes = silhouette_maker.make(ids)
         if art_sheets is not None:
-            sheets = silhouette_maker.sheets(ids, silhouettes, art_sheets / "silhouettes")
+            sheets = silhouette_maker.sheets(ids, silhouettes, art_sheets / "silhouettes", numbers=numbers)
             log.info("silhouette contact sheets: %s", ", ".join(str(sheet) for sheet in sheets))
     cover = None
     if cover_painter is not None:
@@ -223,54 +233,91 @@ def build_species(entry: SpeciesEntry, overrides: Overrides, metadata: MetadataS
     sound_result = sounds.pick(entry, overrides.sounds) if sounds is not None else None
     if sound_result is not None and sound_result.gap:
         log.warning("  SOUND GAP: no clip for %s", entry.common_name)
-    candidates = metadata.candidates_for(entry.inat_taxon_id)
-    filtered = filter_candidates(candidates, options.photo_licenses)
-    rejected = {reason.value: count for reason, count in filtered.rejected.items()}
-    log.info("  %d candidates, %d cleared, rejected %s", len(candidates), len(filtered.kept), rejected or "none")
-
+    # A source with photo windows (#216: North America's May to July, then April to August, then any month) picks by
+    # suitability and widens a bird its window can't give enough suitable photos of; any other source picks as before.
+    labels = tuple(getattr(metadata, "window_labels", ()))
+    windowed = len(labels) > 1
+    maximum = options.max_photos or DEFAULT_PHOTOS_PER_SPECIES
     limit = overrides.candidate_limit or options.candidate_limit
-    # An excluded photo takes its observation with it: the other pictures of a dead or hand-held bird are no better.
-    excluded_observations = {c.source_url for c in filtered.kept if c.photo_id in overrides.exclude}
-    shortlist = per_observation([
-        c for c in filtered.kept
-        if c.photo_id not in overrides.exclude and c.source_url not in excluded_observations and c.photo_id not in shared
-    ])[:limit]
-    shortlist += [c for c in filtered.kept if overrides.forces(c.photo_id) and c not in shortlist]
-    missing = set(overrides.include) - {c.photo_id for c in filtered.kept}
-    if missing:
-        log.warning("  override includes %s, not among the cleared candidates", sorted(missing))
-
     scored: list[ScoredPhoto] = []
-    detected = 0
-    blurred = 0
-    small = 0
-    for candidate, path in zip(shortlist, prefetch(shortlist, options)):
-        if path is None:
-            continue
-        if too_small_for_lens(candidate) and not overrides.forces(candidate.photo_id):
-            small += 1
-            continue
-        with Image.open(path) as opened:
-            image = upright(opened)
-            detections = detector.detect(image)
-            if detections:
-                detected += 1
-                box = detections[0].box
-                too_small = box.area < MIN_BIRD_AREA or bird_pixels(candidate, image.size, box) < MIN_BIRD_PIXELS
-                if too_small and not overrides.forces(candidate.photo_id):
-                    continue
-            elif overrides.forces(candidate.photo_id):
-                box = FULL_FRAME  # forced in without a detection: keep the whole frame
-            else:
-                continue
-            score = score_crop(image, box)
-            if score.sharpness < MIN_SHARPNESS and not overrides.forces(candidate.photo_id):
-                blurred += 1
-                continue
-            scored.append(ScoredPhoto(candidate=candidate, box=box, score=score))
-    log.info("  %d originals under the card size, %d with a bird, %d too blurred, %d scored", small, detected, blurred, len(scored))
+    came_from: dict[int, int] = {}
+    notes: dict[int, list[str]] = {}
+    seen: set[int] = set()
+    total = Counter()
+    rejected: Counter = Counter()
 
-    selection = select_photos(scored, overrides, minimum=options.min_photos, maximum=options.max_photos)
+    def take(pool: list[PhotoCandidate], window: int) -> None:
+        """Filters, shortlists, detects and scores a window's candidates into `scored`."""
+        pool = [c for c in pool if c.photo_id not in seen]
+        seen.update(c.photo_id for c in pool)
+        filtered = filter_candidates(pool, options.photo_licenses)
+        rejected.update({reason.value: count for reason, count in filtered.rejected.items()})
+        total["candidates"] += len(pool)
+        log.info("  %d candidates, %d cleared, rejected %s", len(pool), len(filtered.kept), {reason.value: count for reason, count in filtered.rejected.items()} or "none")
+        # An excluded photo takes its observation with it: the other pictures of a dead or hand-held bird are no better.
+        excluded_observations = {c.source_url for c in filtered.kept if c.photo_id in overrides.exclude}
+        shortlist = per_observation([
+            c for c in filtered.kept
+            if c.photo_id not in overrides.exclude and c.source_url not in excluded_observations and c.photo_id not in shared
+        ])[:limit]
+        shortlist += [c for c in filtered.kept if overrides.forces(c.photo_id) and c not in shortlist]
+        if window == 0:
+            missing = set(overrides.include) - {c.photo_id for c in filtered.kept}
+            if missing:
+                log.warning("  override includes %s, not among the cleared candidates", sorted(missing))
+        detected = blurred = small = 0
+        before = len(scored)
+        for candidate, path in zip(shortlist, prefetch(shortlist, options)):
+            if path is None:
+                continue
+            if too_small_for_lens(candidate) and not overrides.forces(candidate.photo_id):
+                small += 1
+                continue
+            with Image.open(path) as opened:
+                image = upright(opened)
+                detections = detector.detect(image)
+                if detections:
+                    detected += 1
+                    box = detections[0].box
+                    too_small = box.area < MIN_BIRD_AREA or bird_pixels(candidate, image.size, box) < MIN_BIRD_PIXELS
+                    if too_small and not overrides.forces(candidate.photo_id):
+                        continue
+                elif overrides.forces(candidate.photo_id):
+                    box = FULL_FRAME  # forced in without a detection: keep the whole frame
+                else:
+                    continue
+                score = score_crop(image, box)
+                if score.sharpness < MIN_SHARPNESS and not overrides.forces(candidate.photo_id):
+                    blurred += 1
+                    continue
+                scored.append(ScoredPhoto(candidate=candidate, box=box, score=score))
+                came_from[candidate.photo_id] = window
+                if windowed and not overrides.forces(candidate.photo_id):
+                    notes[candidate.photo_id] = unsuitable(candidate, box, entry.inat_taxon_id)
+        total["detected"] += detected
+        log.info("  %d originals under the card size, %d with a bird, %d too blurred, %d scored", small, detected, blurred, len(scored) - before)
+
+    def select():
+        return select_photos(scored, overrides, minimum=options.min_photos, maximum=maximum, last=frozenset(photo_id for photo_id, why in notes.items() if why))
+
+    def suitable(selection) -> int:
+        return sum(1 for photo in selection.chosen if not notes.get(photo.candidate.photo_id))
+
+    take(metadata.candidates_for(entry.inat_taxon_id), 0)
+    selection = select()
+    window = 0
+    while windowed and suitable(selection) < maximum and window + 1 < len(labels):
+        log.info("  %d suitable photos of %d scored through %s; widening to %s", suitable(selection), len(scored), labels[window], labels[window + 1])
+        window += 1
+        take(metadata.candidates_in_window(entry.inat_taxon_id, window), window)
+        selection = select()
+    photo_window = None
+    kept_unsuitable: dict[int, list[str]] = {}
+    if windowed:
+        free = [came_from[photo.candidate.photo_id] for photo in selection.chosen if not overrides.forces(photo.candidate.photo_id)]
+        photo_window = labels[max(free)] if free else PINNED if selection.chosen else labels[window]
+        kept_unsuitable = {photo.candidate.photo_id: notes[photo.candidate.photo_id] for photo in selection.chosen if notes.get(photo.candidate.photo_id)}
+        log.info("  photos from: %s%s", photo_window, "".join(f"; {photo_id} kept though {', '.join(why)}" for photo_id, why in kept_unsuitable.items()))
     photos: list[ChosenPhoto] = []
     for photo in selection.chosen:
         original = options.fetch(photo.candidate, options.cache_dir, "original")
@@ -284,7 +331,8 @@ def build_species(entry: SpeciesEntry, overrides: Overrides, metadata: MetadataS
     gap = len(photos) < options.min_photos
     if gap:
         log.warning("  GAP: only %d photos for %s", len(photos), entry.common_name)
-    return SpeciesResult(entry=entry, photos=photos, gap=gap, candidates=len(candidates), rejected=rejected, detected=detected, description=description, sounds=sound_result)
+    return SpeciesResult(entry=entry, photos=photos, gap=gap, candidates=total["candidates"], rejected=dict(rejected), detected=total["detected"], description=description, sounds=sound_result,
+                         photo_window=photo_window, unsuitable=kept_unsuitable or None)
 
 
 def per_observation(candidates: list[PhotoCandidate]) -> list[PhotoCandidate]:

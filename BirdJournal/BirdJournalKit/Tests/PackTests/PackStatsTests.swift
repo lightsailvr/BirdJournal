@@ -4,7 +4,7 @@ import Testing
 
 /// Card stats and the type line (issue #55): schema-4 packs carry each species' stats from AVONET, BIRDBASE and the
 /// avian wingspan database, its threatened flag and its type line; a known gap has no stats, an older pack none of
-/// them, and the bundled Los Angeles pack has them for every species.
+/// them, and the bundled pack has them for every species.
 @Suite("PackStats")
 @MainActor
 struct PackStatsTests {
@@ -45,8 +45,8 @@ struct PackStatsTests {
     }
 
     @Test(
-        "the bundled pack's House Wren reuses old nests and is no brood parasite; the cowbird and the whydah are (#86)",
-        .enabled(if: (try? SpeciesPack.bundled().info.version) ?? 0 >= 9, "the bundled pack predates the nest fix")
+        "the bundled pack's House Wren reuses old nests and is no brood parasite; the cowbird is (#86)",
+        .tags(.bundledPackContent)
     )
     func bundledNestReuseAndBroodParasites() throws {
         let pack = try SpeciesPack.bundled()
@@ -55,11 +55,11 @@ struct PackStatsTests {
         let told = wren.facts.map(\.text) + [wren.lore?.text, wren.lore?.tagline].compactMap { $0 }
         #expect(!told.contains { $0.contains("parasite") || $0.contains("other birds' nests") }, "\(told)")
         let parasites = pack.species.filter { $0.stats?.nests.contains(.broodParasite) == true }.map(\.scientificName)
-        #expect(Set(parasites) == ["Molothrus ater", "Vidua macroura"])
+        #expect(Set(parasites) == ["Molothrus ater"], "North America lists no whydah")
         #expect(pack.species.allSatisfy { $0.stats?.nests.contains(.broodParasite) != true || $0.stats?.nests == [.broodParasite] })
     }
 
-    @Test("every species in the bundled Los Angeles pack has stats or is a listed gap, and has a type line")
+    @Test("every species in the bundled North America pack has stats or is a listed gap, and has a type line", .tags(.bundledPackContent))
     func bundledPackStats() throws {
         let pack = try SpeciesPack.bundled()
         let gaps = try SpeciesPackTests.gaps(in: pack, key: "stats")
@@ -80,7 +80,7 @@ struct PackStatsTests {
         let wingspans = pack.species.compactMap { $0.stats?.wingspan }
         #expect(wingspans.count * 10 >= pack.species.count * 9, "only \(wingspans.count) of \(pack.species.count) species have a wingspan")
         #expect(wingspans.contains { !$0.isPredicted } && wingspans.contains(where: \.isPredicted))
-        #expect(pack.species(scientificName: "Polioptila californica")?.isThreatened == true, "the hand list")
+        #expect(pack.species(scientificName: "Chaetura pelagica")?.isThreatened == true, "Vulnerable on the IUCN Red List, by BIRDBASE")
         #expect(pack.info.licenseText.contains("AVONET") && pack.info.licenseText.contains("BIRDBASE") && pack.info.licenseText.contains("Avian wingspan database"))
     }
 }
