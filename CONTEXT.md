@@ -83,7 +83,7 @@ _Avoid_: snapshot (as a synonym for art), frame (the stream frame is only a fall
 ## Packs
 
 **Pack**:
-A downloadable bundle for one set's place: species, photos, reference sounds, descriptions, stats, lore and patches. In copy, a field-guide download.
+A downloadable bundle for one set's place: species, photos, reference sounds, descriptions, stats, lore and patches. In copy, a field-guide download. One pack ships inside the app, the bundled pack, so a fresh install works offline: North America since #220. Los Angeles, bundled before it, is a download like the other regional packs.
 _Avoid_: region pack, bundle, dataset
 
 **Field-guide offer**:
@@ -156,7 +156,7 @@ How unusual a species is at a sighting's place and week, saved at the add as a l
 _Avoid_: score, frequency, abundance
 
 **Set**:
-A place's collection of birds: the species of one pack, in taxonomic order, which a birder collects toward. Its progress counts the patches sewn in it. A set takes sightings only while its pack is on the phone, bundled or downloaded (#207): a sighting goes to the set on the phone whose containing part is smallest among those listing the bird, and a sighting no set on the phone takes belongs to the Uncharted set. Downloading a field guide moves the sightings it now takes into its set; deleting it moves them to another set on the phone that takes them, or to Uncharted. The phone knows more sets than it has packs for (from the pack index and the definitions shipped with the app): the Atlas lists them all, and a place is in its set, whether or not the pack is on the phone.
+A place's collection of birds: the species of one pack, in taxonomic order, which a birder collects toward. Its progress counts the patches sewn in it. A set takes sightings only while its pack is on the phone, bundled or downloaded (#207): a sighting goes to the set on the phone whose containing part is smallest among those listing the bird, and a sighting no set on the phone takes belongs to the Uncharted set. Downloading a field guide moves the sightings it now takes into its set; deleting it moves them to another set on the phone that takes them, or to Uncharted. The phone knows more sets than it has packs for (from the pack index and the definitions shipped with the app): the Atlas lists them all, and a place is in its set, whether or not the pack is on the phone. North America's set is on every phone, since its pack is the bundled one (#220), so in the United States and Canada a bird on its list that no regional set on the phone takes is a Continental patch; Los Angeles's set takes sightings only once its field guide is downloaded.
 _Avoid_: region, board (in copy), collection (for a set), checklist
 
 **Collector number**:
