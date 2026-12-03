@@ -148,7 +148,7 @@ struct NameSuggestionsTests {
         #expect(unread == .none, "a geomodel that can't be read leaves the names and the search")
     }
 
-    @Test("the bundled geomodel at Griffith Park in November: the hummingbird that lives there is likely, and leads its search", .tags(.losAngelesContent))
+    @Test("the bundled geomodel at Griffith Park in November: the hummingbird that lives there is likely, and leads its search", .tags(.bundledPackContent))
     func bundledGeomodel() throws {
         let (taken, calendar) = try Self.november()
         let pack = try SpeciesPack.bundled()
@@ -156,8 +156,8 @@ struct NameSuggestionsTests {
         let here = NameableBirds.Context(heard: [], place: Self.griffithPark, takenAt: taken, occurrenceModel: try ONNXGeoModel.bundled(), calendar: calendar)
         let occurrence = try #require(here.occurrence)
 
-        // The geomodel's reading is broad, a range map more than a count: nearly every bird of the Los Angeles field guide
-        // is likely here, and the twelve suggested are the commonest of the season.
+        // The geomodel's reading is broad, a range map more than a count: many of the bundled field guide's birds are
+        // likely here, and the twelve suggested are the commonest of the season.
         let suggested = names.search("", in: here)
         #expect(suggested.likely.count == 12)
         #expect(suggested.fieldGuide.isEmpty, "the likely birds stand in for the list by name")
@@ -166,10 +166,11 @@ struct NameSuggestionsTests {
         let readings = suggested.likely.compactMap { occurrence[$0.scientificName] }
         #expect(readings == readings.sorted(by: >) && readings.allSatisfy { $0 > 0.9 }, "the likeliest first: \(readings)")
 
-        // A search is where the place tells: the hummingbirds that live in Los Angeles before the world's.
+        // A search is where the place tells: the field guide's hummingbirds, the one that lives in Los Angeles first and the
+        // eastern one last, then the Los Angeles hummingbirds the continent's field guide doesn't describe before the world's.
         let hummingbirds = names.search("hummingbird", in: here)
-        #expect(hummingbirds.fieldGuide.map(\.commonName) == ["Anna's Hummingbird", "Allen's Hummingbird", "Black-chinned Hummingbird"])
-        #expect(hummingbirds.others.prefix(2).map(\.commonName) == ["Rufous Hummingbird", "Costa's Hummingbird"], "western hummingbirds no field guide here describes")
+        #expect(hummingbirds.fieldGuide.map(\.commonName) == ["Anna's Hummingbird", "Rufous Hummingbird", "Black-chinned Hummingbird", "Ruby-throated Hummingbird"])
+        #expect(hummingbirds.others.prefix(2).map(\.commonName) == ["Allen's Hummingbird", "Costa's Hummingbird"], "western hummingbirds no field guide here describes")
         #expect(names.search("hummingbird").others.first?.commonName.hasPrefix("A") == true, "by name without a place")
     }
 
@@ -249,7 +250,7 @@ extension CaptureAccessibilityTests {
         #expect(harness.run.coordinate == nil)
         let screen = NameBirdView(unnamed: try #require(harness.run.capture(Self.photo()))) {}.environment(\.occurrenceModel, Self.geomodel)
         let labels = try await Screens.walk(screen, harness: harness, typeSize: typeSize, inStack: false) { labels in
-            labels.contains("In your field guides") && labels.contains { $0.hasPrefix("\(BundledPack.otherHummingbird.name), ") }
+            labels.contains("In your field guides") && labels.contains { $0.hasPrefix("\(BundledPack.firstByName.name), ") }
         }
         await harness.run.stop()
 
@@ -258,8 +259,8 @@ extension CaptureAccessibilityTests {
         let heard = try #require(labels.firstIndex(of: "Heard this run"), "\(labels)")
         let phoebe = try #require(labels.firstIndex { $0.hasPrefix("\(BundledPack.phoebe.name), ") }, "\(labels)")
         let guides = try #require(labels.firstIndex(of: "In your field guides"), "\(labels)")
-        let allens = try #require(labels.firstIndex { $0.hasPrefix("\(BundledPack.otherHummingbird.name), ") }, "\(labels)")
-        #expect(heard < phoebe && phoebe < guides && guides < allens, "\(labels)")
+        let firstByName = try #require(labels.firstIndex { $0.hasPrefix("\(BundledPack.firstByName.name), ") }, "\(labels)")
+        #expect(heard < phoebe && phoebe < guides && guides < firstByName, "\(labels)")
         #expect(!labels.contains("Likely here now"), "no place, so the section is left out: \(labels)")
     }
 

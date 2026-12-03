@@ -10,28 +10,29 @@ import UIKit
 // Issue #214 (of #206): the Continental edition, the patch of the North America set. The maintainer picked candidate E of
 // #213 "as painted": a wide rectangle with softly rounded corners, golden cord, lavender-grey twill. Its seven samples came
 // out 1.35 to 1.57 wide to 1 tall (the two kept ones 1.41 and 1.40; 1.42 and 1.43 without the rim of card the pack trims),
-// so the app draws it 1.42 wide. The North America pack doesn't exist yet (#215), so the set here is a stand-in: its id, its
-// names, two of its birds and a box over the middle of the continent.
+// so the app draws it 1.42 wide. The set here is a stand-in: its id, its names, two birds and a box over the middle of the
+// continent. The bird found is one the bundled North America pack (#220) leaves out of its 300, so its patch is the
+// edition's blank, with no painting over the twill.
 @Suite("The Continental edition", .serialized)
 @MainActor
 struct ContinentalEditionTests {
     typealias Screens = ScreenAccessibilityTests
 
     static let setID = "north-america"
-    static let northAmerica = CardSet(id: setID, name: "North America", edition: "Continental edition", species: ["Corvus brachyrhynchos", "Turdus migratorius"], regions: [
+    static let northAmerica = CardSet(id: setID, name: "North America", edition: "Continental edition", species: ["Corvus brachyrhynchos", "Tympanuchus pallidicinctus"], regions: [
         CardSet.Region(name: "The middle of the continent", polygons: [[[
             CardSet.Point(longitude: -110, latitude: 30), CardSet.Point(longitude: -85, latitude: 30), CardSet.Point(longitude: -85, latitude: 48), CardSet.Point(longitude: -110, latitude: 48), CardSet.Point(longitude: -110, latitude: 30),
         ]]]),
     ])
-    static let robin = "Turdus migratorius_American Robin"
+    static let prairieChicken = "Tympanuchus pallidicinctus_Lesser Prairie-Chicken"
     static let kansas = Coordinate(latitude: 38.5, longitude: -98.3, accuracy: 10)
     static let edition = PatchEdition.of(setID: setID)
     static let light = UITraitCollection { $0.userInterfaceStyle = .light }
 
-    /// The app's objects with one robin found in Kansas, and a collection that knows the stand-in set.
+    /// The app's objects with one prairie chicken found in Kansas, and a collection that knows the stand-in set.
     static func found() throws -> (harness: Screens.Harness, store: CollectionStore, patch: CardCollection.Patch) {
         let harness = try Screens.Harness(seeded: false)
-        harness.album.mainContext.insert(Sighting(speciesID: robin, confirmedAt: .now, location: kansas, soundConfidence: 0.9, source: .phone))
+        harness.album.mainContext.insert(Sighting(speciesID: prairieChicken, confirmedAt: .now, location: kansas, soundConfidence: 0.9, source: .phone))
         try harness.album.mainContext.save()
         let store = CollectionStore(container: harness.album, sets: { [northAmerica] })
         let patch = try #require(store.collection.patches(in: setID).first)
@@ -151,7 +152,7 @@ struct ContinentalEditionTests {
         #expect(drawn.twillShare > 0.3, "\(surface): lavender-grey twill inside the cord: \(drawn.twillShare)", sourceLocation: sourceLocation)
     }
 
-    @Test("a robin found in the middle of the continent is a Continental patch on its board: the wide blank in golden cord and lavender twill, read as Continental edition")
+    @Test("a prairie chicken found in the middle of the continent is a Continental patch on its board: the wide blank in golden cord and lavender twill, read as Continental edition")
     func onTheBoard() async throws {
         let (harness, store, patch) = try Self.found()
         #expect(patch.placement.setID == Self.setID)
@@ -160,7 +161,7 @@ struct ContinentalEditionTests {
         try Self.expectContinental(image, "the board", minimumWidth: 90)
 
         let labels = try await Screens.walk(ScrollView { board }, harness: harness) { $0.contains { $0.contains("edition patch") } }
-        #expect(labels.contains { $0.hasPrefix("American Robin, Continental edition patch, seen once, sewn ") }, "\(labels)")
+        #expect(labels.contains { $0.hasPrefix("Lesser Prairie-Chicken, Continental edition patch, seen once, sewn ") }, "\(labels)")
     }
 
     @Test("its page shows the same patch large, and VoiceOver reads its edition in the patch's sentence and in the words under it")
@@ -172,7 +173,7 @@ struct ContinentalEditionTests {
 
         let labels = try await Screens.walk(page, harness: harness) { $0.contains("Turn over") && $0.contains { $0.contains("edition patch") } }
         Screens.expectClean(labels, screen: "A Continental patch's page")
-        #expect(labels.contains { $0.hasPrefix("American Robin, Continental edition patch, seen once, sewn ") }, "\(labels)")
+        #expect(labels.contains { $0.hasPrefix("Lesser Prairie-Chicken, Continental edition patch, seen once, sewn ") }, "\(labels)")
         #expect(labels.contains("Continental edition, No. 002"), "the words under the patch: \(labels)")
     }
 
@@ -191,7 +192,7 @@ struct ContinentalEditionTests {
 
     @Test("the widget's picture of it is the wide patch, smaller than the square the widget budgets for")
     func inTheWidget() throws {
-        let image = try #require(FlatPatch.render(loaded: nil, edition: Self.edition, tag: "American Robin", width: LatestPatchPublisher.patchWidth, scale: LatestPatchPublisher.patchScale))
+        let image = try #require(FlatPatch.render(loaded: nil, edition: Self.edition, tag: "Lesser Prairie-Chicken", width: LatestPatchPublisher.patchWidth, scale: LatestPatchPublisher.patchScale))
         #expect(abs(image.size.width - (LatestPatchPublisher.patchWidth + FlatPatch.room * 2)) < 1)
         #expect(abs(image.size.height - (LatestPatchPublisher.patchWidth / 1.42 + FlatPatch.room * 2)) < 1, "as tall as the patch, not as its width: \(image.size)")
         let drawn = try Self.cloth(in: image)

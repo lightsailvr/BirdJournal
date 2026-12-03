@@ -124,7 +124,7 @@ extension PatchLightPixelTests {
         return (art, loaded, threads, patch.stitchBounds)
     }
 
-    @Test("the real pack's threads: every band that shows, the cord last in the edition's olive, each a real colour of its own", .tags(.losAngelesContent))
+    @Test("the real pack's threads: every band that shows, the cord last in the edition's olive, each a real colour of its own", .tags(.bundledPackContent))
     func realThreads() async throws {
         let (_, _, threads, bounds) = try await Self.finch()
         #expect(threads.count >= bounds.count - 2, "\(threads.count) threads of \(bounds.count - 1) bands")
@@ -199,7 +199,7 @@ extension PatchLightPixelTests {
             }
         }
         #expect(maxX - minX > 280, "the patch is on screen")
-        #expect(maxY - minY > 280, "the patch is on screen")
+        #expect(CGFloat(maxY - minY) > 280 / edition.aspect, "the patch is on screen, as tall as its edition's shape is for its width")
         let (midX, midY, inset) = ((minX + maxX) / 2, (minY + maxY) / 2, 5)
 
         /// The mean difference per pixel between two renders in a small box on the cord.

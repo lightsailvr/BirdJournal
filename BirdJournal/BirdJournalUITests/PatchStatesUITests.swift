@@ -48,12 +48,12 @@ final class PatchStatesUITests: XCTestCase {
         let app = launch(seeded + ["-autoScreen", "set"])
         let row = app.buttons.matching(identifier: "set-species-silhouette").firstMatch
         XCTAssertTrue(row.waitForExistence(timeout: 15), "screen: \(app.debugDescription.prefix(3000))")
-        XCTAssertEqual(row.label, "\(BundledPack.goose.paddedNumber), \(BundledPack.goose.name), still out there")
+        XCTAssertEqual(row.label, "\(BundledPack.firstBird.paddedNumber), \(BundledPack.firstBird.name), still out there")
         XCTAssertTrue(app.staticTexts["\(BundledPack.speciesCount - 3) still out there"].exists, "one count, once, as a heading; screen: \(app.debugDescription.prefix(3000))")
         XCTAssertFalse(app.staticTexts["Not yet found here"].exists)
         row.tap()
-        XCTAssertTrue(app.staticTexts[BundledPack.goose.name].waitForExistence(timeout: 10), "screen: \(app.debugDescription.prefix(3000))")
-        XCTAssertTrue(app.staticTexts[BundledPack.goose.scientificName].exists, "the Atlas profile")
+        XCTAssertTrue(app.staticTexts[BundledPack.firstBird.name].waitForExistence(timeout: 10), "screen: \(app.debugDescription.prefix(3000))")
+        XCTAssertTrue(app.staticTexts[BundledPack.firstBird.scientificName].exists, "the Atlas profile")
     }
 
     @MainActor
@@ -65,17 +65,17 @@ final class PatchStatesUITests: XCTestCase {
         let yours = element(app, "profile-your-cards")
         XCTAssertTrue(yours.waitForExistence(timeout: 10), "screen: \(app.debugDescription.prefix(3000))")
         yours.tap()
-        XCTAssertTrue(app.staticTexts["No sightings of \(BundledPack.goose.name) yet"].waitForExistence(timeout: 10), "screen: \(app.debugDescription.prefix(3000))")
+        XCTAssertTrue(app.staticTexts["No sightings of \(BundledPack.firstBird.name) yet"].waitForExistence(timeout: 10), "screen: \(app.debugDescription.prefix(3000))")
         XCTAssertTrue(element(app, "species-set-number").exists, "its number")
-        XCTAssertEqual(element(app, "species-set-number").label, "Number \(BundledPack.goose.number) of \(BundledPack.speciesCount) in \(BundledPack.setName)")
+        XCTAssertEqual(element(app, "species-set-number").label, "Number \(BundledPack.firstBird.number) of \(BundledPack.speciesCount) in \(BundledPack.setName)")
         XCTAssertFalse(app.buttons["board-patch"].exists, "no patch for a bird you haven't found")
         app.buttons["Open in Atlas"].tap()
-        XCTAssertTrue(app.staticTexts[BundledPack.goose.scientificName].waitForExistence(timeout: 10), "its Atlas profile: \(app.debugDescription.prefix(3000))")
+        XCTAssertTrue(app.staticTexts[BundledPack.firstBird.scientificName].waitForExistence(timeout: 10), "its Atlas profile: \(app.debugDescription.prefix(3000))")
     }
 
     @MainActor
     func testAnUnfoundBirdsStartListeningGoesToListen() throws {
-        let app = launch(seeded + ["-autoCardSpecies", BundledPack.goose.scientificName, "-autoScreen", "species"])
+        let app = launch(seeded + ["-autoCardSpecies", BundledPack.firstBird.scientificName, "-autoScreen", "species"])
         let start = app.buttons["Start listening"]
         XCTAssertTrue(start.waitForExistence(timeout: 15), "screen: \(app.debugDescription.prefix(3000))")
         start.tap()

@@ -256,8 +256,8 @@ struct ScreenAccessibilityTests {
     func setFaces(typeSize: DynamicTypeSize) async throws {
         let harness = try Harness()
         let client = try #require(harness.circles.client as? FakeCircleClient)
-        let goose = FriendBirds.Species(speciesID: BundledPack.goose.label, scientificName: BundledPack.goose.scientificName, commonName: BundledPack.goose.name, method: .seen)
-        let egyptian = FriendBirds.Species(speciesID: BundledPack.otherGoose.label, scientificName: BundledPack.otherGoose.scientificName, commonName: BundledPack.otherGoose.name, method: .seen)
+        let goose = FriendBirds.Species(speciesID: BundledPack.firstBird.label, scientificName: BundledPack.firstBird.scientificName, commonName: BundledPack.firstBird.name, method: .seen)
+        let egyptian = FriendBirds.Species(speciesID: BundledPack.secondBird.label, scientificName: BundledPack.secondBird.scientificName, commonName: BundledPack.secondBird.name, method: .seen)
         client.setMoreCompared([goose, egyptian], friendID: "maya")
         client.setMoreCompared([egyptian], friendID: "jo")
         let labels = try await Self.walk(SetView(id: PackIndex.bundledPackID), harness: harness, typeSize: typeSize) { labels in
@@ -265,8 +265,8 @@ struct ScreenAccessibilityTests {
         }
         Self.expectClean(labels, screen: "Set's friends")
         Self.expectOneWordPerThing(labels, screen: "Set's friends")
-        #expect(labels.contains("\(BundledPack.goose.paddedNumber), \(BundledPack.goose.name), still out there, Maya Ortiz has this bird"), "\(labels)")
-        #expect(labels.contains("\(BundledPack.otherGoose.paddedNumber), \(BundledPack.otherGoose.name), still out there, Jo Park and Maya Ortiz have this bird"), "\(labels)")
+        #expect(labels.contains("\(BundledPack.firstBird.paddedNumber), \(BundledPack.firstBird.name), still out there, Maya Ortiz has this bird"), "\(labels)")
+        #expect(labels.contains("\(BundledPack.secondBird.paddedNumber), \(BundledPack.secondBird.name), still out there, Jo Park and Maya Ortiz have this bird"), "\(labels)")
         if typeSize == .large {
             #expect(labels.contains("\(BundledPack.hummingbird.paddedNumber), \(BundledPack.hummingbird.name), still out there"), "Jo has it, and so do you, Uncharted: by species, no face: \(labels)")
         }
@@ -470,7 +470,7 @@ struct ScreenAccessibilityTests {
         #expect(lore < about)
 
         // A bird you haven't found reads the same, with no link.
-        let unfound = try await Self.walk(BirdProfileView(scientificName: BundledPack.goose.scientificName, commonName: BundledPack.goose.name), harness: harness, typeSize: typeSize) { labels in
+        let unfound = try await Self.walk(BirdProfileView(scientificName: BundledPack.firstBird.scientificName, commonName: BundledPack.firstBird.name), harness: harness, typeSize: typeSize) { labels in
             labels.contains("About this bird")
         }
         #expect(!unfound.contains { $0.hasPrefix("Your patch") }, "\(unfound)")
@@ -610,9 +610,10 @@ struct ScreenAccessibilityTests {
         #expect(card.contains("AI illustration"), "the generic patch is one (#222): \(card)")
     }
 
-    // A set the phone knows from the index and whose pack it doesn't have: Coastal (a stand-in for San Diego, around the
-    // seeded gallery's Balboa Park), with its download held open. It takes no sighting until its pack is on the phone
-    // (issue #207), so the gallery's six sightings there are the bird's Uncharted patch.
+    // A set the phone knows from the index and whose pack it doesn't have: Coastal (a stand-in for San Diego, around
+    // Balboa Park), with its download held open. It takes no sighting until its pack is on the phone (issue #207), so six
+    // sightings there are the bundled North America set's (#220); the gallery seeds its six in Ensenada, outside every set,
+    // where they are the bird's Uncharted patch.
 
     private static let sanDiego = try! PackSet.decode(from: Data("""
     {"id": "us-ca-sd", "name": "San Diego", "edition": {"name": "Coastal edition", "theme": "Sea cliffs"}, "taxonomy": "IOC",
@@ -632,21 +633,22 @@ struct ScreenAccessibilityTests {
         override func stopLoading() {}
     }
 
-    private static func sanDiegoHarness() throws -> Harness {
+    private static func sanDiegoHarness(elsewhere: Coordinate = DebugSeeds.ensenada) throws -> Harness {
         let configuration = URLSessionConfiguration.ephemeral
         configuration.protocolClasses = [StalledDownload.self]
         let harness = try Harness(seeded: false, index: PackIndex(packs: [sanDiegoPack]), session: URLSession(configuration: configuration))
-        DebugSeeds.seedGallery(context: harness.album.mainContext, frames: harness.frames)
+        DebugSeeds.seedGallery(context: harness.album.mainContext, frames: harness.frames, elsewhere: elsewhere)
         return harness
     }
 
-    @Test("A bird found in a set whose pack isn't on the phone is its Uncharted patch, the generic one, with nothing on its way while that pack downloads")
+    @Test("A bird found in a set whose pack isn't on the phone is the bundled set's patch, with nothing on its way while that pack downloads")
     func aSetNotOnThePhoneTakesNoSighting() async throws {
-        let harness = try Self.sanDiegoHarness()
+        let harness = try Self.sanDiegoHarness(elsewhere: DebugSeeds.balboaPark)
         let state = CollectionState()
-        state.board = .uncharted
-        // The six seeded in San Diego: only a set whose pack is on the phone takes a sighting (issue #207).
-        let finch = "\(BundledPack.finch.name), Uncharted patch, seen 6 times, sewn "
+        state.board = .set(id: BundledPack.id)
+        // The six seeded in San Diego: only a set whose pack is on the phone takes a sighting (issue #207), so they join the
+        // nine in Griffith Park on the bird's North America patch (#220).
+        let finch = "\(BundledPack.finch.name), \(BundledPack.editionName) patch, seen 15 times, sewn "
         #expect(harness.library.set(id: "us-ca-sd") != nil && harness.library.pack(id: "us-ca-sd") == nil)
         #expect(harness.collectionStore.collection.patch(scientificName: BundledPack.finch.scientificName, setID: "us-ca-sd") == nil)
         let waiting = try await Self.walk(JournalView(state: state), harness: harness) { $0.contains { $0.hasPrefix(finch) } }
@@ -659,11 +661,11 @@ struct ScreenAccessibilityTests {
             try await Task.sleep(for: .milliseconds(50))
         }
         #expect(harness.library.patchArtState(scientificName: BundledPack.finch.scientificName, setID: "us-ca-sd") == .beingSewn, "the download is in flight")
-        // Nothing is on its way for an Uncharted patch: the sightings move to the set when its pack is on the phone.
+        // Nothing is on its way for the bundled set's patch: the sightings move to the set when its pack is on the phone.
         let downloading = try await Self.walk(JournalView(state: state), harness: harness) { $0.contains { $0.hasPrefix(finch) } }
         Self.expectClean(downloading, screen: "Board, pack on its way")
         #expect(downloading.contains { $0.hasPrefix(finch) && !$0.hasSuffix(", art on its way") }, "\(downloading)")
-        let key = CardCollection.Patch.Key(speciesID: BundledPack.finch.label, setID: nil)
+        let key = CardCollection.Patch.Key(speciesID: BundledPack.finch.label, setID: BundledPack.id)
         let page = try await Self.walk(PatchDetailView(key: key), harness: harness) { $0.contains("Turn over") }
         Self.expectClean(page, screen: "Page, pack on its way")
         #expect(page.contains { $0.hasPrefix(finch) && !$0.hasSuffix(", art on its way") }, "\(page)")
@@ -675,7 +677,7 @@ struct ScreenAccessibilityTests {
         #expect(harness.library.patchArtState(scientificName: BundledPack.finch.scientificName, setID: "us-ca-sd") == .tagged, "a cancelled download leaves nothing on its way")
     }
 
-    @Test("A bird's patches across places: each reads the bird's name, the Uncharted one of a set whose pack isn't on the phone too", arguments: sizes)
+    @Test("A bird's patches across places: each reads the bird's name, the Uncharted one outside every set too", arguments: sizes)
     func speciesPatches(typeSize: DynamicTypeSize) async throws {
         let harness = try Self.sanDiegoHarness()
         let labels = try await Self.walk(SpeciesPatchesView(scientificName: BundledPack.finch.scientificName, commonName: BundledPack.finch.name), harness: harness, typeSize: typeSize) { labels in

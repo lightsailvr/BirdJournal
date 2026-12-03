@@ -23,22 +23,23 @@ the phone knows every set before downloading its pack.
 
 ## Where the built packs come from
 
-Built packs are **not committed**: the Los Angeles pack is about 160 species and 150 MB of JPEGs. `manifest.json`
+Built packs are **not committed**: the North America pack is 300 species and about 240 MB. `manifest.json`
 pins each pack to a zip on this repository's GitHub Releases (name, release tag, asset name, SHA-256, byte count, and
 whether the app bundles it), and `scripts/download-pack.sh` fetches, verifies and unpacks the bundled ones into
 `packs/<id>/` (the Xcode Cloud post-clone hook runs it after the models). The other packs are what the phone downloads
 (issue #13): `scripts/publish-pack-index.sh` lists every pack of the manifest as `index.json` on the rolling `packs`
 release, and the app's `PackLibrary` fetches that index, downloads a zip, checks its SHA-256 and unpacks it under
 Application Support/Packs. The repository is public, so no credentials are needed (a logged-in `gh` CLI or a `GITHUB_TOKEN` is used when
-present); the script keeps the zips under `build/pack-downloads/`: everything under `packs/` ships in the app's resource bundle, so nothing but packs may live here. Everything under `packs/` except this file and `manifest.json` is gitignored.
+present); the script keeps the zips under `build/pack-downloads/`: everything under `packs/` ships in the app's resource bundle, so nothing but the bundled packs may live here. A run without a pack id removes every other folder under `packs/` (#220: the Los Angeles folder left from when the app bundled it), and `scripts/download-pack.sh <id>` for a pack the app doesn't bundle unpacks it under `build/packs/<id>/`. Everything under `packs/` except this file and `manifest.json` is gitignored.
 
-`us-ca-la` is the pack bundled in the app: the `Pack` package target's `Sources/Pack/Packs` folder is a symlink to
+`north-america` is the pack bundled in the app (since #220; Los Angeles, `us-ca-la`, was until then and is now a download like the other regional packs): the `Pack` package target's `Sources/Pack/Packs` folder is a symlink to
 this directory and is declared as a package resource, so the pack ships in the package's resource bundle and
 `SpeciesPack.bundled()` reads it offline. The `PackTests` bundle reads it too, so run the download before the tests.
 
 Local Xcode builds and `scripts/build-and-test.sh` run `scripts/check-bundled-packs.py` before building. It fails
 when a bundled pack's `.unpacked-sha256` differs from the manifest, its SQLite is missing, or the database's id/version
-does not match the pin, and names `scripts/download-pack.sh` as the repair. It reads only local files and never
+does not match the pin, or when a folder under `packs/` is not a bundled pack's, and names `scripts/download-pack.sh` as
+the repair. It reads only local files and never
 downloads during a build. Run `python3 -m unittest discover -s scripts/tests -v` to exercise the guard with temporary packs.
 
 On the phone, a downloaded copy replaces the bundled pack only when its installed version is newer. Copies at or

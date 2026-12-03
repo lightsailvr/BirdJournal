@@ -79,8 +79,9 @@ struct PackImage: View {
 /// and a slot this side of `tallest` shows them whole. Only the file's header is read, once, so the page lays out at the
 /// photo's size the first time, before the picture has decoded.
 enum PhotoSlot {
-    /// As tall as a slot gets on a phone's page, 3:4: anything narrower is cropped from the middle.
-    static let tallest: CGFloat = 3 / 4
+    /// As tall as a slot gets on a phone's page, 9:16, the narrowest of the bundled pack's first photos (3:4 until North
+    /// America's 300 came with the app in #220): anything narrower is cropped from the middle.
+    static let tallest: CGFloat = 9 / 16
     static let widest: CGFloat = 2.4
     /// A photo whose size can't be read.
     static let standard: CGFloat = 3 / 2

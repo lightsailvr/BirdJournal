@@ -29,8 +29,9 @@ import UIKit
 /// - `-seedNewestAt <place>` adds a sighting just now at one of `-autoLocation`'s places, so its set is the newest sighting's.
 /// - `-seedNoLocation "Turdus merula_Common Blackbird,…"` adds a sighting of each of those BirdNET labels just now with no
 ///   location, on top of any other seed, the first the newest: Uncharted whatever the bird, with the generic patch (issue #222).
-/// - `-seedGallery YES` adds fifteen cards of the finch (`SampleBirds`) over three weeks, nine in Griffith Park and six in San Diego, for
-///   the species' patches (issue #134).
+/// - `-seedGallery YES` adds fifteen cards of the finch (`SampleBirds`) over three weeks, nine in Griffith Park and six across the
+///   border in Ensenada, for the species' patches (issue #134): the bundled set's and an Uncharted one (San Diego until #220, whose
+///   sightings the bundled North America set now takes).
 /// - `-autoScreen find` opens a find's page (`-autoFind <owner>/<sighting>`, by default Maya's phoebe), and `circle-info` a
 ///   Guild's Info sheet (issue #150). `-fakeCircles one|shared|reference` seeds one Guild, finds in two, and the reference picture's.
 /// - `-autoScreen <name>` opens a screen: `listen`, `listening` (starts a phone run; `-autoPhoneListening <wav>`
@@ -775,23 +776,28 @@ enum DebugSeeds {
     /// The birds `5-compare.png` says are yours (issue #150), for its side-by-side: two you share with Maya, and three only you have.
     static func seedReferenceBirds(context: ModelContext) {
         let griffithPark = Coordinate(latitude: 34.1365, longitude: -118.2942, accuracy: 15)
-        let birds = [SampleBirds.phoebe, SampleBirds.finch, SampleBirds.hummingbird, SampleBirds.dove, SampleBirds.goose].map(\.label)
+        let birds = [SampleBirds.phoebe, SampleBirds.finch, SampleBirds.hummingbird, SampleBirds.dove, SampleBirds.firstBird].map(\.label)
         for (index, label) in birds.enumerated() {
             context.insert(Sighting(speciesID: label, confirmedAt: Date.now.addingTimeInterval(Double(-index - 1) * 3600), location: griffithPark, soundConfidence: 0.8, frameImagePath: nil, source: .phone, note: nil))
         }
         try? context.save()
     }
 
+    /// Ensenada, Baja California: outside the United States and Canada, so outside every set.
+    static let ensenada = Coordinate(latitude: 31.8667, longitude: -116.6050, accuracy: 15)
+    /// Balboa Park, San Diego.
+    static let balboaPark = Coordinate(latitude: 32.7341, longitude: -117.1446, accuracy: 15)
+
     /// Fifteen sightings of the finch over three weeks for the species' patches (issue #53): nine around Griffith Park
-    /// and six in Balboa Park in San Diego, two of them on one day, some Seen, some with a glasses photo, each
-    /// with the rarity the real geomodel gives it: a patch of the set Griffith Park is in seen nine times and a San Diego one seen six.
-    static func seedGallery(context: ModelContext, frames: FrameStore?) {
+    /// and six `elsewhere` (Ensenada unless a test names another place), two of them on one day, some Seen, some with a
+    /// glasses photo, each with the rarity the real geomodel gives it: a patch of the set Griffith Park is in seen nine
+    /// times and one of the other place's seen six (Uncharted, in Ensenada; San Diego's own set was the other until #220).
+    static func seedGallery(context: ModelContext, frames: FrameStore?, elsewhere: Coordinate = ensenada) {
         let griffithPark = Coordinate(latitude: 34.1365, longitude: -118.2942, accuracy: 15)
-        let balboaPark = Coordinate(latitude: 32.7341, longitude: -117.1446, accuracy: 15)
         let hoursAgo: [Double] = [2, 5, 26, 50, 74, 76, 120, 170, 200, 260, 300, 340, 410, 460, 500]
         let rarity = BundledIdentification.rarityReader()
         for (index, hours) in hoursAgo.enumerated() {
-            let location = [3, 4, 5, 9, 10, 12].contains(index) ? balboaPark : griffithPark
+            let location = [3, 4, 5, 9, 10, 12].contains(index) ? elsewhere : griffithPark
             let frame = index.isMultiple(of: 3) ? try? frames?.write(jpeg: frameJPEG()) : nil
             let sighting = Sighting(
                 speciesID: SampleBirds.finch.label,

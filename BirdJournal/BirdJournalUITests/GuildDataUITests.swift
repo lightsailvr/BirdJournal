@@ -150,7 +150,7 @@ final class GuildDataUITests: XCTestCase {
         XCTAssertTrue(duck.label.contains(BundledPack.duck.name), duck.label)
 
         // Jo has the goose, and so do you: no face.
-        let goose = app.buttons.matching(NSPredicate(format: "label CONTAINS '\(BundledPack.goose.name)'")).firstMatch
+        let goose = app.buttons.matching(NSPredicate(format: "label CONTAINS '\(BundledPack.firstBird.name)'")).firstMatch
         XCTAssertTrue(goose.exists)
         XCTAssertFalse(goose.label.contains("Jo Park"), goose.label)
 

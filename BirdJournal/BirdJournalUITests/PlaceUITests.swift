@@ -23,7 +23,12 @@ final class PlaceUITests: XCTestCase {
 
     @MainActor
     func testAFreshInstallOfflineShowsThePaintingOfThePlaceItsIn() {
-        for (place, set) in [("joshua-tree", "California Deserts"), ("orlando", "Orlando & Space Coast"), ("san-diego", "San Diego"), ("oakland", "SF Bay Area"), ("griffith", BundledPack.setName)] {
+        // Outside every regional set, in Kansas or Chicago, it is the bundled North America set's plate (#220); Griffith Park is
+        // in Los Angeles, whose field guide is a download.
+        for (place, set) in [
+            ("joshua-tree", "California Deserts"), ("orlando", "Orlando & Space Coast"), ("san-diego", "San Diego"), ("oakland", "SF Bay Area"), ("griffith", "Los Angeles"),
+            ("kansas", BundledPack.setName), ("chicago", BundledPack.setName),
+        ] {
             let app = launch(["-autoLocation", place])
             expectPainting(of: set, in: app)
             // Only the bundled set's field guide is on this phone: the others say that birds found there aren't sewn into them (issue #207).
@@ -34,8 +39,8 @@ final class PlaceUITests: XCTestCase {
     }
 
     /// The set you're in beats your newest sighting's. Outside every set, or with location denied, it's your last set: the
-    /// set of the newest sighting that a set took. San Diego's field guide isn't on this phone, so a sighting there is
-    /// Uncharted (issue #207) and leaves the bundled set, where it used to make San Diego the last set.
+    /// set of the newest sighting that a set took. San Diego's field guide isn't on this phone, so a sighting there is the
+    /// bundled North America set's (#220; Uncharted before it, #207), and Kansas is inside North America.
     @MainActor
     func testTheFallbackOrderWithSightings() {
         let inSanDiego = ["-seedNewestAt", "san-diego"]
@@ -69,7 +74,8 @@ final class PlaceUITests: XCTestCase {
     /// The name, not just its words, opens the page, and the thread beside it takes no touch from the patches below.
     @MainActor
     func testTheLocalSetAndItsLatestPatchOpen() {
-        let app = launch(["-seedJournal", "YES", "-autoLocation", "griffith"])
+        // The seeded journal's Griffith Park sightings are the bundled set's, and Kansas is in that set and no other.
+        let app = launch(["-seedJournal", "YES", "-autoLocation", "kansas"])
         expectPainting(of: BundledPack.setName, in: app)
         let patch = app.buttons.matching(identifier: "board-patch").firstMatch
         if !patch.waitForExistence(timeout: 5) || !patch.isHittable { app.swipeUp() }

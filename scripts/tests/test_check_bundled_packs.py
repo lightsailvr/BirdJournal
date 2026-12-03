@@ -57,6 +57,13 @@ class BundledPackCheckTests(unittest.TestCase):
             connection.execute("UPDATE pack SET version = 11")
         self.run_check(False)
 
+    def test_a_folder_of_a_pack_the_manifest_does_not_bundle_fails(self):
+        """#220: everything under packs/ ships in the app, so a leftover Los Angeles folder beside North America would too."""
+        stale = self.packs / "not-bundled"
+        stale.mkdir()
+        (stale / ".unpacked-sha256").write_text("unused\n")
+        self.assertIn("not-bundled", self.run_check(False).stderr)
+
     def test_invalid_database_fails(self):
         (self.folder / "pack.sqlite").write_text("not SQLite")
         self.run_check(False)

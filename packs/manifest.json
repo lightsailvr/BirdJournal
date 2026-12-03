@@ -2,21 +2,6 @@
   "comment": "Built species packs, published as zips on this repository's GitHub Releases. Written by scripts/pin-pack.sh after scripts/build-pack.sh; never edit the checksum by hand. A pack marked bundled is fetched into packs/<id>/ by scripts/download-pack.sh and ships in the app; the others are what the phone downloads, listed for it by scripts/publish-pack-index.sh as index.json on the `packs` release.",
   "packs": [
     {
-      "id": "us-ca-la",
-      "name": "Los Angeles",
-      "version": 12,
-      "bundled": true,
-      "release": "pack-us-ca-la-v12",
-      "asset": "us-ca-la.zip",
-      "sha256": "10aa4bfc93f1fc0c1f7c80b47491f7a48d296b8171ba2c60fc9c7df3e212e281",
-      "bytes": 193677614,
-      "species": 160,
-      "photos": 785,
-      "sounds": 266,
-      "region": "Los Angeles County, California, US",
-      "schema_version": 5
-    },
-    {
       "id": "us-ca-sd",
       "name": "San Diego",
       "version": 5,
@@ -122,10 +107,25 @@
       "schema_version": 5
     },
     {
+      "id": "us-ca-la",
+      "name": "Los Angeles",
+      "version": 12,
+      "bundled": false,
+      "release": "pack-us-ca-la-v12",
+      "asset": "us-ca-la.zip",
+      "sha256": "10aa4bfc93f1fc0c1f7c80b47491f7a48d296b8171ba2c60fc9c7df3e212e281",
+      "bytes": 193677614,
+      "species": 160,
+      "photos": 785,
+      "sounds": 266,
+      "region": "Los Angeles County, California, US",
+      "schema_version": 5
+    },
+    {
       "id": "north-america",
       "name": "North America",
       "version": 1,
-      "bundled": false,
+      "bundled": true,
       "release": "pack-north-america-v1",
       "asset": "north-america.zip",
       "sha256": "9d1f8b16dec6cfd985f694da9be39b8ee839ae905daffde0d9974c2fb8cca92f",

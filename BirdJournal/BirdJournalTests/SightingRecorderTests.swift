@@ -178,23 +178,29 @@ struct SightingRecorderSetTests {
     }
 }
 
-// Issue #54: the bundled Los Angeles pack's own set, its real simplified boundary carried into the collection.
+// Issue #54: the bundled pack's own set, its real simplified boundary carried into the collection (North America's since #220:
+// the United States and Canada, a little offshore).
 @Suite("Bundled set placement")
 @MainActor
 struct BundledSetPlacementTests {
-    @Test("a Griffith Park House Finch gets its Los Angeles number from the shipped boundary; Balboa Park is outside it", .tags(.losAngelesContent))
+    @Test("a House Finch gets its North America number from the shipped boundary in Griffith Park, Toronto, Honolulu and on Santa Monica Pier; Tijuana and London are outside it", .tags(.bundledPackContent))
     func shippedBoundary() throws {
         let packSet = try #require(try SpeciesPack.bundled().set)
         let set = CardSet(packSet)
-        let number = try #require(packSet.species.firstIndex { $0.scientificName == "Haemorhous mexicanus" }) + 1
         let finch = "Haemorhous mexicanus_House Finch"
         let griffithPark = Coordinate(latitude: 34.1365, longitude: -118.2942, accuracy: 15)
-        let balboaPark = Coordinate(latitude: 32.7341, longitude: -117.1446, accuracy: 15)
-        let catalina = Coordinate(latitude: 33.3879, longitude: -118.4163, accuracy: 15)
+        let toronto = Coordinate(latitude: 43.6532, longitude: -79.3832, accuracy: 15)
+        let honolulu = Coordinate(latitude: 21.3069, longitude: -157.8583, accuracy: 15)
+        let santaMonicaPier = Coordinate(latitude: 34.0087, longitude: -118.4987, accuracy: 15)
+        let tijuana = Coordinate(latitude: 32.5149, longitude: -117.0382, accuracy: 15)
+        let london = Coordinate(latitude: 51.5072, longitude: -0.1276, accuracy: 15)
 
         let placed = CardSet.placement(speciesID: finch, at: griffithPark, in: [set])
-        #expect(placed == .numbered(setID: BundledPack.id, setName: "Los Angeles", edition: packSet.edition.name, number: number, total: packSet.species.count))
-        #expect(CardSet.placement(speciesID: finch, at: catalina, in: [set]).setID == BundledPack.id, "Santa Catalina Island is part of the county")
-        #expect(CardSet.placement(speciesID: finch, at: balboaPark, in: [set]) == .uncharted)
+        #expect(placed == .numbered(setID: "north-america", setName: "North America", edition: "Continental edition", number: 231, total: 300))
+        for place in [toronto, honolulu, santaMonicaPier] {
+            #expect(CardSet.placement(speciesID: finch, at: place, in: [set]) == placed, "\(place)")
+        }
+        #expect(CardSet.placement(speciesID: finch, at: tijuana, in: [set]) == .uncharted, "Mexico is outside it")
+        #expect(CardSet.placement(speciesID: finch, at: london, in: [set]) == .uncharted)
     }
 }

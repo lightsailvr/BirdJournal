@@ -85,7 +85,7 @@ struct PackArtTests {
         #expect(pack.species.filter { $0.patch != nil }.count + gaps.count == pack.species.count)
     }
 
-    @Test("the bundled pack, patches and all, stays inside its budget: 200 MB, or its stated exception", .tags(.losAngelesContent))
+    @Test("the bundled pack, patches and all, stays inside its budget: 200 MB, or its stated exception", .tags(.bundledPackContent))
     func bundledSize() throws {
         let pack = try SpeciesPack.bundled()
         let bytes = try Self.bytes(in: pack.directory)

@@ -95,7 +95,7 @@ struct CaptureAccessibilityTests {
     func nameThisBird(typeSize: DynamicTypeSize) async throws {
         let harness = try Screens.Harness()
         let labels = try await Screens.walk(NameBirdView(unnamed: try #require(harness.run.capture(Self.photo()))) {}, harness: harness, typeSize: typeSize, inStack: false) { labels in
-            labels.contains("In your field guides") && labels.contains { $0.hasPrefix("\(BundledPack.otherHummingbird.name), ") }
+            labels.contains("In your field guides") && labels.contains { $0.hasPrefix("\(BundledPack.firstByName.name), ") }
         }
         Screens.expectClean(labels, screen: "Name this bird")
         Screens.expectOneWordPerThing(labels, screen: "Name this bird")
@@ -108,7 +108,7 @@ struct CaptureAccessibilityTests {
         #expect(labels.contains { $0.hasPrefix("Your photo, Today, ") && $0.hasSuffix(", Place not recorded") }, "\(labels)")
         #expect(labels.contains("In your field guides"), "\(labels)")
         // No run, so no place: every add here would be Uncharted.
-        #expect(labels.contains("\(BundledPack.otherHummingbird.name), Uncharted, New to you here"), "\(labels)")
+        #expect(labels.contains("\(BundledPack.firstByName.name), Uncharted, New to you here"), "\(labels)")
         #expect(!labels.contains("All birds"), "the rest are found by typing: \(labels)")
         #expect(labels.contains(NameBirdText.searchHint), "\(labels)")
         #expect(labels.contains("Add sighting"), "\(labels)")

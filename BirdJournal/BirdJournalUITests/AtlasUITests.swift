@@ -29,7 +29,7 @@ final class AtlasUITests: XCTestCase {
         XCTAssertTrue(app.staticTexts["\(BundledPack.speciesCount - 3) still out there"].exists, screen(app))
         XCTAssertFalse(app.staticTexts["Not yet found here"].exists)
         let row = app.buttons.matching(identifier: "set-species-silhouette").firstMatch
-        XCTAssertEqual(row.label, "\(BundledPack.goose.paddedNumber), \(BundledPack.goose.name), still out there")
+        XCTAssertEqual(row.label, "\(BundledPack.firstBird.paddedNumber), \(BundledPack.firstBird.name), still out there")
     }
 
     /// One of the seeded birds, found by its number: its row has a reference photo and says "Yours", and a tap on one opens the bird.

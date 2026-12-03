@@ -10,7 +10,7 @@ import PackageDescription
 //                   `scripts/download-models.sh`), so the model files ship inside the package's resource bundle.
 // - LensSession:    pure lens page state machine and card renderer. Depends on Identification for the
 //                   CandidateStack it pages through; no toolkit dependency, unit-tested without the glasses.
-// - Pack:           species packs (bundled LA pack, downloadable regional packs). Its `Packs` resource folder is a
+// - Pack:           species packs (the bundled North America pack, downloadable regional packs). Its `Packs` resource folder is a
 //                   symlink to the repo's `packs/` directory (fetched by `scripts/download-pack.sh` from the GitHub
 //                   Release that `packs/manifest.json` pins, or built by `scripts/build-pack.sh`), so the bundled
 //                   pack's SQLite and JPEGs ship in the package's resource bundle like the models do. Everything under
