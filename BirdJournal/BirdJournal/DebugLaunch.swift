@@ -783,14 +783,15 @@ enum DebugSeeds {
         try? context.save()
     }
 
-    /// Fifteen sightings of the finch over three weeks for the species' patches (issue #53): nine around Griffith Park
-    /// and six in Balboa Park in San Diego, two of them on one day, some Seen, some with a glasses photo, each
-    /// with the rarity the real geomodel gives it: a patch of the set Griffith Park is in seen nine times and a San Diego one seen six.
     /// Ensenada, Baja California: outside the United States and Canada, so outside every set.
     static let ensenada = Coordinate(latitude: 31.8667, longitude: -116.6050, accuracy: 15)
     /// Balboa Park, San Diego.
     static let balboaPark = Coordinate(latitude: 32.7341, longitude: -117.1446, accuracy: 15)
 
+    /// Fifteen sightings of the finch over three weeks for the species' patches (issue #53): nine around Griffith Park
+    /// and six `elsewhere` (Ensenada unless a test names another place), two of them on one day, some Seen, some with a
+    /// glasses photo, each with the rarity the real geomodel gives it: a patch of the set Griffith Park is in seen nine
+    /// times and one of the other place's seen six (Uncharted, in Ensenada; San Diego's own set was the other until #220).
     static func seedGallery(context: ModelContext, frames: FrameStore?, elsewhere: Coordinate = ensenada) {
         let griffithPark = Coordinate(latitude: 34.1365, longitude: -118.2942, accuracy: 15)
         let hoursAgo: [Double] = [2, 5, 26, 50, 74, 76, 120, 170, 200, 260, 300, 340, 410, 460, 500]

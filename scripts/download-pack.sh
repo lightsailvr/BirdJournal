@@ -59,7 +59,9 @@ PY
 if [ -z "$only" ]; then
     # Whatever else is a folder under packs/ would ship in the app: a pack it no longer bundles, or a half-unpacked one.
     bundled_ids="$(printf '%s\n' "$entries" | cut -f1)"
+    # No trailing slash on what rm is given: `rm -rf link/` would empty the folder a link points to, not drop the link.
     for folder in "$packs_dir"/*/; do
+        folder="${folder%/}"
         [ -d "$folder" ] || continue
         name="$(basename "$folder")"
         if ! printf '%s\n' "$bundled_ids" | grep -qxF "$name"; then

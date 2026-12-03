@@ -88,6 +88,16 @@ class DownloadPackTests(unittest.TestCase):
         self.assertIn("ok       the-bundled-one", result.stdout)
         self.assertFalse((self.packs / "a-download").exists())
 
+    def test_a_linked_folder_is_unlinked_and_what_it_points_to_is_left_alone(self):
+        """A folder under packs/ that is a link (to a pack built elsewhere) goes; the build it points to stays."""
+        elsewhere = self.repo / "build" / "packs" / "a-download"
+        elsewhere.mkdir(parents=True)
+        (elsewhere / "pack.sqlite").write_text("a pack built elsewhere")
+        (self.packs / "a-download").symlink_to(elsewhere, target_is_directory=True)
+        self.run_script()
+        self.assertFalse((self.packs / "a-download").exists() or (self.packs / "a-download").is_symlink())
+        self.assertTrue((elsewhere / "pack.sqlite").is_file(), "removing the link must not empty its target")
+
     def test_a_pack_named_that_the_app_does_not_bundle_is_unpacked_under_build(self):
         self.run_script("a-download")
         self.assertTrue((self.repo / "build" / "packs" / "a-download" / "pack.sqlite").is_file())
