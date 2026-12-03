@@ -353,7 +353,8 @@ final class HuntUITests: XCTestCase {
 
     @MainActor
     func testTheProfileLeadsWithItsPhotoThenItsStoryFoundOrNotAndAnUnfoundBirdHasNoLink() throws {
-        let app = launchSeeded("profile", ["-autoCardSpecies", BundledPack.goose.scientificName])
+        // Not `firstBird`: its name takes two lines in the title, which moves the photo down.
+        let app = launchSeeded("profile", ["-autoCardSpecies", BundledPack.secondBird.scientificName])
         let credit = app.staticTexts["Reference photo"].firstMatch
         XCTAssertTrue(credit.waitForExistence(timeout: 15), "no photo; screen: \(app.debugDescription.prefix(3000))")
         let about = app.staticTexts["About this bird"].firstMatch

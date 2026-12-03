@@ -21,7 +21,7 @@ final class CollectionUITests: XCTestCase {
         let names = sewn.allElementsBoundByIndex.map { $0.label.split(separator: ",").first.map(String.init) ?? "" }
         XCTAssertEqual(names, [BundledPack.dove.name, BundledPack.phoebe.name, BundledPack.finch.name], "collector order")
         XCTAssertFalse(app.buttons.matching(NSPredicate(format: "label CONTAINS 'not yet found'")).firstMatch.exists, "a bird you haven't found has no patch")
-        XCTAssertFalse(app.buttons.matching(NSPredicate(format: "label BEGINSWITH '\(BundledPack.goose.name)'")).firstMatch.exists)
+        XCTAssertFalse(app.buttons.matching(NSPredicate(format: "label BEGINSWITH '\(BundledPack.firstBird.name)'")).firstMatch.exists)
     }
 
     @MainActor
@@ -71,7 +71,7 @@ final class CollectionUITests: XCTestCase {
 
     @MainActor
     func testASearchForABirdYouHaventFoundSaysSo() throws {
-        let app = launch(["-autoQuery", BundledPack.goose.name])
+        let app = launch(["-autoQuery", BundledPack.firstBird.name])
         XCTAssertTrue(app.descendants(matching: .any)["no-search-match"].waitForExistence(timeout: 15), "screen: \(app.debugDescription.prefix(4000))")
     }
 
@@ -290,7 +290,8 @@ final class CollectionUITests: XCTestCase {
         Thread.sleep(forTimeInterval: 2)
         XCTAssertFalse(patch.exists, "the page closed")
         XCTAssertFalse(app.descendants(matching: .any)["collection-search"].firstMatch.exists, "the search is over")
-        let first = app.buttons.matching(NSPredicate(format: "identifier == 'board-patch' AND label BEGINSWITH '\(BundledPack.goose.name)'")).firstMatch
+        // The board's first patch: of the thirty `-seedBoard` adds, the lowest collector number is the set's second bird.
+        let first = app.buttons.matching(NSPredicate(format: "identifier == 'board-patch' AND label BEGINSWITH '\(BundledPack.secondBird.name)'")).firstMatch
         XCTAssertTrue(first.waitForExistence(timeout: 10), "not at the top of the board: \(app.debugDescription.prefix(3000))")
         XCTAssertLessThan(Self.settledMinY(of: first), 500, "not at the top of the board")
         XCTAssertGreaterThan(first.frame.minY, 200)

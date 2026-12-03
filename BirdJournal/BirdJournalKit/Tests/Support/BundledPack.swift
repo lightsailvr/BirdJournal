@@ -66,7 +66,8 @@ public nonisolated enum BundledPack {
     public static let dove = Bird("Zenaida macroura", "Mourning Dove", number: 52)
     /// The set's first bird.
     public static let firstBird = Bird("Dendrocygna autumnalis", "Black-bellied Whistling Duck", number: 1)
-    /// The bird after `firstBird` in the set, which two of the fake Guild's friends have and the seeded journal doesn't.
+    /// The bird after `firstBird` in the set, which two of the fake Guild's friends have and the seeded journal doesn't. Of the
+    /// thirty birds `-seedBoard` adds, it has the lowest collector number, so it heads that board.
     public static let secondBird = Bird("Branta canadensis", "Canada Goose", number: 2)
     /// Another the fake Guild's friends have and the seeded journal doesn't.
     public static let duck = Bird("Cairina moschata", "Muscovy Duck", number: 10)

@@ -182,7 +182,7 @@ final class AfterTheRunUITests: XCTestCase {
         return app
     }
 
-    /// The bundled pack's first bird, in Griffith Park, as `-seedBoard` adds it.
+    /// One of the thirty birds `-seedBoard` adds in Griffith Park.
     private static let seeded = "birdjournal://patch?species=\(BundledPack.hawk.label.addingPercentEncoding(withAllowedCharacters: .urlQueryAllowed) ?? "")&set=\(BundledPack.id)"
 
     /// A link to the app as it runs, as a widget's tap arrives: `XCUIApplication.open` would launch it again. The system asks
