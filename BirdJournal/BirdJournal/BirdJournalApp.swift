@@ -22,6 +22,7 @@ struct BirdJournalApp: App {
     @State private var collectionStore: CollectionStore
     @State private var place: CurrentPlace
     @State private var offers: FieldGuideOffers
+    @State private var losAngelesReturn: LosAngelesReturnCenter
     @State private var journalEdits: JournalEdits
     @State private var account: AccountSession
     @State private var circles: CircleStore
@@ -102,7 +103,10 @@ struct BirdJournalApp: App {
         let place = CurrentPlace(library: packs, collection: { collectionStore.collection }, location: Self.makePlaceLocation())
         _place = State(initialValue: place)
         // A set's field guide, offered where the birder is standing (issue #223).
-        _offers = State(initialValue: FieldGuideOffers(library: packs, place: { place.standingInSetID }))
+        let offers = FieldGuideOffers(library: packs, place: { place.standingInSetID })
+        _offers = State(initialValue: offers)
+        // Los Angeles back for birders who had it when it shipped with the app (issue #224).
+        _losAngelesReturn = State(initialValue: Self.makeLosAngelesReturn(library: packs, collection: collectionStore, offers: offers))
         // The run on the Lock Screen, and the patch on the Home Screen (issue #150). Neither waits for a view: a run goes on
         // behind a locked phone.
         runActivity = RunActivityController(host: ActivityKitRunHost())
@@ -281,6 +285,32 @@ struct BirdJournalApp: App {
         return ListeningSession(makeSource: { MeteredAudioSource(PhoneMicAudioSource(), onLevel: meter) }, suppression: suppression)
     }
 
+    /// Los Angeles's return (issue #224), on the phone's own network. In debug builds `-networkKind unmetered|expensive|constrained|
+    /// offline` names the network instead; a test's or a screenshot's album (`-inMemoryAlbum`, `-albumFile`) gets nothing by itself
+    /// unless it does, so no run downloads the real Los Angeles. A phone hosting the unit tests gets nothing by itself either.
+    private static func makeLosAngelesReturn(library: PackLibrary, collection: CollectionStore, offers: FieldGuideOffers) -> LosAngelesReturnCenter {
+        var isEnabled = ProcessInfo.processInfo.environment["XCTestConfigurationFilePath"] == nil
+        var path: NetworkPath?
+        #if DEBUG
+        let defaults = UserDefaults.standard
+        if let kind = defaults.string(forKey: "networkKind") {
+            let named: LosAngelesReturn.Network? = switch kind {
+            case "expensive": LosAngelesReturn.Network(isExpensive: true, isConstrained: false)
+            case "constrained": LosAngelesReturn.Network(isExpensive: false, isConstrained: true)
+            case "offline": nil
+            default: .unmetered
+            }
+            path = NetworkPath(fixed: named)
+        } else if defaults.bool(forKey: "inMemoryAlbum") || defaults.string(forKey: "albumFile") != nil {
+            isEnabled = false
+        }
+        #endif
+        let network = path ?? NetworkPath()
+        return LosAngelesReturnCenter(
+            library: library, collection: { collection.collection }, offers: offers, network: { network.network }, isEnabled: isEnabled
+        )
+    }
+
     /// What picks the Listen painting's set (issue #150): the phone's last known position, which never prompts. `-autoLocation`
     /// stands in for it in debug builds.
     private static func makePlaceLocation() -> any LocationProvider {
@@ -369,6 +399,7 @@ struct BirdJournalApp: App {
             .environment(collectionStore)
             .environment(place)
             .environment(offers)
+            .environment(losAngelesReturn)
             .environment(\.warmEngine) { BundledIdentification.warm() }
             .environment(\.frameStore, frames)
             .onAppear {

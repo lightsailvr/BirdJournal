@@ -94,4 +94,19 @@ extension FieldGuideOfferCard {
     static func placeMessage(_ set: PackSet) -> String {
         "Its field-guide download brings the \(set.edition.name): the birds you find here are sewn as this set's patches, with its photos, sounds and field notes."
     }
+
+    /// Los Angeles's card (issue #224), to a birder who had it when it shipped with the app.
+    /// - Parameter meanwhile: the edition its birds are sewn in until it's back, the bundled set's.
+    init(returning set: PackSet, meanwhile: String, descriptor: PackDescriptor, dismiss: @escaping () -> Void) {
+        self.init(title: Self.returnTitle(set), message: Self.returnMessage(set, meanwhile: meanwhile), descriptor: descriptor, dismiss: dismiss)
+    }
+
+    static func returnTitle(_ set: PackSet) -> String {
+        "\(set.name) is now a download"
+    }
+
+    /// What became of the birder's patches there, and that nothing else about them changes.
+    static func returnMessage(_ set: PackSet, meanwhile: String) -> String {
+        "Until its field guide is back on your iPhone, the birds you found there are sewn in the \(meanwhile). Download it and they're back in the \(set.edition.name), with the same counts and sewn dates."
+    }
 }

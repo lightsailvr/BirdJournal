@@ -73,6 +73,8 @@ private struct ReadyToListenView: View {
     @Environment(CollectionStore.self) private var collectionStore
     @Environment(CurrentPlace.self) private var place
     @Environment(CircleStore.self) private var circles
+    /// Optional where a test hosts the page without it.
+    @Environment(LosAngelesReturnCenter.self) private var losAngelesReturn: LosAngelesReturnCenter?
     @Environment(\.scenePhase) private var scenePhase
     var isCovered = false
     @State private var choosingSource = false
@@ -136,6 +138,15 @@ private struct ReadyToListenView: View {
                         CaptureSightingButton(hint: "Opens the camera. You don't need to be listening.")
                             .disabled(run.state == .starting)
                             .padding(.top, 12)
+
+                        // Los Angeles is now a download (issue #224): to a birder who had it, once, until it's answered.
+                        if let card = losAngelesReturn?.card, let set = library.set(id: card.id) {
+                            FieldGuideOfferCard(returning: set, meanwhile: library.bundled?.set?.edition.name ?? "Continental edition", descriptor: card) {
+                                losAngelesReturn?.dismiss()
+                            }
+                            .padding(.top, 20)
+                            .id("los-angeles-return")
+                        }
 
                         if let local {
                             LocalSetSection(local: local, collection: collection)

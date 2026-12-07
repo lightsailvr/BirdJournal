@@ -37,6 +37,7 @@ struct ScreenAccessibilityTests {
         let places = PlaceNames()
         let place: CurrentPlace
         let offers: FieldGuideOffers
+        let losAngelesReturn: LosAngelesReturnCenter
 
         /// - Parameters:
         ///   - index: what the phone last read of the pack index, so a set can be known before its pack is on the phone.
@@ -45,7 +46,8 @@ struct ScreenAccessibilityTests {
         ///     that it may not know.
         ///   - standingAt: the phone's last known position, which picks the place (issue #150) and what's offered there
         ///     (issue #223); by default it has none.
-        init(seeded: Bool = true, index: PackIndex? = nil, session: URLSession = .shared, signedIn: Bool = true, location: [LocationFix] = [.denied], standingAt: Coordinate? = nil) throws {
+        ///   - network: the network Los Angeles's return reads (issue #224); it decides only when a test asks it to.
+        init(seeded: Bool = true, index: PackIndex? = nil, session: URLSession = .shared, signedIn: Bool = true, location: [LocationFix] = [.denied], standingAt: Coordinate? = nil, network: LosAngelesReturn.Network? = .unmetered) throws {
             album = try AlbumSchema.makeContainer(inMemory: true)
             frames = FrameStore(directory: URL.temporaryDirectory.appending(path: "ScreenAccessibility-\(UUID().uuidString)", directoryHint: .isDirectory))
             let storage = PackStorage(directory: URL.temporaryDirectory.appending(path: "ScreenAccessibilityPacks-\(UUID().uuidString)"))
@@ -54,7 +56,9 @@ struct ScreenAccessibilityTests {
             collectionStore = CollectionStore(container: album, sets: { [library] in library.cardSets })
             let lastKnown: any LocationProvider = standingAt.map { PlaceTests.Place(coordinate: $0) } ?? ScriptedLocationProvider([.denied])
             place = CurrentPlace(library: library, collection: { [collectionStore] in collectionStore.collection }, location: lastKnown, defaults: UserDefaults(suiteName: "screen-ax-place-\(UUID().uuidString)")!)
-            offers = FieldGuideOffers(library: library, place: { [place] in place.standingInSetID }, defaults: UserDefaults(suiteName: "screen-ax-offers-\(UUID().uuidString)")!)
+            let offersDefaults = UserDefaults(suiteName: "screen-ax-offers-\(UUID().uuidString)")!
+            offers = FieldGuideOffers(library: library, place: { [place] in place.standingInSetID }, defaults: offersDefaults)
+            losAngelesReturn = LosAngelesReturnCenter(library: library, collection: { [collectionStore] in collectionStore.collection }, offers: offers, network: { network }, defaults: offersDefaults)
             edits = JournalEdits(container: album, frames: frames)
             account = FakeAccount.session(signedIn: signedIn)
             let client = FakeCircleClient(seeded: true)
@@ -97,6 +101,7 @@ struct ScreenAccessibilityTests {
             .environment(collectionStore)
             .environment(place)
             .environment(offers)
+            .environment(losAngelesReturn)
             .environment(outbox)
             .environment(pushes)
             .environment(places)
