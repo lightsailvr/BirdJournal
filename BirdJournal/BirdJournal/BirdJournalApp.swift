@@ -286,8 +286,8 @@ struct BirdJournalApp: App {
     }
 
     /// Los Angeles's return (issue #224), on the phone's own network. In debug builds `-networkKind unmetered|expensive|constrained|
-    /// offline` names the network instead; a seeded in-memory album (a UI test's or a screenshot's) gets nothing by itself unless
-    /// it does, so no run downloads the real Los Angeles. A phone hosting the unit tests gets nothing by itself either.
+    /// offline` names the network instead; a test's or a screenshot's album (`-inMemoryAlbum`, `-albumFile`) gets nothing by itself
+    /// unless it does, so no run downloads the real Los Angeles. A phone hosting the unit tests gets nothing by itself either.
     private static func makeLosAngelesReturn(library: PackLibrary, collection: CollectionStore, offers: FieldGuideOffers) -> LosAngelesReturnCenter {
         var isEnabled = ProcessInfo.processInfo.environment["XCTestConfigurationFilePath"] == nil
         var path: NetworkPath?
@@ -301,7 +301,7 @@ struct BirdJournalApp: App {
             default: .unmetered
             }
             path = NetworkPath(fixed: named)
-        } else if defaults.bool(forKey: "inMemoryAlbum") {
+        } else if defaults.bool(forKey: "inMemoryAlbum") || defaults.string(forKey: "albumFile") != nil {
             isEnabled = false
         }
         #endif

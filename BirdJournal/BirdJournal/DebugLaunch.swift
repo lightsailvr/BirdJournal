@@ -82,8 +82,8 @@ import UIKit
 ///   UI test wrote, whose downloads can be files too: a field guide offered, downloaded and installed with no network (issue
 ///   #223). `-resetFieldGuideOffers YES` forgets which sets' offers were dismissed, as a new install has none.
 /// - `-networkKind unmetered|expensive|constrained|offline` is the network Los Angeles's return reads (issue #224): unmetered
-///   downloads it by itself for a birder with sightings there, the others put its card up. With `-inMemoryAlbum` and no
-///   `-networkKind`, nothing comes back by itself. `-resetLosAngelesReturn YES` forgets that it came back or was offered, as the
+///   downloads it by itself for a birder with sightings there, the others put its card up. With `-inMemoryAlbum` or `-albumFile`
+///   and no `-networkKind`, nothing comes back by itself. `-resetLosAngelesReturn YES` forgets that it came back or was offered, as the
 ///   first launch after the update has.
 /// - `-fakeRunBirds "<scientific name>_<common name>,…"` makes a run's list these BirdNET labels and hold still, the first
 ///   calling and the rest heard 3, 5, 7… minutes ago, so a tap can't land on a row that's just moved (issue #150). The run still
