@@ -3,6 +3,7 @@ the pack's numbers, so 300 birds' automatic picks can be judged by a birder and 
 
 import json
 
+from packbuilder.candidates import MetadataSource
 from packbuilder import cli
 from packbuilder.geometry import Box
 from packbuilder.hero_photos import pick_sheets
@@ -14,7 +15,7 @@ from tests.test_writer import definition, result_for
 JUVENILE, FEMALE = (1, 8), (9, 10)
 
 
-class ByTaxon:
+class ByTaxon(MetadataSource):
     def __init__(self, found):
         self.found = found
 

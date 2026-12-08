@@ -14,7 +14,7 @@ from urllib.parse import urlparse
 
 from packbuilder.http import session
 
-from packbuilder.candidates import PhotoCandidate
+from packbuilder.candidates import MetadataSource, PhotoCandidate
 from packbuilder.licenses import PHOTO_LICENSES, inat_codes
 
 API = "https://api.inaturalist.org/v1/observations"
@@ -32,7 +32,7 @@ def months_label(months: tuple[int, ...]) -> str:
     return ", ".join(MONTHS[month - 1] for month in months)
 
 
-class APIMetadata:
+class APIMetadata(MetadataSource):
     def __init__(
         self, place_ids: tuple[int, ...], cache_dir: Path, created_before: str | None = None, licenses: frozenset[str] = PHOTO_LICENSES,
         per_species: int = 200, pause_seconds: float = 1.0, wider: dict[int, tuple[int, ...]] | None = None,

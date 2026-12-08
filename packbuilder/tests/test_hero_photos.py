@@ -7,6 +7,7 @@ from pathlib import Path
 import pytest
 from PIL import Image
 
+from packbuilder.candidates import MetadataSource
 from packbuilder import cli
 from packbuilder.definition import PackDefinition, load_overrides
 from packbuilder.detector import Detection
@@ -93,7 +94,7 @@ def test_the_sheets_show_every_first_photo_and_each_proposal(tmp_path):
     assert [path.name for path in made] == ["first-01.jpg"] and not (tmp_path / "sheets" / "proposals-01.jpg").exists()
 
 
-class Metadata:
+class Metadata(MetadataSource):
     def __init__(self, found):
         self.found = found
 

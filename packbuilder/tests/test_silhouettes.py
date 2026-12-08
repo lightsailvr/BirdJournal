@@ -10,6 +10,7 @@ import numpy as np
 import pytest
 from PIL import Image, ImageDraw
 
+from packbuilder.candidates import MetadataSource
 from packbuilder import cli, pipeline
 from packbuilder.detector import Detection
 from packbuilder.geometry import Box
@@ -382,7 +383,7 @@ def test_a_build_derives_them_draws_their_sheets_and_ships_the_approved(tmp_path
     entry = pack.species[0]
     pack = PackDefinition(id=pack.id, name=pack.name, region=pack.region, version=1, place_ids=(1,), bounding_box=pack.bounding_box, species=[entry])
 
-    class Metadata:
+    class Metadata(MetadataSource):
         def candidates_for(self, taxon_id):
             return [make_candidate(photo_id=i, observation_id=i * 10, license="CC0", width=2048, height=1536) for i in (1, 2)]
 

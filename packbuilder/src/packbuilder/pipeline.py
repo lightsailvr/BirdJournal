@@ -12,7 +12,7 @@ from typing import TYPE_CHECKING, Callable, Protocol
 
 from PIL import Image
 
-from packbuilder.candidates import PhotoCandidate, filter_candidates
+from packbuilder.candidates import MetadataSource, PhotoCandidate, filter_candidates
 from packbuilder.crops import LENS_HEIGHT, LENS_PADDING, LENS_WIDTH, upright
 from packbuilder.definition import DEFAULT_PHOTOS_PER_SPECIES, PackDefinition, SpeciesEntry, load_overrides
 from packbuilder.descriptions import Description
@@ -55,9 +55,8 @@ PINNED = "pinned"
 # crowds out older observations.
 PHOTOS_PER_OBSERVATION = 2
 
-
-class MetadataSource(Protocol):
-    def candidates_for(self, taxon_id: int) -> list[PhotoCandidate]: ...
+MIN_PHOTOS = 3
+"""Fewer chosen photos than this is a species' gap: the build's default (`--min-photos`) and the photo sheets' flag."""
 
 
 class Detector(Protocol):
@@ -81,7 +80,7 @@ class BuildOptions:
     out_dir: Path
     candidate_limit: int = 60
     """How many license-cleared candidates per species are downloaded and run through the detector."""
-    min_photos: int = 3
+    min_photos: int = MIN_PHOTOS
     """Fewer chosen photos than this is a logged gap."""
     max_photos: int | None = None
     """Photos kept per species; None keeps as many as the definition says (`photos_per_species`: five, or three)."""
@@ -235,7 +234,7 @@ def build_species(entry: SpeciesEntry, overrides: Overrides, metadata: MetadataS
         log.warning("  SOUND GAP: no clip for %s", entry.common_name)
     # A source with photo windows (#216: North America's May to July, then April to August, then any month) picks by
     # suitability and widens a bird its window can't give enough suitable photos of; any other source picks as before.
-    labels = tuple(getattr(metadata, "window_labels", ()))
+    labels = metadata.window_labels
     windowed = len(labels) > 1
     maximum = options.max_photos or DEFAULT_PHOTOS_PER_SPECIES
     limit = overrides.candidate_limit or options.candidate_limit

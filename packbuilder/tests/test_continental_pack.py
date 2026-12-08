@@ -319,3 +319,16 @@ def test_a_calibration_run_leaves_north_america_out_of_what_it_writes(tmp_path):
     written = json.loads((tmp_path / "calibration.json").read_text())
     assert written["packs"] == REGIONAL
     assert CALIBRATION.read_bytes() == before, "a run told where to write never touches the committed thresholds"
+
+
+def test_a_build_of_a_bird_the_pack_lacks_says_so_and_stops_as_the_other_commands_do(tmp_path, capsys):
+    """`--only` names a bird the pack lacks: the build, the photo sheets and the patches all say which and return 1, before
+    anything is fetched."""
+    from packbuilder import cli
+
+    definition = REPO / "packbuilder" / "packs" / "north-america"
+    assert cli.main(["build", str(definition), "--out", str(tmp_path / "out"), "--cache", str(tmp_path / "cache"), "--only", "Nonesuch"]) == 1
+    assert "'Nonesuch' isn't on the sheets" in capsys.readouterr().err
+    assert cli.main(["photo-sheets", str(definition), "--pack", str(tmp_path / "out"), "--cache", str(tmp_path / "cache"), "--sheets", str(tmp_path / "sheets"), "--only", "Nonesuch"]) == 1
+    assert "'Nonesuch' isn't on the sheets" in capsys.readouterr().err
+    assert not (tmp_path / "cache").exists() and not (tmp_path / "out").exists()

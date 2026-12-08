@@ -5,7 +5,7 @@ from __future__ import annotations
 from collections import Counter
 from dataclasses import dataclass, field
 from enum import Enum
-from typing import Iterable
+from typing import Iterable, Protocol
 
 from packbuilder.licenses import PHOTO_LICENSES, normalize_license
 
@@ -50,6 +50,23 @@ class PhotoCandidate:
     @property
     def normalized_license(self) -> str | None:
         return normalize_license(self.license)
+
+
+class MetadataSource(Protocol):
+    """Where a species' photo candidates come from. A source with photo windows (#216: North America's May to July, then
+    April to August, then any month) names them in `window_labels` and gives what a wider one adds in
+    `candidates_in_window`; any other source has none, which these defaults say, so a source subclasses this."""
+
+    def candidates_for(self, taxon_id: int) -> list[PhotoCandidate]: ...
+
+    @property
+    def window_labels(self) -> tuple[str, ...]:
+        """The windows a bird's photos may come from, the first choice first; none for a source without months."""
+        return ()
+
+    def candidates_in_window(self, taxon_id: int, index: int) -> list[PhotoCandidate]:
+        """What window `index` of `window_labels` (1 or later) adds to the windows before it."""
+        return []
 
 
 class Rejection(str, Enum):

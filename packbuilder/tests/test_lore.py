@@ -7,6 +7,7 @@ from pathlib import Path
 
 import pytest
 
+from packbuilder.candidates import MetadataSource
 from packbuilder import lore as lore_module
 from packbuilder import pipeline
 from packbuilder.definition import BoundingBox, PackDefinition, SpeciesEntry
@@ -349,7 +350,7 @@ class FakeDescriptions:
         return EXTRACT, REVISION
 
 
-class NoMetadata:
+class NoMetadata(MetadataSource):
     def candidates_for(self, taxon_id):
         return []
 
