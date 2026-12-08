@@ -400,7 +400,7 @@ def _sound_picker(args: argparse.Namespace, definition: PackDefinition):
     inaturalist = INaturalistSoundSource(cache / "inaturalist")
     return SoundPicker(
         sources=[xeno_canto, inaturalist], clips=ClipMaker(), check=BirdNETCheck(repo / "models"),
-        clip_dir=cache / "clips", lock=SoundLock(args.definition / "sounds.lock.json"), country=definition.sound_countries[0], max_tries=args.sound_tries,
+        clip_dir=cache / "clips", lock=SoundLock(args.definition / "sounds.lock.json"), countries=definition.sound_countries, max_tries=args.sound_tries,
     )
 
 

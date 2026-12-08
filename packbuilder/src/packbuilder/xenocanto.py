@@ -261,11 +261,11 @@ def _seconds(length: str | None) -> float | None:
 class XenoCantoSoundSource:
     name = "xeno-canto"
 
-    def __init__(self, client: XenoCantoClient, country: str | None = "United States", names: dict[str, str] | None = None, countries: tuple[str, ...] | None = None):
+    def __init__(self, client: XenoCantoClient, countries: tuple[str, ...] = ("United States",), names: dict[str, str] | None = None):
         """`countries` are searched in order, each only when those before it gave no usable song or call (the North
-        America pack's United States, then Canada: #215); `country` is the one country of every other pack."""
+        America pack's United States, then Canada: #215; a regional pack's one country), then the world."""
         self.client = client
-        self.countries = tuple(countries) if countries is not None else ((country,) if country else ())
+        self.countries = tuple(countries)
         self.names = names or {}
 
     def candidates_for(self, entry: SpeciesEntry) -> list[SoundCandidate]:
