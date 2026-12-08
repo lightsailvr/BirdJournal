@@ -47,7 +47,9 @@ final class AfterTheRunUITests: XCTestCase {
         XCTAssertTrue(share.isHittable, "Share is in reach")
 
         let rest = app.staticTexts["Only the birds you add are kept. The rest are forgotten when you close this."]
-        let row = app.buttons.matching(NSPredicate(format: "label BEGINSWITH 'Review ' AND NOT (label CONTAINS 'unknown')")).firstMatch
+        // The clip's birds in Griffith Park are all on North America's list (#220), so each is a patch waiting to be sewn
+        // straight from its row; with Los Angeles bundled, those it didn't describe opened a review instead.
+        let row = app.buttons.matching(NSPredicate(format: "label BEGINSWITH 'Sew it, '")).firstMatch
         XCTAssertTrue(row.waitForExistence(timeout: 10), "no birds to add; screen: \(app.debugDescription.prefix(4000))")
         var scrolls = 0
         while !rest.isHittable, scrolls < 8 {
@@ -62,9 +64,6 @@ final class AfterTheRunUITests: XCTestCase {
 
         // A skipped bird added from here sews its patch, and the recap counts it.
         row.tap()
-        let add = app.buttons["Add and sew patch"]
-        XCTAssertTrue(add.waitForExistence(timeout: 10), "no add; screen: \(app.debugDescription.prefix(4000))")
-        add.tap()
         let done = app.buttons["Done"].firstMatch
         XCTAssertTrue(done.waitForExistence(timeout: 20), "no way off the reveal; screen: \(app.debugDescription.prefix(4000))")
         if app.staticTexts.matching(NSPredicate(format: "label BEGINSWITH 'New patch'")).firstMatch.waitForExistence(timeout: 10) { done.tap() }
