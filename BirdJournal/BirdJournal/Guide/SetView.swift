@@ -20,11 +20,12 @@ struct SetView: View {
     /// About the plate's height, which grows with the text.
     @ScaledMetric(relativeTo: .body) private var plateHeight: CGFloat = 200
 
-    /// With no index entry there's no Download to offer yet, so this doesn't promise one.
+    /// Listen's words for a set whose field guide isn't on the phone, then what a download does. With no index entry there's
+    /// no Download to offer yet, so this doesn't promise one.
     static func notOnPhoneText(canDownload: Bool) -> String {
-        canDownload
-            ? "This set's field guide isn't on your iPhone yet, so birds you find here aren't sewn into this set. Download it and they become its patches, with its photos, sounds and field notes."
-            : "This set's field guide isn't on your iPhone yet, so birds you find here aren't sewn into this set. It can download once the list of sets comes through; then they become its patches."
+        LocalSetSection.notOnPhoneText + (canDownload
+            ? " Download it and they become its patches, with its photos, sounds and field notes."
+            : " It can download once the list of sets comes through; then they become its patches.")
     }
 
     var body: some View {

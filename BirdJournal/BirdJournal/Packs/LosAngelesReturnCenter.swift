@@ -8,7 +8,9 @@ import Pack
 /// place (#220), so a birder with sightings inside its boundary finds them sewn as Continental patches, or the generic one, until
 /// its field guide is on the phone again. On a network that is neither expensive nor constrained it downloads by itself, through
 /// the Atlas's own download; otherwise a card on Listen says it is now a download, with its size, once. The choice is
-/// `LosAngelesReturn.action`'s; this keeps what it needs across launches and acts on it. No other pack downloads by itself.
+/// `LosAngelesReturn.action`'s, made once: the first decision on a network with an index listing a Los Angeles this build can
+/// open is final, whatever it is, so a birder with no sightings there then never gets it by itself for one found later. This
+/// keeps what it needs across launches and acts on it. No other pack downloads by itself.
 @MainActor
 @Observable
 final class LosAngelesReturnCenter {
@@ -19,7 +21,8 @@ final class LosAngelesReturnCenter {
     @ObservationIgnored private let defaults: UserDefaults
     @ObservationIgnored private let isEnabled: Bool
 
-    /// It has downloaded by itself or been offered on the card, or its pack was on the phone: it never comes by itself again.
+    /// It has been decided (downloaded by itself, offered on the card, or nothing), or its pack was on the phone: it never comes
+    /// by itself again.
     private var offered: Bool
     /// The card is up until it is answered: Not now, or the pack on the phone.
     private var cardShown: Bool
@@ -53,10 +56,15 @@ final class LosAngelesReturnCenter {
         cardShown = defaults.bool(forKey: Self.cardKey)
     }
 
-    /// The card's download while it is up: Los Angeles as the index lists it, with its size.
+    /// The card's download while it is up: Los Angeles as the index lists it, with its size, and only one this build can open.
     var card: PackDescriptor? {
-        guard cardShown, library.pack(id: LosAngelesReturn.setID) == nil else { return nil }
-        return library.index?.descriptor(id: LosAngelesReturn.setID)
+        guard cardShown, library.pack(id: LosAngelesReturn.setID) == nil, let listed else { return nil }
+        return listed
+    }
+
+    /// Los Angeles as the index lists it, while it's one this build can open.
+    private var listed: PackDescriptor? {
+        library.index?.descriptor(id: LosAngelesReturn.setID).flatMap { $0.isSupported ? $0 : nil }
     }
 
     /// What a decision reads, for a view to decide again when any of it changes.
@@ -70,12 +78,12 @@ final class LosAngelesReturnCenter {
     var facts: Facts {
         Facts(
             sightings: collection().sightingCount, packs: library.packs.map(\.info.id),
-            listed: library.index?.descriptor(id: LosAngelesReturn.setID) != nil, network: network()
+            listed: listed != nil, network: network()
         )
     }
 
-    /// Decides, and acts: downloads, puts the card up, or does nothing. Nothing is decided while the phone is on no network or
-    /// the index lists no Los Angeles this build can open; a birder with no sightings there is asked again when that changes.
+    /// Decides, once, and acts: downloads, puts the card up, or does nothing. Nothing is decided while the phone is on no network
+    /// or the index lists no Los Angeles this build can open; after that, whatever was decided stands.
     func evaluate() {
         guard isEnabled else { return }
         if library.pack(id: LosAngelesReturn.setID) != nil {
@@ -95,7 +103,8 @@ final class LosAngelesReturnCenter {
             // The card is Los Angeles's offer: the place offer doesn't make it a second time.
             offers.dismiss(setID: LosAngelesReturn.setID)
         case .nothing:
-            break
+            // Decided: no sightings there now means none by itself later, though the Atlas and the place still offer it.
+            remember(offered: true, cardShown: cardShown)
         }
     }
 

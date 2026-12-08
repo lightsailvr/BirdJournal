@@ -217,19 +217,19 @@ def test_parse_recording_refuses_what_the_pack_cannot_use():
 def test_source_asks_worldwide_when_the_country_has_no_usable_song_or_call(tmp_path):
     unusable = [recording(id="1", type="Diving, wing flaps"), recording(id="2", lic="https://creativecommons.org/licenses/by-nc-nd/2.5/")]
     xc, session, _ = client(tmp_path, [page(unusable), page([recording(id="3", cnt="Mexico")])])
-    candidates = XenoCantoSoundSource(xc, country="United States").candidates_for(ENTRY)
+    candidates = XenoCantoSoundSource(xc, countries=("United States",)).candidates_for(ENTRY)
     assert len(session.calls) == 2 and [c.id for c in candidates] == ["xc-1", "xc-3"]
 
 
 def test_source_does_not_ask_worldwide_when_the_country_has_a_song_or_call(tmp_path):
     xc, session, _ = client(tmp_path, [page([recording()])])
-    XenoCantoSoundSource(xc, country="United States").candidates_for(ENTRY)
+    XenoCantoSoundSource(xc, countries=("United States",)).candidates_for(ENTRY)
     assert len(session.calls) == 1
 
 
 def test_source_queries_the_pack_country_first_then_worldwide_only_when_empty(tmp_path):
     xc, session, _ = client(tmp_path, [page([]), page([recording(cnt="Mexico")])])
-    source = XenoCantoSoundSource(xc, country="United States")
+    source = XenoCantoSoundSource(xc, countries=("United States",))
 
     candidates = source.candidates_for(ENTRY)
 
@@ -272,7 +272,7 @@ def test_a_pack_of_two_countries_asks_worldwide_only_when_neither_has_a_song_or_
 
 def test_source_uses_the_override_name_when_xeno_canto_names_the_species_differently(tmp_path):
     xc, session, _ = client(tmp_path, [page([recording()])])
-    XenoCantoSoundSource(xc, country="United States", names={"Sayornis nigricans": "Sayornis nigricanus"}).candidates_for(ENTRY)
+    XenoCantoSoundSource(xc, countries=("United States",), names={"Sayornis nigricans": "Sayornis nigricanus"}).candidates_for(ENTRY)
     assert session.calls[0][1]["query"] == 'sp:"Sayornis nigricanus" cnt:"United States"'
 
 

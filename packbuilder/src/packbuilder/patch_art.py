@@ -146,11 +146,25 @@ class PatchPin:
     def from_art(cls, art: dict) -> "PatchPin":
         patch = art.get("patch") or {}
         box, crop, canvas = patch.get("box"), patch.get("crop"), patch.get("canvas")
-        return cls(art.get("setting") or DEFAULT_SETTING, patch.get("reference"), patch.get("markings"), tuple(box) if box else None, patch.get("dark_clause", True),
-                   tuple(float(part) for part in crop) if crop else None, tuple(int(side) for side in canvas) if canvas else None, patch.get("defaults", True),
-                   int(patch["seed"]) if patch.get("seed") is not None else None, patch.get("guide"), patch.get("margin_anchor", "bottom"), float(patch.get("margin", 0.0)), bool(patch.get("reuse_painting", False)),
-                   int(patch.get("margin_tries", 0)), patch.get("margin_words"), bool(patch.get("margin_scenery", False)),
-                   int(patch.get("attempts", 0)))
+        return cls(
+            setting=art.get("setting") or DEFAULT_SETTING,
+            reference=patch.get("reference"),
+            markings=patch.get("markings"),
+            box=tuple(box) if box else None,
+            dark_clause=patch.get("dark_clause", True),
+            crop=tuple(float(part) for part in crop) if crop else None,
+            canvas=tuple(int(side) for side in canvas) if canvas else None,
+            defaults=patch.get("defaults", True),
+            seed=int(patch["seed"]) if patch.get("seed") is not None else None,
+            guide=patch.get("guide"),
+            margin_anchor=patch.get("margin_anchor", "bottom"),
+            margin=float(patch.get("margin", 0.0)),
+            reuse_painting=bool(patch.get("reuse_painting", False)),
+            margin_tries=int(patch.get("margin_tries", 0)),
+            margin_words=patch.get("margin_words"),
+            margin_scenery=bool(patch.get("margin_scenery", False)),
+            attempts=int(patch.get("attempts", 0)),
+        )
 
 
 @dataclass(frozen=True)

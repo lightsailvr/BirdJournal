@@ -87,7 +87,7 @@ A downloadable bundle for one set's place: species, photos, reference sounds, de
 _Avoid_: region pack, bundle, dataset
 
 **Field-guide offer**:
-The app's unasked invitation to download a pack (#223): to a birder standing in a set whose pack isn't on the phone, that set's field guide, with its size. Once per set: "Not now" is remembered, and the set's page in the Atlas keeps its ordinary Download. Nothing downloads without a tap, with one exception: Los Angeles comes back for a birder who has sightings inside its boundary (#224), by itself on a network that is neither expensive nor constrained, and otherwise on a card that says Los Angeles is now a download. That card is Los Angeles's one offer: the place's offer never makes it again.
+The app's unasked invitation to download a pack (#223): to a birder standing in a set whose pack isn't on the phone, that set's field guide, with its size. Once per set: "Not now" is remembered, and the set's page in the Atlas keeps its ordinary Download. Nothing downloads without a tap, with one exception: Los Angeles comes back for a birder who has sightings inside its boundary when the app first decides it, once, after the update (#224), by itself on a network that is neither expensive nor constrained, and otherwise on a card that says Los Angeles is now a download. That card is Los Angeles's one offer: the place's offer never makes it again.
 _Avoid_: prompt, nag, upsell, recommendation
 
 **Reference sound**:

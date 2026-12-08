@@ -7,6 +7,7 @@ from pathlib import Path
 
 import pytest
 
+from packbuilder.candidates import MetadataSource
 from packbuilder import metadata_api, pipeline
 from packbuilder.definition import PackDefinition
 from packbuilder.detector import Detection
@@ -80,7 +81,7 @@ JUVENILE = ((1, 8),)
 EDGE = Box(0.0, 0.2, 0.6, 0.8)
 
 
-class Windowed:
+class Windowed(MetadataSource):
     """A source with windows: `windows[0]` is what `candidates_for` gives, the rest what each wider window adds."""
 
     window_labels = ("May to July", "April to August", "any month")

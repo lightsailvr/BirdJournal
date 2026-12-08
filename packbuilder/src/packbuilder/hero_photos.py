@@ -29,7 +29,7 @@ from packbuilder.definition import PackDefinition, SpeciesEntry
 from packbuilder.geometry import Box
 from packbuilder.pack_art import ArtLock, lighting
 from packbuilder.patch_art import LOCK_FILE as PATCH_LOCK
-from packbuilder.pipeline import MIN_BIRD_AREA, MIN_BIRD_PIXELS, MIN_SHARPNESS, Detector, MetadataSource, bird_pixels, per_observation, shared_photo_ids, too_small_for_lens
+from packbuilder.pipeline import MIN_BIRD_AREA, MIN_BIRD_PIXELS, MIN_PHOTOS, MIN_SHARPNESS, Detector, MetadataSource, bird_pixels, per_observation, shared_photo_ids, too_small_for_lens
 from packbuilder.scoring import score_crop
 from packbuilder.selection import Overrides
 from packbuilder.silhouettes import LOCK_FILE as SILHOUETTE_LOCK
@@ -229,10 +229,6 @@ def candidate_sheet(definition: PackDefinition, overrides: dict, species: list[s
     return Path(target)
 
 
-FEW_PHOTOS = 3
-"""Fewer chosen photos than this is a gap, as in the build."""
-
-
 def said_of(candidate, entry: SpeciesEntry) -> list[str]:
     """What a photo's observation says that a reviewer should know (`suitability.said_of`)."""
     return suitability.said_of(candidate, entry.inat_taxon_id)
@@ -258,7 +254,7 @@ def pick_sheets(definition: PackDefinition, overrides: dict, pack_dir: Path, met
     shared = shared_photo_ids(definition.species, metadata)
     report = pack_dir / "report.json"
     windows = {species_id: built.get("photo_window") for species_id, built in (json.loads(report.read_text()) if report.exists() else {}).get("species", {}).items()}
-    labels = tuple(getattr(metadata, "window_labels", ()))
+    labels = metadata.window_labels
     rows, listing = [], []
     for entry in definition.species:
         number = definition.number(entry.id)
@@ -267,7 +263,7 @@ def pick_sheets(definition: PackDefinition, overrides: dict, pack_dir: Path, met
         through = labels.index(window) if window in labels else 0
         source = _PoolThrough(metadata, through) if through else metadata
         pool = {candidate.photo_id: candidate for candidate in source.candidates_for(entry.inat_taxon_id)}
-        flags = ["no photo"] if not picks else [f"{len(picks)} photos"] if len(picks) < FEW_PHOTOS else []
+        flags = ["no photo"] if not picks else [f"{len(picks)} photos"] if len(picks) < MIN_PHOTOS else []
         flags += [f"widened to {window}"] if through else []
         row = []
         for place, (photo_id, file) in enumerate(picks, start=1):
@@ -297,7 +293,7 @@ def pick_sheets(definition: PackDefinition, overrides: dict, pack_dir: Path, met
     return made, write_listing(out_dir, listing, per_sheet)
 
 
-class _PoolThrough:
+class _PoolThrough(MetadataSource):
     """A windowed source's candidates through window `through`: the pool a widened bird was picked from."""
 
     def __init__(self, metadata, through: int):

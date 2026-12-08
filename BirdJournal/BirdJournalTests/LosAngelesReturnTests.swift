@@ -58,6 +58,19 @@ struct LosAngelesReturnAppTests {
             return (offers, comeback)
         }
 
+        /// The index lists `packs` from now on, as a fetch of a newer one would.
+        func list(_ packs: [PackDescriptor]) async throws {
+            try JSONEncoder().encode(PackIndex(packs: packs)).write(to: root.appending(path: "index.json"))
+            await library.refreshIndex()
+        }
+
+        /// One more sighting of the hawk, saved as an add saves it.
+        func findHawk(at place: Coordinate) throws {
+            let context = ModelContext(album)
+            context.insert(Sighting(speciesID: LosAngelesReturnAppTests.hawk.label, confirmedAt: Date(timeIntervalSince1970: 1_790_000_000), location: place, soundConfidence: 0.8, source: .phone))
+            try context.save()
+        }
+
         /// Waits for a download started by itself to finish.
         func waitForLosAngeles() async throws {
             for _ in 0..<500 where library.pack(id: LosAngelesSet.id) == nil { try await Task.sleep(for: .milliseconds(20)) }
@@ -194,6 +207,61 @@ struct LosAngelesReturnAppTests {
         }
     }
 
+    @Test("decided once: a birder with no sightings there when it was decided doesn't get it by itself for a later one, and the place still offers it")
+    func decidedOnce() async throws {
+        let phone = try await Phone(hawkAt: Self.chicago)
+        defer { phone.remove() }
+        phone.launch().comeback.evaluate()
+
+        try phone.findHawk(at: Self.griffith)
+        #expect(phone.store.collection.cards.contains { $0.location == Self.griffith }, "the new sighting is in the collection")
+        for network in [LosAngelesReturn.Network.unmetered, Self.expensive] {
+            phone.network = network
+            let comeback = phone.launch().comeback
+            comeback.evaluate()
+            #expect(comeback.card == nil, "on \(network)")
+            #expect(phone.library.status(of: phone.losAngeles) == .notInstalled, "on \(network)")
+        }
+        // A download started by itself would have landed by now: the stand-in installs from this Mac's disk.
+        for _ in 0..<50 where phone.library.pack(id: LosAngelesSet.id) == nil { try await Task.sleep(for: .milliseconds(20)) }
+        #expect(phone.library.pack(id: LosAngelesSet.id) == nil, "it came by itself")
+        let offers = FieldGuideOffers(library: phone.library, place: { LosAngelesSet.id }, defaults: phone.defaults)
+        #expect(offers.here?.id == LosAngelesSet.id, "standing in Los Angeles, the place offers it as it offers any set")
+        #expect(phone.library.available.map(\.id) == [LosAngelesSet.id], "and the Atlas lists it")
+    }
+
+    @Test("with no index listing Los Angeles yet nothing is decided; once one does, it is")
+    func waitsForTheIndex() async throws {
+        let phone = try await Phone(hawkAt: Self.chicago)
+        defer { phone.remove() }
+        try await phone.list([])
+        let comeback = phone.launch().comeback
+        comeback.evaluate()
+
+        try phone.findHawk(at: Self.griffith)
+        try await phone.list([phone.losAngeles])
+        comeback.evaluate()
+
+        try await phone.waitForLosAngeles()
+    }
+
+    @Test("a later index listing a Los Angeles this build can't open takes the card down")
+    func theCardNeedsALosAngelesItCanOpen() async throws {
+        let phone = try await Phone(hawkAt: Self.griffith)
+        defer { phone.remove() }
+        phone.network = Self.expensive
+        let comeback = phone.launch().comeback
+        comeback.evaluate()
+        #expect(comeback.card != nil)
+
+        let la = phone.losAngeles
+        try await phone.list([PackDescriptor(id: la.id, name: la.name, version: la.version + 1, url: la.url, sha256: la.sha256, byteCount: la.byteCount, schemaVersion: SpeciesPack.schemaVersion + 1)])
+
+        #expect(comeback.card == nil)
+        comeback.evaluate()
+        #expect(comeback.card == nil)
+    }
+
     @Test("a Los Angeles that came back by itself and was then deleted stays deleted")
     func deletedStaysDeleted() async throws {
         let phone = try await Phone(hawkAt: Self.griffith)
@@ -225,12 +293,12 @@ struct LosAngelesReturnAppTests {
         #expect(comeback.card != nil)
     }
 
-    @Test("the card's words: the set by name, the edition its birds are sewn in meanwhile, and its own")
+    @Test("the card's words: the set by name, the edition its birds are sewn in meanwhile or Uncharted, and its own")
     func theWords() throws {
         let losAngeles = try PackSet.decode(from: Data(#"{"id":"us-ca-la","name":"Los Angeles","edition":{"name":"Citrus edition","theme":"x"},"taxonomy":"IOC World Bird List 15.1","regions":[],"species":[]}"#.utf8))
 
         #expect(FieldGuideOfferCard.returnTitle(losAngeles) == "Los Angeles is now a download")
-        #expect(FieldGuideOfferCard.returnMessage(losAngeles, meanwhile: "Continental edition") == "Until its field guide is back on your iPhone, the birds you found there are sewn in the Continental edition. Download it and they're back in the Citrus edition, with the same counts and sewn dates.")
+        #expect(FieldGuideOfferCard.returnMessage(losAngeles, meanwhile: "Continental edition") == "Until its field guide is back on your iPhone, the birds you found there are sewn in the Continental edition, or in Uncharted for a bird that edition doesn't list. Download it and they're back in the Citrus edition, with the same counts and sewn dates.")
         ScreenAccessibilityTests.expectOneWordPerThing([FieldGuideOfferCard.returnTitle(losAngeles), FieldGuideOfferCard.returnMessage(losAngeles, meanwhile: "Continental edition"), FieldGuideOfferCard.notNowHint], screen: "Los Angeles's card")
     }
 }

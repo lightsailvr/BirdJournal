@@ -34,7 +34,7 @@ from packbuilder.definition import PackDefinition
 from packbuilder.descriptions import WikipediaDescriptions
 from packbuilder.detector import BirdDetector, ensure_model
 from packbuilder.licenses import PHOTO_LICENSES, inat_codes, normalize_license
-from packbuilder.pipeline import BuildOptions, build_pack
+from packbuilder.pipeline import MIN_PHOTOS, BuildOptions, build_pack
 from packbuilder.sets import check_set, load_set
 
 COMFY = "http://comfybox:8189"
@@ -51,7 +51,7 @@ def main(argv: list[str] | None = None) -> int:
     build.add_argument("--metadata-dir", type=Path, help="folder with the extracted Open Data CSVs (with --source opendata)")
     build.add_argument("--cache", type=Path, default=Path(__file__).resolve().parents[2] / "cache", help="download cache (default: packbuilder/cache)")
     build.add_argument("--limit", type=int, default=60, help="cleared candidates per species to download and detect (default 60)")
-    build.add_argument("--min-photos", type=int, default=3, help="photos per species below which a gap is logged (default 3)")
+    build.add_argument("--min-photos", type=int, default=MIN_PHOTOS, help="photos per species below which a gap is logged (default 3)")
     build.add_argument("--max-photos", type=int, default=None, help="photos kept per species (default: the definition's photos_per_species, 5 unless it says otherwise)")
     build.add_argument("--only", action="append", default=[], metavar="SPECIES", help="build only these of the pack's species: their numbers in pack.json (8,9), species ids or common names (repeat). The result is a partial pack for a trial, never one to pin or publish; the other species' lock entries stay")
     build.add_argument("--zip", type=Path, metavar="PATH", help="also write a zip of the pack at PATH")
@@ -292,10 +292,9 @@ def main(argv: list[str] | None = None) -> int:
     card_set = load_set(args.definition / "set.json")
     check_set(card_set, definition)
     # Some of the pack's birds (#215): the set stays the whole pack's, and everything below builds only the named ones.
-    try:
-        definition = _only(definition, args.only)
-    except KeyError as error:
-        parser.error(error.args[0])
+    definition = _only(definition, args.only)
+    if definition is None:
+        return 1
     if definition.partial:
         logging.getLogger("packbuilder").info("building %d of %s's %d species: a partial pack, never to pin or publish", len(definition.species), definition.id, definition.listed)
     # The stats join next (issue #55): an unmapped species fails here too, not after an hour of photos.
@@ -400,7 +399,7 @@ def _sound_picker(args: argparse.Namespace, definition: PackDefinition):
     inaturalist = INaturalistSoundSource(cache / "inaturalist")
     return SoundPicker(
         sources=[xeno_canto, inaturalist], clips=ClipMaker(), check=BirdNETCheck(repo / "models"),
-        clip_dir=cache / "clips", lock=SoundLock(args.definition / "sounds.lock.json"), country=definition.sound_countries[0], max_tries=args.sound_tries,
+        clip_dir=cache / "clips", lock=SoundLock(args.definition / "sounds.lock.json"), countries=definition.sound_countries, max_tries=args.sound_tries,
     )
 
 
@@ -542,10 +541,14 @@ def _named_species(definition: PackDefinition, values: list[str]) -> list[str]:
     return found
 
 
-def _only(definition: PackDefinition, named: list[str]) -> PackDefinition:
+def _only(definition: PackDefinition, named: list[str]) -> PackDefinition | None:
     """The definition cut down to the species `--only` names (the sheets' numbers, ids or common names), or whole when
-    it names none. Raises KeyError for a name the pack lacks."""
-    return definition.only(_named_species(definition, named)) if named else definition
+    it names none; None for a name the pack lacks, having said which, for the command to return 1."""
+    try:
+        return definition.only(_named_species(definition, named)) if named else definition
+    except KeyError as error:
+        print(error.args[0], file=sys.stderr)
+        return None
 
 
 def _silhouette_review(args: argparse.Namespace) -> int:
@@ -594,10 +597,8 @@ def _photo_sheets(args: argparse.Namespace) -> int:
     from packbuilder.hero_photos import pick_sheets
 
     whole = PackDefinition.load(args.definition / "pack.json")
-    try:
-        definition = _only(whole, args.only)
-    except KeyError as error:
-        print(error.args[0], file=sys.stderr)
+    definition = _only(whole, args.only)
+    if definition is None:
         return 1
     pack = _built_pack(definition, args.pack)
     if pack is None:
@@ -659,10 +660,8 @@ def _patches(args: argparse.Namespace) -> int:
 
     logging.basicConfig(level=logging.INFO, format="%(message)s", stream=sys.stderr)
     definition = PackDefinition.load(args.definition / "pack.json")
-    try:
-        definition = _only(definition, args.only)
-    except KeyError as error:
-        print(error.args[0], file=sys.stderr)
+    definition = _only(definition, args.only)
+    if definition is None:
         return 1
     species = [entry.id for entry in definition.species]
     artist = _make_patch_artist(args, definition, ComfyClient(args.comfy))

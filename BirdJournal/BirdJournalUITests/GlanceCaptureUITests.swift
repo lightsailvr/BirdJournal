@@ -20,7 +20,7 @@ final class GlanceCaptureUITests: XCTestCase {
         let app = XCUIApplication()
         app.launchArguments = ["-inMemoryAlbum", "YES", "-collectionIntroShown", "YES", "-autoPhoneListening", clip, "-autoLocation", "griffith", "-autoScreen", "listening"]
         app.launch()
-        let row = app.buttons.matching(NSPredicate(format: "label BEGINSWITH 'Review '")).firstMatch
+        let row = app.buttons.matching(NSPredicate(format: "label BEGINSWITH 'Sew it, ' OR label BEGINSWITH 'Review '")).firstMatch
         XCTAssertTrue(row.waitForExistence(timeout: 120), "no bird heard; screen: \(app.debugDescription.prefix(3000))")
 
         // Collection showing: the recap has to find the birder wherever they were.
