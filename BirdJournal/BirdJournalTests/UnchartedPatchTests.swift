@@ -155,10 +155,10 @@ struct UnchartedPatchTests {
         #expect(reach < 0.678, "the tag ends \(reach) of the way down; the feather starts at 0.678")
     }
 
-    @Test("a ten-degree tilt visibly changes it, whichever way, as it does a pack's patch, and a still phone changes nothing")
-    func tilt() async throws {
-        let art = try await Self.generic()
-        let (window, host) = try Self.window(PatchView(state: .painted(art), edition: Self.uncharted, size: .full, tag: "Verdin"), side: 300)
+    /// How much each of the four ten-degree tilts changes `view`, alone in a 300-point window on black, as #134's and #222's
+    /// measures do: the whole render, and the part of it between `rows` and `columns`. A still phone must change nothing.
+    static func tilts(of view: some View, rows: ClosedRange<Double> = 0...1, columns: ClosedRange<Double> = 0...1) async throws -> [(tilt: String, change: Double, part: Double)] {
+        let (window, host) = try Self.window(view, side: 300)
         defer { window.isHidden = true; PatchLight.shared.restart() }
 
         let light = PatchLight.shared
@@ -169,16 +169,23 @@ struct UnchartedPatchTests {
         }
 
         light.restart()
+        _ = try await settle()
         let rest = try await settle()
         let still = try await settle()
         #expect(PatchLightPixelTests.meanChange(rest, still) < 0.1, "a still phone changes nothing")
 
-        let measured = [
+        return [
             ("right edge down", try await settle(rightEdgeDown: 10)),
             ("right edge up", try await settle(rightEdgeDown: -10)),
             ("top edge up", try await settle(topEdgeUp: 10)),
             ("top edge down", try await settle(topEdgeUp: -10)),
-        ].map { ($0.0, PatchLightPixelTests.meanChange(rest, $0.1), Self.change(rest, $0.1, side: 300, rows: 0.3...0.6, columns: 0.3...0.7)) }
+        ].map { ($0.0, PatchLightPixelTests.meanChange(rest, $0.1), Self.change(rest, $0.1, side: 300, rows: rows, columns: columns)) }
+    }
+
+    @Test("a ten-degree tilt visibly changes it, whichever way, and its weave, and a still phone changes nothing")
+    func tilt() async throws {
+        let art = try await Self.generic()
+        let measured = try await Self.tilts(of: PatchView(state: .painted(art), edition: Self.uncharted, size: .full, tag: "Verdin"), rows: 0.3...0.6, columns: 0.3...0.7)
         print("uncharted patch light change at 10 degrees (whole patch, bare canvas):", measured)
         for (tilt, change, canvas) in measured {
             #expect(change >= 3, "\(tilt) by 10° changed the patch by only \(change) of 255 per channel")
