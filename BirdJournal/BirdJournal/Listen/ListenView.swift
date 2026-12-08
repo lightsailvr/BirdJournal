@@ -139,9 +139,10 @@ private struct ReadyToListenView: View {
                             .disabled(run.state == .starting)
                             .padding(.top, 12)
 
-                        // Los Angeles is now a download (issue #224): to a birder who had it, once, until it's answered.
-                        if let card = losAngelesReturn?.card, let set = library.set(id: card.id) {
-                            FieldGuideOfferCard(returning: set, meanwhile: library.bundled?.set?.edition.name ?? "Continental edition", descriptor: card) {
+                        // Los Angeles is now a download (issue #224): to a birder who had it, once, until it's answered. Its
+                        // birds are the bundled set's meanwhile, so the card names that set's edition.
+                        if let card = losAngelesReturn?.card, let set = library.set(id: card.id), let meanwhile = library.bundled?.set {
+                            FieldGuideOfferCard(returning: set, meanwhile: meanwhile.edition.name, descriptor: card) {
                                 losAngelesReturn?.dismiss()
                             }
                             .padding(.top, 20)

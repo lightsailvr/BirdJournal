@@ -105,8 +105,9 @@ extension FieldGuideOfferCard {
         "\(set.name) is now a download"
     }
 
-    /// What became of the birder's patches there, and that nothing else about them changes.
+    /// What became of the birder's patches there, a bird the bundled set doesn't list being Uncharted's, and that nothing else
+    /// about them changes.
     static func returnMessage(_ set: PackSet, meanwhile: String) -> String {
-        "Until its field guide is back on your iPhone, the birds you found there are sewn in the \(meanwhile). Download it and they're back in the \(set.edition.name), with the same counts and sewn dates."
+        "Until its field guide is back on your iPhone, the birds you found there are sewn in the \(meanwhile), or in Uncharted for a bird that edition doesn't list. Download it and they're back in the \(set.edition.name), with the same counts and sewn dates."
     }
 }
