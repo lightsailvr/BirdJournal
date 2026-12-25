@@ -4,6 +4,7 @@ import threading
 
 import pytest
 
+from packbuilder.candidates import MetadataSource
 from packbuilder import pipeline
 from packbuilder.descriptions import Description
 from packbuilder.definition import SpeciesEntry
@@ -16,7 +17,7 @@ ENTRY = SpeciesEntry(scientific_name="Sayornis nigricans", common_name="Black Ph
 BIG = Box(0.2, 0.2, 0.8, 0.8)
 
 
-class FakeMetadata:
+class FakeMetadata(MetadataSource):
     def __init__(self, candidates):
         self.candidates = candidates
 

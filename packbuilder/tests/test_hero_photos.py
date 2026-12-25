@@ -7,8 +7,9 @@ from pathlib import Path
 import pytest
 from PIL import Image
 
+from packbuilder.candidates import MetadataSource
 from packbuilder import cli
-from packbuilder.definition import PackDefinition
+from packbuilder.definition import PackDefinition, load_overrides
 from packbuilder.detector import Detection
 from packbuilder.geometry import Box
 from packbuilder.hero_photos import assess, as_shown, candidates, cuts, first_photos, propose, review, sheets, slot_of, write_overrides
@@ -93,7 +94,7 @@ def test_the_sheets_show_every_first_photo_and_each_proposal(tmp_path):
     assert [path.name for path in made] == ["first-01.jpg"] and not (tmp_path / "sheets" / "proposals-01.jpg").exists()
 
 
-class Metadata:
+class Metadata(MetadataSource):
     def __init__(self, found):
         self.found = found
 
@@ -184,7 +185,8 @@ def test_the_command_line_applies_the_answer_by_the_sheets_numbers(tmp_path):
 
 @pytest.mark.parametrize("pack_dir", sorted(PACKS.iterdir()), ids=lambda p: p.name)
 def test_no_committed_proposal_is_a_photo_the_build_would_drop(pack_dir):
-    for name, data in json.loads((pack_dir / "overrides.json").read_text()).items():
+    # Read as the build reads it: a definition without the file (a pack not built yet) has no overrides.
+    for name, data in load_overrides(pack_dir / "overrides.json").items():
         if isinstance(data, dict) and "proposed" in data.get("hero", {}):
             assert data["hero"]["proposed"] not in data.get("exclude", []), name
 

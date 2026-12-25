@@ -79,17 +79,18 @@ class SoundSource(Protocol):
         ...
 
 
-def rank_sounds(candidates: list[SoundCandidate], kind: str, country: str | None = None) -> list[SoundCandidate]:
+def rank_sounds(candidates: list[SoundCandidate], kind: str, countries: tuple[str, ...] = ()) -> list[SoundCandidate]:
     """The candidates of `kind`, best first: graded A or B before the rest, then open licenses before NonCommercial,
     then the better grade, then MP3 (a fraction of a WAV's download), then 5 to 60 s long, then no other species in the
-    background, then the pack's country, then the newest."""
+    background, then the pack's countries in their order (the United States, then Canada, for North America), then the
+    newest."""
 
     def key(c: SoundCandidate):
         quality = QUALITY_ORDER.get(c.quality or "", 5)
         in_range = c.length_seconds is not None and LENGTH_RANGE[0] <= c.length_seconds <= LENGTH_RANGE[1]
         return (
             quality > QUALITY_ORDER["B"], audio_license_tier(c.license), quality, c.extension.lower() != "mp3", not in_range,
-            c.background_species > 0, country is not None and c.country != country, _negated_date(c.recorded),
+            c.background_species > 0, countries.index(c.country) if c.country in countries else len(countries), _negated_date(c.recorded),
         )
 
     return sorted((c for c in candidates if c.kind == kind), key=key)
@@ -185,11 +186,13 @@ class SoundLock:
     def record(self, scientific_name: str, chosen: list[ChosenSound]) -> None:
         self._used[scientific_name] = {sound.kind: sound.candidate.to_json() for sound in chosen}
 
-    def write(self) -> None:
-        """Writes the recordings this build chose (a species without a clip drops out)."""
+    def write(self, keep_others: bool = False) -> None:
+        """Writes the recordings this build chose (a species the build did not pick for drops out). A build of some of
+        the pack's birds (`keep_others`) leaves the entries of the species it never picked for as they were."""
         if self.path is None:
             return
-        self.path.write_text(json.dumps(dict(sorted(self._used.items())), indent=2, ensure_ascii=False) + "\n")
+        others = {name: kinds for name, kinds in self.entries.items() if name not in self._used} if keep_others else {}
+        self.path.write_text(json.dumps(dict(sorted({**others, **self._used}.items())), indent=2, ensure_ascii=False) + "\n")
 
 
 @dataclass
@@ -202,7 +205,8 @@ class SoundPicker:
     check: SpeciesCheck
     clip_dir: Path
     lock: SoundLock = field(default_factory=lambda: SoundLock(None))
-    country: str | None = None
+    countries: tuple[str, ...] = ()
+    """The pack's countries, in order (`PackDefinition.sound_countries`): their recordings rank before the rest's."""
     max_tries: int = 3
     """Downloads per kind before the kind is a gap: each try is a request to the source."""
 
@@ -224,7 +228,7 @@ class SoundPicker:
             candidates = [c for c in source.candidates_for(entry) if c.id not in overrides.exclude]
             kinds = missing if index == 0 else [SOUND]
             for kind in kinds:
-                ranked = rank_sounds([_as_kind(c, kind) for c in candidates], kind, self.country)
+                ranked = rank_sounds([_as_kind(c, kind) for c in candidates], kind, self.countries)
                 pinned = overrides.pinned(kind)
                 if pinned:
                     ranked.sort(key=lambda c: c.id != pinned)

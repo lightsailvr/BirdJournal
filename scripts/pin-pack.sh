@@ -1,16 +1,22 @@
 #!/usr/bin/env bash
 # Records a built pack zip in packs/manifest.json: its name, the release tag and asset it is (or will be) published as,
 # its SHA-256 and byte count, its counts and database schema, and whether the app bundles it. Run after scripts/build-pack.sh and before
-# `gh release create` (see packs/README.md). An existing entry keeps its `bundled` flag; a new pack is a download
-# unless --bundled says otherwise (only one pack is bundled: PackIndex.bundledPackID in the Swift Pack module).
+# `gh release create` (see packs/README.md). An existing entry keeps its `bundled` flag; a new pack is a download.
+# --bundled marks the pack the app ships, and --download clears the flag of one it stops shipping (#219; only one pack
+# is bundled: PackIndex.bundledPackID in the Swift Pack module).
 #
-#   scripts/pin-pack.sh us-ca-la            # tag pack-us-ca-la-v<version>, asset us-ca-la.zip
-#   scripts/pin-pack.sh us-ca-sd            # a downloadable pack
+#   scripts/pin-pack.sh us-ca-sd             # tag pack-us-ca-sd-v<version>, asset us-ca-sd.zip
+#   scripts/pin-pack.sh <pack id> --bundled  # the pack the app bundles
+#   scripts/pin-pack.sh <pack id> --download # a pack the app no longer bundles
 set -euo pipefail
 
 repo_root="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
-pack_id="${1:-us-ca-la}"
+pack_id="${1:?usage: scripts/pin-pack.sh <pack id> [--bundled | --download]}"
 bundled_flag="${2:-}"
+case "$bundled_flag" in
+    "" | --bundled | --download) ;;
+    *) echo "unknown flag $bundled_flag: give --bundled or --download, or neither to keep the manifest's flag" >&2; exit 2 ;;
+esac
 zip="$repo_root/build/packs/$pack_id.zip"
 manifest="$repo_root/packs/manifest.json"
 definition="$repo_root/packbuilder/packs/$pack_id/pack.json"
@@ -24,6 +30,11 @@ command -v sqlite3 >/dev/null || { echo "sqlite3 is needed to read the pack's co
 database="$repo_root/packs/$pack_id/pack.sqlite"
 [ -f "$database" ] || database="$repo_root/build/packs/$pack_id/pack.sqlite"
 [ -f "$database" ] || { echo "no pack.sqlite for $pack_id under packs/ or build/packs/" >&2; exit 1; }
+# A build of some of the pack's birds (`packbuilder build --only`, issue #215) is for a trial, never for the manifest.
+partial="$(python3 -c 'import json, sys
+partial = json.load(open(sys.argv[1])).get("partial")
+print("{species} of its {listed} species".format(**partial) if partial else "")' "$(dirname "$database")/report.json")"
+[ -z "$partial" ] || { echo "$pack_id was built with --only ($partial): a partial pack is never pinned. Build the whole pack first." >&2; exit 1; }
 species="$(sqlite3 "$database" 'select count(*) from species')"
 photos="$(sqlite3 "$database" 'select count(*) from photo')"
 region="$(sqlite3 "$database" 'select region from pack')"
@@ -38,7 +49,7 @@ path, definition, pack_id, sha256, size, bundled_flag, species, photos, region, 
 manifest = json.load(open(path))
 pack = json.load(open(definition))
 previous = next((p for p in manifest["packs"] if p["id"] == pack_id), None)
-bundled = bundled_flag == "--bundled" or bool(previous and previous.get("bundled"))
+bundled = {"--bundled": True, "--download": False}.get(bundled_flag, bool(previous and previous.get("bundled")))
 entry = {
     "id": pack_id, "name": pack["name"], "version": int(pack["version"]), "bundled": bundled,
     "release": f"pack-{pack_id}-v{pack['version']}", "asset": f"{pack_id}.zip", "sha256": sha256, "bytes": int(size),

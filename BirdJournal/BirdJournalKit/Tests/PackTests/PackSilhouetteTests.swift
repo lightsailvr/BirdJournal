@@ -45,10 +45,10 @@ struct PackSilhouetteTests {
         #expect(pack.species.allSatisfy { $0.silhouette == nil })
     }
 
-    @Test("Los Angeles carries all 160, each a PNG with an alpha channel on disk")
+    @Test("North America carries all 300, each a PNG with an alpha channel on disk", .tags(.bundledPackContent))
     func theBundledPack() throws {
         let pack = try SpeciesPack.bundled()
-        #expect(pack.species.count == 160)
+        #expect(pack.species.count == 300)
         #expect(pack.species.allSatisfy { $0.silhouette != nil })
         for species in pack.species.prefix(5) {
             let silhouette = try #require(species.silhouette)

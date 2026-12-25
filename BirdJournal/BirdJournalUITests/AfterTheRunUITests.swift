@@ -47,7 +47,9 @@ final class AfterTheRunUITests: XCTestCase {
         XCTAssertTrue(share.isHittable, "Share is in reach")
 
         let rest = app.staticTexts["Only the birds you add are kept. The rest are forgotten when you close this."]
-        let row = app.buttons.matching(NSPredicate(format: "label BEGINSWITH 'Review ' AND NOT (label CONTAINS 'unknown')")).firstMatch
+        // The clip's birds in Griffith Park are all on North America's list (#220), so each is a patch waiting to be sewn
+        // straight from its row; with Los Angeles bundled, those it didn't describe opened a review instead.
+        let row = app.buttons.matching(NSPredicate(format: "label BEGINSWITH 'Sew it, '")).firstMatch
         XCTAssertTrue(row.waitForExistence(timeout: 10), "no birds to add; screen: \(app.debugDescription.prefix(4000))")
         var scrolls = 0
         while !rest.isHittable, scrolls < 8 {
@@ -62,9 +64,6 @@ final class AfterTheRunUITests: XCTestCase {
 
         // A skipped bird added from here sews its patch, and the recap counts it.
         row.tap()
-        let add = app.buttons["Add and sew patch"]
-        XCTAssertTrue(add.waitForExistence(timeout: 10), "no add; screen: \(app.debugDescription.prefix(4000))")
-        add.tap()
         let done = app.buttons["Done"].firstMatch
         XCTAssertTrue(done.waitForExistence(timeout: 20), "no way off the reveal; screen: \(app.debugDescription.prefix(4000))")
         if app.staticTexts.matching(NSPredicate(format: "label BEGINSWITH 'New patch'")).firstMatch.waitForExistence(timeout: 10) { done.tap() }
@@ -106,7 +105,7 @@ final class AfterTheRunUITests: XCTestCase {
         let app = XCUIApplication()
         app.launchArguments = [
             "-inMemoryAlbum", "YES", "-collectionIntroShown", "YES", "-fakeAccount", "signedIn", "-fakeCircles", "some", "-autoScreen", "circle-new",
-            "-autoRunStopAfter", "20", "-fakeRunBirds", "Haemorhous mexicanus_House Finch,Sayornis nigricans_Black Phoebe",
+            "-autoRunStopAfter", "20", "-fakeRunBirds", "\(BundledPack.finch.label),\(BundledPack.phoebe.label)",
             "-autoPhoneListening", try Self.clip(), "-autoLocation", "griffith",
         ]
         app.launch()
@@ -182,8 +181,8 @@ final class AfterTheRunUITests: XCTestCase {
         return app
     }
 
-    /// The bundled pack's first bird, in Griffith Park, as `-seedBoard` adds it.
-    private static let seeded = "birdjournal://patch?species=Buteo%20jamaicensis_Red-tailed%20Hawk&set=us-ca-la"
+    /// One of the thirty birds `-seedBoard` adds in Griffith Park.
+    private static let seeded = "birdjournal://patch?species=\(BundledPack.hawk.label.addingPercentEncoding(withAllowedCharacters: .urlQueryAllowed) ?? "")&set=\(BundledPack.id)"
 
     /// A link to the app as it runs, as a widget's tap arrives: `XCUIApplication.open` would launch it again. The system asks
     /// first when a link doesn't come from a widget.
@@ -200,15 +199,15 @@ final class AfterTheRunUITests: XCTestCase {
         XCTAssertTrue(app.tabBars.buttons["Listen"].waitForExistence(timeout: 30))
         openWhileRunning(URL(string: Self.seeded)!)
         XCTAssertTrue(app.buttons["card-flip"].waitForExistence(timeout: 15), "the patch didn't open; screen: \(app.debugDescription.prefix(4000))")
-        XCTAssertTrue(app.navigationBars.staticTexts.matching(NSPredicate(format: "label BEGINSWITH 'Los Angeles, '")).firstMatch.exists, "screen: \(app.debugDescription.prefix(4000))")
-        XCTAssertTrue(app.descendants(matching: .any).matching(NSPredicate(format: "label CONTAINS 'Red-tailed Hawk'")).firstMatch.exists, "the right bird; screen: \(app.debugDescription.prefix(4000))")
+        XCTAssertTrue(app.navigationBars.staticTexts.matching(NSPredicate(format: "label BEGINSWITH '\(BundledPack.setName), '")).firstMatch.exists, "screen: \(app.debugDescription.prefix(4000))")
+        XCTAssertTrue(app.descendants(matching: .any).matching(NSPredicate(format: "label CONTAINS '\(BundledPack.hawk.name)'")).firstMatch.exists, "the right bird; screen: \(app.debugDescription.prefix(4000))")
     }
 
     @MainActor
     func testALinkToAPatchThatsGoneOpensTheCollection() {
         let app = launchBoard()
         XCTAssertTrue(app.tabBars.buttons["Listen"].waitForExistence(timeout: 30))
-        openWhileRunning(URL(string: "birdjournal://patch?species=Corvus%20corax_Common%20Raven&set=us-ca-la")!)
+        openWhileRunning(URL(string: "birdjournal://patch?species=\(BundledPack.gnatcatcher.label.addingPercentEncoding(withAllowedCharacters: .urlQueryAllowed) ?? "")&set=\(BundledPack.id)")!)
         XCTAssertTrue(app.tabBars.buttons["Collection"].waitForExistence(timeout: 10))
         let selected = expectation(for: NSPredicate(format: "isSelected == true"), evaluatedWith: app.tabBars.buttons["Collection"])
         wait(for: [selected], timeout: 15)
@@ -231,7 +230,7 @@ final class AfterTheRunUITests: XCTestCase {
         app.launchArguments = ["-albumFile", album, "-collectionIntroShown", "YES"]
         app.open(URL(string: Self.seeded)!)
         XCTAssertTrue(app.buttons["card-flip"].waitForExistence(timeout: 30), "the patch didn't open; screen: \(app.debugDescription.prefix(4000))")
-        XCTAssertTrue(app.descendants(matching: .any).matching(NSPredicate(format: "label CONTAINS 'Red-tailed Hawk'")).firstMatch.exists, "the right bird; screen: \(app.debugDescription.prefix(4000))")
+        XCTAssertTrue(app.descendants(matching: .any).matching(NSPredicate(format: "label CONTAINS '\(BundledPack.hawk.name)'")).firstMatch.exists, "the right bird; screen: \(app.debugDescription.prefix(4000))")
     }
 
     @MainActor

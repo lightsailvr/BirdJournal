@@ -73,6 +73,8 @@ private struct ReadyToListenView: View {
     @Environment(CollectionStore.self) private var collectionStore
     @Environment(CurrentPlace.self) private var place
     @Environment(CircleStore.self) private var circles
+    /// Optional where a test hosts the page without it.
+    @Environment(LosAngelesReturnCenter.self) private var losAngelesReturn: LosAngelesReturnCenter?
     @Environment(\.scenePhase) private var scenePhase
     var isCovered = false
     @State private var choosingSource = false
@@ -137,6 +139,16 @@ private struct ReadyToListenView: View {
                             .disabled(run.state == .starting)
                             .padding(.top, 12)
 
+                        // Los Angeles is now a download (issue #224): to a birder who had it, once, until it's answered. Its
+                        // birds are the bundled set's meanwhile, so the card names that set's edition.
+                        if let card = losAngelesReturn?.card, let set = library.set(id: card.id), let meanwhile = library.bundled?.set {
+                            FieldGuideOfferCard(returning: set, meanwhile: meanwhile.edition.name, descriptor: card) {
+                                losAngelesReturn?.dismiss()
+                            }
+                            .padding(.top, 20)
+                            .id("los-angeles-return")
+                        }
+
                         if let local {
                             LocalSetSection(local: local, collection: collection)
                                 .id("local-set")
@@ -166,7 +178,7 @@ private struct ReadyToListenView: View {
         .sheet(isPresented: $choosingSource) {
             AudioSourceSheet()
         }
-        .task(id: PlaceRead(sets: collection.sets.map(\.id), newest: LocalSet.newestSetID(in: collection), inFront: scenePhase != .background)) {
+        .task(id: PlaceRead(sets: library.sets.map(\.id), newest: LocalSet.newestSetID(in: collection), inFront: scenePhase != .background)) {
             if scenePhase != .background { await place.refresh() }
         }
         // After the first frame, like the engine.

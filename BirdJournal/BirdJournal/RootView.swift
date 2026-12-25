@@ -140,6 +140,7 @@ struct RootView: View {
     @Environment(CurrentPlace.self) private var place
     @Environment(PushCenter.self) private var pushes
     @Environment(CollectionStore.self) private var collectionStore
+    @Environment(LosAngelesReturnCenter.self) private var losAngelesReturn
     @Environment(\.scenePhase) private var scenePhase
     @State private var tab: Tab = .listen
     @State private var collection = CollectionState()
@@ -317,6 +318,9 @@ struct RootView: View {
         // The index carries every pack's set (issue #54), so it is fetched at launch, not only on the packs screen;
         // the last good copy stands in meanwhile and offline.
         .task { await library.refreshIndex() }
+        // Los Angeles back for birders who had it (issue #224): decided once the index lists it and the phone is on a network,
+        // and again whenever the sightings, the packs or the network change, until it has come back or been offered.
+        .task(id: losAngelesReturn.facts) { losAngelesReturn.evaluate() }
         .task { await pushes.refreshPermission() }
         #if DEBUG
         .sheet(isPresented: $showingDeveloper) { DeveloperView() }

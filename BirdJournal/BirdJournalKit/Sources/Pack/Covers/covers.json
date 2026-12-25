@@ -1,4 +1,12 @@
 {
+  "north-america": {
+    "file": "north-america.jpg",
+    "set": "north-america.set.json",
+    "model": "FLUX.3 Image Klein",
+    "workflowVersion": "set-cover@1 cover-prompts@1",
+    "seed": 2871688287,
+    "painting": "b1487a51ac391593730819afe0c64485c8388b5be91c92bcecd241ec55cb5a75"
+  },
   "us-ca-bay": {
     "file": "us-ca-bay.jpg",
     "set": "us-ca-bay.set.json",
