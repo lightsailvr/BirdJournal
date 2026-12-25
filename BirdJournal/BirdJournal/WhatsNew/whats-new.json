@@ -1,6 +1,39 @@
 {
   "releases": [
     {
+      "version": "0.4.0",
+      "headline": "A patch for birds almost anywhere",
+      "items": [
+        {
+          "title": "North America is here",
+          "detail": "The app now comes with a field guide to 300 birds of the United States and Canada, each with its own Continental edition patch.",
+          "try": "Add a bird outside the regional sets and see its Continental patch sewn."
+        },
+        {
+          "title": "Uncharted birds find a home",
+          "detail": "Birds you found in the US or Canada outside your regional sets move to North America if it lists them, with the same counts and sewn dates.",
+          "try": "Open your North America board in Collection and look for birds that used to be Uncharted."
+        },
+        {
+          "title": "Los Angeles is now a download",
+          "detail": "If you have birds there, its field guide comes back by itself on Wi-Fi. On cellular, a card on Listen offers it. Your counts and sewn dates are kept.",
+          "try": "After updating on Wi-Fi, check that your Los Angeles birds are back in their Citrus patches."
+        },
+        {
+          "title": "A feather for Uncharted",
+          "detail": "A bird outside every set, or one with no location, now wears a stitched feather patch with its name on the tag.",
+          "try": "If you still have an Uncharted bird, open its patch and tilt your phone to catch the light."
+        },
+        {
+          "title": "The right guide for where you are",
+          "detail": "When you’re somewhere with a regional field guide you don’t have, Listen offers it. Nothing downloads until you tap.",
+          "try": "Open Listen in a region you haven’t downloaded and look for the card."
+        }
+      ],
+      "note": "Seen something odd? Take a screenshot in the app and choose Share Beta Feedback.",
+      "date": "2026-12-25"
+    },
+    {
       "version": "0.3.0",
       "headline": "Field guides for more places",
       "items": [

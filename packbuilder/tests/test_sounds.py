@@ -71,7 +71,7 @@ def with_fetch(source, fetch):
 
 def picker(tmp_path, sources, check=None, lock=None, **kwargs):
     """`sources` are (FakeSource, Fetches) pairs: the fetcher becomes the source's `fetch`."""
-    return SoundPicker(sources=[with_fetch(source, fetch) for source, fetch in sources], clips=FakeClips(), check=check or FakeCheck(), clip_dir=tmp_path / "clips", lock=lock or SoundLock(None), country="United States", **kwargs)
+    return SoundPicker(sources=[with_fetch(source, fetch) for source, fetch in sources], clips=FakeClips(), check=check or FakeCheck(), clip_dir=tmp_path / "clips", lock=lock or SoundLock(None), **{"countries": ("United States",), **kwargs})
 
 
 def test_ranking_prefers_graded_open_short_mp3_recordings_from_the_country():
@@ -87,10 +87,23 @@ def test_ranking_prefers_graded_open_short_mp3_recordings_from_the_country():
         best,
         sound(9, kind=CALL),
     ]
-    ranked = [c.id for c in rank_sounds(candidates, SONG, country="United States")]
+    ranked = [c.id for c in rank_sounds(candidates, SONG, countries=("United States",))]
     assert ranked[0] == "xc-3", "an open license beats a better grade within A and B"
     assert ranked[1:] == ["xc-1", "xc-8", "xc-7", "xc-6", "xc-5", "xc-4", "xc-2"]
     assert "xc-9" not in ranked
+
+
+def test_a_pack_of_two_countries_ranks_the_second_after_the_first_and_before_the_rest_of_the_world():
+    """The North America pack (#215): a Canadian recording is one of the pack's own, not a foreign one."""
+    candidates = [sound(1, country="Mexico"), sound(2, country="Canada"), sound(3)]
+    ranked = [c.id for c in rank_sounds(candidates, SONG, countries=("United States", "Canada"))]
+    assert ranked == ["xc-3", "xc-2", "xc-1"]
+
+
+def test_the_picker_prefers_the_packs_second_country_to_the_rest_of_the_world(tmp_path):
+    xc = FakeSource("xeno-canto", [sound(1, SONG, country="Mexico"), sound(2, SONG, country="Canada"), sound(3, CALL)])
+    result = picker(tmp_path, [(xc, Fetches(tmp_path))], countries=("United States", "Canada")).pick(ENTRY)
+    assert [s.id for s in result.sounds if s.kind == SONG] == ["xc-2"]
 
 
 def test_picks_a_song_and_a_call_from_the_first_source(tmp_path):

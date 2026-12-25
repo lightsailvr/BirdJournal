@@ -29,6 +29,7 @@ from pathlib import Path
 import numpy as np
 from PIL import Image
 
+from packbuilder.candidates import MetadataSource
 from packbuilder.art import ART_KINDS, REFERENCE_PADDING, ArtKind, ArtPrompts, Species, Workflow, photo_crop, reference_crop, telephoto_crop
 from packbuilder.comfy import ComfyClient, PaintingFailed
 from packbuilder.contact_sheets import grid
@@ -57,7 +58,7 @@ HOME_EDITION = "us-ca-la"
 PHOTO_PADDING = 0.8
 
 
-class OpenLicensePhotos:
+class OpenLicensePhotos(MetadataSource):
     """The CC0 and CC BY photos among the Los Angeles and San Diego packs' candidates (every species is in both),
     from the builds' cached iNaturalist pages: the open-license pack photos #50 will choose from. CC BY-SA is not in
     those pages, which asked for CC0, CC BY and CC BY-NC."""

@@ -104,7 +104,7 @@ public struct PackIndexCover: Codable, Sendable, Hashable {
 /// pack too, so one file describes every pack there is.
 public struct PackIndex: Codable, Sendable, Equatable {
     /// The pack compiled into the app binary so the first launch works offline.
-    public static let bundledPackID = "us-ca-la"
+    public static let bundledPackID = "north-america"
     /// Where the app fetches the index.
     public static let defaultURL = URL(string: "https://github.com/lightsailvr/BirdJournal/releases/download/packs/index.json")!
 

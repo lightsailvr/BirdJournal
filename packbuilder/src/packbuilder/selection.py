@@ -61,7 +61,9 @@ class Selection:
     """True when fewer than the minimum could be chosen."""
 
 
-def select_photos(photos: list[ScoredPhoto], overrides: Overrides, minimum: int = 3, maximum: int = 5) -> Selection:
+def select_photos(photos: list[ScoredPhoto], overrides: Overrides, minimum: int = 3, maximum: int = 5, last: frozenset[int] = frozenset()) -> Selection:
+    """The pinned photos first, then the best scores. The photo ids in `last` are taken only after every other photo,
+    best first among themselves: the photos a pack with photo windows finds unsuitable (`suitability.py`)."""
     by_id = {p.candidate.photo_id: p for p in photos}
     chosen: list[ScoredPhoto] = []
     observations: set = set()
@@ -76,7 +78,7 @@ def select_photos(photos: list[ScoredPhoto], overrides: Overrides, minimum: int 
         if photo_id in by_id and photo_id not in overrides.exclude and len(chosen) < maximum:
             take(by_id[photo_id])
 
-    ranked = sorted(photos, key=lambda p: -p.score.total)
+    ranked = sorted(photos, key=lambda p: (p.candidate.photo_id in last, -p.score.total))
     for photo in ranked:
         if len(chosen) >= maximum:
             break

@@ -12,11 +12,11 @@ from pathlib import Path
 
 import duckdb
 
-from packbuilder.candidates import PhotoCandidate
+from packbuilder.candidates import MetadataSource, PhotoCandidate
 from packbuilder.definition import BoundingBox
 
 
-class OpenDataMetadata:
+class OpenDataMetadata(MetadataSource):
     def __init__(self, metadata_dir: Path, bounding_box: BoundingBox, taxon_ids: list[int]):
         self.metadata_dir = Path(metadata_dir)
         self.bounding_box = bounding_box
