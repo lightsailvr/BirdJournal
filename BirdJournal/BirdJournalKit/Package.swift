@@ -34,7 +34,7 @@ let package = Package(
         .library(name: "Album", targets: ["Album"]),
     ],
     dependencies: [
-        .package(url: "https://github.com/lightsailvr/onnxruntime-swift-package-manager", exact: "1.24.2"),
+        .package(url: "https://github.com/lightsailvr/onnxruntime-swift-package-manager", exact: "1.24.2-lightsailvr.1"),
     ],
     targets: [
         .target(
